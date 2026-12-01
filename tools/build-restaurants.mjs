@@ -139,7 +139,9 @@ function restaurantPage(r) {
             name: clean(x.name),
             ...(clean(x.description) ? { description: clean(x.description).slice(0, 300) } : {}),
             ...(httpsOnly(x.image) ? { image: x.image } : {}),
-            ...(Number(x.price) > 0 ? { offers: { '@type': 'Offer', price: String(x.price), priceCurrency: d.currency || 'INR' } } : {}),
+            ...(x.sizes?.length
+              ? { offers: x.sizes.filter((z) => Number(z.price) > 0).map((z) => ({ '@type': 'Offer', name: clean(z.label), price: String(z.price), priceCurrency: d.currency || 'INR' })) }
+              : Number(x.price) > 0 ? { offers: { '@type': 'Offer', price: String(x.price), priceCurrency: d.currency || 'INR' } } : {}),
             suitableForDiet: x.diet?.veg !== false ? 'https://schema.org/VegetarianDiet' : undefined,
           })),
         })),
@@ -161,9 +163,10 @@ function restaurantPage(r) {
             ${img ? `<img src="${esc(img)}" alt="${esc(clean(x.name))}" loading="lazy" decoding="async" width="72" height="72">` : '<span class="ph" aria-hidden="true"></span>'}
             <div class="dish-main">
               <h4>${vegMark(x)}${esc(clean(x.name))}${httpsOnly(x.video) ? ' <span class="has-video" title="Has a video on the menu">▶ video</span>' : ''}</h4>
+              ${x.sizes?.length ? `<p class="sizes">${x.sizes.map((z) => `${esc(clean(z.label))} ${esc(rupee(z.price))}`).join(' · ')}</p>` : ''}
               ${clean(x.description) ? `<p>${esc(clean(x.description))}</p>` : ''}
             </div>
-            <span class="price">${esc(rupee(x.price))}</span>
+            <span class="price">${x.sizes?.length > 1 ? 'from ' : ''}${esc(rupee(x.price))}</span>
           </li>`;
   };
   return `${head({ title: `${name} Menu & Prices · NomNom`, description, url, image: cover, jsonld })}

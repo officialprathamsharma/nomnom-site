@@ -112,3 +112,5 @@ footer nav { display: flex; flex-wrap: wrap; gap: 22px; }
 footer a { text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 footer a:hover { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+.dish p.sizes { color: var(--orange-ink); font-weight: 600; font-size: 14px; -webkit-line-clamp: unset; }
