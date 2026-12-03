@@ -1,21 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by tools/build-restaurants.mjs. Add other new pages (guides, blog posts) to the list in that script. -->
+<!-- Built by tools/build-pages.mjs and tools/build-restaurants.mjs from the PAGES list in tools/site.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://heynomnom.in/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/qr-code-menu/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/video-menu/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/digital-menu-for-cafes/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/qr-table-ordering/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/menu-management/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/demo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/pricing/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/contact/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/about/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/blog/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/blog/how-qr-table-ordering-works/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/blog/showcase-signature-dishes-and-bestsellers/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/blog/instagram-style-restaurant-menu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/blog/how-to-digitise-your-cafe-menu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/blog/pdf-menu-vs-interactive-qr-menu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/blog/how-to-create-a-qr-code-menu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/blog/what-is-a-video-menu/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/arabico/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/restaurants/hamoni-cafe-by-the-greens/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/beyond-bakes/</loc>
@@ -54,12 +122,20 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://heynomnom.in/restaurants/o-frenchy/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://heynomnom.in/restaurants/creme-patisserie/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/annette-patisserie/</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/restaurants/cafe-delhi-heights/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/drips-coffee-house/</loc>
@@ -80,10 +156,6 @@
   <url>
     <loc>https://heynomnom.in/restaurants/fired-up/</loc>
     <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://heynomnom.in/restaurants/cafe-delhi-heights/</loc>
-    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/house-of-masa/</loc>

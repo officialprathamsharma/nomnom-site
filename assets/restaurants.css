@@ -28,14 +28,6 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 700; letter-spacing: 
 .btn-heat { background: var(--heat); color: #fff; box-shadow: 0 10px 28px rgba(255, 90, 20, .28); }
 .btn-ghost { background: var(--bg-2); color: var(--ink); border: 1px solid var(--line); }
 
-.bar { position: sticky; top: 0; z-index: 60; background: rgba(11, 11, 12, .8); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--line); }
-.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 60px; }
-.logo { display: block; width: 70px; aspect-ratio: 640 / 380; background: url(/assets/nomnom-logo-t.png) center / contain no-repeat; flex: none; }
-.bar nav { display: flex; gap: 26px; }
-.bar nav a { font-size: 14px; color: var(--ink-2); text-decoration: none; padding: 10px 0; }
-.bar nav a:hover { color: #fff; }
-.bar .btn { min-height: 40px; padding: 0 16px; font-size: 14px; }
-@media (max-width: 760px) { .bar nav { display: none; } }
 
 .crumbs { margin-top: 24px; font-size: 14px; color: var(--muted); }
 .crumbs a { text-decoration: none; }
@@ -106,11 +98,29 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 700; letter-spacing: 
 .cta p { margin: 14px auto 0; max-width: 50ch; color: var(--muted); }
 .cta .ctas { justify-content: center; }
 
-footer { margin-top: 80px; border-top: 1px solid var(--line); padding: 40px 0 calc(36px + env(safe-area-inset-bottom)); }
-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px; color: var(--muted); font-size: 14px; }
-footer nav { display: flex; flex-wrap: wrap; gap: 22px; }
-footer a { text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
-footer a:hover { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 
 .dish p.sizes { color: var(--orange-ink); font-weight: 600; font-size: 14px; -webkit-line-clamp: unset; }
+
+/* Shared header/footer come from site.css */
+.site-foot { margin-top: 80px; }
+
+/* List page: "digital menu for restaurants" intro, features and FAQ */
+.r-info { margin-top: 56px; }
+.r-info h2 { font-size: clamp(28px, 3.6vw, 42px); line-height: 1.05; max-width: 22ch; }
+.r-info > p { margin-top: 14px; max-width: 62ch; color: var(--muted); font-size: 17px; }
+.r-feat { margin-top: 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.r-feat article { padding: 24px; border-radius: 22px; background: var(--card); border: 1px solid var(--line); }
+.r-feat h3 { font-size: 19px; margin-bottom: 6px; }
+.r-feat p { color: var(--muted); font-size: 15.5px; }
+@media (max-width: 900px) { .r-feat { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .r-feat { grid-template-columns: 1fr; } }
+.r-faq { margin-top: 20px; max-width: 860px; }
+.r-faq details { border-bottom: 1px solid var(--line); }
+.r-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px; padding: 18px 0; font: 600 18px var(--display); letter-spacing: -.015em; }
+.r-faq summary::-webkit-details-marker { display: none; }
+.r-faq summary i { font-style: normal; color: var(--orange-ink); }
+.r-faq details p { color: var(--muted); padding-bottom: 18px; }
+.r-links { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+.r-links a { padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); text-decoration: none; font-size: 15px; color: var(--ink-2); }
+.r-links a:hover { border-color: rgba(255, 138, 61, .4); color: #fff; }

@@ -7,6 +7,8 @@
 import { writeFileSync, mkdirSync, rmSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { head as siteHead, header, footer, sitemapXml, ORG_ID } from './site.mjs';
+import { allPages } from './build-pages.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://heynomnom.in';
@@ -50,46 +52,14 @@ const vegMark = (dish) => {
   return `<span class="mark ${veg ? 'veg' : 'nonveg'}" role="img" aria-label="${veg ? 'Vegetarian' : 'Non-vegetarian'}"></span>`;
 };
 
-const head = ({ title, description, url, image, jsonld }) => `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>${esc(title)}</title>
-  <meta name="description" content="${esc(description)}">
-  <meta name="theme-color" content="#0b0b0c">
-  <meta name="color-scheme" content="dark">
-  <link rel="canonical" href="${esc(url)}">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="NomNom">
-  <meta property="og:url" content="${esc(url)}">
-  <meta property="og:title" content="${esc(title)}">
-  <meta property="og:description" content="${esc(description)}">
-  <meta property="og:image" content="${esc(image || `${SITE}/assets/intro-poster.jpg`)}">
-  <meta property="og:locale" content="en_IN">
-  <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-  <link rel="apple-touch-icon" href="/assets/nomnom-512.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500..800&family=Inter:wght@400..600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/restaurants.css">
-</head>
+// Shared <head>, header and footer (tools/site.mjs), so these pages carry the same nav as the rest of the site.
+const head = ({ title, description, url, image, jsonld, path = url.replace(SITE, '') }) => `${siteHead({ title, description, path, image, jsonld, css: ['/assets/site.css', '/assets/restaurants.css'] })}
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="bar"><div class="wrap">
-    <a class="logo" href="/" aria-label="NomNom home"></a>
-    <nav aria-label="Main"><a href="/restaurants/">Restaurants</a><a href="/video-menu/">What is a video menu?</a></nav>
-    <a class="btn btn-dark" href="/#pilot">Book a demo</a>
-  </div></header>`;
+  ${header(path)}`;
 
 const foot = `
-  <footer><div class="wrap">
-    <a class="logo" href="/" aria-label="NomNom home"></a>
-    <nav aria-label="Footer"><a href="/">Home</a><a href="/restaurants/">Partner restaurants</a><a href="/video-menu/">What is a video menu?</a><a href="/#pilot">Pilot</a></nav>
-    <span>© ${new Date().getFullYear()} NomNom · Make them see it. Make them crave it.</span>
-  </div></footer>
+  ${footer()}
 </body>
 </html>
 `;
@@ -189,9 +159,9 @@ function restaurantPage(r) {
     ${loved.length ? `
     <section class="loved" aria-labelledby="loved-title">
       <h2 id="loved-title">${videos.length ? 'See them in motion' : 'Highlights'}</h2>
-      <div class="rail">${loved.map((x) => `
+      <div class="rail">${loved.map((x, i) => `
         <a class="tile" href="${esc(menuLink)}" target="_blank" rel="noopener">
-          ${httpsOnly(x.thumb || x.image) ? `<img src="${esc(x.thumb || x.image)}" alt="${esc(clean(x.name))}" loading="lazy" decoding="async">` : '<span class="ph"></span>'}
+          ${httpsOnly(x.thumb || x.image) ? `<img src="${esc(x.thumb || x.image)}" alt="${esc(clean(x.name))}" ${i < 2 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : '<span class="ph"></span>'}
           ${httpsOnly(x.video) ? '<span class="play" aria-hidden="true">▶</span>' : ''}
           <span class="cap"><b>${esc(clean(x.name))}</b>${Number(x.price) > 0 ? `<small>${esc(rupee(x.price))}</small>` : ''}</span>
         </a>`).join('')}
@@ -209,32 +179,68 @@ function restaurantPage(r) {
     <section class="cta">
       <h2>Order the way ${esc(name)}’s guests do</h2>
       <p>Scan the QR at ${esc(name)} or open the live menu to see every dish as a short video, filter veg and non-veg, and order.</p>
-      <div class="ctas"><a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener">Open ${esc(name)}’s video menu</a><a class="btn btn-dark" href="/#pilot">Get NomNom for your restaurant</a></div>
+      <div class="ctas"><a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener">Open ${esc(name)}’s video menu</a><a class="btn btn-dark" href="/demo/#book" data-track="cta_book_demo">Get NomNom for your restaurant</a></div>
     </section>
   </div></main>${foot}`;
 }
+
+const LIST_FAQ = [
+  ['What is a digital menu for restaurants?', 'A digital menu is a restaurant menu guests open on their own phone, usually by scanning a QR code on the table. A good one is easier to read than paper, always up to date, and can show photos, dish videos and take table orders.'],
+  ['Can NomNom handle a long restaurant menu?', 'Yes. Categories open one at a time with a sticky heading, a floating Menu button jumps between sections, and search and filters (veg, non-veg, drinks, spice, price) find dishes in a few taps. Partner menus with more than 200 items run on NomNom today.'],
+  ['Do guests need to install anything?', 'No. Guests scan the table QR with their phone camera and the menu opens in the browser on Android and iPhone.'],
+  ['Can guests call a waiter or ask for the bill from the menu?', 'Yes. With table service switched on, guests can call a waiter, ask for the bill, water or cutlery, and staff see the request with the table number.'],
+];
 
 function listPage(list) {
   const url = `${SITE}/restaurants/`;
   const jsonld = {
     '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: 'Restaurants and cafés on NomNom',
-    url,
-    mainEntity: {
-      '@type': 'ItemList',
-      itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/restaurants/${r.slug}/`, name: clean(r.data.name) })),
-    },
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        '@id': `${url}#page`,
+        name: 'Digital menu for restaurants: live NomNom menus',
+        url,
+        inLanguage: 'en-IN',
+        publisher: { '@id': ORG_ID },
+        about: { '@id': `${SITE}/#app` },
+        mainEntity: {
+          '@type': 'ItemList',
+          itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/restaurants/${r.slug}/`, name: clean(r.data.name) })),
+        },
+      },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'NomNom', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: 'Restaurants', item: url }] },
+      { '@type': 'FAQPage', mainEntity: LIST_FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    ],
   };
-  return `${head({ title: 'Partner restaurants & cafés · NomNom video menus', description: `Explore the menus of ${list.length} restaurants, cafés and bakeries that use NomNom video menus: every dish, price and photo, with short videos on the live menu.`, url, jsonld })}
+  return `${head({ title: 'Digital Menu for Restaurants in India · Live NomNom Menus', description: `A digital menu for restaurants with dish videos, veg filters, search and QR table ordering. Explore ${list.length} live NomNom menus from across India.`, url, jsonld })}
   <main id="main"><div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">NomNom</a> / Restaurants</nav>
     <section class="list-hero">
-      <p class="eyebrow">Partner restaurants</p>
-      <h1>Menus that make you <span class="heat">hungry.</span></h1>
-      <p class="lede">${list.length} restaurants, cafés and bakeries show their dishes on NomNom. Explore their menus, then open the live video menu.</p>
+      <p class="eyebrow">Digital menu for restaurants</p>
+      <h1>A digital menu your guests <span class="heat">enjoy using.</span></h1>
+      <p class="lede">NomNom gives restaurants a QR menu built for phones: signature dishes on video, veg and non-veg filters, search that understands everyday words, and table ordering when you want it. ${list.length} restaurants, cafés and bakeries use it today.</p>
+      <div class="ctas"><a class="btn btn-heat" href="/demo/#book" data-track="cta_book_demo">Book a demo</a><a class="btn btn-ghost" href="/demo/" data-track="cta_explore_menu">Explore live menu</a></div>
     </section>
-    <div class="grid">${list.map((r) => {
+
+    <section class="r-info" aria-labelledby="why-title">
+      <h2 id="why-title">Built for long, busy restaurant menus</h2>
+      <p>Restaurant menus run to dozens of sections and hundreds of dishes. A PDF makes guests pinch and zoom through all of it. NomNom turns the same menu into something guests can actually navigate.</p>
+      <div class="r-feat">
+        <article><h3>Sections that stay tidy</h3><p>Categories open one at a time, with the heading pinned while guests scroll, and a floating Menu button to jump anywhere.</p></article>
+        <article><h3>Filters for Indian diners</h3><p>Veg, egg, non-veg, vegan, spice level, hot or cold, and a maximum price, so guests find their dish fast.</p></article>
+        <article><h3>Signature dishes on video</h3><p>Short muted clips of your best dishes play first, so guests see the portion and texture before they order.</p></article>
+        <article><h3>Table ordering and service</h3><p>Optional ordering from the table QR, plus buttons to call a waiter or ask for the bill, all labelled with the table.</p></article>
+        <article><h3>Always the right menu</h3><p>Change prices, mark dishes sold out and add specials from the dashboard. Every table sees it at once.</p></article>
+        <article><h3>Know what sells</h3><p>Top dishes, busiest hours and tables, items nobody ordered, and how video dishes sell compared with photo-only ones.</p></article>
+      </div>
+    </section>
+
+    <section class="r-info" aria-labelledby="partners-title" id="partners">
+      <h2 id="partners-title">Live menus from our partners</h2>
+      <p>Real NomNom menus from restaurants, cafés and bakeries, including partners in Delhi, Chandigarh and Ludhiana. Explore the dishes here, then open the live video menu.</p>
+    </section>
+    <div class="grid" style="margin-top:24px">${list.map((r) => {
       const d = r.data;
       const secs = sectionsOf(d);
       const dishes = secs.flatMap((s) => s.dishes);
@@ -242,37 +248,49 @@ function listPage(list) {
       const vids = dishes.filter((x) => httpsOnly(x.video)).length;
       return `
       <a class="card" href="/restaurants/${esc(r.slug)}/">
-        <span class="card-img">${pic ? `<img src="${esc(pic.thumb || pic.image)}" alt="${esc(clean(pic.name))} at ${esc(clean(d.name))}" loading="lazy" decoding="async">` : ''}${vids ? `<span class="badge">▶ ${vids} videos</span>` : ''}</span>
+        <span class="card-img">${pic ? `<img src="${esc(pic.thumb || pic.image)}" alt="${esc(clean(pic.name))} at ${esc(clean(d.name))}" loading="lazy" decoding="async" fetchpriority="low">` : ''}${vids ? `<span class="badge">▶ ${vids} videos</span>` : ''}</span>
         <span class="card-body">
-          ${httpsOnly(d.logo) ? `<img class="card-logo" src="${esc(d.logo)}" alt="" loading="lazy" width="44" height="44">` : `<span class="card-logo mono">${esc(clean(d.name)[0] || '?')}</span>`}
+          ${httpsOnly(d.logo) ? `<img class="card-logo" src="${esc(d.logo)}" alt="" loading="lazy" fetchpriority="low" width="44" height="44">` : `<span class="card-logo mono">${esc(clean(d.name)[0] || '?')}</span>`}
           <span><b>${esc(clean(d.name))}</b><small>${esc(clean(d.tagline) || secs.slice(0, 3).map((s) => s.label).join(' · '))}</small><small class="count">${dishes.length} items</small></span>
         </span>
       </a>`;
     }).join('')}
     </div>
+
+    <section class="r-info" aria-labelledby="ncr-title">
+      <h2 id="ncr-title">Digital menus for restaurants in Delhi NCR</h2>
+      <p>NomNom menus are live in Delhi at places like <a href="/restaurants/arabico/">Arabico</a> in Janakpuri and <a href="/restaurants/cafe-delhi-heights/">Cafe Delhi Heights</a>. If you run a restaurant or café in Delhi NCR, or anywhere in India, book a demo and we’ll show you your own menu on NomNom.</p>
+    </section>
+
+    <section class="r-info" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <div class="r-faq">${LIST_FAQ.map(([q, a]) => `
+        <details><summary>${esc(q)}<i aria-hidden="true">+</i></summary><p>${esc(a)}</p></details>`).join('')}
+      </div>
+      <nav class="r-links" aria-label="Related pages"><a href="/qr-code-menu/">QR code menu</a><a href="/video-menu/">Video menu software</a><a href="/qr-table-ordering/">QR table ordering</a><a href="/menu-management/">Menu management</a><a href="/blog/how-to-create-a-qr-code-menu/">How to create a QR code menu</a></nav>
+    </section>
+
     <section class="cta">
       <h2>Want your restaurant here?</h2>
       <p>NomNom turns your menu into a video menu guests open from the table QR. We set it up for you in a 30-day pilot.</p>
-      <div class="ctas"><a class="btn btn-heat" href="/#pilot">Start a pilot</a><a class="btn btn-dark" href="/video-menu/">What is a video menu?</a></div>
+      <div class="ctas"><a class="btn btn-heat" href="/demo/#book" data-track="cta_pilot">Start a pilot</a><a class="btn btn-dark" href="/video-menu/">Video menu software</a></div>
     </section>
   </div></main>${foot}`;
 }
 
+// Every marketing page (tools/site.mjs PAGES + blog posts) plus the restaurant pages.
 function sitemap(list) {
-  const urls = [
-    [`${SITE}/`, '2026-11-28'], [`${SITE}/video-menu/`, '2026-11-27'],
-    [`${SITE}/restaurants/`, list.map((r) => String(r.updated_at || '').slice(0, 10)).sort().pop() || today],
-    ...list.map((r) => [`${SITE}/restaurants/${r.slug}/`, String(r.updated_at || today).slice(0, 10)]),
+  const restaurants = [
+    { path: '/restaurants/', lastmod: list.map((r) => String(r.updated_at || '').slice(0, 10)).sort().pop() || today },
+    ...list.map((r) => ({ path: `/restaurants/${r.slug}/`, lastmod: String(r.updated_at || today).slice(0, 10) })),
   ];
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<!-- Built by tools/build-restaurants.mjs. Add other new pages (guides, blog posts) to the list in that script. -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(([loc, mod]) => `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${mod}</lastmod>\n  </url>`).join('\n')}
-</urlset>
-`;
+  return sitemapXml(allPages(), restaurants);
 }
 
 const rows = await fetchMenus();
+// Some owners leave the name blank because their logo already shows it. Fall back to the slug ("cafe-delhi-heights" →
+// "Cafe Delhi Heights") so the restaurant keeps its page.
+for (const r of rows) if (r.data && !clean(r.data.name)) r.data.name = r.slug.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
 const list = rows
   .filter((r) => !SKIP.has(r.slug) && clean(r.data?.name) && sectionsOf(r.data).flatMap((s) => s.dishes).length >= MIN_DISHES)
   .sort((a, b) => {
