@@ -1,0 +1,30 @@
+# Every morning (6:00 am IST) and on demand: publishes blog posts whose date has arrived, rebuilds the partner
+# restaurant pages from the live menus, updates the sitemap, commits any changes, and pings IndexNow (Bing etc.)
+# about the pages that changed today.
+name: Daily site build
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/build-pages.mjs
+      - run: node tools/build-restaurants.mjs
+      - name: Commit changes
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "changed=no" >> "$GITHUB_OUTPUT"; else git commit -m "Daily build: scheduled posts and partner pages"; git push; echo "changed=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Ping IndexNow
+        if: steps.commit.outputs.changed == 'yes'
+        run: node tools/indexnow.mjs --changed || true
