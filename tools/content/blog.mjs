@@ -307,7 +307,7 @@ const BASE_POSTS = [
         <li><strong>Making guests download an app</strong> or sign up just to see the menu.</li>
       </ul>`,
     faq: [
-      ['Can I create a QR code menu for free?', 'You can link a QR code to a PDF of your menu for free, but it will be hard to read and update. Interactive and video menus usually come from a provider; NomNom starts with a 30-day pilot.'],
+      ['Can I create a QR code menu for free?', 'You can link a QR code to a PDF of your menu for free, but it will be hard to read and update. Interactive and video menus usually come from a provider; NomNom starts with a free 30-day pilot.'],
       ['Do I have to reprint QR codes when the menu changes?', 'Not if the code points to a link that stays the same. With NomNom, you edit the menu in the dashboard and the same codes show the new menu.'],
       ['What size should a table QR code be?', 'Big enough to scan easily from a seated position: roughly business-card size or larger, printed sharp on a non-glossy surface.'],
     ],
@@ -386,7 +386,7 @@ const BASE_POSTS = [
       ['Do guests need an app or good internet?', 'No app is needed: the menu opens in the phone’s browser. Clips are small (a few seconds, compressed for phones), and on a slow connection guests see the dish photo first while the clip loads.'],
       ['How many dishes need a video?', 'Not all of them. Start with 10–20 dishes: your best sellers, your most photogenic dishes and the ones you most want guests to order. Everything else can stay as a photo and be filmed later.'],
       ['Can we use the reels we already post on Instagram?', 'Yes, if they show one dish clearly. Trim each reel to the 3–8 seconds where the dish is the star, with no text overlays, and it works as a menu clip.'],
-      ['What does a video menu cost?', 'It depends on the provider. NomNom costs ₹999 a month including GST, and starts with a 30-day pilot where we set up your menu, clips and table QR codes, so you can see how guests use it before deciding.'],
+      ['What does a video menu cost?', 'It depends on the provider. NomNom costs ₹999 a month including GST, and starts with a free 30-day pilot where we set up your menu, clips and table QR codes, so you can see how guests use it before deciding.'],
     ],
     related: [['/video-menu/', 'Video menu software'], ['/blog/instagram-style-restaurant-menu/', 'Instagram-style menus'], ['/qr-code-menu/', 'QR code menu'], ['/demo/', 'Live demo']],
   },

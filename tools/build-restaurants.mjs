@@ -272,7 +272,7 @@ function listPage(list) {
 
     <section class="cta">
       <h2>Want your restaurant here?</h2>
-      <p>NomNom turns your menu into a video menu guests open from the table QR. We set it up for you in a 30-day pilot.</p>
+      <p>NomNom turns your menu into a video menu guests open from the table QR. We set it up for you in a free 30-day pilot.</p>
       <div class="ctas"><a class="btn btn-heat" href="/demo/#book" data-track="cta_pilot">Start a pilot</a><a class="btn btn-dark" href="/video-menu/">Video menu software</a></div>
     </section>
   </div></main>${foot}`;

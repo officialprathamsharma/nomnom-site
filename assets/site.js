@@ -76,7 +76,7 @@
       }
       const body = [
         `Name: ${payload.p_name}`, `Restaurant / café: ${payload.p_venue}`, `City: ${payload.p_city}`, `Phone: ${payload.p_phone}`,
-        `Email: ${payload.p_email}`, `Interested in: ${payload.p_interest === 'pilot' ? '30-day pilot' : 'Demo'}`, '', payload.p_message,
+        `Email: ${payload.p_email}`, `Interested in: ${payload.p_interest === 'pilot' ? 'Free 30-day pilot' : 'Demo'}`, '', payload.p_message,
       ].join('\n');
       location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(`NomNom demo: ${payload.p_venue}`)}&body=${encodeURIComponent(body)}`;
       say(`We’ve opened an email to ${CONTACT.email} with your details. Press send and we’ll reply soon.`);

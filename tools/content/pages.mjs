@@ -157,7 +157,7 @@ export const LANDING = [
       { type: 'links', h2: 'Read next', items: [['/blog/how-to-digitise-your-cafe-menu/', 'How to digitise your café menu'], ['/blog/instagram-style-restaurant-menu/', 'Instagram-style menus'], ['/qr-table-ordering/', 'QR table ordering'], ['/pricing/', 'Pricing']] },
     ],
     faq: [
-      ['We’re a small café. Is a digital menu worth it?', 'A QR menu for cafés saves reprinting every time a price or special changes, and shows your drinks and desserts in a way a printed card can’t. NomNom starts with a 30-day pilot so you can see how guests use it before deciding.'],
+      ['We’re a small café. Is a digital menu worth it?', 'A QR menu for cafés saves reprinting every time a price or special changes, and shows your drinks and desserts in a way a printed card can’t. NomNom starts with a free 30-day pilot so you can see how guests use it before deciding.'],
       ['We don’t have table service. Can guests still order?', 'Table ordering is optional. You can run NomNom as a view-only menu with a QR at the counter, or switch ordering on so orders arrive with the table number.'],
       ['Can guests filter out coffee or dairy?', 'Yes. The filters let guests leave out coffee, dairy, gluten or nuts, choose hot or cold, and pick vegetarian, vegan or no egg.'],
       ['Can we show cake weights like 500 g and 1 kg?', 'Yes. Add sizes to a dish and guests choose the size, with its own price, when they add it.'],
@@ -294,7 +294,7 @@ export const LANDING = [
       ] },
       { type: 'steps', eyebrow: 'How to make one', h2: 'How to make a digital menu card with NomNom', items: [
         ['Send your current card', 'A photo, PDF, Excel sheet or your Zomato link.'],
-        ['We set it up', 'Categories, prices, veg marks, photos and your first clips, in a 30-day pilot.'],
+        ['We set it up', 'Categories, prices, veg marks, photos and your first clips, in a free 30-day pilot.'],
         ['Print table QR cards', 'Ready-made A4 table cards, one code per table.'],
         ['Update any time', 'Change prices, specials and sold-out dishes from your phone.'],
       ] },
@@ -309,8 +309,8 @@ export const LANDING = [
     ],
     faq: [
       ['What is a digital menu card?', 'A digital menu card is a restaurant menu that guests open on their own phone, usually by scanning a QR code on the table, instead of reading a printed card. It can be updated instantly and can show photos, videos and veg marks.'],
-      ['How do I make a digital menu card for my restaurant?', 'Put your menu on a mobile-friendly menu page and print a QR code that links to it. With NomNom, you send us your current menu card and we set up the digital version, the dish clips and table QR cards in a 30-day pilot.'],
-      ['How much does a digital menu card cost?', 'NomNom costs ₹999 a month including GST, after a 30-day pilot. That covers the video menu, table QR codes, ordering and the owner dashboard.'],
+      ['How do I make a digital menu card for my restaurant?', 'Put your menu on a mobile-friendly menu page and print a QR code that links to it. With NomNom, you send us your current menu card and we set up the digital version, the dish clips and table QR cards in a free 30-day pilot.'],
+      ['How much does a digital menu card cost?', 'NomNom costs ₹999 a month including GST, after a free 30-day pilot. That covers the video menu, table QR codes, ordering and the owner dashboard.'],
       ['Do I still need printed menus?', 'Keep a few printed copies for guests who prefer paper or whose phone can’t scan. Most guests will use the QR.'],
       ['Can guests order from the digital menu card?', 'Yes, if you switch on table ordering. Orders reach your dashboard with the table number. With ordering off, it works as a view-only menu card.'],
     ],
@@ -483,26 +483,27 @@ export const LANDING = [
     path: '/pricing/',
     crumb: 'Pricing',
     title: 'QR Menu Price in India: ₹999/month · NomNom Pricing',
-    description: 'NomNom pricing: ₹999 a month, GST included, for a QR video menu, table QR codes, ordering and the owner dashboard. Start with a 30-day pilot.',
+    description: 'NomNom pricing: ₹999 a month, GST included, for a QR video menu, table QR codes, ordering and the owner dashboard. Start with a free 30-day pilot.',
     hero: {
       eyebrow: 'Digital menu software pricing',
       h1: 'One plan. <span class="heat">₹999 a month.</span>',
-      lede: 'Everything NomNom does, for ₹999 a month including GST. Start with a 30-day pilot: we set it up at your restaurant, you watch how guests use it, then you decide.',
+      lede: 'Everything NomNom does, for ₹999 a month including GST. Start with a free 30-day pilot: we set it up at your restaurant, you watch how guests use it, then you decide.',
       ctas: '<a class="btn btn-heat" href="#book" data-track="cta_pilot">Start a pilot</a><a class="btn btn-ghost" href="/demo/" data-track="cta_explore_menu">Explore live menu</a>',
       visual: { type: 'phone', ...S.swiped },
     },
     sections: [
       // PRICE: ₹999 a month including GST. If it changes, update this page, the FAQ below, the blog FAQ
       // ("What does a video menu cost?") and the `offers` block in the homepage's SoftwareApplication data.
-      { type: 'html', eyebrow: 'Pricing', h2: 'A 30-day pilot, then one simple plan', html: `
+      { type: 'html', eyebrow: 'Pricing', h2: 'A free 30-day pilot, then one simple plan', html: `
         <div class="plans">
-          <article class="hl"><h3>30-day pilot</h3><p class="muted">Everything set up for you, so you can judge NomNom on real guests.</p>
+          <article class="hl"><h3>Free 30-day pilot</h3><p class="muted">Everything set up for you, so you can judge NomNom on real guests.</p>
             <ul><li>Your menu set up from Excel, Zomato or photos</li><li>10–20 dish clips, signature dishes first</li><li>A print-ready QR for every table</li><li>The owner dashboard: dishes, sold-out, prices</li><li>Table ordering, if you want it</li><li>Orders and insights</li></ul>
             <a class="btn btn-heat" href="#book" data-track="cta_pilot">Start a pilot</a></article>
           <article><h3>NomNom</h3><p class="price">₹999 <small class="muted" style="font-size:16px;font-weight:500;letter-spacing:0">a month, GST included</small></p><p class="muted">Everything NomNom does today, after your pilot.</p>
             <ul><li>Video QR menu with your dishes</li><li>A QR code for every table</li><li>Owner dashboard: prices, sold-out, photos and clips</li><li>Table ordering and service requests</li><li>Orders and insights</li></ul>
             <a class="btn btn-dark" href="#book" data-track="cta_book_demo">Get started</a></article>
-        </div>` },
+        </div>
+        <p class="muted" style="margin-top:24px">Running several outlets of the same brand? <a href="#book" data-track="cta_multi_outlet">Talk to us about pricing</a> for all your outlets.</p>` },
       { type: 'features', alt: true, eyebrow: 'Buying guide', h2: 'What to compare when pricing digital menu software', lede: 'Prices for QR and digital menus vary a lot in India. Before comparing numbers, compare what you actually get.', items: [
         ['Who does the setup', 'Typing in a 200-item menu takes days. Check whether import and setup are included.'],
         ['Photos and video', 'Can you show dish videos, and who makes them? Are files compressed for mobile data?'],
@@ -511,12 +512,13 @@ export const LANDING = [
         ['Data', 'Do you see which dishes sell, by hour and by table?'],
         ['Lock-in', 'Can you export your menu and orders if you leave?'],
       ] },
-      { type: 'form', id: 'book', eyebrow: 'Get started', h2: 'Start your 30-day pilot', form: { heading: 'Start a pilot', interest: 'pilot', intro: 'Tell us about your restaurant and we’ll get back to you to set up your pilot.' } },
+      { type: 'form', id: 'book', eyebrow: 'Get started', h2: 'Start your free 30-day pilot', form: { heading: 'Start a pilot', interest: 'pilot', intro: 'Tell us about your restaurant and we’ll get back to you to set up your pilot.' } },
       { type: 'faq', alt: true },
     ],
     faq: [
-      ['How much does NomNom cost?', 'NomNom costs ₹999 a month, including GST. Every restaurant starts with a 30-day pilot, so you can see how guests use NomNom before deciding.'],
-      ['What happens during the 30-day pilot?', 'We set up your menu from Excel, Zomato or photos, add 10–20 dish clips starting with your signature dishes, and give you print-ready QR codes for every table and the owner dashboard. You watch how guests use it, then decide.'],
+      ['How much does NomNom cost?', 'NomNom costs ₹999 a month, including GST. Every restaurant starts with a free 30-day pilot, so you can see how guests use NomNom before deciding.'],
+      ['What happens during the free 30-day pilot?', 'We set up your menu from Excel, Zomato or photos, add 10–20 dish clips starting with your signature dishes, and give you print-ready QR codes for every table and the owner dashboard. You watch how guests use it, then decide.'],
+      ['We have several outlets. What does NomNom cost for all of them?', 'For several outlets of the same brand, pricing can be discussed. Tell us how many outlets you run and we’ll work out a price with you.'],
       ['Can we export our menu if we stop?', 'Yes. The dashboard exports your menu as a file, and orders can be exported as CSV.'],
     ],
   },
@@ -526,7 +528,7 @@ export const LANDING = [
     path: '/contact/',
     crumb: 'Contact',
     title: 'Contact NomNom · Book a Demo of Our QR Video Menu',
-    description: `Contact NomNom to book a demo, start a 30-day pilot or ask a question about QR and video menus for your restaurant or café. Email ${EMAIL}.`,
+    description: `Contact NomNom to book a demo, start a free 30-day pilot or ask a question about QR and video menus for your restaurant or café. Email ${EMAIL}.`,
     hero: {
       eyebrow: 'Contact NomNom',
       h1: 'Talk to <span class="heat">NomNom.</span>',
@@ -584,6 +586,6 @@ export const LANDING = [
       { type: 'links', alt: true, h2: 'Get in touch', items: [[`mailto:${EMAIL}`, EMAIL], ['/contact/', 'Contact page'], ['/demo/', 'Live demo'], ['/blog/', 'Our guides']] },
     ],
     faq: [],
-    cta: { h2: 'Want your dishes in motion?', p: 'Start with a 30-day pilot. We set it up, you watch how guests use it, then you decide.' },
+    cta: { h2: 'Want your dishes in motion?', p: 'Start with a free 30-day pilot. We set it up, you watch how guests use it, then you decide.' },
   },
 ];

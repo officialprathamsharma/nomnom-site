@@ -241,7 +241,7 @@ function patchHome() {
   swap('header', header('/'));
   swap('footer', footer());
   swap('analytics', ANALYTICS || '<!-- analytics tag goes here (tools/site.mjs ANALYTICS) -->');
-  swap('demoform', demoForm({ heading: 'Book a demo or start a pilot', intro: 'Tell us about your café or restaurant. We’ll show you NomNom with your own dishes, or set up your 30-day pilot.' }));
+  swap('demoform', demoForm({ heading: 'Book a demo or start a pilot', intro: 'Tell us about your café or restaurant. We’ll show you NomNom with your own dishes, or set up your free 30-day pilot.' }));
   writeFileSync(file, html);
 }
 

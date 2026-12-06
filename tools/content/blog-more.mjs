@@ -83,7 +83,7 @@ export const MORE_POSTS = [
     ogShot: '/assets/app-swiped-600.jpg',
     body: `
       <h2>The short answer</h2>
-      <p>A QR menu in India can cost nothing (a PDF behind a free QR code), a monthly subscription (a digital menu platform), or come bundled with a POS or ordering system. <strong>NomNom costs ₹999 a month, including GST</strong>, after a 30-day pilot, and includes the video menu, table QR codes, table ordering and the owner dashboard.</p>
+      <p>A QR menu in India can cost nothing (a PDF behind a free QR code), a monthly subscription (a digital menu platform), or come bundled with a POS or ordering system. <strong>NomNom costs ₹999 a month, including GST</strong>, after a free 30-day pilot, and includes the video menu, table QR codes, table ordering and the owner dashboard.</p>
 
       <h2>The four kinds of QR menu, by cost</h2>
       <div class="compare"><table>
@@ -117,7 +117,7 @@ export const MORE_POSTS = [
       </ul>
 
       <h2>Is ₹999 a month worth it?</h2>
-      <p>Think of it against what it replaces and what it can add. It replaces reprinting menu cards every time a price changes. It can add sales when guests see dishes they would otherwise skip, especially desserts, drinks and specials, and when ordering more is a tap away rather than a wait for a waiter. The best way to judge is on your own guests, which is why NomNom starts with a 30-day pilot: we set it up, you watch how guests use it, and Insights shows what sold.</p>
+      <p>Think of it against what it replaces and what it can add. It replaces reprinting menu cards every time a price changes. It can add sales when guests see dishes they would otherwise skip, especially desserts, drinks and specials, and when ordering more is a tap away rather than a wait for a waiter. The best way to judge is on your own guests, which is why NomNom starts with a free 30-day pilot: we set it up, you watch how guests use it, and Insights shows what sold.</p>
       ${phone('/assets/app-swiped.jpg', 'A NomNom menu with the Most loved rail of dish cards', 'What ₹999 a month gets your guests: a menu that shows the food.')}
 
       <h2>Questions to ask any provider</h2>
@@ -129,12 +129,12 @@ export const MORE_POSTS = [
         <li>Can I try it with real guests before paying?</li>
       </ol>`,
     faq: [
-      ['What is the price of a QR menu in India?', 'It ranges from free (a PDF behind a free QR code) to monthly subscriptions for full digital menus with ordering. NomNom costs ₹999 a month including GST, after a 30-day pilot.'],
+      ['What is the price of a QR menu in India?', 'It ranges from free (a PDF behind a free QR code) to monthly subscriptions for full digital menus with ordering. NomNom costs ₹999 a month including GST, after a free 30-day pilot.'],
       ['Is GST included in NomNom’s price?', 'Yes. NomNom costs ₹999 a month including GST.'],
       ['What does NomNom’s ₹999 a month include?', 'The video QR menu with your dishes, a QR code for every table, the owner dashboard for prices, sold-out dishes, photos and clips, table ordering and service requests, and orders and insights.'],
     ],
     related: [['/pricing/', 'NomNom pricing'], ['/blog/how-to-create-a-digital-menu-for-free/', 'Create a digital menu for free'], ['/digital-menu-card/', 'Digital menu card'], ['/qr-code-menu/', 'QR code menu']],
-    cta: { h2: 'One plan. ₹999 a month.', p: 'Start with a 30-day pilot. We set up your video menu, clips and table QR codes, then you decide.' },
+    cta: { h2: 'One plan. ₹999 a month.', p: 'Start with a free 30-day pilot. We set up your video menu, clips and table QR codes, then you decide.' },
   },
 
   {
@@ -179,7 +179,7 @@ export const MORE_POSTS = [
       <ol>
         <li><strong>PDF + Google Drive (free):</strong> menu ka PDF banao, Drive par upload karo, “Anyone with the link” on karo. Jaldi ho jaata hai, par phone par zoom karke padhna padta hai.</li>
         <li><strong>Free menu website:</strong> kuch tools free mein simple menu page dete hain. Dekh lo ki link kabhi badle nahi aur ads na aayein.</li>
-        <li><strong>Digital menu platform:</strong> phone ke liye bana menu, search, veg filter, photos/videos aur ordering ke saath. NomNom ₹999 mahina (GST included) hai, aur shuru mein 30 din ka pilot hota hai jisme setup hum karte hain.</li>
+        <li><strong>Digital menu platform:</strong> phone ke liye bana menu, search, veg filter, photos/videos aur ordering ke saath. NomNom ₹999 mahina (GST included) hai, aur shuru mein 30 din ka free pilot hota hai jisme setup hum karte hain.</li>
       </ol>
 
       <h2>Step 5: QR code banao aur print karo</h2>
@@ -199,7 +199,7 @@ export const MORE_POSTS = [
     faq: [
       ['Online menu card kaise banaye free mein?', 'Menu ka PDF banakar Google Drive par “Anyone with the link” ke saath upload karo, link copy karo, aur free QR code generator (jaise heynomnom.in/qr-menu-generator/) se QR code banakar print karo.'],
       ['Kya guest ko app download karni padegi?', 'Nahi. Guest phone ke camera se QR scan karta hai aur menu browser mein khul jaata hai, Android aur iPhone dono par.'],
-      ['NomNom ka online menu card kitne ka hai?', 'NomNom ₹999 mahina hai, GST ke saath. Shuruaat 30 din ke pilot se hoti hai jisme menu, clips aur table QR codes hum set up karte hain.'],
+      ['NomNom ka online menu card kitne ka hai?', 'NomNom ₹999 mahina hai, GST ke saath. Shuruaat 30 din ke free pilot se hoti hai jisme menu, clips aur table QR codes hum set up karte hain.'],
     ],
     related: [['/digital-menu-card/', 'Digital menu card'], ['/qr-menu-generator/', 'Free QR menu generator'], ['/blog/how-to-make-a-qr-code-for-your-menu/', 'QR code for your menu card'], ['/pricing/', 'Pricing']],
     cta: { h2: 'Apna menu card online laao', p: 'NomNom aapke menu ko video menu banata hai, veg filter, search aur table ordering ke saath. ₹999 mahina, GST included.' },
@@ -553,7 +553,7 @@ export const MORE_POSTS = [
         <li>You want your signature dishes to sell themselves with photos and videos.</li>
         <li>You want to know which dishes sell and which never do.</li>
       </ul>
-      <p>When those start to matter, a paid digital menu pays for itself in reprints saved and orders added. NomNom costs ₹999 a month including GST, and starts with a 30-day pilot where we set it up for you.</p>
+      <p>When those start to matter, a paid digital menu pays for itself in reprints saved and orders added. NomNom costs ₹999 a month including GST, and starts with a free 30-day pilot where we set it up for you.</p>
       ${phone('/assets/app-sheet.jpg', 'A NomNom dish page with a cappuccino video and price', 'What a paid digital menu adds: the dish in motion, with every detail.')}`,
     faq: [
       ['Can I create a digital menu for free?', 'Yes. Upload a PDF of your menu to Google Drive with link sharing on, or publish a Google Doc, then make a QR code for the link with a free generator. Free options are harder to read and update and can’t take orders.'],

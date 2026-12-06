@@ -24,6 +24,8 @@ export const ORG = {
   slogan: 'Make them see it. Make them crave it.',
   areaServed: { '@type': 'Country', name: 'India' },
   contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: EMAIL, areaServed: 'IN', availableLanguage: ['en', 'hi'] },
+  // Official profiles. Add the LinkedIn company page here when we have its URL.
+  sameAs: ['https://www.instagram.com/heynomnom/'],
 };
 
 // Header links (desktop shows these; the mobile menu shows MENU_LINKS).
@@ -194,7 +196,7 @@ export function demoForm({ id = 'book', heading = 'Book a demo', intro = 'Tell u
           <label>City<input name="city" autocomplete="address-level2"></label>
           <label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
           <label class="full">Email<input name="email" type="email" autocomplete="email"></label>
-          <label class="full">I’d like to<select name="interest"><option value="demo"${interest === 'demo' ? ' selected' : ''}>See a demo</option><option value="pilot"${interest === 'pilot' ? ' selected' : ''}>Start a 30-day pilot</option><option value="question">Ask a question</option></select></label>
+          <label class="full">I’d like to<select name="interest"><option value="demo"${interest === 'demo' ? ' selected' : ''}>See a demo</option><option value="pilot"${interest === 'pilot' ? ' selected' : ''}>Start a free 30-day pilot</option><option value="question">Ask a question</option></select></label>
           <label class="full">Anything we should know? <textarea name="message" placeholder="Number of tables, what you serve, the menu you use today…"></textarea></label>
           <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
           <div class="actions"><button class="btn btn-heat" type="submit">Send</button><small>We only use these details to reply to you about NomNom.</small></div>
