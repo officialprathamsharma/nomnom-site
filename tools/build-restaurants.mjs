@@ -213,7 +213,7 @@ function listPage(list) {
       { '@type': 'FAQPage', mainEntity: LIST_FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
   };
-  return `${head({ title: 'Digital Menu for Restaurants in India · Live NomNom Menus', description: `A digital menu for restaurants with dish videos, veg filters, search and QR table ordering. Explore ${list.length} live NomNom menus from across India.`, url, jsonld })}
+  return `${head({ image: `${SITE}/assets/og/restaurants.jpg`, title: 'Digital Menu for Restaurants in India · Live NomNom Menus', description: `A digital menu for restaurants with dish videos, veg filters, search and QR table ordering. Explore ${list.length} live NomNom menus from across India.`, url, jsonld })}
   <main id="main"><div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">NomNom</a> / Restaurants</nav>
     <section class="list-hero">

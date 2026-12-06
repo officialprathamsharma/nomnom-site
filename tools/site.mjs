@@ -43,6 +43,8 @@ export const FOOTER = [
     ['/video-menu/', 'Video menu software'],
     ['/qr-table-ordering/', 'QR table ordering'],
     ['/menu-management/', 'Menu management'],
+    ['/digital-menu-card/', 'Digital menu card'],
+    ['/qr-menu-generator/', 'Free QR menu generator'],
     ['/pricing/', 'Pricing'],
     ['/demo/', 'Live demo'],
   ]],
@@ -64,7 +66,7 @@ export const FOOTER = [
   ]],
 ];
 
-const MENU_LINKS = [...NAV.slice(0, 5), ['/menu-management/', 'Menu management'], ['/demo/', 'Live demo'], ...NAV.slice(5), ['/about/', 'About'], ['/contact/', 'Contact']];
+const MENU_LINKS = [...NAV.slice(0, 5), ['/menu-management/', 'Menu management'], ['/digital-menu-card/', 'Digital menu card'], ['/qr-menu-generator/', 'Free QR generator'], ['/demo/', 'Live demo'], ...NAV.slice(5), ['/about/', 'About'], ['/contact/', 'Contact']];
 
 const cur = (href, path) => (href === path ? ' aria-current="page"' : '');
 
@@ -105,7 +107,7 @@ export function footer() {
 // window.dataLayer, gtag() and plausible() when they exist.
 export const ANALYTICS = '';
 
-export function head({ title, description, path, type = 'website', image, jsonld, css = ['/assets/site.css', '/assets/page.css'], robots = 'index, follow' }) {
+export function head({ title, description, path, type = 'website', image, jsonld, css = ['/assets/site.css', '/assets/page.css'], robots = 'index, follow', canonical = true }) {
   const url = SITE + path;
   return `<!doctype html>
 <html lang="en">
@@ -115,8 +117,7 @@ export function head({ title, description, path, type = 'website', image, jsonld
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="robots" content="${robots}">
-  <link rel="canonical" href="${esc(url)}">
-  <meta name="theme-color" content="#0b0b0c">
+${canonical ? `  <link rel="canonical" href="${esc(url)}">\n` : ''}  <meta name="theme-color" content="#0b0b0c">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="${type}">
   <meta property="og:site_name" content="NomNom">
@@ -126,8 +127,7 @@ export function head({ title, description, path, type = 'website', image, jsonld
   <meta property="og:image" content="${esc(image || `${SITE}/assets/intro-poster.jpg`)}">
   <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+${jsonld ? `  <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>\n` : ''}  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
   <link rel="apple-touch-icon" href="/assets/nomnom-512.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -152,6 +152,8 @@ export const PAGES = [
   ['/digital-menu-for-cafes/', '2026-12-03'],
   ['/qr-table-ordering/', '2026-12-03'],
   ['/menu-management/', '2026-12-03'],
+  ['/digital-menu-card/', '2026-12-03'],
+  ['/qr-menu-generator/', '2026-12-03'],
   ['/demo/', '2026-12-03'],
   ['/pricing/', '2026-12-03'],
   ['/contact/', '2026-12-03'],

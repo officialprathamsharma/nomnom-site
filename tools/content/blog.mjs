@@ -1,11 +1,12 @@
 // Blog posts for heynomnom.in/blog/. Practical, accurate, no invented statistics. Case studies only with real numbers.
 // Newest first. `related` links keep every post connected to the product pages.
 import { MENU, srcset } from '../site.mjs';
+import { MORE_POSTS } from './blog-more.mjs';
 
 const phone = (src, alt, caption) => `<figure><div class="phone"><img src="${src}"${srcset(src, '260px')} alt="${alt}" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption>${caption}</figcaption></figure>`;
 const clip = (name, alt, caption) => `<figure><div class="phone"><video data-src="/assets/clips/${name}.mp4" poster="/assets/clips/${name}.jpg" muted loop playsinline preload="none" aria-label="${alt}"></video></div><figcaption>${caption}</figcaption></figure>`;
 
-export const POSTS = [
+const BASE_POSTS = [
   // ------------------------------------------------------------------------------------------------
   {
     slug: 'how-qr-table-ordering-works',
@@ -390,3 +391,5 @@ export const POSTS = [
     related: [['/video-menu/', 'Video menu software'], ['/blog/instagram-style-restaurant-menu/', 'Instagram-style menus'], ['/qr-code-menu/', 'QR code menu'], ['/demo/', 'Live demo']],
   },
 ];
+
+export const POSTS = [...MORE_POSTS, ...BASE_POSTS];

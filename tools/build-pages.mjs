@@ -7,10 +7,24 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE, MENU, ORG, ORG_ID, esc, head, header, footer, breadcrumbs, PAGES, sitemapXml, demoForm, EXAMPLES, srcset, ANALYTICS } from './site.mjs';
 import { LANDING } from './content/pages.mjs';
-import { POSTS } from './content/blog.mjs';
+import { POSTS as ALL_POSTS } from './content/blog.mjs';
+
+// Scheduled publishing: a post goes live on its `date` (India time). The daily GitHub Action rebuilds the site, so
+// posts dated in the future publish themselves on the morning of that day.
+export const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+const POSTS = ALL_POSTS.filter((x) => x.date <= TODAY).sort((a, b) => b.date.localeCompare(a.date));
+export const SCHEDULED = ALL_POSTS.filter((x) => x.date > TODAY).sort((a, b) => a.date.localeCompare(b.date));
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const out = (path, html) => { const dir = join(ROOT, path); mkdirSync(dir, { recursive: true }); writeFileSync(join(dir, 'index.html'), html); };
+// Share image for a page: assets/og/<name>.jpg (made by tools/og.mjs), else the default poster.
+const ogName = (path) => (path === '/' ? 'home' : path.replace(/^\/|\/$/g, '').replace(/\//g, '-'));
+export const ogImage = (path) => (existsSync(join(ROOT, 'assets/og', `${ogName(path)}.jpg`)) ? `${SITE}/assets/og/${ogName(path)}.jpg` : `${SITE}/assets/intro-poster.jpg`);
+// Links to posts that haven't been published yet: chips in link bands are dropped, links in text become plain text.
+const QUEUED = new Set(SCHEDULED.map((x) => `/blog/${x.slug}/`));
+const hideQueued = (html) => html
+  .replace(/<nav class="links-band"[^>]*>[\s\S]*?<\/nav>/g, (nav) => nav.replace(/<a href="(\/blog\/[^"#]+\/)"[^>]*>.*?<\/a>/g, (m, href) => (QUEUED.has(href) ? '' : m)))
+  .replace(/<a href="(\/blog\/[^"#]+\/)"[^>]*>(.*?)<\/a>/g, (m, href, text) => (QUEUED.has(href) ? text : m));
+const out = (path, html) => { const dir = join(ROOT, path); mkdirSync(dir, { recursive: true }); writeFileSync(join(dir, 'index.html'), hideQueued(html)); };
 
 const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 const bookBtn = (label = 'Book a demo', cls = 'btn-heat') => `<a class="btn ${cls}" href="/demo/#book" data-track="cta_book_demo">${label}</a>`;
@@ -74,7 +88,7 @@ function landingPage(p) {
     ...(p.jsonld || []),
   ];
   const h = p.hero;
-  return `${head({ title: p.title, description: p.description, path: p.path, jsonld: { '@context': 'https://schema.org', '@graph': graph } })}
+  return `${head({ title: p.title, description: p.description, path: p.path, image: ogImage(p.path), jsonld: { '@context': 'https://schema.org', '@graph': graph } })}
 <body>
   <a class="skip" href="#main">Skip to content</a>
   ${header(p.path)}
@@ -143,17 +157,25 @@ function blogIndex() {
 `;
 }
 
+// Table of contents from the article's <h2> headings (Google can show these as jump links).
+const slugify = (t) => t.replace(/<[^>]+>/g, '').toLowerCase().replace(/&[a-z]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+const withIds = (html) => html.replace(/<h2>(.*?)<\/h2>/g, (_, t) => `<h2 id="${slugify(t)}">${t}</h2>`);
+const toc = (html) => {
+  const hs = [...html.matchAll(/<h2>(.*?)<\/h2>/g)].map((m) => m[1]);
+  return hs.length < 3 ? '' : `<nav class="toc-box" aria-label="In this guide"><b>In this guide</b><ol>${hs.map((t) => `<li><a href="#${slugify(t)}">${t}</a></li>`).join('')}</ol></nav>`;
+};
+
 function postPage(x) {
   const path = `/blog/${x.slug}/`;
   const graph = [
-    { '@type': 'BlogPosting', '@id': `${SITE}${path}#article`, headline: x.title, description: x.description, image: `${SITE}${x.image || '/assets/intro-poster.jpg'}`,
+    { '@type': 'BlogPosting', '@id': `${SITE}${path}#article`, headline: x.title, description: x.description, image: ogImage(path),
       datePublished: x.date, dateModified: x.modified || x.date, inLanguage: 'en-IN', mainEntityOfPage: SITE + path, author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID }, keywords: x.keywords },
     { ...ORG },
     breadcrumbs([['NomNom', '/'], ['Blog', '/blog/'], [x.title, path]]),
     ...(x.faq?.length ? [faqLd(x.faq)] : []),
   ];
   const date = new Date(x.date + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
-  return `${head({ title: x.seoTitle || `${x.title} · NomNom`, description: x.description, path, type: 'article', image: `${SITE}${x.image || '/assets/intro-poster.jpg'}`, jsonld: { '@context': 'https://schema.org', '@graph': graph } })}
+  return `${head({ title: x.seoTitle || `${x.title} · NomNom`, description: x.description, path, type: 'article', image: ogImage(path), jsonld: { '@context': 'https://schema.org', '@graph': graph } })}
 <body>
   <a class="skip" href="#main">Skip to content</a>
   ${header('/blog/')}
@@ -166,7 +188,8 @@ function postPage(x) {
         <p class="lede">${x.lede}</p>
         <p class="post-meta">By the NomNom team · <time datetime="${x.date}">${date}</time></p>
       </header>
-      ${x.body}
+      ${toc(x.body)}
+      ${withIds(x.body)}
       ${x.faq?.length ? `<section class="faq-wrap"><h2>Questions</h2>${faqHtml(x.faq)}</section>` : ''}
     </article>
     <aside class="related" aria-label="Related">
@@ -180,6 +203,27 @@ function postPage(x) {
     </section>
   </div></main>
   ${footer()}${lazyVideoScript}
+</body>
+</html>
+`;
+}
+
+function notFound() {
+  return `${head({ title: 'Page not found · NomNom', description: 'This page doesn’t exist. Explore NomNom’s QR and video menus for restaurants and cafés.', path: '/404.html', robots: 'noindex, follow', canonical: false })}
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  ${header('')}
+  <main id="main"><div class="wrap">
+    <section class="p-hero" style="grid-template-columns: 1fr">
+      <div>
+        <p class="eyebrow">404</p>
+        <h1>This page isn’t on the <span class="heat">menu.</span></h1>
+        <p class="lede">The link may be old or mistyped. Here’s where you probably wanted to go:</p>
+        <nav class="links-band" aria-label="Popular pages"><a href="/">Home</a><a href="/qr-code-menu/">QR code menu</a><a href="/video-menu/">Video menu</a><a href="/pricing/">Pricing</a><a href="/demo/">Live demo</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+      </div>
+    </section>
+  </div></main>
+  ${footer()}
 </body>
 </html>
 `;
@@ -216,7 +260,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   out('/blog/', blogIndex());
   for (const x of POSTS) out(`/blog/${x.slug}/`, postPage(x));
   patchHome();
+  writeFileSync(join(ROOT, '404.html'), notFound());
   writeFileSync(join(ROOT, 'sitemap.xml'), sitemapXml(allPages(), restaurantEntries()));
   console.log(`Built ${LANDING.length} pages and ${POSTS.length + 1} blog pages; sitemap has ${allPages().length + restaurantEntries().length} URLs.`);
+  if (SCHEDULED.length) console.log(`Scheduled: ${SCHEDULED.map((x) => `${x.date} ${x.slug}`).join(', ')}`);
 }
 

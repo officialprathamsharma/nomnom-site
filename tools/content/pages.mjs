@@ -17,7 +17,7 @@ export const LANDING = [
   {
     path: '/qr-code-menu/',
     crumb: 'QR code menu',
-    title: 'QR Code Menu for Restaurants in India · NomNom',
+    title: 'QR Menu for Restaurants in India · QR Code Menu Card · NomNom',
     description: 'A QR code menu for restaurants that guests enjoy: dish videos, veg marks, search, a code per table and optional ordering. No app needed. Book a demo.',
     hero: {
       eyebrow: 'QR code menu for restaurants',
@@ -70,7 +70,7 @@ export const LANDING = [
   {
     path: '/video-menu/',
     crumb: 'Video menu software',
-    title: 'Video Menu Software for Restaurants & Cafés in India · NomNom',
+    title: 'Video Menu for Restaurants · QR Video Menu Software · NomNom',
     description: 'Video menu software built around food clips: guests scan the table QR and watch your dishes before they order. Light on mobile data. Book a NomNom demo.',
     hero: {
       eyebrow: 'Video menu software',
@@ -123,7 +123,7 @@ export const LANDING = [
   {
     path: '/digital-menu-for-cafes/',
     crumb: 'Digital menu for cafés',
-    title: 'Digital Menu for Cafés · QR Menu with Videos · NomNom',
+    title: 'QR Menu & Digital Menu for Cafés in India · NomNom',
     description: 'A digital menu for cafés: latte pours and desserts on video, plain-language search (“cold, no coffee”), veg marks and QR ordering. Book a NomNom demo.',
     hero: {
       eyebrow: 'Digital menu for cafés',
@@ -168,7 +168,7 @@ export const LANDING = [
   {
     path: '/qr-table-ordering/',
     crumb: 'QR table ordering',
-    title: 'QR Table Ordering System for Restaurants · Scan & Order · NomNom',
+    title: 'QR Ordering System for Restaurants · Table Ordering · NomNom',
     description: 'QR table ordering for restaurants in India: guests scan, watch the dish and order. Orders ring at your counter with the table number. Book a NomNom demo.',
     hero: {
       eyebrow: 'QR table ordering system',
@@ -220,7 +220,7 @@ export const LANDING = [
   {
     path: '/menu-management/',
     crumb: 'Menu management',
-    title: 'Restaurant Menu Management Software · NomNom Dashboard',
+    title: 'Menu Management System for Restaurants · NomNom',
     description: 'Restaurant menu management software for phone or laptop: update prices, mark dishes sold out, upload clips, import from Excel or Zomato, print table QRs.',
     hero: {
       eyebrow: 'Restaurant menu management software',
@@ -260,6 +260,155 @@ export const LANDING = [
       ['Which details can we show for each dish?', 'Price, sizes, prep time, calories, category, description, veg / egg / non-veg, vegan, gluten-free, contains coffee, spice level, hot or cold, allergens, badges, a story and a chef’s note.'],
       ['Do we need a computer?', 'No. The dashboard works on a phone, a tablet or a laptop.'],
     ],
+  },
+
+  // ---------------------------------------------------------------- /digital-menu-card/
+  {
+    path: '/digital-menu-card/',
+    crumb: 'Digital menu card',
+    title: 'Digital Menu Card for Restaurants & Cafés · Online Menu Card · NomNom',
+    description: 'A digital menu card guests open by scanning a QR on the table: dish videos, veg marks, prices that update instantly and optional ordering. ₹999/month incl. GST.',
+    hero: {
+      eyebrow: 'Digital menu card',
+      h1: 'Your menu card, <span class="heat">on every phone.</span>',
+      lede: 'A digital menu card replaces the printed card with a menu guests open on their own phone by scanning a QR code on the table. NomNom’s online menu card adds short dish videos, veg and non-veg marks, search, and prices you can change in seconds.',
+      points: ['No reprinting when a price changes', 'Works on any phone, no app', '₹999 a month, GST included'],
+      visual: { type: 'phone', ...S.full },
+    },
+    sections: [
+      { type: 'compare', eyebrow: 'Printed vs digital', h2: 'Printed menu card vs digital menu card', head: ['', 'Printed menu card', 'NomNom digital menu card'], rows: [
+        ['Changing a price', 'Reprint every card', 'Edit on your phone, live for everyone'],
+        ['Sold-out dishes', 'Staff explain at the table', 'Greyed out the moment you switch them off'],
+        ['Hygiene and wear', 'Handled by every guest; stains and tears', 'Guests use their own phones'],
+        ['Showing the food', 'A few photos at most', 'Photos and short videos of signature dishes'],
+        ['Finding a dish', 'Read the whole card', 'Search, veg filter and categories'],
+        ['Ordering', 'Wait for a waiter', 'Optional ordering from the table'],
+      ] },
+      { type: 'features', alt: true, eyebrow: 'What’s on the card', h2: 'Everything a good menu card has, and more', items: [
+        ['Categories and prices', 'Your sections, dishes and ₹ prices, laid out for a phone screen instead of an A4 sheet.'],
+        ['Veg, egg and non-veg marks', 'On every dish, with a one-tap Veg filter.'],
+        ['Sizes and portions', 'Half / full, Small / Large or 500 g / 1 kg, each with its own price.'],
+        ['Dish details', 'Descriptions, spice level, prep time, calories and allergens where you add them.'],
+        ['Your brand', 'Logo, colours, a cover photo and your Instagram and Google Maps links.'],
+        ['Dish videos', 'The part a printed card can’t do: your signature dishes in motion.'],
+      ] },
+      { type: 'steps', eyebrow: 'How to make one', h2: 'How to make a digital menu card with NomNom', items: [
+        ['Send your current card', 'A photo, PDF, Excel sheet or your Zomato link.'],
+        ['We set it up', 'Categories, prices, veg marks, photos and your first clips, in a 30-day pilot.'],
+        ['Print table QR cards', 'Ready-made A4 table cards, one code per table.'],
+        ['Update any time', 'Change prices, specials and sold-out dishes from your phone.'],
+      ] },
+      { type: 'shots', alt: true, eyebrow: 'Screens', h2: 'What guests see when they scan', items: [
+        { ...S.swiped, title: 'The first screen', caption: 'Search, quick filters and your most loved dishes.' },
+        { ...S.full, title: 'The full menu card', caption: 'Every section, with prices and veg marks.' },
+        { ...S.sheet, title: 'A dish', caption: 'Clip, price, prep time and diet mark.' },
+      ] },
+      { type: 'examples', eyebrow: 'Live examples', h2: 'Digital menu cards in use today', slugs: ['arabico', 'cafe-delhi-heights', 'pink-apron', 'beyond-bakes'] },
+      { type: 'faq', alt: true },
+      { type: 'links', h2: 'Read next', items: [['/qr-menu-generator/', 'Free menu QR code generator'], ['/blog/online-menu-card-kaise-banaye/', 'Online menu card kaise banaye'], ['/blog/qr-menu-price-in-india/', 'QR menu price in India'], ['/qr-code-menu/', 'QR code menu']] },
+    ],
+    faq: [
+      ['What is a digital menu card?', 'A digital menu card is a restaurant menu that guests open on their own phone, usually by scanning a QR code on the table, instead of reading a printed card. It can be updated instantly and can show photos, videos and veg marks.'],
+      ['How do I make a digital menu card for my restaurant?', 'Put your menu on a mobile-friendly menu page and print a QR code that links to it. With NomNom, you send us your current menu card and we set up the digital version, the dish clips and table QR cards in a 30-day pilot.'],
+      ['How much does a digital menu card cost?', 'NomNom costs ₹999 a month including GST, after a 30-day pilot. That covers the video menu, table QR codes, ordering and the owner dashboard.'],
+      ['Do I still need printed menus?', 'Keep a few printed copies for guests who prefer paper or whose phone can’t scan. Most guests will use the QR.'],
+      ['Can guests order from the digital menu card?', 'Yes, if you switch on table ordering. Orders reach your dashboard with the table number. With ordering off, it works as a view-only menu card.'],
+    ],
+  },
+
+  // ---------------------------------------------------------------- /qr-menu-generator/
+  {
+    path: '/qr-menu-generator/',
+    crumb: 'Free QR menu generator',
+    title: 'Free Menu QR Code Generator · Make a QR Code for Your Menu · NomNom',
+    description: 'Free menu QR code generator: paste your menu link, add “Scan for the menu”, and download a print-ready PNG or SVG. No sign-up, nothing stored.',
+    hero: {
+      eyebrow: 'Free menu QR code generator',
+      h1: 'Make a QR code for your menu, <span class="heat">free.</span>',
+      lede: 'Paste the link to your menu (a NomNom menu, a PDF, a Google Drive file or any web page), add a short label, and download a sharp QR code for your tables. It runs in your browser: no sign-up, and nothing is stored.',
+      ctas: '<a class="btn btn-heat" href="#make" data-track="cta_qr_tool">Make my QR code</a><a class="btn btn-ghost" href="/demo/" data-track="cta_explore_menu">See a menu worth scanning</a>',
+      visual: { type: 'phone', ...S.top },
+    },
+    sections: [
+      { type: 'html', id: 'make', eyebrow: 'Generator', h2: 'Your menu QR code', html: `
+        <div class="qr-tool">
+          <form id="qr-form" class="demo-form" onsubmit="return false">
+            <label class="full">Menu link<input id="qr-url" type="url" inputmode="url" placeholder="https://…" autocomplete="off" required></label>
+            <label>Label under the code<input id="qr-label" maxlength="40" value="Scan for the menu"></label>
+            <label>Table number (optional)<input id="qr-table" maxlength="16" placeholder="e.g. 7"></label>
+            <label>Colour<select id="qr-color"><option value="#000000">Black</option><option value="#3b1f0b">Coffee brown</option><option value="#0b3b2e">Bottle green</option><option value="#1b2a5b">Navy</option><option value="#7a1010">Chilli red</option></select></label>
+            <label>Size<select id="qr-size"><option value="40">Large (about 1500 px, table tents and A5)</option><option value="28" selected>Medium (about 1000 px, stickers and cards)</option><option value="16">Small (about 600 px, WhatsApp and web)</option></select></label>
+            <p class="status err" id="qr-err" role="status" hidden></p>
+          </form>
+          <div class="qr-out">
+            <canvas id="qr-canvas" width="400" height="460" aria-label="Your menu QR code preview"></canvas>
+            <div class="ctas"><button class="btn btn-heat" id="qr-png" type="button" disabled>Download PNG</button><button class="btn btn-ghost" id="qr-svg" type="button" disabled>Download SVG</button></div>
+            <p class="muted" style="font-size:14px">Test it with your phone camera before printing.</p>
+          </div>
+        </div>` },
+      { type: 'steps', alt: true, eyebrow: 'Printing', h2: 'Get the QR code right on the table', items: [
+        ['Use a link that never changes', 'If the code points to a file you later delete or replace, every table breaks. A menu page you can edit keeps the same link.'],
+        ['Print it big enough', 'Roughly business-card size or larger for tables; bigger for walls and counters.'],
+        ['Matte, high contrast', 'Dark code on a light background, on a non-glossy surface so it doesn’t reflect lights.'],
+        ['Test on two phones', 'An Android phone and an iPhone, at the distance a seated guest would scan from.'],
+      ] },
+      { type: 'compare', eyebrow: 'What the code opens matters', h2: 'A QR code is only as good as the menu behind it', head: ['', 'QR to a PDF', 'QR to a NomNom menu'], rows: [
+        ['Reading on a phone', 'Pinch and zoom', 'Made for phones'],
+        ['Price changes', 'New PDF, maybe a new code', 'Edit in seconds, same code'],
+        ['Showing the food', 'Static page', 'Dish videos and photos'],
+        ['Table ordering', 'No', 'Optional, with the table number'],
+      ] },
+      { type: 'faq', alt: true },
+      { type: 'links', h2: 'Read next', items: [['/blog/how-to-make-a-qr-code-for-your-menu/', 'How to make a QR code for your menu card'], ['/blog/how-to-create-a-qr-code-menu/', 'How to create a QR code menu'], ['/digital-menu-card/', 'Digital menu card'], ['/qr-code-menu/', 'NomNom QR menu']] },
+    ],
+    faq: [
+      ['Is this menu QR code generator really free?', 'Yes. It runs entirely in your browser, needs no sign-up, adds no watermark, and doesn’t store your link. The QR codes don’t expire because they point straight to your link.'],
+      ['Will the QR code stop working?', 'The code itself never expires: it contains your link directly. It only stops working if the link stops working, so use a menu page that keeps the same address when you update it.'],
+      ['Can I make a QR code for a PDF menu?', 'Yes. Upload the PDF somewhere public (for example Google Drive with “Anyone with the link” access) and paste that link. Bear in mind PDFs are hard to read on phones.'],
+      ['Should I use PNG or SVG?', 'PNG works everywhere, including Word and Canva. SVG stays perfectly sharp at any size, which printers and designers prefer.'],
+      ['Can I get a separate QR code for each table?', 'With NomNom, yes: type your table numbers and the dashboard prints a sheet of table cards, each opening the menu with that table number for ordering. This free tool makes one code at a time.'],
+    ],
+    jsonld: [{ '@type': 'WebApplication', name: 'Free menu QR code generator', url: 'https://heynomnom.in/qr-menu-generator/', applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any (web browser)', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' }, publisher: { '@id': 'https://heynomnom.in/#org' } }],
+    cta: { h2: 'Give guests a menu worth scanning', p: 'NomNom turns the page behind your QR into a video menu with veg filters, search and table ordering, for ₹999 a month including GST.' },
+    script: `
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script>
+    (() => {
+      const $ = (id) => document.getElementById(id);
+      const cv = $('qr-canvas'), ctx = cv.getContext('2d');
+      let last = null;
+      const valid = (u) => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) && x.hostname.includes('.'); } catch { return false; } };
+      function draw() {
+        const url = $('qr-url').value.trim(), label = $('qr-label').value.trim(), table = $('qr-table').value.trim();
+        const color = $('qr-color').value, cell = +$('qr-size').value;
+        const err = $('qr-err');
+        if (!url) { err.hidden = true; last = null; $('qr-png').disabled = $('qr-svg').disabled = true; ctx.clearRect(0, 0, cv.width, cv.height); return; }
+        if (!valid(url)) { err.textContent = 'Paste a full link that starts with https://'; err.hidden = false; return; }
+        err.hidden = true;
+        const q = qrcode(0, 'M'); q.addData(url); q.make();
+        const n = q.getModuleCount(), quiet = 4, size = (n + quiet * 2) * cell;
+        const lines = [label, table ? 'Table ' + table : ''].filter(Boolean);
+        const textH = lines.length ? Math.round(cell * 4.2) * lines.length + cell * 2 : 0;
+        cv.width = size; cv.height = size + textH;
+        ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, cv.width, cv.height);
+        ctx.fillStyle = color;
+        for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) ctx.fillRect((c + quiet) * cell, (r + quiet) * cell, cell, cell);
+        ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+        lines.forEach((t, i) => { ctx.font = (i === 0 ? '700 ' : '600 ') + Math.round(cell * 3) + 'px Inter, system-ui, sans-serif'; ctx.fillText(t, size / 2, size - cell + i * Math.round(cell * 4.2)); });
+        last = { q, color, cell, url };
+        $('qr-png').disabled = $('qr-svg').disabled = false;
+      }
+      ['qr-url', 'qr-label', 'qr-table', 'qr-color', 'qr-size'].forEach((id) => $(id).addEventListener('input', draw));
+      const save = (href, name) => { const a = document.createElement('a'); a.href = href; a.download = name; document.body.appendChild(a); a.click(); a.remove(); };
+      $('qr-png').addEventListener('click', () => { if (!last) return; save(cv.toDataURL('image/png'), 'menu-qr-code.png'); window.nomnomTrack?.('qr_tool_download', { label: 'png' }); });
+      $('qr-svg').addEventListener('click', () => {
+        if (!last) return;
+        const svg = last.q.createSvgTag({ cellSize: 10, margin: 40, scalable: true }).replace(/fill="black"/g, 'fill="' + last.color + '"').replace(/<svg /, '<svg xmlns="http://www.w3.org/2000/svg" ');
+        save(URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' })), 'menu-qr-code.svg');
+        window.nomnomTrack?.('qr_tool_download', { label: 'svg' });
+      });
+    })();
+  </script>`,
   },
 
   // ---------------------------------------------------------------- /demo/
@@ -333,7 +482,7 @@ export const LANDING = [
   {
     path: '/pricing/',
     crumb: 'Pricing',
-    title: 'Digital Menu Software Pricing · NomNom QR & Video Menus',
+    title: 'QR Menu Price in India: ₹999/month · NomNom Pricing',
     description: 'NomNom pricing: ₹999 a month, GST included, for a QR video menu, table QR codes, ordering and the owner dashboard. Start with a 30-day pilot.',
     hero: {
       eyebrow: 'Digital menu software pricing',
