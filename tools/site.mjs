@@ -99,7 +99,7 @@ export function footer() {
       <nav class="foot-cols" aria-label="Footer">${FOOTER.map(([h, links]) => `
         <div><h2>${h}</h2><ul>${links.map(([u, t]) => `<li><a href="${u}">${t}</a></li>`).join('')}</ul></div>`).join('')}
       </nav>
-      <p class="foot-legal">© ${new Date().getFullYear()} NomNom · Make them see it. Make them crave it.</p>
+      <p class="foot-legal">© ${new Date().getFullYear()} NomNom · Make them see it. Make them crave it. <span class="foot-legal-links"><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></span></p>
     </div>
   </footer>`;
 }

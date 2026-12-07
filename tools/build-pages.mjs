@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { SITE, MENU, ORG, ORG_ID, esc, head, header, footer, breadcrumbs, PAGES, sitemapXml, demoForm, EXAMPLES, srcset, ANALYTICS } from './site.mjs';
 import { LANDING } from './content/pages.mjs';
 import { POSTS as ALL_POSTS } from './content/blog.mjs';
+import { LEGAL } from './content/legal.mjs';
 
 // Scheduled publishing: a post goes live on its `date` (India time). The daily GitHub Action rebuilds the site, so
 // posts dated in the future publish themselves on the morning of that day.
@@ -208,6 +209,33 @@ function postPage(x) {
 `;
 }
 
+// Terms and privacy: plain reading pages in the blog's prose layout.
+function legalPage(x) {
+  const date = new Date(x.updated + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+  const graph = [
+    { '@type': 'WebPage', '@id': `${SITE}${x.path}#page`, url: SITE + x.path, name: x.title, description: x.description, inLanguage: 'en-IN', dateModified: x.updated, isPartOf: { '@id': `${SITE}/#site` }, publisher: { '@id': ORG_ID } },
+    breadcrumbs([['NomNom', '/'], [x.crumb, x.path]]),
+  ];
+  return `${head({ title: x.title, description: x.description, path: x.path, jsonld: { '@context': 'https://schema.org', '@graph': graph } })}
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  ${header(x.path)}
+  <main id="main"><div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">NomNom</a> / ${esc(x.crumb)}</nav>
+    <article class="prose">
+      <header class="post-head">
+        <h1>${esc(x.h1)}</h1>
+        <p class="post-meta">Last updated <time datetime="${x.updated}">${date}</time></p>
+      </header>
+      ${x.html}
+    </article>
+  </div></main>
+  ${footer()}
+</body>
+</html>
+`;
+}
+
 function notFound() {
   return `${head({ title: 'Page not found · NomNom', description: 'This page doesn’t exist. Explore NomNom’s QR and video menus for restaurants and cafés.', path: '/404.html', robots: 'noindex, follow', canonical: false })}
 <body>
@@ -253,10 +281,11 @@ function restaurantEntries() {
   return [...xml.matchAll(/<loc>https:\/\/heynomnom\.in(\/restaurants\/[^<]*)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)].map(([, path, lastmod]) => ({ path, lastmod }));
 }
 
-export const allPages = () => [...PAGES, ...POSTS.map((x) => [`/blog/${x.slug}/`, x.modified || x.date])];
+export const allPages = () => [...PAGES, ...LEGAL.map((x) => [x.path, x.updated]), ...POSTS.map((x) => [`/blog/${x.slug}/`, x.modified || x.date])];
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   for (const p of LANDING) out(p.path, landingPage(p));
+  for (const x of LEGAL) out(x.path, legalPage(x));
   out('/blog/', blogIndex());
   for (const x of POSTS) out(`/blog/${x.slug}/`, postPage(x));
   patchHome();
