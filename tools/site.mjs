@@ -107,7 +107,10 @@ export function footer() {
 // Analytics: paste the tag of the tool you choose here (GA4, Plausible, …) and rebuild. Leave empty for none.
 // site.js already sends conversion events (demo_request, pilot_signup, whatsapp_click, email_click, cta_*) to
 // window.dataLayer, gtag() and plausible() when they exist.
-export const ANALYTICS = '';
+// Google Analytics 4: property heynomnom.in, web stream "NomNom website".
+export const GA_ID = 'G-QGCWWM7G1R';
+export const ANALYTICS = `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${GA_ID}');</script>`;
 
 export function head({ title, description, path, type = 'website', image, jsonld, css = ['/assets/site.css', '/assets/page.css'], robots = 'index, follow', canonical = true }) {
   const url = SITE + path;
