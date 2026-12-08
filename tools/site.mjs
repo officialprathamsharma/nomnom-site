@@ -24,8 +24,8 @@ export const ORG = {
   slogan: 'Make them see it. Make them crave it.',
   areaServed: { '@type': 'Country', name: 'India' },
   contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: EMAIL, areaServed: 'IN', availableLanguage: ['en', 'hi'] },
-  // Official profiles. Add the LinkedIn company page here when we have its URL.
-  sameAs: ['https://www.instagram.com/heynomnom/'],
+  // Official profiles.
+  sameAs: ['https://www.instagram.com/heynomnom/', 'https://www.linkedin.com/company/heynomnom/'],
 };
 
 // Header links (desktop shows these; the mobile menu shows MENU_LINKS).
