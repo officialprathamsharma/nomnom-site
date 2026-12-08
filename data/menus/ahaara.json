@@ -1,0 +1,250 @@
+{
+ "slug": "ahaara",
+ "updated_at": "2026-11-27T00:00:00+00:00",
+ "data": {
+  "name": "Ahaara",
+  "tagline": "Baking for Body, Mind and Soul",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/brand/mwvrsftw-q9hkbx.webp",
+  "currency": "INR",
+  "footerNote": "Prices are in ₹ and inclusive of taxes. Please tell our team about any allergies.",
+  "links": {
+   "instagram": "https://www.instagram.com/ahaara_byvanshika/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Millet Butter Cake",
+    "match": "Millet Butter Cake"
+   },
+   {
+    "type": "category",
+    "label": "Tea Cakes",
+    "match": "Tea Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Nut Butters & Syrups",
+    "match": "Nut Butters & Syrups"
+   },
+   {
+    "type": "category",
+    "label": "Brownies",
+    "match": "Brownies"
+   },
+   {
+    "type": "category",
+    "label": "Bites",
+    "match": "Bites"
+   },
+   {
+    "type": "category",
+    "label": "Cookies",
+    "match": "Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Millet Cookie Tin",
+    "match": "Millet Cookie Tin"
+   },
+   {
+    "type": "category",
+    "label": "Winter Menu",
+    "match": "Winter Menu"
+   },
+   {
+    "type": "category",
+    "label": "Mousse Cakes",
+    "match": "Mousse Cakes"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Classic Vanilla Butter Cake",
+    "category": "Millet Butter Cake",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkh737-nz0a1h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkh737-a050xq.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chocolate Butter Cake",
+    "category": "Millet Butter Cake",
+    "price": 950
+   },
+   {
+    "name": "Coconut Vanilla Butter Cake",
+    "category": "Millet Butter Cake",
+    "price": 950
+   },
+   {
+    "name": "Mocha Butter Cake",
+    "category": "Millet Butter Cake",
+    "price": 975
+   },
+   {
+    "name": "Chocolate Hazelnut Butter Cake",
+    "category": "Millet Butter Cake",
+    "price": 999
+   },
+   {
+    "name": "Orange almond cake",
+    "category": "Tea Cakes",
+    "price": 475
+   },
+   {
+    "name": "Chocolate coconut cake",
+    "category": "Tea Cakes",
+    "price": 499
+   },
+   {
+    "name": "Date syrup",
+    "category": "Nut Butters & Syrups",
+    "price": 199
+   },
+   {
+    "name": "Almond butter",
+    "category": "Nut Butters & Syrups",
+    "price": 499
+   },
+   {
+    "name": "Peanut butter (unsweetened)",
+    "category": "Nut Butters & Syrups",
+    "price": 225
+   },
+   {
+    "name": "Peanut butter (sweetened)",
+    "category": "Nut Butters & Syrups",
+    "price": 249
+   },
+   {
+    "name": "Chocolate peanut butter",
+    "category": "Nut Butters & Syrups",
+    "price": 349
+   },
+   {
+    "name": "Almond butter brownies",
+    "category": "Brownies",
+    "price": 599
+   },
+   {
+    "name": "Peanut butter brownies",
+    "category": "Brownies",
+    "price": 399
+   },
+   {
+    "name": "Snicker bites",
+    "category": "Bites",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkhe21-b0ugia.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkhe21-i5iuxs.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Date caramel bites",
+    "category": "Bites",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkhght-2xegbr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkhght-66dbv4.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Brownie bites (Peanut butter)",
+    "category": "Bites",
+    "price": 525
+   },
+   {
+    "name": "Brownie bites (Almond butter)",
+    "category": "Bites",
+    "price": 590
+   },
+   {
+    "name": "Mocha Bites",
+    "category": "Bites",
+    "price": 625
+   },
+   {
+    "name": "Chocochip cookie",
+    "category": "Cookies",
+    "price": 95,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkh41d-wdr0gq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkh41d-tjz9ww.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Double chocochip cookie",
+    "category": "Cookies",
+    "price": 95,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkhfdo-4lmtvj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkhfdo-hd54e6.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Millet Chocochip Cookie Tin",
+    "category": "Millet Cookie Tin",
+    "price": 1000
+   },
+   {
+    "name": "Millet Double Chocochip Cookie Tin",
+    "category": "Millet Cookie Tin",
+    "price": 1050
+   },
+   {
+    "name": "Millet Duo Chocochip Cookie Tin",
+    "category": "Millet Cookie Tin",
+    "price": 1100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkgymi-1jaeqb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkgymi-tg87wc.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chocolate Banana Millet Teacake",
+    "category": "Winter Menu",
+    "price": 450
+   },
+   {
+    "name": "Carrot Millet Teacake",
+    "category": "Winter Menu",
+    "price": 350
+   },
+   {
+    "name": "Cream cheese frosting (add-on)",
+    "category": "Winter Menu",
+    "price": 100
+   },
+   {
+    "name": "Hot Chocolate Mix",
+    "category": "Winter Menu",
+    "price": 400,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkhcjr-4wrlzd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkhcjr-rpedk1.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tiramisu Tub",
+    "category": "Winter Menu",
+    "price": 900
+   },
+   {
+    "name": "Chocolate Hazelnut Tub",
+    "category": "Winter Menu",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkha7r-l98o5r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkha7r-4tim2l.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Almond Raspberry Crumble Bar",
+    "category": "Winter Menu",
+    "price": 625
+   },
+   {
+    "name": "Chocolate mousse cake",
+    "category": "Mousse Cakes",
+    "price": 1650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkgrl1-gs8n0b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkgrl1-g6c9ov.webp",
+    "hasVideo": true
+   }
+  ]
+ }
+}

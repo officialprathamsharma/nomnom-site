@@ -1,0 +1,818 @@
+{
+ "slug": "beyond-bakes",
+ "updated_at": "2026-11-27T06:24:06.386+00:00",
+ "data": {
+  "name": "Beyond Bakes",
+  "tagline": "Coffee, Cakes and Conversations",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/brand/mwwdm41x-g5nd35.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/beyonddbakes/",
+   "google": "https://www.google.com/maps/place/Beyond+Bakes,+397,+Niti+Khand+I,+Indirapuram,+Ghaziabad,+Uttar+Pradesh+201014/@28.6461798,77.3652066,16z/data=!4m6!3m5!1s0x390cfb7148982fc9:0xd4acbf2b04dadca6!8m2!3d28.6461798!4d77.3652066!16s%2Fg%2F11yw4smjsc?g_ep=Eg1tbF8yMDI2MTEyMl8wIJvbDyoASAJQAg%3D%3D&fbclid=PARlRTSAVz9J9leHRuA2FlbQIxMQBwZG9mAmZkaWQWUS5BWYDWRWa3OfUMzvmErvuz_63pvnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpz7PPYjDZgjDVkJNL3Eb3Ls6rk3jk1FQtBT9_4m8FvITt8e6voY6_wurXfho_aem_I68p9EjnmIKEBCt5TxrIvw"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Coffee - Hot",
+    "match": "Coffee - Hot"
+   },
+   {
+    "type": "category",
+    "label": "Coffee - Flavours",
+    "match": "Coffee - Flavours"
+   },
+   {
+    "type": "category",
+    "label": "Coffee - Add Ons",
+    "match": "Coffee - Add Ons"
+   },
+   {
+    "type": "category",
+    "label": "Coffee - Cold & Iced",
+    "match": "Coffee - Cold & Iced"
+   },
+   {
+    "type": "category",
+    "label": "Coffee - Our Favourites",
+    "match": "Coffee - Our Favourites"
+   },
+   {
+    "type": "category",
+    "label": "Coffee - Cold & Iced Add Ons",
+    "match": "Coffee - Cold & Iced Add Ons"
+   },
+   {
+    "type": "category",
+    "label": "Non Coffee - Shakes",
+    "match": "Non Coffee - Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Non Coffee - Shake Toppings",
+    "match": "Non Coffee - Shake Toppings"
+   },
+   {
+    "type": "category",
+    "label": "Non Coffee - Coolers",
+    "match": "Non Coffee - Coolers"
+   },
+   {
+    "type": "category",
+    "label": "Savouries - Burgers",
+    "match": "Savouries - Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Brews",
+    "match": "Brews"
+   },
+   {
+    "type": "category",
+    "label": "Matcha Menu",
+    "match": "Matcha Menu"
+   },
+   {
+    "type": "category",
+    "label": "Savouries - Small Bites",
+    "match": "Savouries - Small Bites"
+   },
+   {
+    "type": "category",
+    "label": "Savouries - Between the Breads",
+    "match": "Savouries - Between the Breads"
+   },
+   {
+    "type": "category",
+    "label": "Savouries - Hummus Lovers",
+    "match": "Savouries - Hummus Lovers"
+   },
+   {
+    "type": "category",
+    "label": "Savouries - Pizzas",
+    "match": "Savouries - Pizzas"
+   },
+   {
+    "type": "category",
+    "label": "Savouries - Pasta",
+    "match": "Savouries - Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Savouries - Wraps",
+    "match": "Savouries - Wraps"
+   },
+   {
+    "type": "category",
+    "label": "Savouries - Quesadilla",
+    "match": "Savouries - Quesadilla"
+   },
+   {
+    "type": "category",
+    "label": "Desserts - Brownie",
+    "match": "Desserts - Brownie"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Waffles & Pancakes",
+    "match": "Waffles & Pancakes"
+   },
+   {
+    "type": "category",
+    "label": "Waffles & Pancakes - Add Ons",
+    "match": "Waffles & Pancakes - Add Ons"
+   },
+   {
+    "type": "category",
+    "label": "Dessert Menu - Page 12",
+    "match": "Dessert Menu - Page 12"
+   },
+   {
+    "type": "category",
+    "label": "Dessert Menu - Mini Churros",
+    "match": "Dessert Menu - Mini Churros"
+   },
+   {
+    "type": "category",
+    "label": "Ube Yaar",
+    "match": "Ube Yaar"
+   },
+   {
+    "type": "category",
+    "label": "Viral Molten Cookies",
+    "match": "Viral Molten Cookies"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Espresso",
+    "category": "Coffee - Hot",
+    "price": 120
+   },
+   {
+    "name": "Americano",
+    "category": "Coffee - Hot",
+    "price": 120
+   },
+   {
+    "name": "Cafe Latte",
+    "category": "Coffee - Hot",
+    "price": 140
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Coffee - Hot",
+    "price": 140
+   },
+   {
+    "name": "Flat White",
+    "category": "Coffee - Hot",
+    "price": 140
+   },
+   {
+    "name": "Cafe Mocha",
+    "category": "Coffee - Hot",
+    "price": 180
+   },
+   {
+    "name": "Add a Coffee Flavour",
+    "category": "Coffee - Flavours",
+    "price": 30
+   },
+   {
+    "name": "Espresso Shot",
+    "category": "Coffee - Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Ice Cream",
+    "category": "Coffee - Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Whipped Cream",
+    "category": "Coffee - Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Choco Chip",
+    "category": "Coffee - Add Ons",
+    "price": 40
+   },
+   {
+    "name": "Almond Milk",
+    "category": "Coffee - Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Cold Coffee (Plain)",
+    "category": "Coffee - Cold & Iced",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvnwx-4ngacq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvnwx-16rz5l.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cold Coffee (Flavoured)",
+    "category": "Coffee - Cold & Iced",
+    "price": 180
+   },
+   {
+    "name": "Iced Latte (Plain)",
+    "category": "Coffee - Cold & Iced",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvkb3-zmg6h3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvkb3-pnrwm1.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Latte (Flavoured)",
+    "category": "Coffee - Cold & Iced",
+    "price": 180
+   },
+   {
+    "name": "Iced Americano (Plain)",
+    "category": "Coffee - Cold & Iced",
+    "price": 150
+   },
+   {
+    "name": "Iced Americano (Flavoured)",
+    "category": "Coffee - Cold & Iced",
+    "price": 180
+   },
+   {
+    "name": "Frappe (Plain)",
+    "category": "Coffee - Cold & Iced",
+    "price": 180
+   },
+   {
+    "name": "Frappe (Flavoured)",
+    "category": "Coffee - Cold & Iced",
+    "price": 210
+   },
+   {
+    "name": "Vietnamese (Plain)",
+    "category": "Coffee - Cold & Iced",
+    "price": 180
+   },
+   {
+    "name": "Vietnamese (Flavoured)",
+    "category": "Coffee - Cold & Iced",
+    "price": 210
+   },
+   {
+    "name": "Hazelnut Cold Coffee",
+    "category": "Coffee - Our Favourites",
+    "price": 180
+   },
+   {
+    "name": "Double Choco Chip Frappe",
+    "category": "Coffee - Our Favourites",
+    "price": 250
+   },
+   {
+    "name": "Irish Mocha Frappe",
+    "category": "Coffee - Our Favourites",
+    "price": 250
+   },
+   {
+    "name": "Tonic Espresso",
+    "category": "Coffee - Our Favourites",
+    "price": 170
+   },
+   {
+    "name": "Strawberry Iced Latte",
+    "category": "Coffee - Our Favourites",
+    "price": 210
+   },
+   {
+    "name": "Espresso Shot",
+    "category": "Coffee - Cold & Iced Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Ice Cream",
+    "category": "Coffee - Cold & Iced Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Whipped Cream",
+    "category": "Coffee - Cold & Iced Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Choco Chips",
+    "category": "Coffee - Cold & Iced Add Ons",
+    "price": 40
+   },
+   {
+    "name": "Chocolate Silhouette",
+    "category": "Non Coffee - Shakes",
+    "price": 250
+   },
+   {
+    "name": "Ivory Vanilla Shake",
+    "category": "Non Coffee - Shakes",
+    "price": 250
+   },
+   {
+    "name": "The Nutella Affair",
+    "category": "Non Coffee - Shakes",
+    "price": 250
+   },
+   {
+    "name": "The Biscoff Crush",
+    "category": "Non Coffee - Shakes",
+    "price": 250
+   },
+   {
+    "name": "Golden Caramel Drip",
+    "category": "Non Coffee - Shakes",
+    "price": 250
+   },
+   {
+    "name": "Brownie Topping",
+    "category": "Non Coffee - Shake Toppings",
+    "price": 60
+   },
+   {
+    "name": "Ice Cream Topping",
+    "category": "Non Coffee - Shake Toppings",
+    "price": 60
+   },
+   {
+    "name": "KitKat/Oreo Topping",
+    "category": "Non Coffee - Shake Toppings",
+    "price": 40
+   },
+   {
+    "name": "Choco Chips Topping",
+    "category": "Non Coffee - Shake Toppings",
+    "price": 40
+   },
+   {
+    "name": "Virgin Mojito",
+    "category": "Non Coffee - Coolers",
+    "price": 160
+   },
+   {
+    "name": "Watermelon Mojito",
+    "category": "Non Coffee - Coolers",
+    "price": 180
+   },
+   {
+    "name": "Jamun Cooler",
+    "category": "Non Coffee - Coolers",
+    "price": 180
+   },
+   {
+    "name": "Green Apple Mojito",
+    "category": "Non Coffee - Coolers",
+    "price": 180
+   },
+   {
+    "name": "Passion Fruit Cooler",
+    "category": "Non Coffee - Coolers",
+    "price": 180
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "category": "Non Coffee - Coolers",
+    "price": 160
+   },
+   {
+    "name": "Peach Iced Tea",
+    "category": "Non Coffee - Coolers",
+    "price": 160
+   },
+   {
+    "name": "Classic Veg Burger",
+    "category": "Savouries - Burgers",
+    "price": 200
+   },
+   {
+    "name": "Crispy Paneer Burger",
+    "category": "Savouries - Burgers",
+    "price": 240
+   },
+   {
+    "name": "Crispy Mushroom Burger",
+    "category": "Savouries - Burgers",
+    "price": 240
+   },
+   {
+    "name": "Classic Cold Brew",
+    "category": "Brews",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvj12-ad38y3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvj12-ap8en5.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Citrus Cold Brew",
+    "category": "Brews",
+    "price": 240
+   },
+   {
+    "name": "Berry Cold Brew",
+    "category": "Brews",
+    "price": 240
+   },
+   {
+    "name": "Summer Mango Brew",
+    "category": "Brews",
+    "price": 240
+   },
+   {
+    "name": "Tonic Cold Brew",
+    "category": "Brews",
+    "price": 240
+   },
+   {
+    "name": "Vanilla Cloud Brew",
+    "category": "Brews",
+    "price": 260
+   },
+   {
+    "name": "Mocha Cold Brew",
+    "category": "Brews",
+    "price": 260
+   },
+   {
+    "name": "Coconut Foam Brew",
+    "category": "Brews",
+    "price": 260
+   },
+   {
+    "name": "Iced Matcha Latte",
+    "category": "Matcha Menu",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvga4-zp8sa9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvga5-07w1f3.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Strawberry Matcha",
+    "category": "Matcha Menu",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvfjf-2n9oxy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvfjf-byi6r2.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Brown Butter Matcha",
+    "category": "Matcha Menu",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvhe5-wuozpd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvhe5-yopmip.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mango Matcha",
+    "category": "Matcha Menu",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvgxy-h908fe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvgxy-s2e7wq.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Vanilla Matcha",
+    "category": "Matcha Menu",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvht8-5x8zqz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvht8-mvfcq0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Coconut Matcha",
+    "category": "Matcha Menu",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvibl-n6othn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvibl-obtfm1.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Salted Fries",
+    "category": "Savouries - Small Bites",
+    "price": 140
+   },
+   {
+    "name": "Peri Peri Fries",
+    "category": "Savouries - Small Bites",
+    "price": 160
+   },
+   {
+    "name": "Cheese Loaded Fries",
+    "category": "Savouries - Small Bites",
+    "price": 220
+   },
+   {
+    "name": "Nachos Chaat",
+    "category": "Savouries - Small Bites",
+    "price": 180
+   },
+   {
+    "name": "Cheese Loaded Nachos",
+    "category": "Savouries - Small Bites",
+    "price": 220
+   },
+   {
+    "name": "Cigar Rolls",
+    "category": "Savouries - Small Bites",
+    "price": 200
+   },
+   {
+    "name": "Mozzarella Sticks",
+    "category": "Savouries - Small Bites",
+    "price": 220
+   },
+   {
+    "name": "Jalapeño Cheese Balls",
+    "category": "Savouries - Small Bites",
+    "price": 220
+   },
+   {
+    "name": "Veg Margherita Sandwich",
+    "category": "Savouries - Between the Breads",
+    "price": 240
+   },
+   {
+    "name": "Cottage Cheese Sandwich",
+    "category": "Savouries - Between the Breads",
+    "price": 240
+   },
+   {
+    "name": "Mediterranean Spinach & Mushroom Sandwich",
+    "category": "Savouries - Between the Breads",
+    "price": 240
+   },
+   {
+    "name": "Spicy Mushroom Sandwich",
+    "category": "Savouries - Between the Breads",
+    "price": 260
+   },
+   {
+    "name": "Chilli Paneer Crunch Sandwich",
+    "category": "Savouries - Between the Breads",
+    "price": 280
+   },
+   {
+    "name": "Loaded Paneer Tikka Sandwich",
+    "category": "Savouries - Between the Breads",
+    "price": 280
+   },
+   {
+    "name": "Hummus & Falafel",
+    "category": "Savouries - Hummus Lovers",
+    "price": 200
+   },
+   {
+    "name": "Hummus Pita & Falafel",
+    "category": "Savouries - Hummus Lovers",
+    "price": 220
+   },
+   {
+    "name": "Falafel Wrap",
+    "category": "Savouries - Hummus Lovers",
+    "price": 240
+   },
+   {
+    "name": "Crispy Margherita Pizza",
+    "category": "Savouries - Pizzas",
+    "price": 340
+   },
+   {
+    "name": "Garden Veggie Pizza",
+    "category": "Savouries - Pizzas",
+    "price": 360
+   },
+   {
+    "name": "Angry Mushroom Pizza",
+    "category": "Savouries - Pizzas",
+    "price": 360
+   },
+   {
+    "name": "Paneer Tikka Pizza",
+    "category": "Savouries - Pizzas",
+    "price": 360
+   },
+   {
+    "name": "Arrabiata Pasta",
+    "category": "Savouries - Pasta",
+    "price": 250
+   },
+   {
+    "name": "Alfredo Pasta",
+    "category": "Savouries - Pasta",
+    "price": 250
+   },
+   {
+    "name": "Primavera (Pink Sauce) Pasta",
+    "category": "Savouries - Pasta",
+    "price": 250
+   },
+   {
+    "name": "Garden Veg Wrap",
+    "category": "Savouries - Wraps",
+    "price": 250
+   },
+   {
+    "name": "Paneer Tikka Wrap",
+    "category": "Savouries - Wraps",
+    "price": 250
+   },
+   {
+    "name": "Chilli Cheese Wrap",
+    "category": "Savouries - Wraps",
+    "price": 280
+   },
+   {
+    "name": "Pizza Veg Quesadilla",
+    "category": "Savouries - Quesadilla",
+    "price": 200
+   },
+   {
+    "name": "Cheesy Mushroom Quesadilla",
+    "category": "Savouries - Quesadilla",
+    "price": 220
+   },
+   {
+    "name": "Chipotle Paneer Quesadilla",
+    "category": "Savouries - Quesadilla",
+    "price": 220
+   },
+   {
+    "name": "Classic Brownie",
+    "category": "Desserts - Brownie",
+    "price": 120
+   },
+   {
+    "name": "Biscoff Brownie",
+    "category": "Desserts - Brownie",
+    "price": 160
+   },
+   {
+    "name": "Nutella Brownie",
+    "category": "Desserts - Brownie",
+    "price": 160
+   },
+   {
+    "name": "Walnut Brownie",
+    "category": "Desserts - Brownie",
+    "price": 160
+   },
+   {
+    "name": "Dark Chocolate Brownie",
+    "category": "Desserts - Brownie",
+    "price": 160
+   },
+   {
+    "name": "Devil’s Chocolate Cake",
+    "category": "Desserts",
+    "price": 200
+   },
+   {
+    "name": "Tiramisu",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Nutella Cheesecake",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Biscoff Cheesecake",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Blueberry Cheesecake",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Mousse Cake Slice",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Nutella Cheesecake Jar",
+    "category": "Desserts",
+    "price": 250
+   },
+   {
+    "name": "Biscoff Cheesecake Jar",
+    "category": "Desserts",
+    "price": 250
+   },
+   {
+    "name": "Chocolate Tea Cake",
+    "category": "Desserts",
+    "price": 160
+   },
+   {
+    "name": "Almond Tea Cake",
+    "category": "Desserts",
+    "price": 160
+   },
+   {
+    "name": "Waffles (Plain)",
+    "category": "Waffles & Pancakes",
+    "price": 180
+   },
+   {
+    "name": "Waffles (with toppings)",
+    "category": "Waffles & Pancakes",
+    "price": 300
+   },
+   {
+    "name": "Mini Pancakes",
+    "category": "Waffles & Pancakes",
+    "price": 220
+   },
+   {
+    "name": "Ice Cream",
+    "category": "Waffles & Pancakes - Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Whipped Cream",
+    "category": "Waffles & Pancakes - Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Choco Chip",
+    "category": "Waffles & Pancakes - Add Ons",
+    "price": 40
+   },
+   {
+    "name": "Brookie",
+    "category": "Dessert Menu - Page 12",
+    "price": 360
+   },
+   {
+    "name": "Butter Cake Slice",
+    "category": "Dessert Menu - Page 12",
+    "price": 160
+   },
+   {
+    "name": "Nutella Brownie Waffle",
+    "category": "Dessert Menu - Page 12",
+    "price": 300
+   },
+   {
+    "name": "Mini Churros - White Chocolate Dip",
+    "category": "Dessert Menu - Mini Churros",
+    "price": 250
+   },
+   {
+    "name": "Mini Churros - Dark Chocolate Dip",
+    "category": "Dessert Menu - Mini Churros",
+    "price": 250
+   },
+   {
+    "name": "Mini Churros - Nutella Dip",
+    "category": "Dessert Menu - Mini Churros",
+    "price": 270
+   },
+   {
+    "name": "Ube Cream Cheese",
+    "category": "Ube Yaar",
+    "price": 340
+   },
+   {
+    "name": "Ube Iced Latte",
+    "category": "Ube Yaar",
+    "price": 320
+   },
+   {
+    "name": "Ube Coconut",
+    "category": "Ube Yaar",
+    "price": 320
+   },
+   {
+    "name": "Ube Matcha",
+    "category": "Ube Yaar",
+    "price": 340
+   },
+   {
+    "name": "Viral Molten Cookie - Salted Caramel",
+    "category": "Viral Molten Cookies",
+    "price": 360
+   },
+   {
+    "name": "Viral Molten Cookie - Nutella",
+    "category": "Viral Molten Cookies",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvenm-oy31wg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beyond-bakes/photos/mwxwvenm-s5hxbu.webp",
+    "hasVideo": true
+   }
+  ]
+ }
+}

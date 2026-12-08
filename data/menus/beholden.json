@@ -1,0 +1,431 @@
+{
+ "slug": "beholden",
+ "updated_at": "2026-12-07T08:55:31.731+00:00",
+ "data": {
+  "name": "Beholden",
+  "tagline": "Simple Ingredients | Honest Flavours | Pure Veg",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/brand/mx34m39e-9gvf5r.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/beholdenmanali/",
+   "google": "https://maps.app.goo.gl/3o2LhshTMkBYkLDc7"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Beverages",
+    "match": "Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Soups",
+    "match": "Soups"
+   },
+   {
+    "type": "category",
+    "label": "Appetizers",
+    "match": "Appetizers"
+   },
+   {
+    "type": "category",
+    "label": "Momos",
+    "match": "Momos"
+   },
+   {
+    "type": "category",
+    "label": "Chinese",
+    "match": "Chinese"
+   },
+   {
+    "type": "category",
+    "label": "Pizza",
+    "match": "Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pasta"
+   },
+   {
+    "type": "category",
+    "label": "From the Indian Kitchen",
+    "match": "From the Indian Kitchen"
+   },
+   {
+    "type": "category",
+    "label": "Breads & Rice",
+    "match": "Breads & Rice"
+   },
+   {
+    "type": "category",
+    "label": "Beholden Bowls",
+    "match": "Beholden Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Beholden Meal Plate",
+    "match": "Beholden Meal Plate"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Tea",
+    "category": "Beverages",
+    "price": 60
+   },
+   {
+    "name": "Ginger, Lemon & Honey Tea",
+    "category": "Beverages",
+    "price": 60
+   },
+   {
+    "name": "Hot Coffee",
+    "category": "Beverages",
+    "price": 70
+   },
+   {
+    "name": "Hot Milk",
+    "category": "Beverages",
+    "price": 70
+   },
+   {
+    "name": "Hot Chocolate",
+    "category": "Beverages",
+    "price": 120
+   },
+   {
+    "name": "Buttermilk",
+    "category": "Beverages",
+    "price": 70
+   },
+   {
+    "name": "Fresh Lemon Water",
+    "category": "Beverages",
+    "price": 80
+   },
+   {
+    "name": "Lemon Soda",
+    "category": "Beverages",
+    "price": 100
+   },
+   {
+    "name": "Mint Lemon Soda",
+    "category": "Beverages",
+    "price": 100
+   },
+   {
+    "name": "Chilled Shikanji",
+    "category": "Beverages",
+    "price": 100
+   },
+   {
+    "name": "Cold Coffee",
+    "category": "Beverages",
+    "price": 120
+   },
+   {
+    "name": "Hot & Sour Soup",
+    "category": "Soups",
+    "price": 150
+   },
+   {
+    "name": "Lemon Coriander Soup",
+    "category": "Soups",
+    "price": 150
+   },
+   {
+    "name": "Manchow Soup",
+    "category": "Soups",
+    "price": 150
+   },
+   {
+    "name": "Cream of Tomato Soup",
+    "category": "Soups",
+    "price": 200
+   },
+   {
+    "name": "Cream of Mushroom Soup",
+    "category": "Soups",
+    "price": 200
+   },
+   {
+    "name": "Crispy Café Fries",
+    "category": "Appetizers",
+    "price": 120
+   },
+   {
+    "name": "Peri-Peri Fries",
+    "category": "Appetizers",
+    "price": 150
+   },
+   {
+    "name": "Masala Peanuts",
+    "category": "Appetizers",
+    "price": 120
+   },
+   {
+    "name": "Loaded Masala Papad",
+    "category": "Appetizers",
+    "price": 150
+   },
+   {
+    "name": "Dahi Kebab",
+    "category": "Appetizers",
+    "price": 200
+   },
+   {
+    "name": "Garden Veg Kebab",
+    "category": "Appetizers",
+    "price": 250
+   },
+   {
+    "name": "Garden Veg Momos (Steam)",
+    "category": "Momos",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o7khz-3zqdun.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o7khz-h1timp.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Paneer Melt Momos (Steam)",
+    "category": "Momos",
+    "price": 200
+   },
+   {
+    "name": "Paneer Melt Momos (Fried)",
+    "category": "Momos",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o5tzy-s4a2xq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o5tzy-075mp8.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Veg Fried Rice",
+    "category": "Chinese",
+    "price": 150
+   },
+   {
+    "name": "Veg Noodles",
+    "category": "Chinese",
+    "price": 170
+   },
+   {
+    "name": "Hakka Noodles",
+    "category": "Chinese",
+    "price": 170
+   },
+   {
+    "name": "Chilli Garlic Noodles",
+    "category": "Chinese",
+    "price": 200
+   },
+   {
+    "name": "Chilli Potato",
+    "category": "Chinese",
+    "price": 200
+   },
+   {
+    "name": "Chilli Paneer",
+    "category": "Chinese",
+    "price": 200
+   },
+   {
+    "name": "Classic Margherita",
+    "category": "Pizza",
+    "price": 350
+   },
+   {
+    "name": "Garden Farmhouse",
+    "category": "Pizza",
+    "price": 400
+   },
+   {
+    "name": "Mushroom & Olive Melt",
+    "category": "Pizza",
+    "price": 400
+   },
+   {
+    "name": "Fiery Arrabbiata",
+    "category": "Pasta",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o26mc-9kfybl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o26md-wtao0n.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Creamy Alfredo",
+    "category": "Pasta",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o3yg5-ghmwzs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o3yg5-gxduiy.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Blush Rosé Pasta",
+    "category": "Pasta",
+    "price": 250
+   },
+   {
+    "name": "Dal Fry",
+    "category": "From the Indian Kitchen",
+    "price": 150
+   },
+   {
+    "name": "Dal Tadka",
+    "category": "From the Indian Kitchen",
+    "price": 150
+   },
+   {
+    "name": "Homestyle Rajma",
+    "category": "From the Indian Kitchen",
+    "price": 150
+   },
+   {
+    "name": "Slow-Cooked Dal Makhani",
+    "category": "From the Indian Kitchen",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o6s7v-ch9wpi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o6s7v-asubxi.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Garden Mixed Veg",
+    "category": "From the Indian Kitchen",
+    "price": 200
+   },
+   {
+    "name": "Matar Mushroom Masala",
+    "category": "From the Indian Kitchen",
+    "price": 200
+   },
+   {
+    "name": "Mushroom Masala",
+    "category": "From the Indian Kitchen",
+    "price": 200
+   },
+   {
+    "name": "Masala Paneer Bhurji",
+    "category": "From the Indian Kitchen",
+    "price": 200
+   },
+   {
+    "name": "Butter Paneer",
+    "category": "From the Indian Kitchen",
+    "price": 250
+   },
+   {
+    "name": "Shahi Paneer",
+    "category": "From the Indian Kitchen",
+    "price": 250
+   },
+   {
+    "name": "Smoky Kadai Paneer",
+    "category": "From the Indian Kitchen",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o8o2g-cpc0b2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/beholden/photos/mx4o8o2g-bg6oj5.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tawa Roti",
+    "category": "Breads & Rice",
+    "price": 0
+   },
+   {
+    "name": "Tawa Paratha",
+    "category": "Breads & Rice",
+    "price": 30
+   },
+   {
+    "name": "Masala Tawa Paratha",
+    "category": "Breads & Rice",
+    "price": 40
+   },
+   {
+    "name": "Plain Rice",
+    "category": "Breads & Rice",
+    "price": 100
+   },
+   {
+    "name": "Jeera Rice",
+    "category": "Breads & Rice",
+    "price": 150
+   },
+   {
+    "name": "Veg Biryani",
+    "category": "Breads & Rice",
+    "price": 250
+   },
+   {
+    "name": "Rajma Comfort Bowl",
+    "category": "Beholden Bowls",
+    "price": 200
+   },
+   {
+    "name": "Dal Makhani Comfort Bowl",
+    "category": "Beholden Bowls",
+    "price": 200
+   },
+   {
+    "name": "Amritsari Chole Bowl",
+    "category": "Beholden Bowls",
+    "price": 200
+   },
+   {
+    "name": "Homestyle Dal Bowl",
+    "category": "Beholden Bowls",
+    "price": 200
+   },
+   {
+    "name": "Tikka Paneer Bowl",
+    "category": "Beholden Bowls",
+    "price": 250
+   },
+   {
+    "name": "Butter Paneer Bowl",
+    "category": "Beholden Bowls",
+    "price": 250
+   },
+   {
+    "name": "Mushroom Masala Bowl",
+    "category": "Beholden Bowls",
+    "price": 250
+   },
+   {
+    "name": "Manchurian Wok Bowl",
+    "category": "Beholden Bowls",
+    "price": 250
+   },
+   {
+    "name": "Chilli Paneer Wok Bowl",
+    "category": "Beholden Bowls",
+    "price": 250
+   },
+   {
+    "name": "Beholden Meal Plate",
+    "category": "Beholden Meal Plate",
+    "price": 200
+   },
+   {
+    "name": "Warm Brownie with Ice Cream",
+    "category": "Desserts",
+    "price": 200
+   },
+   {
+    "name": "Ice Cream Pancake",
+    "category": "Desserts",
+    "price": 250
+   },
+   {
+    "name": "Nutella Pancake",
+    "category": "Desserts",
+    "price": 250
+   }
+  ]
+ }
+}

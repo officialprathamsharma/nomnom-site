@@ -1,0 +1,585 @@
+{
+ "slug": "fired-up",
+ "updated_at": "2026-11-26T00:00:00+00:00",
+ "data": {
+  "name": "Fired Up!",
+  "tagline": "Artisanal Gourmet Pizzas | Hand Crafted Pasta",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/brand/mwwe7hhn-9v70cb.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/firedup.gurugram/",
+   "google": "https://maps.app.goo.gl/KdQNHi2bykTCBHMx9"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Mocktails",
+    "match": "Mocktails"
+   },
+   {
+    "type": "category",
+    "label": "All Day Breakfast",
+    "match": "All Day Breakfast"
+   },
+   {
+    "type": "category",
+    "label": "Pizza · Veg Pizza",
+    "match": "Pizza · Veg Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Pizza · Non-veg Pizza",
+    "match": "Pizza · Non-veg Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Breads & Spreads",
+    "match": "Breads & Spreads"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Soups",
+    "match": "Soups"
+   },
+   {
+    "type": "category",
+    "label": "Salads",
+    "match": "Salads"
+   },
+   {
+    "type": "category",
+    "label": "Small Plates",
+    "match": "Small Plates"
+   },
+   {
+    "type": "category",
+    "label": "Main Plates",
+    "match": "Main Plates"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Midnight Mojito",
+    "description": "Coffee mojito",
+    "category": "Mocktails",
+    "price": 289
+   },
+   {
+    "name": "Velvet Shot",
+    "description": "Tiramisu drink",
+    "category": "Mocktails",
+    "price": 289
+   },
+   {
+    "name": "Saffron Royale",
+    "description": "Saffron pineapple drink",
+    "category": "Mocktails",
+    "price": 289
+   },
+   {
+    "name": "Citrus Imperial",
+    "description": "Blood orange & elderflower",
+    "category": "Mocktails",
+    "price": 289
+   },
+   {
+    "name": "Garden Glow",
+    "description": "Apple, basil, elderflower",
+    "category": "Mocktails",
+    "price": 289
+   },
+   {
+    "name": "Pulled Paneer Bhurji Toast",
+    "description": "Cottage cheese scramble with spices on multigrain toast",
+    "category": "All Day Breakfast",
+    "price": 299
+   },
+   {
+    "name": "Classic Masala Scramble On Toast",
+    "description": "Scrambled eggs with onion, tomato, chilli & herbs on sourdough",
+    "category": "All Day Breakfast",
+    "price": 329,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg White Florentine",
+    "description": "Egg whites with spinach & nutmeg on toast",
+    "category": "All Day Breakfast",
+    "price": 329,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Herbed Cheese Omelette",
+    "description": "Omelette with herbs & cheese, grilled tomato",
+    "category": "All Day Breakfast",
+    "price": 329,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Truffled Mushroom & Eggs",
+    "description": "Scrambled eggs with truffle & mushrooms",
+    "category": "All Day Breakfast",
+    "price": 349,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Avocado & Poached Egg Toast",
+    "description": "Avocado, poached egg, chilli flakes on artisan bread",
+    "category": "All Day Breakfast",
+    "price": 349,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Breakfast Platter",
+    "description": "Egg, toast, mushroom, grilled tomato, potato & broccoli",
+    "category": "All Day Breakfast",
+    "price": 499,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Margherita DOP",
+    "description": "Fresh mozzarella, basil, olive oil",
+    "category": "Pizza · Veg Pizza",
+    "price": 719,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3qfn-0s2hol.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3qfn-d0m1g6.webp"
+   },
+   {
+    "name": "Tandoori Paneer Pizza",
+    "description": "Spiced paneer, onion, bell peppers",
+    "category": "Pizza · Veg Pizza",
+    "price": 719,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3qm8-tye1rw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3qm8-622zbn.webp"
+   },
+   {
+    "name": "Roasted Veg & Pesto",
+    "description": "Zucchini, bell peppers, basil pesto",
+    "category": "Pizza · Veg Pizza",
+    "price": 719,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3qio-vg7pij.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3qio-9onnnb.webp"
+   },
+   {
+    "name": "Burrata E Pepe",
+    "description": "Burrata, roasted peppers, jalapeno, pesto",
+    "category": "Pizza · Veg Pizza",
+    "price": 719,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3qgv-vuwu0q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3qgv-lyn5j5.webp"
+   },
+   {
+    "name": "Funghi E Tartufo",
+    "description": "Mushroom, parmesan, truffle oil, basil",
+    "category": "Pizza · Veg Pizza",
+    "price": 719,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3r1x-k4m82y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3r1x-hhf2t3.webp"
+   },
+   {
+    "name": "Pizza Verdure",
+    "description": "Grilled veggies, san marzano tomato, mozzarella",
+    "category": "Pizza · Veg Pizza",
+    "price": 749,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3r5v-eshh2i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3r5v-73qkg8.webp"
+   },
+   {
+    "name": "Fired Up Farmer's",
+    "description": "Capsicum, onion, corn, jalapeno, mozzarella",
+    "category": "Pizza · Veg Pizza",
+    "price": 749,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3ray-ok1kf8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3ray-tt0u4p.webp"
+   },
+   {
+    "name": "Quattro Formaggi",
+    "description": "Gorgonzola, pecorino, mozzarella, fontina",
+    "category": "Pizza · Veg Pizza",
+    "price": 759,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3ril-9qysnt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3ril-vukzvu.webp"
+   },
+   {
+    "name": "Salami Calzone Etna",
+    "description": "Ricotta, chicken salami, mozzarella, parmesan",
+    "category": "Pizza · Non-veg Pizza",
+    "price": 779,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3rod-dtjr8h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3rod-ylkf68.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Sausage & Olives",
+    "description": "Chicken sausage, black olives, mozzarella",
+    "category": "Pizza · Non-veg Pizza",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3rpe-q3x7qw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3rpe-5j8oin.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "BBQ Chicken Pizza",
+    "description": "Smoked chicken, onion, BBQ sauce",
+    "category": "Pizza · Non-veg Pizza",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3rwv-5animo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3rwv-xavh0i.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mediterranean Chicken",
+    "description": "Grilled chicken, sundried tomato",
+    "category": "Pizza · Non-veg Pizza",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3s1e-h1potj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3s1e-7kijo2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pollo Picante",
+    "description": "Chicken, jalapeno, tomato, mozzarella",
+    "category": "Pizza · Non-veg Pizza",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3s4t-918q85.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3s4t-v1bmcr.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Pepperoni",
+    "description": "Chicken pepperoni, bell pepper, mozzarella",
+    "category": "Pizza · Non-veg Pizza",
+    "price": 819,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3s8o-ry45xs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3s8o-8s1tt4.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Quattro Stagioni",
+    "description": "Chicken ham, olives, mushrooms, artichoke",
+    "category": "Pizza · Non-veg Pizza",
+    "price": 819,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3sij-16rmav.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3sij-g7dt02.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fired Up Pulled Apart",
+    "description": "Cheesy garlic bread",
+    "category": "Breads & Spreads",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3skz-0uvs1f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3skz-l9i7y9.webp"
+   },
+   {
+    "name": "Cream Cheese & Avocado Bruschetta",
+    "description": "Cream cheese, avocado, balsamic",
+    "category": "Breads & Spreads",
+    "price": 399
+   },
+   {
+    "name": "Shroom Paprika Hummus Bruschetta",
+    "description": "Mushroom, paprika hummus",
+    "category": "Breads & Spreads",
+    "price": 379,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3sol-49xp7a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3sol-x33zk1.webp"
+   },
+   {
+    "name": "Truffle Mushroom Melt",
+    "description": "Mushroom, garlic butter, truffle",
+    "category": "Breads & Spreads",
+    "price": 399
+   },
+   {
+    "name": "Lamb Ragu Tagliatelle",
+    "description": "Lamb ragu with tagliatelle",
+    "category": "Pasta",
+    "price": 749,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Handmade Shrimps Agnolotti",
+    "description": "Shrimp stuffed pasta, pomodoro",
+    "category": "Pasta",
+    "price": 799,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Wild Mushroom Ravioli",
+    "description": "Mushroom ravioli, cream sauce",
+    "category": "Pasta",
+    "price": 699,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3ssp-0fnjvh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3ssp-vmwxl9.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mac & Cheese",
+    "description": "Cheesy classic pasta",
+    "category": "Pasta",
+    "price": 679
+   },
+   {
+    "name": "Spaghetti AOP",
+    "description": "Garlic, oil, chilli spaghetti",
+    "category": "Pasta",
+    "price": 629,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3t9f-l7y4z5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3t9f-gdx5pf.webp"
+   },
+   {
+    "name": "Vegetable Minestrone",
+    "description": "Veggies & pasta in tomato broth",
+    "category": "Soups",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3tcs-wjigmy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3tcs-gvxtfc.webp"
+   },
+   {
+    "name": "Wild Mushroom & Thyme",
+    "description": "Mushroom soup with cream & truffle oil",
+    "category": "Soups",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3tee-njvxmh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3tee-7jom40.webp"
+   },
+   {
+    "name": "Roast Chicken & Smoked Garlic Soup",
+    "description": "Chicken broth with smoked garlic",
+    "category": "Soups",
+    "price": 379,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3th2-m0053t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3th2-c3od8o.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Seafood Minestrone",
+    "description": "Mixed seafood in tomato broth",
+    "category": "Soups",
+    "price": 429,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3tuc-uwpzy9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3tuc-g1enr7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Super Bowl Glow",
+    "description": "Quinoa, avocado, chickpeas, kale",
+    "category": "Salads",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3tt9-i7d10p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3tt9-4e70le.webp"
+   },
+   {
+    "name": "Caesar Reloaded",
+    "description": "Tomato, mozzarella, basil",
+    "category": "Salads",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3u84-e1z45g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3u84-v3wgg5.webp"
+   },
+   {
+    "name": "Chicken Caesar Reloaded",
+    "description": "Chicken, egg, parmesan, croutons",
+    "category": "Salads",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3u73-c55de5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3u73-ym9tvk.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Super Luxury",
+    "description": "Quinoa, chicken, sesame dressing",
+    "category": "Salads",
+    "price": 549,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Truffle Parmesan Fries",
+    "description": "Fries with truffle oil & parmesan",
+    "category": "Small Plates",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3u8u-4a5g93.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3u8u-6a95b5.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Spicy Potato Wedges",
+    "description": "Wedges with chipotle aioli",
+    "category": "Small Plates",
+    "price": 309,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3uiq-394atr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3uiq-tc5a6l.webp"
+   },
+   {
+    "name": "Spicy Broccoli Bites",
+    "description": "Crispy broccoli, gochujang glaze",
+    "category": "Small Plates",
+    "price": 429
+   },
+   {
+    "name": "3-cheese Croquettes",
+    "description": "Cheese croquettes",
+    "category": "Small Plates",
+    "price": 449
+   },
+   {
+    "name": "Jalapeno Cheese Spheroids",
+    "description": "Jalapeno cheddar bites",
+    "category": "Small Plates",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3umv-ylmdlk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3umv-58lvan.webp"
+   },
+   {
+    "name": "Chicken Popcorn",
+    "description": "Fried chicken with lemon mayo",
+    "category": "Small Plates",
+    "price": 499,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Crispy Fish Bites",
+    "description": "Fried fish with tartar",
+    "category": "Small Plates",
+    "price": 529,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3uob-zetpvo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3uob-xgikij.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "BBQ Chicken Wings",
+    "description": "Spicy BBQ wings",
+    "category": "Small Plates",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3urn-scz35u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3urn-xe2xvg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Wild Mushroom Risotto",
+    "description": "Mushroom risotto with truffle",
+    "category": "Main Plates",
+    "price": 699,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3v2k-q6cosc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3v2k-ln41et.webp"
+   },
+   {
+    "name": "Seafood Risotto",
+    "description": "Prawns, squid, mussels",
+    "category": "Main Plates",
+    "price": 749,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pan-seared Fish Fillet",
+    "description": "Fish with caper butter",
+    "category": "Main Plates",
+    "price": 729,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3v58-i59v1a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3v58-v7l4j6.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Vegetable Lasagna",
+    "description": "Vegetable layered lasagna",
+    "category": "Main Plates",
+    "price": 529
+   },
+   {
+    "name": "Grilled Chicken",
+    "description": "Chicken with red wine jus",
+    "category": "Main Plates",
+    "price": 699,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3v72-xsxlyl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3v72-t3pwgi.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tiramisu",
+    "description": "Classic espresso dessert",
+    "category": "Desserts",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3v8u-l0pjmz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fired-up/photos/mwwe3v8u-emj3hg.webp"
+   },
+   {
+    "name": "Biscoff Cheesecake",
+    "category": "Desserts",
+    "price": 429
+   },
+   {
+    "name": "Chilli Chocolate Mousse",
+    "description": "Chocolate mousse with chilli",
+    "category": "Desserts",
+    "price": 429
+   },
+   {
+    "name": "Gelato",
+    "description": "Mango, berries, hazelnut",
+    "category": "Desserts",
+    "price": 429
+   }
+  ]
+ }
+}

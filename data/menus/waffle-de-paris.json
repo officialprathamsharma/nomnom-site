@@ -1,0 +1,722 @@
+{
+ "slug": "waffle-de-paris",
+ "updated_at": "2026-11-27T06:24:02.306+00:00",
+ "data": {
+  "name": "Waffle De Paris",
+  "tagline": "London's Strawberry Cups, Waffles & More",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/brand/mwwd2zc3-w14hkm.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/waffledeparis/",
+   "google": "https://maps.app.goo.gl/a3QYX5AtrbJGCUqVA"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Milkshake",
+    "match": "Milkshake"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails",
+    "match": "Mocktails"
+   },
+   {
+    "type": "category",
+    "label": "Berry God",
+    "match": "Berry God"
+   },
+   {
+    "type": "category",
+    "label": "London’s Viral Crumble Bowls",
+    "match": "London’s Viral Crumble Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Brownie Crumble Sundae Bowl",
+    "match": "Brownie Crumble Sundae Bowl"
+   },
+   {
+    "type": "category",
+    "label": "Waffle Sundae Bowl",
+    "match": "Waffle Sundae Bowl"
+   },
+   {
+    "type": "category",
+    "label": "Viral Dubai Chocolate Specials",
+    "match": "Viral Dubai Chocolate Specials"
+   },
+   {
+    "type": "category",
+    "label": "Waffle Cake",
+    "match": "Waffle Cake"
+   },
+   {
+    "type": "category",
+    "label": "French Waffles",
+    "match": "French Waffles"
+   },
+   {
+    "type": "category",
+    "label": "WDP Signature Range",
+    "match": "WDP Signature Range"
+   },
+   {
+    "type": "category",
+    "label": "Exclusive Pancake Sundae",
+    "match": "Exclusive Pancake Sundae"
+   },
+   {
+    "type": "category",
+    "label": "Pocket Waffle (1 Portion)",
+    "match": "Pocket Waffle (1 Portion)"
+   },
+   {
+    "type": "category",
+    "label": "Mini Pancake",
+    "match": "Mini Pancake"
+   },
+   {
+    "type": "category",
+    "label": "Festive Specials",
+    "match": "Festive Specials"
+   },
+   {
+    "type": "category",
+    "label": "Addon",
+    "match": "Addon"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Death By Chocolate Milkshake",
+    "description": "Triple dose of chocolate with Belgium long after finish for true chocolate lovers.",
+    "category": "Milkshake",
+    "price": 239,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0w09-gv202z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0w09-2vz6gy.webp"
+   },
+   {
+    "name": "Dubai Chocolate Milkshake",
+    "category": "Milkshake",
+    "price": 249
+   },
+   {
+    "name": "Mango Colada Milkshake",
+    "description": "Perfect combination of mango and coconut to swirl Indian taste buds, go mango.",
+    "category": "Milkshake",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wd9-0s22aj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wd9-ylftoa.webp"
+   },
+   {
+    "name": "OG Cold Coffee",
+    "description": "Rich creamy and irresistibly cold coffee, that will never go out of style.",
+    "category": "Milkshake",
+    "price": 239,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wib-hzxfvp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wib-q2l87o.webp"
+   },
+   {
+    "name": "Blue Sky Mojito",
+    "description": "Tropical Orange & Mint Mojito.",
+    "category": "Mocktails",
+    "price": 229,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wfv-31212v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wfv-ixb92u.webp"
+   },
+   {
+    "name": "Mint Mojito",
+    "description": "All time favourite Handcrafted Mint Mojito",
+    "category": "Mocktails",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wfr-7aqe70.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wfr-hsb73v.webp"
+   },
+   {
+    "name": "Tropical Chia Passionfruit",
+    "description": "Passion fruit & chia seed Healthy lemonade.",
+    "category": "Mocktails",
+    "price": 229,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wv5-6wrnmi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wv5-3r8ee0.webp"
+   },
+   {
+    "name": "Watermelon Iced Tea",
+    "description": "Tempting Mellon iced tea",
+    "category": "Mocktails",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wx4-ulw01u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wx4-hso518.webp"
+   },
+   {
+    "name": "Watermelon Mojito",
+    "description": "Refreshing Watermelon & Mint Mojito",
+    "category": "Mocktails",
+    "price": 229,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wxd-rri5a3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0wxd-mw13q8.webp"
+   },
+   {
+    "name": "Berry Dark Forest Waffle Bites",
+    "description": "Eight perfectly crisp chocolate Waffle Bites, topped with fresh strawberry slices and served with a cloud of silky whipped cream.",
+    "category": "Berry God",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0n2g-6870qd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0n2g-vffcix.webp"
+   },
+   {
+    "name": "Berry God Nutella French Waffles",
+    "description": "A curated box of 8 golden Waffle Bites paired with velvety Nutella and topped with fresh, fresh strawberry slices.",
+    "category": "Berry God",
+    "price": 319,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0n2s-no3vx2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0n2s-5mf0v7.webp"
+   },
+   {
+    "name": "Chocoberry Pancake Sundae",
+    "description": "8 Melt-in-mouth mini pancakes coated in milk chocolate, dolled up with fresh strawberries, and paired with smooth vanilla ice cream.",
+    "category": "Berry God",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0n1t-pjv8e3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0n1t-iirm4l.webp"
+   },
+   {
+    "name": "Dubai Berry God Pancake Sundae",
+    "description": "Eight mini pancakes dipped in milk chocolate and pistachio-butter kunafa, adorned with fresh strawberries, and complemented by smooth vanilla ice cream.",
+    "category": "Berry God",
+    "price": 369,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0n2o-044zn1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0n2o-hw2cdg.webp"
+   },
+   {
+    "name": "Kunafa Strawberry Waffle Bites",
+    "description": "Eight crispy chocolate Waffle Bites drizzled with silky milk chocolate and topped with pistachio-butter–infused kunafa, finished with fresh strawberry slices.",
+    "category": "Berry God",
+    "price": 319,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0ntr-83qckp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0ntr-ha6njk.webp"
+   },
+   {
+    "name": "Matchaxstrawberry Duo Waffle Bites",
+    "description": "Warm Waffle Bites with Matcha spread topped with juicy Strawberries",
+    "category": "Berry God",
+    "price": 329
+   },
+   {
+    "name": "Nutella Berry Mini Pancakes",
+    "description": "(8 Pieces) of mini pancakes drenched in Nutella spread and topped with fresh strawberry slices.",
+    "category": "Berry God",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0nvh-byegi9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0nvh-xv6l9r.webp"
+   },
+   {
+    "name": "Bloddy Berry",
+    "description": "Layers of Blueberry compote, shortbread Cookie crumble and Cold French Custard.",
+    "category": "London’s Viral Crumble Bowls",
+    "price": 279,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0nxd-av1crt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0nxd-2pk9ch.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Habibi Kunafa Crumble Bowl",
+    "description": "Layers of Kunafa Spread, Milk chocolate, shortbread Cookie crumble and Cold French Custard.",
+    "category": "London’s Viral Crumble Bowls",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0nvg-url1b2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0nvg-fdvbkg.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "OG Nutella Bomb",
+    "description": "Layers of Nutella, shortbread Cookie crumble and Cold French Custard.",
+    "category": "London’s Viral Crumble Bowls",
+    "price": 279,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0oog-7v6ixc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0oog-j1a8ap.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Dirty Nutella Brownie Bowl",
+    "description": "Crumbled brownie with rich Nutella sauce, and vanilla ice cream",
+    "category": "Brownie Crumble Sundae Bowl",
+    "price": 319,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0oci-x3ss88.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0oci-ypjz4d.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Kunafa Brownie Bowl",
+    "description": "Crumbled brownie with kunafa pistachio sauce, classic milk chocolate and vanilla ice cream",
+    "category": "Brownie Crumble Sundae Bowl",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0ohc-k3yxyo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0ohc-aw6wpw.webp"
+   },
+   {
+    "name": "3am Chocolate",
+    "description": "Milk, dark & white chocolate loaded over warm waffle with KitKat chunks and Vanilla ice cream.",
+    "category": "Waffle Sundae Bowl",
+    "price": 279,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0oqc-r4kmkl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0oqc-szlfrd.webp"
+   },
+   {
+    "name": "Baddie Nutella Brownie Waffle Sundae",
+    "description": "Warm waffle bowl loaded with brownie chunks, nutella chocolate, chocolate icecream.",
+    "category": "Waffle Sundae Bowl",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0orh-6nd7bc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0orh-ajjcij.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Dubai Kunafa Drip Waffle Sundae",
+    "description": "Chocolate waffle, pistachio sauce, crispy kunafa & rich milk chocolate topped with vanilla ice cream.",
+    "category": "Waffle Sundae Bowl",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0oyt-vulbwv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0oyt-ppsshp.webp"
+   },
+   {
+    "name": "Matcha Chocolate Waffle Sundae",
+    "description": "A warm waffle topped with milk chocolate and matcha spread, served with a scoop of vanilla ice cream.",
+    "category": "Waffle Sundae Bowl",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pbd-gp9hwt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pbd-2r12ip.webp"
+   },
+   {
+    "name": "Bougie Dubai Choco Ft Nutella Mini Pancake Sundae",
+    "description": "A bougie sundae – mini pancakes with Nutella, pistachio kunafa butter, brownie crumble & chocolate ice cream",
+    "category": "Viral Dubai Chocolate Specials",
+    "price": 359,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pd0-p3lt1d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pd0-hzzuse.webp"
+   },
+   {
+    "name": "Dubai Chocolate Mini Pancakes",
+    "description": "8 Mini fluffy pancakes layered with rich milk chocolate and indulgent pistachio kunafa butter – a perfect blend of nutty, creamy, and chocolatey goodness",
+    "category": "Viral Dubai Chocolate Specials",
+    "price": 239,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pcq-fi8sly.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pcq-7bi0at.webp"
+   },
+   {
+    "name": "Dubai Chocolate Waffle And Pancake Combo",
+    "description": "Pack of 3 Items- Dubai Viral Chocolate French Waffle Bites, Dubai Chocolate Pocket Waffle and Kunafa Pistachio Pancake Sundae. All topped with Classic Milk chocolate, Kunafa Pistachio Butter and crushed pistachios.",
+    "category": "Viral Dubai Chocolate Specials",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pgx-a4tskz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pgx-u5f0ym.webp"
+   },
+   {
+    "name": "Kunafa Brownie French Waffles",
+    "description": "8 Chocolate Waffle Bites filled with rich pistachio kunafa butter and finished with a brownie crumb topping.",
+    "category": "Viral Dubai Chocolate Specials",
+    "price": 279,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pt8-qqqhol.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pt8-t23w98.webp"
+   },
+   {
+    "name": "Kunafa Pistachio Mini Pancake Sundae",
+    "description": "8 Fluffy mini pancakes drenched in classic milk chocolate & pistachio kunafa butter, topped with crushed pistachios for the ultimate sweet indulgence!",
+    "category": "Viral Dubai Chocolate Specials",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pu1-ss0epp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pu1-z10x2m.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pistachio Nutella Pocket Waffle",
+    "description": "Chocolate waffle pocket, oozing with rich Nutella and Kunafa Pistachio spread, finished with a sprinkle of crushed pistachios for that perfect nutty crunch",
+    "category": "Viral Dubai Chocolate Specials",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0py1-dka9v1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0py1-clfc08.webp"
+   },
+   {
+    "name": "Viral Dubai Chocolate French Waffles",
+    "description": "8 Chocolate Waffle Bites packed with goey Nutella & pistachio kunafa butter, topped with crushed pistachios for a crunchy, gooey delight!",
+    "category": "Viral Dubai Chocolate Specials",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pws-uif8s5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0pws-4yeosa.webp"
+   },
+   {
+    "name": "Viral Dubai Chocolate Pocket Waffle",
+    "description": "Classic Waffle—loaded with silky milk chocolate & pistachio kunafa butter, topped with crunchy pistachios for the ultimate indulgence!",
+    "category": "Viral Dubai Chocolate Specials",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qft-a3c9o1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qft-wh7b4q.webp"
+   },
+   {
+    "name": "Biscoff White Waffle Cake",
+    "description": "Two layers of waffles, generously filled with creamy Biscoff spread and smooth white chocolate. Topped with a luscious layer of Biscoff spread and crushed Biscoff for the perfect crunch. A dreamy dessert for celebrations — caramelly, sweet, and irresistibly indulgent.",
+    "category": "Waffle Cake",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qfn-gszyls.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qfn-zz1h5u.webp"
+   },
+   {
+    "name": "Rich Kunafa Chocolate Waffle Cake",
+    "description": "Layers of two Crispy Chocolate waffles, filled with our signature kunafa-infused pistachio butter and silky milk chocolate. Finished with a rich topping of pistachio butter, crushed pistachios, and a hint of luxe indulgence. A decadent dessert, perfect for celebrations — rich, bougie, and unforgettable",
+    "category": "Waffle Cake",
+    "price": 849,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qh4-9vfsqh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qh4-napcd0.webp"
+   },
+   {
+    "name": "Assorted Box Of Milk,white And Dark",
+    "description": "8 Pieces of crispy waffle bites served with milk chocolate, dark chocolate and white chocolate.",
+    "category": "French Waffles",
+    "price": 219,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qhn-0u4p80.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qhn-g8mkj3.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Biscoff Cheese Waffles Bites",
+    "description": "8 pieces of chocolate waffle bites topped with Biscoff spread and creamcheese",
+    "category": "French Waffles",
+    "price": 279,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qvi-r04oqd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0qvi-zhovwd.webp"
+   },
+   {
+    "name": "Blueberry Nutella Bomb",
+    "description": "Warm waffle bites loaded with Nutella, blueberry compote.",
+    "category": "French Waffles",
+    "price": 239,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0r5n-ea4nl5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0r5n-wqumuj.webp"
+   },
+   {
+    "name": "Dark N White Waffle Bites",
+    "description": "8 Bite-sized chocolate waffle cubes drizzled with silky white chocolate — rich, creamy, and made to melt in your mouth.",
+    "category": "French Waffles",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0r6q-a431y9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0r6q-uv49fz.webp"
+   },
+   {
+    "name": "Fudgy Walnut",
+    "description": "Warm waffle bites loaded with fudgy brownie, roasted walnuts & melted milk chocolate.",
+    "category": "French Waffles",
+    "price": 219,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0r7p-1zyfw8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0r7p-9e2y3o.webp"
+   },
+   {
+    "name": "Milky Kitkat Waffle Bites",
+    "description": "8 Pieces of crispy waffle bites served with white chocolate topped with kitkat bites.",
+    "category": "French Waffles",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rc4-jhgyij.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rc4-nebgq6.webp"
+   },
+   {
+    "name": "Nutella Brownie Waffle Bites",
+    "description": "8 pieces of Crispy Chocolate Waffle Bites served with Nutella topped with brownie crumbs.",
+    "category": "French Waffles",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rr1-kxes8d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rr1-buyirz.webp"
+   },
+   {
+    "name": "Rich Nutella Waffle Bites",
+    "description": "8 Pieces of crispy waffle bites topped with rich nutella",
+    "category": "French Waffles",
+    "price": 229,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rqv-xu3fp3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rqv-n7p6k0.webp"
+   },
+   {
+    "name": "Very Berry Waffle Bites",
+    "description": "8 pieces of crispy Waffle Bites with blueberry compote served with whipped cream.",
+    "category": "French Waffles",
+    "price": 229,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rsh-lnd1vw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rsh-hw3mft.webp"
+   },
+   {
+    "name": "Coco Waffle Churros",
+    "description": "8 Bite size chocolate waffle tossed in cinnamon sugar taste like churros served with melted dark chocolate",
+    "category": "WDP Signature Range",
+    "price": 209,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rxy-0xlmag.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0rxy-n6phae.webp"
+   },
+   {
+    "name": "Spanish Waffle Churros Dippers",
+    "description": "Inspired from Spain! Our Signature waffle tossed in Cinnamon Sugar, Taste like Churros, served with an Induglent Milk Chocolate.",
+    "category": "WDP Signature Range",
+    "price": 209,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sbc-qrm0cy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sbc-1vr3nk.webp"
+   },
+   {
+    "name": "Biscoff Blast Mini Pancake Sundae",
+    "description": "8 Mini pancakes topped with biscoff spread and served with vanilla ice cream.",
+    "category": "Exclusive Pancake Sundae",
+    "price": 339,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sc3-m1yrss.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sc3-snn999.webp"
+   },
+   {
+    "name": "Heavenly Brownie Mini Pancake Sundae (8 Pieces)",
+    "description": "8 Mini pancakes topped with milk chocolate and crushed walnuts and brownie crumbs served with chocolate ice cream.",
+    "category": "Exclusive Pancake Sundae",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sd1-5vt0i2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sd1-awivi1.webp"
+   },
+   {
+    "name": "Nutty Nutella Pancake Sundae (8 Pieces)",
+    "description": "8 Mini pancakes topped with nutella spread and crushed almonds served with vanilla ice cream.",
+    "category": "Exclusive Pancake Sundae",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sjb-moi324.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sjb-x1l7gl.webp"
+   },
+   {
+    "name": "Oreo Joie Pancake Sundae",
+    "description": "8 Mini pancakes topped with white chocolate spread and crushed oreos served with vanilla ice cream.",
+    "category": "Exclusive Pancake Sundae",
+    "price": 269,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sts-z2xot4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sts-dnsu63.webp"
+   },
+   {
+    "name": "Almond Brownie Pocket Waffle",
+    "description": "Chocolate waffle in milk chocolate topped with crushed brownie and almonds.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 209,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0svx-luymwv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0svx-w2g5tf.webp"
+   },
+   {
+    "name": "Biscoff Cream Cheese Pocket Waffle",
+    "description": "Classic waffle in cream cheese and biscoff spread.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sv8-puaovm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0sv8-v7dtov.webp"
+   },
+   {
+    "name": "Blueberry Cream Cheese Pocket Waffle",
+    "description": "Classic Crispy Waffle with Blueberry Compote and Creamcheese.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 219,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0t3a-y4vg6u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0t3a-p3g6iy.webp"
+   },
+   {
+    "name": "Delicious Kitkat Pocket Waffle",
+    "description": "Classic Crispy Waffle with White Chocolate topped with Kitkat Bites.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0t9w-jxkt2b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0t9w-f57mm8.webp"
+   },
+   {
+    "name": "Double The Dark Pocket Waffle",
+    "description": "Chocolate waffle with dark chocolate.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0ta9-q0wgki.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0ta9-qptkep.webp"
+   },
+   {
+    "name": "Goey Nutella Brownie Pocket Waffle",
+    "description": "Experience the ultimate chocolate fantasy with our beloved combo. Chocolate waffle filled with Goey Nutella and topped with crushed brownie, a match made in heaven.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0tg4-8ydxos.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0tg4-g912cc.webp"
+   },
+   {
+    "name": "La Nutella Pocket Waffle",
+    "description": "Classic Waffle with Lip-smacking Nutella.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0toi-tmwjfg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0toi-rkf2zh.webp"
+   },
+   {
+    "name": "Le Triple Chocolate Pocket Waffle",
+    "description": "Dark chocolate waffle with tempting white, milk and dark Ccocolate.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0to4-sf0av5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0to4-mdbksh.webp"
+   },
+   {
+    "name": "Lotus Nutella Cheese Half N Half",
+    "description": "Indulge in our signature Half N Half Pocket Waffle, perfect for those who can't choose just one. Our Classic Pocket Waffle filled with rich Nutella cream cheese on one side and caramel Biscoff cream cheese on the other. Extension of our Bestseller-Biscoff Creamcheese Pocket Waffle.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 239,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0tq6-6vzzbe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0tq6-wsc75o.webp"
+   },
+   {
+    "name": "Maple Butter Pocket Waffle",
+    "description": "Classic American Waffle with Melted Butter and Maple Syrup.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0txx-ggzhio.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0txx-esdu6y.webp"
+   },
+   {
+    "name": "Milk Chocolate Pocket Waffle",
+    "description": "Classic Wafflle with Belgian Milk Chocolate.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0u5j-nwx4kn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0u5j-smaw89.webp"
+   },
+   {
+    "name": "Walnut Brownie Pocket Waffle",
+    "description": "Chocolate waffle in milk chocolate topped with crushed brownie and walnuts.",
+    "category": "Pocket Waffle (1 Portion)",
+    "price": 219,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0u6h-etit2l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0u6h-mytole.webp"
+   },
+   {
+    "name": "Biscoff Creamcheese Mini Pancakes",
+    "description": "Mini pancakes with creamcheese and biscoff spread and crushed biscoff .",
+    "category": "Mini Pancake",
+    "price": 279,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0u9u-yhkwwj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0u9u-lkzzq3.webp"
+   },
+   {
+    "name": "Blueberry Cream Pancake (Mini)",
+    "description": "Pancakes with topping of blueberry compote and cream cheese.",
+    "category": "Mini Pancake",
+    "price": 239,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0ugd-rdhxgt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0ugd-lfgw14.webp"
+   },
+   {
+    "name": "Dark Chocolate Mini Pancakes",
+    "description": "Mini pancakes with dark belgian chocolate.",
+    "category": "Mini Pancake",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0usn-cp3vlx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0usn-a17mr0.webp"
+   },
+   {
+    "name": "Kitkat White Mini Pancakes",
+    "description": "White chocolate with crunchy kitkat Bites.",
+    "category": "Mini Pancake",
+    "price": 209,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0urc-q9kexq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0urc-tyobbn.webp"
+   },
+   {
+    "name": "La Nutella Mini Pancakes",
+    "description": "All time favourite nutella hazelnut spread.",
+    "category": "Mini Pancake",
+    "price": 229,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0uw6-eg2fw7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0uw6-usn6xl.webp"
+   },
+   {
+    "name": "Le Triple Chocolate Mini Pancakes",
+    "description": "Pancakes with triple chocolates white, milk and dark. A delicious combination.",
+    "category": "Mini Pancake",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0uyw-ps7mlo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0uyw-01h11e.webp"
+   },
+   {
+    "name": "Maple Butter Mini Pancakes",
+    "description": "American classic maple drizzle with melted butter.",
+    "category": "Mini Pancake",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vem-8gt7gk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vem-3c470f.webp"
+   },
+   {
+    "name": "Milk Chocolate Mini Pancakes",
+    "description": "Pancakes with melted belgian milk chocolate.",
+    "category": "Mini Pancake",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vg7-aun8p4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vg7-gjfh6y.webp"
+   },
+   {
+    "name": "Assorted Choco Creamcheese Pocket Waffle Combo-pack Of 4",
+    "description": "Pack of 4: Assorted Choco CreamCheese Pocket Waffle Combo! Satisfy your cravings with this handpicked selection—our bestselling Biscoff Cheese Pocket Waffle, a delightful Blueberry Cream Cheese, the bestselling Walnut Brownie and Double the Dark for an extra cocoa kick.",
+    "category": "Festive Specials",
+    "price": 749,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vga-91neb0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vga-8t0osy.webp"
+   },
+   {
+    "name": "Choco-bliss French Waffle Bites Combo",
+    "description": "Pack of 3: French Waffle Combo! A perfect trio for true waffle lovers—featuring our bestselling Nutella Brownie French Waffle, classic Rich Nutella Waffle Bites, and an Assorted Box of Milk, Dark, and White Waffles for those who simply can’t choose.",
+    "category": "Festive Specials",
+    "price": 579,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vrd-ojn77l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vrd-ao74d4.webp"
+   },
+   {
+    "name": "Choco-tella Pocket Waffle Combo",
+    "description": "PACK of 4 Pocket Waffles! Dive into the perfect mix of chocolate goodness with a Classic La Nutella Pocket Waffle, our bestselling Le Triple Chocolate, the trendy Goey Nutella Brownie Pocket Waffle, and rich Milk Chocolate Pocket Waffle. Every bite, a blissful indulgence!",
+    "category": "Festive Specials",
+    "price": 729,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vyh-pd142e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vyh-jom2ag.webp"
+   },
+   {
+    "name": "Half N Half Pocket Waffle Combo-pack Of 3",
+    "description": "PACK of 3: Half n Half Pocket Waffle Edition! Celebrate with our newly added Half n Half Pocket Waffle featuring two toppings in one—a Lotus Nutella Cheese Pocket Waffle, alongside an Almond & Walnut Brownie, and irresistible two ChocoLove . Double the flavor, double the fun!",
+    "category": "Festive Specials",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vyq-te56az.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/waffle-de-paris/photos/mwwd0vyq-23y5om.webp"
+   },
+   {
+    "name": "Banana",
+    "category": "Addon",
+    "price": 10
+   },
+   {
+    "name": "Chocolate Icecream",
+    "category": "Addon",
+    "price": 60
+   },
+   {
+    "name": "Crushed Almonds",
+    "category": "Addon",
+    "price": 40
+   },
+   {
+    "name": "Crushed Oreo",
+    "category": "Addon",
+    "price": 50
+   },
+   {
+    "name": "Kitkat Bites",
+    "category": "Addon",
+    "price": 50
+   },
+   {
+    "name": "Vanilla Icecream",
+    "category": "Addon",
+    "price": 50
+   },
+   {
+    "name": "Whipped Cream",
+    "category": "Addon",
+    "price": 50
+   }
+  ]
+ }
+}

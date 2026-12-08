@@ -1,0 +1,736 @@
+{
+ "slug": "arabico",
+ "updated_at": "2026-12-03T06:14:01.241+00:00",
+ "data": {
+  "name": "Arabico",
+  "tagline": "Specialty coffee · Janakpuri",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/arabico/brand/mwt3kvfo-iah3mh.webp",
+  "currency": "INR",
+  "footerNote": "Prices are in ₹ and exclusive of taxes. Please tell our team about any allergies.",
+  "links": {
+   "instagram": "https://www.instagram.com/arabicodelhi/",
+   "google": "https://maps.app.goo.gl/FpYRiKmG5FmjFpB37"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "matcha"
+   },
+   {
+    "type": "category",
+    "label": "Specialty Coffee",
+    "match": "specialty"
+   },
+   {
+    "type": "category",
+    "label": "Hot Coffee",
+    "match": "hot"
+   },
+   {
+    "type": "category",
+    "label": "Cold Coffee",
+    "match": "cold"
+   },
+   {
+    "type": "category",
+    "label": "Teas & Coolers",
+    "match": "teas"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches & Toast",
+    "match": "sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Eggs & Rolls",
+    "match": "eggs"
+   },
+   {
+    "type": "category",
+    "label": "Wraps",
+    "match": "wraps"
+   },
+   {
+    "type": "category",
+    "label": "Bowls & Salads",
+    "match": "bowls"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "pasta"
+   },
+   {
+    "type": "category",
+    "label": "Pizza",
+    "match": "pizza"
+   },
+   {
+    "type": "category",
+    "label": "Fries & Dips",
+    "match": "fries"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "OG Matcha",
+    "description": "Ceremonial-grade matcha whisked smooth and poured over steamed milk.",
+    "category": "matcha",
+    "price": 259,
+    "image": "https://assets.mixkit.co/videos/21882/21882-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Berry Dreams",
+    "description": "Iced matcha layered over a house berry compote and cold milk.",
+    "category": "matcha",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1717398804998-ad2d48822518?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Coco Cloud",
+    "description": "Iced matcha crowned with whipped coconut foam.",
+    "category": "matcha",
+    "price": 279,
+    "image": "https://images.unsplash.com/photo-1717603545758-88cc454db69b?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Oat Gold",
+    "description": "Matcha shaken with creamy oat milk and a touch of honey.",
+    "category": "matcha",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1749280447307-31a68eb38673?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Summer Glow",
+    "description": "A bright iced matcha with tropical fruit notes — sunshine in a glass.",
+    "category": "matcha",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1775846933630-3c1531299e5a?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Sweet Vanilla",
+    "description": "Matcha latte sweetened with real vanilla bean.",
+    "category": "matcha",
+    "price": 279,
+    "image": "https://images.unsplash.com/photo-1766426910014-63a302fa137e?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Iced Coco Latte",
+    "description": "Chilled espresso topped with thick, velvety coconut foam.",
+    "category": "specialty",
+    "price": 369,
+    "image": "https://assets.mixkit.co/videos/796/796-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Freddo Cappuccino",
+    "description": "Chilled espresso served over ice and topped with thick, creamy cold foam.",
+    "category": "specialty",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1562447457-579fc34967fb?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Pineapple Trifecta",
+    "description": "Iced coffee infused with pineapple for a bright, tropical kick.",
+    "category": "specialty",
+    "price": 369,
+    "image": "https://images.unsplash.com/photo-1762883469122-c15463bbce28?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Spanish Iced Latte",
+    "description": "Iced espresso sweetened with creamy condensed milk.",
+    "category": "specialty",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1592663527359-cf6642f54cff?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Tangerine Iced Coffee",
+    "description": "Iced coffee flavoured with fresh tangerine for a bright, citrusy kick.",
+    "category": "specialty",
+    "price": 369,
+    "image": "https://images.unsplash.com/photo-1769737184213-af66b3637edb?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Vanilla Sweet Cream Brew",
+    "description": "Slow-steeped cold brew finished with a pour of vanilla sweet cream.",
+    "category": "specialty",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1771210849472-84a07b2e793a?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Vietnamese Iced Coffee",
+    "description": "Strong brewed coffee mixed with sweet condensed milk and poured over ice.",
+    "category": "specialty",
+    "price": 339,
+    "image": "https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Americano",
+    "description": "A double shot of our house espresso, lengthened with hot water.",
+    "category": "hot",
+    "price": 229,
+    "image": "https://assets.mixkit.co/videos/41865/41865-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Arabico Hot Chocolate",
+    "description": "Thick, rich house hot chocolate made with real cocoa.",
+    "category": "hot",
+    "price": 339,
+    "image": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Biscoff Latte",
+    "description": "Espresso and steamed milk with caramelised Biscoff spread and a cookie crumble.",
+    "category": "hot",
+    "price": 329,
+    "image": "https://assets.mixkit.co/videos/810/810-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Cappuccino",
+    "description": "Equal parts espresso, steamed milk and airy foam.",
+    "category": "hot",
+    "price": 289,
+    "image": "https://assets.mixkit.co/videos/41859/41859-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Honey Cinnamon Latte",
+    "description": "Latte sweetened with wild honey and a warm dusting of cinnamon.",
+    "category": "hot",
+    "price": 319,
+    "image": "https://assets.mixkit.co/videos/88008/88008-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Latte",
+    "description": "Espresso with silky steamed milk and a thin layer of foam.",
+    "category": "hot",
+    "price": 289,
+    "image": "https://images.unsplash.com/photo-1761783768352-e7f42bfa9988?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Mocha",
+    "description": "Espresso, dark chocolate and steamed milk.",
+    "category": "hot",
+    "price": 319,
+    "image": "https://assets.mixkit.co/videos/43935/43935-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Spanish Latte",
+    "description": "Hot latte sweetened with condensed milk.",
+    "category": "hot",
+    "price": 319,
+    "image": "https://images.unsplash.com/photo-1785037358154-1c32247ee9da?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Coffee Lemonade",
+    "description": "Espresso over fresh lemonade — tart, sparkling and surprisingly refreshing.",
+    "category": "cold",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1656936637945-571e3f0893f9?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Coffee Tonic",
+    "description": "A shot of espresso floated over chilled tonic water and ice.",
+    "category": "cold",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1544241907-f3f1f5ded15a?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Cranberry Coffee",
+    "description": "Iced coffee with tangy cranberry.",
+    "category": "cold",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Iced Americano",
+    "description": "Double espresso over ice and cold water.",
+    "category": "cold",
+    "price": 259,
+    "image": "https://images.unsplash.com/photo-1581996323441-538096e854b9?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Iced Cappuccino",
+    "description": "Espresso, cold milk and foam over ice.",
+    "category": "cold",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Iced Caramel Macchiato",
+    "description": "Vanilla milk over ice, marked with espresso and a caramel drizzle.",
+    "category": "cold",
+    "price": 339,
+    "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Iced Latte",
+    "description": "Espresso and cold milk over ice.",
+    "category": "cold",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1764298490445-6add12301888?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Iced Mocha",
+    "description": "Espresso, chocolate and cold milk over ice.",
+    "category": "cold",
+    "price": 339,
+    "image": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Frappe",
+    "description": "Coffee blended with ice cream until thick and frosty.",
+    "category": "cold",
+    "price": 259,
+    "image": "https://images.unsplash.com/photo-1718267050202-9b1b6bfb8545?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Honey Ginger Lemon Tea",
+    "description": "Freshly brewed with ginger, lemon and honey — a hug in a cup.",
+    "category": "teas",
+    "price": 239,
+    "image": "https://assets.mixkit.co/videos/22268/22268-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Hibiscus Mint Tea",
+    "description": "Ruby-red hibiscus brewed cold with fresh mint.",
+    "category": "teas",
+    "price": 229,
+    "image": "https://images.unsplash.com/photo-1499961024600-ad094db305cc?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Lemon Green Tea",
+    "description": "Light green tea brewed with a squeeze of lemon.",
+    "category": "teas",
+    "price": 239,
+    "image": "https://assets.mixkit.co/videos/9267/9267-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Peach Iced Tea",
+    "description": "House-brewed black tea with ripe peach, over ice.",
+    "category": "teas",
+    "price": 229,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Zero Sugar Iced Tea",
+    "description": "All the refreshment, none of the sugar.",
+    "category": "teas",
+    "price": 229,
+    "image": "https://images.unsplash.com/photo-1758705206938-a196ac3ae3bb?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Blueberry Mojito",
+    "description": "Muddled blueberries, lime and mint topped with soda (non-alcoholic).",
+    "category": "teas",
+    "price": 259,
+    "image": "https://images.unsplash.com/photo-1782849205997-335c93fdc6c8?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Passion Mojito",
+    "description": "Passion fruit, lime and mint with soda (non-alcoholic).",
+    "category": "teas",
+    "price": 259,
+    "image": "https://images.unsplash.com/photo-1775717427643-2b0fc39a81f8?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Basil Mushroom Sandwich",
+    "description": "Sautéed mushrooms, fresh basil and melted cheese, grilled golden.",
+    "category": "sandwiches",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1709689156424-16fe0e05b47b?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Chicken Pesto Sandwich",
+    "description": "Grilled chicken, basil pesto, lettuce and tomato on toasted bread.",
+    "category": "sandwiches",
+    "price": 379,
+    "image": "https://assets.mixkit.co/videos/3069/3069-thumb-720-0.jpg",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Chicken Hummus Sandwich",
+    "description": "Pulled chicken with house hummus, cucumber and greens.",
+    "category": "sandwiches",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1712746784291-e29d5d2694d4?w=900&q=70&auto=format&fit=crop",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Delhi Style Chicken Sandwich",
+    "description": "Spiced tandoori-style chicken with onions and mint mayo.",
+    "category": "sandwiches",
+    "price": 339,
+    "image": "https://images.unsplash.com/photo-1676300184084-de35d56a9a70?w=900&q=70&auto=format&fit=crop",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Garden Hummus Sandwich",
+    "description": "House hummus, roasted vegetables and fresh greens.",
+    "category": "sandwiches",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1534352211968-8d25dbe0e951?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Homestyle Paneer Sandwich",
+    "description": "Masala paneer, onions and capsicum, toasted crisp.",
+    "category": "sandwiches",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1496113269490-84ffe1a410cb?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Saucy Chicken",
+    "description": "Juicy chicken in a tangy house sauce, grilled in thick bread.",
+    "category": "sandwiches",
+    "price": 339,
+    "image": "https://images.unsplash.com/photo-1709689155464-90d6ca1e9f62?w=900&q=70&auto=format&fit=crop",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Club Sandwich",
+    "description": "Triple-decker with veggies, cheese, lettuce and tomato.",
+    "category": "sandwiches",
+    "price": 319,
+    "image": "https://assets.mixkit.co/videos/26094/26094-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Pesto Mushroom Toast",
+    "description": "Open sourdough toast with garlicky mushrooms and basil pesto.",
+    "category": "sandwiches",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1760731755984-442f86f9b744?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Classic Chicken Roll",
+    "description": "Spiced chicken rolled in a flaky egg-coated paratha.",
+    "category": "eggs",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1719282431565-3b30bb7d2658?w=900&q=70&auto=format&fit=crop",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Scrambled Eggs Toast",
+    "description": "Soft, buttery scrambled eggs on toasted bread.",
+    "category": "eggs",
+    "price": 339,
+    "image": "https://assets.mixkit.co/videos/42909/42909-thumb-720-0.jpg",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Arabico Omelette Plate",
+    "description": "A fluffy three-egg omelette with toast and a side salad.",
+    "category": "eggs",
+    "price": 369,
+    "image": "https://assets.mixkit.co/videos/42910/42910-thumb-720-0.jpg",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Chipotle Wrap",
+    "description": "Smoky chipotle chicken, lettuce and cheese in a soft tortilla.",
+    "category": "wraps",
+    "price": 389,
+    "image": "https://images.unsplash.com/photo-1646530208887-8a791bff4701?w=900&q=70&auto=format&fit=crop",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Chicken & Hummus Wrap",
+    "description": "Grilled chicken, hummus and crunchy salad, rolled tight.",
+    "category": "wraps",
+    "price": 389,
+    "image": "https://images.unsplash.com/photo-1632660346941-023cc64e1252?w=900&q=70&auto=format&fit=crop",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Falafel Wrap",
+    "description": "Crispy falafel, hummus, pickles and greens in a toasted wrap.",
+    "category": "wraps",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1788538397125-8fef2bf2af0b?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Delhi Style Chicken Wrap",
+    "description": "Tandoori-spiced chicken with onions and mint chutney.",
+    "category": "wraps",
+    "price": 389,
+    "image": "https://images.unsplash.com/photo-1734772591537-15ac1b3b3c04?w=900&q=70&auto=format&fit=crop",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Exotic Mushroom Wrap",
+    "description": "A medley of sautéed mushrooms with herbs and cheese.",
+    "category": "wraps",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1760888548893-bc2f7e09e972?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Exotic Veggies Wrap",
+    "description": "Grilled zucchini, peppers, broccoli and a creamy dressing.",
+    "category": "wraps",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1681072530653-db8fe2538631?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "OG Caesar",
+    "description": "Crisp romaine, garlic croutons, parmesan and a classic Caesar dressing.",
+    "category": "bowls",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Veg House Special with Peanut Dressing",
+    "description": "Crunchy greens and vegetables tossed in a sweet-savoury peanut dressing.",
+    "category": "bowls",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1505576633757-0ac1084af824?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Veg Mexican Salad",
+    "description": "Beans, corn, peppers and greens with a zesty lime dressing.",
+    "category": "bowls",
+    "price": 349,
+    "image": "https://assets.mixkit.co/videos/21529/21529-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Grilled Chicken",
+    "description": "Herb-marinated grilled chicken with sautéed vegetables.",
+    "category": "bowls",
+    "price": 399,
+    "image": "https://images.unsplash.com/photo-1777891258069-454e66f8bedc?w=900&q=70&auto=format&fit=crop",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Protein Bowl",
+    "description": "Chickpeas, paneer, grains and fresh vegetables — fuel in a bowl.",
+    "category": "bowls",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1542354255-839e272e3408?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Veg Classic Burrito Bowl",
+    "description": "Mexican rice, beans, corn, salsa and sour cream.",
+    "category": "bowls",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1520066391310-428f06ebd602?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Veg Thai Rice Bowl",
+    "description": "Fragrant Thai curry with vegetables over steamed rice.",
+    "category": "bowls",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1788016487973-edef419585f0?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Aglio e Olio Pasta",
+    "description": "Spaghetti tossed with garlic, olive oil and chilli flakes.",
+    "category": "pasta",
+    "price": 339,
+    "image": "https://assets.mixkit.co/videos/24463/24463-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Alfredo Pasta",
+    "description": "Creamy parmesan white sauce with herbs.",
+    "category": "pasta",
+    "price": 339,
+    "image": "https://assets.mixkit.co/videos/2436/2436-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Arrabbiata Pasta",
+    "description": "Penne in a spicy tomato and garlic sauce.",
+    "category": "pasta",
+    "price": 339,
+    "image": "https://images.unsplash.com/photo-1598866594230-a7c12756260f?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Coco Curry Pasta",
+    "description": "Pasta in a mild coconut curry sauce. Add chicken for ₹49.",
+    "category": "pasta",
+    "price": 359,
+    "image": "https://images.unsplash.com/photo-1567608285969-48e4bbe0d399?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Creamy Pesto Pasta",
+    "description": "Basil pesto folded into a light cream sauce.",
+    "category": "pasta",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "K-Night Pasta",
+    "description": "Korean-inspired gochujang cream pasta with a gentle kick.",
+    "category": "pasta",
+    "price": 359,
+    "image": "https://images.unsplash.com/photo-1612966893103-790e549a2ab1?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Rose Pasta",
+    "description": "Half tomato, half cream — the best of both sauces.",
+    "category": "pasta",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Delhi Style Chicken Pizza",
+    "description": "Tandoori chicken, onions and capsicum on a cheesy base.",
+    "category": "pizza",
+    "price": 389,
+    "image": "https://assets.mixkit.co/videos/1666/1666-thumb-720-0.jpg",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Farmhouse Pizza",
+    "description": "Onion, capsicum, tomato, mushroom and corn.",
+    "category": "pizza",
+    "price": 359,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Margherita Pizza",
+    "description": "Tomato sauce, mozzarella and basil — simple and perfect.",
+    "category": "pizza",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Pesto Margherita Pizza",
+    "description": "Margherita with a swirl of basil pesto.",
+    "category": "pizza",
+    "price": 339,
+    "image": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Pesto Olive & Mushroom Pizza",
+    "description": "Pesto base, black olives, mushrooms and mozzarella.",
+    "category": "pizza",
+    "price": 359,
+    "image": "https://images.unsplash.com/photo-1564936281291-294551497d81?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Truffle Mushroom Pizza",
+    "description": "Wild mushrooms, mozzarella and a drizzle of truffle oil.",
+    "category": "pizza",
+    "price": 389,
+    "image": "https://images.unsplash.com/photo-1759283391598-83b0ceb0faef?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Cheesy Fries",
+    "description": "Golden fries smothered in hot cheese sauce.",
+    "category": "fries",
+    "price": 359,
+    "image": "https://images.unsplash.com/photo-1639744210631-209fce3e256c?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Exotic Mushroom Fries",
+    "description": "Fries loaded with garlicky sautéed mushrooms and herbs.",
+    "category": "fries",
+    "price": 389,
+    "image": "https://images.unsplash.com/photo-1684815495679-f6e6bc0634ec?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Peri-Peri Fries",
+    "description": "Crispy fries tossed in fiery peri-peri seasoning.",
+    "category": "fries",
+    "price": 359,
+    "image": "https://assets.mixkit.co/videos/3539/3539-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Salted Fries",
+    "description": "Classic, crisp and lightly salted.",
+    "category": "fries",
+    "price": 339,
+    "image": "https://assets.mixkit.co/videos/3549/3549-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Veg Loaded Fries",
+    "description": "Fries piled with cheese, jalapeños, salsa and veggies.",
+    "category": "fries",
+    "price": 359,
+    "image": "https://images.unsplash.com/photo-1666304752980-678d5c35c911?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Classic Hummus",
+    "description": "In-house chickpea and tahini dip.",
+    "category": "fries",
+    "price": 99,
+    "image": "https://images.unsplash.com/photo-1637949385162-e416fb15b2ce?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Creamy Avocado Dip",
+    "description": "Smashed avocado with lime and herbs.",
+    "category": "fries",
+    "price": 129,
+    "image": "https://images.unsplash.com/photo-1680992071073-cb1696ba8d3e?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Fresh Tomato Salsa",
+    "description": "Chunky tomato, onion and coriander salsa.",
+    "category": "fries",
+    "price": 99,
+    "image": "https://images.unsplash.com/photo-1533606117812-0783e8e690f1?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Mint Dip",
+    "description": "Cool mint and yoghurt.",
+    "category": "fries",
+    "price": 39,
+    "image": "https://images.unsplash.com/photo-1620019989549-bbb873b6612d?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Peri-Peri Dip",
+    "description": "Creamy and fiery.",
+    "category": "fries",
+    "price": 39,
+    "image": "https://images.unsplash.com/photo-1783696072732-2ff5cec23b08?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Tandoori Dip",
+    "description": "Smoky tandoori mayo.",
+    "category": "fries",
+    "price": 39,
+    "image": "https://images.unsplash.com/photo-1697126248475-a537cc5cce28?w=900&q=70&auto=format&fit=crop"
+   }
+  ]
+ }
+}

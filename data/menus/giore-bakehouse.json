@@ -1,0 +1,368 @@
+{
+ "slug": "giore-bakehouse",
+ "updated_at": "2026-12-01T00:00:00+00:00",
+ "data": {
+  "name": "GIORE BAKEHOUSE",
+  "tagline": "Made fresh, Just for you",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/brand/mwwcf08c-avag0e.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/giorebakehouse/",
+   "google": "https://maps.app.goo.gl/P2z1cpoFjSYuwKRf7"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "THE WINTER EDIT",
+    "match": "THE WINTER EDIT"
+   },
+   {
+    "type": "category",
+    "label": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "match": "BESTSELLERS OF GIORE · Customer's Top Picks"
+   },
+   {
+    "type": "category",
+    "label": "CRAVING SOMETHING EXTRA?",
+    "match": "CRAVING SOMETHING EXTRA?"
+   },
+   {
+    "type": "category",
+    "label": "FIRST ORDER? START HERE",
+    "match": "FIRST ORDER? START HERE"
+   },
+   {
+    "type": "category",
+    "label": "Brownies",
+    "match": "Brownies"
+   },
+   {
+    "type": "category",
+    "label": "BUTTERCAKES · Butter Makes It Better.",
+    "match": "BUTTERCAKES · Butter Makes It Better."
+   },
+   {
+    "type": "category",
+    "label": "Gifting · Gifting Range",
+    "match": "Gifting · Gifting Range"
+   },
+   {
+    "type": "category",
+    "label": "NAVRATRI SPECIAL",
+    "match": "NAVRATRI SPECIAL"
+   },
+   {
+    "type": "category",
+    "label": "Bento Cakes",
+    "match": "Bento Cakes"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "The Strawberry Affair (300g)",
+    "description": "A fully loaded strawberry and chocolate indulgence! Layers of soft, moist chocolate cake, fresh strawberries and generous amounts of rich chocolate ganache come together to create an irresistible dessert. More chocolate, more strawberries and pure indulgence in every spoonful!",
+    "category": "THE WINTER EDIT",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc25e-x1nhjf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc25e-a3hhn3.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Strawberry Nutella Crunch Cake Tub (300g)",
+    "description": "Soft, moist chocolate cake layered with rich chocolate ganache and Nutella crunch, topped with fresh strawberries for the perfect chocolatey and fruity combination.",
+    "category": "THE WINTER EDIT",
+    "price": 535,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc27w-5z160w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc27w-zvpy9c.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Strawberry Cookies Tin (550g)",
+    "description": "A delightful seasonal treat featuring freshly baked, buttery cookies with a delicious strawberry twist. Perfectly crisp, flavourful and packed with goodness, these cookies make the perfect snack or gifting option. · Net Weight: 500g",
+    "category": "THE WINTER EDIT",
+    "price": 999,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc27w-gjzcny.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc27w-cu87z8.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Strawberry Brownie Bites (250g)",
+    "description": "Deliciously fudgy chocolate brownie bites paired with fresh strawberries for a rich, chocolatey treat with a fruity twist.",
+    "category": "THE WINTER EDIT",
+    "price": 465,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc27w-hauhyw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc27w-jtgwpe.webp"
+   },
+   {
+    "name": "Coffee Choco Strawberry Cake (500g)",
+    "description": "A delicious blend of rich chocolate, aromatic coffee and sweet strawberries, baked into indulgent cookies that bring together the perfect balance of flavours. A delightful treat for anyone who loves the combination of coffee and chocolate with a fruity twist.",
+    "category": "THE WINTER EDIT",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc42c-enq4ka.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc42c-6zpdr5.webp"
+   },
+   {
+    "name": "Matilda Cake Tub(300g)",
+    "description": "A rich, fudgy chocolate cake tub layered with silky chocolate ganache and our signature Matilda sauce for the ultimate indulgent chocolate experience",
+    "category": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc3v4-xyu5f5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc3v4-4wad8v.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Double Chocolate Cookie Tin(160g)",
+    "description": "A rich, chocolate-loaded cookie tin packed with premium cocoa, melted chocolate, and gooey chocolate chunks in every bite.",
+    "category": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "price": 389,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc3vn-sp729y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc3vn-hxvglt.webp"
+   },
+   {
+    "name": "Fererro Rocher Tin(350g)",
+    "description": "A moist chocolate cake layered with rich Nutella and topped with premium Ferrero Rocher chocolates for the ultimate indulgence · (Container upon Availability)",
+    "category": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc3pu-8y7dl8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc3pu-43lj1k.webp"
+   },
+   {
+    "name": "Nutella Crunch Chocolate Cake Tub (300g)",
+    "description": "A decadent chocolate dessert featuring layers of soft, moist chocolate cake and rich chocolate ganache, topped with a generous layer of Nutella crunch for the perfect combination of smooth, creamy and crunchy textures. A must-try for every chocolate lover!",
+    "category": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc4hm-flj28w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc4hm-am45rj.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Viral Cookie Tin(550g)",
+    "description": "Our signature 500g Viral Cookie Tin is packed with a rich, gooey cookie loaded with premium chocolate chunks and a molten centre. Baked fresh in a reusable tin, it's the perfect treat to share or keep all to yourself.",
+    "category": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "price": 949,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc4p0-1iym6b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc4p0-mev9so.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Brookie Tin(150g)",
+    "description": "The ultimate brownie-meets-cookie indulgence, combining fudgy chocolate brownie and buttery chocolate chip cookie in one irresistible tin.",
+    "category": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "price": 339,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc4s2-qkih70.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc4s2-yxxfbk.webp"
+   },
+   {
+    "name": "Boozy Tiramisu(300g)",
+    "description": "Layers of espresso-soaked sponge, velvety mascarpone, and premium liqueur come together in this rich Italian classic.",
+    "category": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "price": 549,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc4st-vtnq67.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc4st-cf1xit.webp"
+   },
+   {
+    "name": "Milk Chocolate Drip Cheesecake Slice(200g)",
+    "description": "A rich and creamy cheesecake slice topped with silky milk chocolate ganache and finished with a decadent chocolate drizzle over a buttery biscuit base. Smooth, indulgent, and perfectly balanced, this dessert is made for true chocolate lovers.",
+    "category": "BESTSELLERS OF GIORE · Customer's Top Picks",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc53i-ra4xie.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc53i-cc6ou8.webp"
+   },
+   {
+    "name": "Salted Caramel Cake Tub(500g)",
+    "description": "3 Layers of moist chocolate cake, silky caramel ganache and a touch of sea salt, finished with our rich chocolate and caramel layers. Sweet, salty, gooey and seriously indulgent the perfect dessert tub for every caramel lover.",
+    "category": "CRAVING SOMETHING EXTRA?",
+    "price": 760,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc5ia-27sc92.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc5ia-bmavu4.webp"
+   },
+   {
+    "name": "Nutella Choco Lava tin (300g)",
+    "description": "A warm, decadent chocolate dessert with a rich molten Nutella lava center that flows with every spoonful. (Tin shape varies upon availability)",
+    "category": "CRAVING SOMETHING EXTRA?",
+    "price": 549,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc5d1-igeqlq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc5d1-vjc7sr.webp"
+   },
+   {
+    "name": "Dual Viral Cookie Tin(550g)",
+    "description": "A premium cookie tin loaded with two irresistible flavours rich Chocolate and creamy Vanilla—for the perfect indulgence.",
+    "category": "CRAVING SOMETHING EXTRA?",
+    "price": 999,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc5d5-aofzdu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc5d5-cvhd2m.webp"
+   },
+   {
+    "name": "Heart Dual cookie Tin(350g)",
+    "description": "Why choose one when you can have both? Our Heart Dual Cookie Tin combines indulgent Chocolate Cookies with classic Vanilla Cookies in one elegant gift tin. (Tin shape varies upon availability)",
+    "category": "CRAVING SOMETHING EXTRA?",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc5o8-ysviad.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc5o8-g7wcgv.webp"
+   },
+   {
+    "name": "Heart Brookie Tin(350g)",
+    "description": "300g Brookie Tin packed with fudgy brownies and gooey cookies baked together for the ultimate indulgent treat.(Heart tin upon availability or can come in square 300g tin)",
+    "category": "CRAVING SOMETHING EXTRA?",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc653-w54vwv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc653-ybrboj.webp"
+   },
+   {
+    "name": "Vanilla Cookie Tin(100g)",
+    "description": "100g Vanilla Cookie Tin with freshly baked, buttery vanilla cookies loaded with chocolate chips, perfectly portioned for one",
+    "category": "FIRST ORDER? START HERE",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc68s-5wmin9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc68s-719idy.webp"
+   },
+   {
+    "name": "Small Dual Cookie Tin(100g)",
+    "description": "A perfectly portioned 90 g cookie tin featuring our signature Chocolate and Vanilla cookies for a little indulgence anytime.",
+    "category": "FIRST ORDER? START HERE",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc62x-4v5fjx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc62x-qwz1rg.webp"
+   },
+   {
+    "name": "Brookie Tin Small(100g)",
+    "description": "100g Brookie Tin with fudgy brownies and gooey cookies baked together for the ultimate chocolatey treat.",
+    "category": "FIRST ORDER? START HERE",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc6eb-8f4f40.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc6eb-dodf73.webp"
+   },
+   {
+    "name": "Viral Cookie Tin",
+    "description": "A thick, gooey cookie loaded with premium chocolate and a molten Nutella center that's impossible to resist.",
+    "category": "FIRST ORDER? START HERE",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc6k5-an1h45.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc6k5-24kz67.webp",
+    "sizes": [
+     {
+      "label": "150 g",
+      "price": 345
+     },
+     {
+      "label": "300 g",
+      "price": 499
+     }
+    ]
+   },
+   {
+    "name": "Nutella Cheesecake Slice(220g)",
+    "description": "A rich and creamy cheesecake slice layered with smooth Nutella and finished on a buttery biscuit base. Decadent, velvety, and loaded with chocolate-hazelnut goodness, this indulgent dessert is perfect for every chocolate lover.",
+    "category": "FIRST ORDER? START HERE",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc6sc-1iv5it.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc6sc-6oodfv.webp"
+   },
+   {
+    "name": "Blueberry Cheesecake Slice(245g)",
+    "description": "A rich and creamy cheesecake slice topped with a luscious blueberry topping and finished on a buttery biscuit base. Smooth, indulgent, and perfectly balanced, this dessert is ideal for cheesecake lovers looking for a premium sweet treat.",
+    "category": "FIRST ORDER? START HERE",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc70h-bpbjjr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc70h-okce8h.webp"
+   },
+   {
+    "name": "Assorted Brownie Box",
+    "description": "Rich, fudgy, and intensely chocolatey, our brownies feature a signature crinkly top with an irresistibly gooey, melt-in-your-mouth center that chocolate lovers can't get enough of. · Cookie crumble, Coffee Mocha ₹20, Nutella ₹20, Oreo, Truffle, Walnuts, Biscoff ₹20, Milk Chocolate ₹20",
+    "category": "Brownies",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc74k-w4x94l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc74k-c1kx7a.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Butter Cake",
+    "description": "Rich, moist, and irresistibly buttery, this timeless cake is handcrafted for pure comfort in every bite.",
+    "category": "BUTTERCAKES · Butter Makes It Better.",
+    "price": 389,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc7f6-xw3t42.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc7f6-kryiyf.webp"
+   },
+   {
+    "name": "The Festive Cookie Tin ✨",
+    "description": "A tin full of freshly baked, indulgent cookies, beautifully packed to make every festive moment a little sweeter.",
+    "category": "Gifting · Gifting Range",
+    "price": 1099,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc7tr-789uo9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc7tr-yxqhh4.webp"
+   },
+   {
+    "name": "The Brownie Affair",
+    "description": "Meet our Brownie Affair Box - 6 irresistible flavours, from Nutella and Triple Chocolate to Biscoff, White Chocolate, Oreo, Walnuts and our OG brownie",
+    "category": "Gifting · Gifting Range",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc7xs-z0n3cr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc7xs-p70hqw.webp"
+   },
+   {
+    "name": "The Double Treat Box",
+    "description": "A box of two delicious cake jars in blueberry and chocolate — the perfect little treat to gift or indulge in this Diwali.",
+    "category": "Gifting · Gifting Range",
+    "price": 540,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc7t1-xgi0d4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc7t1-r56xxu.webp"
+   },
+   {
+    "name": "Butter and Crumb Box",
+    "description": "A buttery-soft vanilla tea cake topped with fresh nuts, loaded with almonds, and finished with a hint of fresh orange zest",
+    "category": "Gifting · Gifting Range",
+    "price": 699,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8ff-8w1lb4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8ff-ahf18j.webp"
+   },
+   {
+    "name": "The Party Pleaser",
+    "description": "Heading to a party and confused about what to take? Show up with a box of brownies that looks luxe, feels thoughtful, and fits your budget.",
+    "category": "Gifting · Gifting Range",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8mv-4s3rfp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8mv-9q3eac.webp"
+   },
+   {
+    "name": "Kuttu jaggery Ghee And Walnut Cake",
+    "description": "A wholesome Navratri-special cake made with kuttu flour, jaggery, ghee and walnuts for a naturally rich, nutty sweetness.",
+    "category": "NAVRATRI SPECIAL",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8kq-nthkdx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8kq-v5l7wo.webp"
+   },
+   {
+    "name": "Choc Walnut",
+    "description": "Kuttu Chocolate Jaggery Walnut Cake",
+    "category": "NAVRATRI SPECIAL",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8vl-tdz27l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8vl-2fk9wa.webp"
+   },
+   {
+    "name": "Bento Cake Butter Yellow Sunflowers",
+    "description": "A charming 300g bento cake decorated with delicate butter yellow sunflower piping, handcrafted to brighten every celebration. Finished with smooth frosting and an elegant floral design, it's the perfect choice for birthdays, surprises, and thoughtful gifting. · Pineapple, Blueberry, Chocolate Truffle ₹35, Nutella ₹55",
+    "category": "Bento Cakes",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8z1-ji2cor.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc8z1-34ku9q.webp"
+   },
+   {
+    "name": "Classic Love Bento Cake",
+    "description": "A timeless 300g bento cake featuring smooth white frosting, elegant black \"Happy Birthday\" lettering, and charming red heart details. Minimal, classy, and handcrafted to make birthdays extra special perfect for gifting or celebrating your loved ones. · Pineapple, Blueberry, Chocolate Truffle ₹35, Chocolate Nutella ₹55",
+    "category": "Bento Cakes",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc907-s07h73.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc907-egep1e.webp"
+   },
+   {
+    "name": "Mango Classic Bento",
+    "description": "A soft and fluffy vanilla sponge layered with fresh mango cream and juicy mango filling, finished in a minimal naked-style design. Light, refreshing, and perfect for celebrating every special occasion.",
+    "category": "Bento Cakes",
+    "price": 555,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc96s-g1r5a9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/giore-bakehouse/photos/mwwcc96s-448np0.webp"
+   }
+  ]
+ }
+}

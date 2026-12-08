@@ -1,0 +1,484 @@
+{
+ "slug": "monicas",
+ "updated_at": "2026-12-01T00:00:00+00:00",
+ "data": {
+  "name": "Monica's",
+  "tagline": "Bringing the best cakes and savoury items to you with love from Chandigarh",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/brand/mwwdy73y-efk5c9.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/monicas.chd/",
+   "google": "https://maps.app.goo.gl/MsttdTrYH2hTTVgg6"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Breads",
+    "match": "Breads"
+   },
+   {
+    "type": "category",
+    "label": "Cakes · Cakes (1 kg)",
+    "match": "Cakes · Cakes (1 kg)"
+   },
+   {
+    "type": "category",
+    "label": "Cakes · Small Cakes",
+    "match": "Cakes · Small Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Dry Cakes",
+    "match": "Dry Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Cake Slices",
+    "match": "Cake Slices"
+   },
+   {
+    "type": "category",
+    "label": "Brownie and Tart",
+    "match": "Brownie and Tart"
+   },
+   {
+    "type": "category",
+    "label": "Small Bites · Veg",
+    "match": "Small Bites · Veg"
+   },
+   {
+    "type": "category",
+    "label": "Small Bites · Non Veg",
+    "match": "Small Bites · Non Veg"
+   },
+   {
+    "type": "category",
+    "label": "Cupcakes and Jars · Cupcakes (Small)",
+    "match": "Cupcakes and Jars · Cupcakes (Small)"
+   },
+   {
+    "type": "category",
+    "label": "Cupcakes and Jars · Cupcakes (Big)",
+    "match": "Cupcakes and Jars · Cupcakes (Big)"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Wheat Bran Bread",
+    "description": "Atta bread.",
+    "category": "Breads",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvc3l-ijpoyt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvc3l-t9uu2b.webp"
+   },
+   {
+    "name": "Whole Wheat Bread",
+    "description": "Atta bread.",
+    "category": "Breads",
+    "price": 132,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvc6g-oxwego.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvc6g-pppkpe.webp"
+   },
+   {
+    "name": "Sourdough Bread",
+    "category": "Breads",
+    "price": 384,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvc2s-49o5wa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvc2s-cyvt5x.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Whole Wheat Kulcha",
+    "category": "Breads",
+    "price": 144,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvc7q-b67brp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvc7q-njhmvg.webp"
+   },
+   {
+    "name": "Sandwich Bread",
+    "category": "Breads",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvcvv-o6g008.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvcvv-fikj5l.webp"
+   },
+   {
+    "name": "Suji Bread",
+    "category": "Breads",
+    "price": 156,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvd1e-aazrsv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvd1e-fhvw4u.webp"
+   },
+   {
+    "name": "Flaxseed Bread",
+    "category": "Breads",
+    "price": 174,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvd5i-sst0ig.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvd5i-jewp8v.webp"
+   },
+   {
+    "name": "Oregano Wheat Bread",
+    "description": "Atta bread.",
+    "category": "Breads",
+    "price": 174,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvd5n-0zpsnq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvd5n-2v1jjg.webp"
+   },
+   {
+    "name": "Chocolate Gateau Cake (1 kg)",
+    "description": "Signature chocolate cake baked to perfection and melt in your mouth texture.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2580,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvdgm-ta4x7p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvdgm-fma319.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mud Cake (1 kg)",
+    "description": "Rich chocolate cake with silky chocolate frosting.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvdla-vu15gk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvdla-cxoxhe.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Eggless Mud Cake",
+    "description": "Dence fudgy and intensely chocolate eggless cake.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2580,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvdu9-af62zh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvdu9-bz6yqo.webp"
+   },
+   {
+    "name": "Eggless Choco Truffle Cake (1 kg)",
+    "description": "Moist chocolate cake with silky chocolate frosting.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdve58-plui4v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdve58-qc3owf.webp"
+   },
+   {
+    "name": "Eggless Pineapple Cake",
+    "description": "Celebrate every moment with a slice of our delicious eggless pineapple cake.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdve4v-npzdmt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdve4v-55uhfd.webp"
+   },
+   {
+    "name": "Choco Truffle Cake",
+    "description": "Moist chocolate cake with silky chocolate frosting.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 1200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdve7l-qhe1ja.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdve7l-mz8bwz.webp",
+    "sizes": [
+     {
+      "label": "Small, 500 g",
+      "price": 1200
+     },
+     {
+      "label": "1 kg",
+      "price": 2340
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rose & Walnuts Cake",
+    "description": "Dense eggless cake with fragance of rose and loaded with walnuts.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 1140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvecc-gej12r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvecc-fuy2wd.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 1140
+     },
+     {
+      "label": "1 kg",
+      "price": 2340
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pista and Rose Cake",
+    "description": "Dense eggless cake with fragrant rose layered with pistachio goodness.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdveoi-d56kxm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdveoi-sqa0fp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Biscoff Cake",
+    "description": "Creamy cheese cake layered over a crunchy biscoff base, topped with biscoff spread.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2460,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdveps-s3yr7n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdveps-jo1j9l.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Strawberry Chocolate Cake",
+    "description": "Rich chocolate cake layered with strawberry cream.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdveqk-2ajwqq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdveqk-7jjdng.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Milk Chocolate Cake",
+    "description": "Dense chocolate cake with milk chocolate filling and frosting.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 2280,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvesv-2vrbwm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvesv-bmrblo.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pineapple Cake",
+    "description": "Celebrate every moment with a slice of our delicious pineapple cake.",
+    "category": "Cakes · Small Cakes",
+    "price": 1110,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvfbp-0yai3a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvfbp-lsomxv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chocolate Ganache Small Cake",
+    "category": "Cakes · Small Cakes",
+    "price": 2220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvfec-ohzw2u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvfec-nqujvm.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butterscotch Cake",
+    "description": "Velvety sponge cake with butter scotch filling.",
+    "category": "Cakes · Small Cakes",
+    "price": 1170,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvfsn-y8a3un.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvfsn-a0w7r3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chunky Chocolate Cake (500 g)",
+    "category": "Dry Cakes",
+    "price": 1140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvft9-f1bmua.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvft9-lkfrhd.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rich Plum Cake (1 kg)",
+    "description": "Rich dry fruit cake with slices.",
+    "category": "Dry Cakes",
+    "price": 2700,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvftp-drrzt1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvftp-p9xgq8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Double Chocolate Dry Cake (Small, 500 g)",
+    "category": "Dry Cakes",
+    "price": 1260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvg5t-kdyrid.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvg5t-lft8q5.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Choco Mud Cake (1 Slice)",
+    "description": "A decadent chocolate cake with a smooth and creamy texture, topped with rich chocolate frosting and garnished with a sprinkling of chocolate shavings.",
+    "category": "Cake Slices",
+    "price": 234,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgbp-56sp2x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgbp-hy4675.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Choc Truffle Cake (1 Piece)",
+    "description": "Rich and moist chocolate sponge layered with smooth ganache.",
+    "category": "Cake Slices",
+    "price": 222,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgex-4bzg9f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgex-88vz1h.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Choco Gateau Pastry (1 Piece)",
+    "description": "A decadent combination of chocolate and cream, this pastry is a rich and indulgent dessert.",
+    "category": "Cake Slices",
+    "price": 234,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgff-2vwsbs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgff-x40j5m.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Walnut Pie",
+    "description": "Crisp tart base with caramelized walnut.",
+    "category": "Brownie and Tart",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgqc-0osgms.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgqc-y192lw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Nutella Brownie",
+    "category": "Brownie and Tart",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgue-c3b186.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgue-zdx2zu.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mushroom Cup",
+    "description": "Soft bun filled with creamy mushroom filling.",
+    "category": "Small Bites · Veg",
+    "price": 162,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvguu-ba2lys.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvguu-lvoxfh.webp"
+   },
+   {
+    "name": "Cottage Cheese Veg Puff",
+    "description": "Flaky pastry filled paneer tikka and crunchy onions and capicium.",
+    "category": "Small Bites · Veg",
+    "price": 162,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgxr-2d9dlk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvgxr-ffew8s.webp"
+   },
+   {
+    "name": "Korean Bun",
+    "description": "Soft pillow of bread filled with cream cheese and garlicsaa.",
+    "category": "Small Bites · Veg",
+    "price": 114,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvh91-i2ry21.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvh91-qwoflx.webp"
+   },
+   {
+    "name": "Chicken Puff",
+    "category": "Small Bites · Non Veg",
+    "price": 198,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhdx-4o3o9b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhdx-qx5v4v.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Salted Caramel Cupcake",
+    "category": "Cupcakes and Jars · Cupcakes (Small)",
+    "price": 175,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhdx-e4taf2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhdx-ysfqk3.webp",
+    "sizes": [
+     {
+      "label": "Big",
+      "price": 175
+     },
+     {
+      "label": "Small",
+      "price": 198
+     }
+    ],
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Eggless Choco Cupcake",
+    "category": "Cupcakes and Jars · Cupcakes (Small)",
+    "price": 108,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhg2-aasayg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhg2-61sycd.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 108
+     },
+     {
+      "label": "Big",
+      "price": 198
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Lemon Cupcake",
+    "category": "Cupcakes and Jars · Cupcakes (Small)",
+    "price": 108,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhow-qjlhsp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhow-7v9ule.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 108
+     },
+     {
+      "label": "Big",
+      "price": 198
+     }
+    ],
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Red Velvet Cupcake (Big)",
+    "category": "Cupcakes and Jars · Cupcakes (Big)",
+    "price": 175,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhyk-sss1tq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/monicas/photos/mwwdvhyk-enswdn.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   }
+  ]
+ }
+}

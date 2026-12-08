@@ -1,0 +1,166 @@
+{
+ "slug": "the-sugar-affair",
+ "updated_at": "2026-11-28T11:18:55.941+00:00",
+ "data": {
+  "name": "The Sugar Affair",
+  "tagline": "Fresh, Soft and Made to order treats",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sugar-affair/brand/mwyutpz1-bg86t2.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/thesugaraffaire/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Tea Cakes",
+    "match": "Tea Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Cheesecakes",
+    "match": "Cheesecakes"
+   },
+   {
+    "type": "category",
+    "label": "Tiramisu",
+    "match": "Tiramisu"
+   },
+   {
+    "type": "category",
+    "label": "Brownie Slab",
+    "match": "Brownie Slab"
+   },
+   {
+    "type": "category",
+    "label": "Brownie Bites / Tubs",
+    "match": "Brownie Bites / Tubs"
+   },
+   {
+    "type": "category",
+    "label": "Matilda Cake",
+    "match": "Matilda Cake"
+   },
+   {
+    "type": "category",
+    "label": "Strawberry Layer Matilda Cake",
+    "match": "Strawberry Layer Matilda Cake"
+   },
+   {
+    "type": "category",
+    "label": "Cookie Tins",
+    "match": "Cookie Tins"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Butter Walnut Cake",
+    "category": "Tea Cakes",
+    "price": 1049
+   },
+   {
+    "name": "Marble Cake",
+    "category": "Tea Cakes",
+    "price": 1149
+   },
+   {
+    "name": "Vanilla Cake",
+    "category": "Tea Cakes",
+    "price": 1099
+   },
+   {
+    "name": "Decadent Chocolate",
+    "category": "Tea Cakes",
+    "price": 1119
+   },
+   {
+    "name": "Biscoff Cheesecake",
+    "category": "Cheesecakes",
+    "price": 1399
+   },
+   {
+    "name": "Blueberry Cheesecake",
+    "category": "Cheesecakes",
+    "price": 1349
+   },
+   {
+    "name": "Nutella Cheesecake",
+    "category": "Cheesecakes",
+    "price": 1379
+   },
+   {
+    "name": "Tiramisu",
+    "category": "Tiramisu",
+    "price": 1749,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sugar-affair/photos/mx0bh6p9-w2bmj8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sugar-affair/photos/mx0bh6p9-nill09.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Brownie Slab",
+    "category": "Brownie Slab",
+    "price": 550
+   },
+   {
+    "name": "Brownie Bites / Tubs",
+    "category": "Brownie Bites / Tubs",
+    "price": 509,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sugar-affair/photos/mx0bh7p0-saon39.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sugar-affair/photos/mx0bh7p0-h1vihv.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Matilda Cake",
+    "category": "Matilda Cake",
+    "price": 1000
+   },
+   {
+    "name": "Strawberry Layer Matilda Cake",
+    "category": "Strawberry Layer Matilda Cake",
+    "price": 1100
+   },
+   {
+    "name": "Choco Chunk",
+    "category": "Cookie Tins",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sugar-affair/photos/mx0bh8wq-yc3hrj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sugar-affair/photos/mx0bh8wq-mv861e.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Double Chocolate",
+    "category": "Cookie Tins",
+    "price": 400
+   },
+   {
+    "name": "Mix of Both",
+    "category": "Cookie Tins",
+    "price": 450
+   },
+   {
+    "name": "Kinder Joy",
+    "category": "Cookie Tins",
+    "price": 500
+   },
+   {
+    "name": "Kunafa",
+    "category": "Cookie Tins",
+    "price": 520
+   },
+   {
+    "name": "Biscoff",
+    "category": "Cookie Tins",
+    "price": 540
+   },
+   {
+    "name": "Nutella",
+    "category": "Cookie Tins",
+    "price": 530
+   },
+   {
+    "name": "Brookie",
+    "category": "Cookie Tins",
+    "price": 500
+   }
+  ]
+ }
+}

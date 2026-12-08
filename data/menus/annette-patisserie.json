@@ -1,0 +1,229 @@
+{
+ "slug": "annette-patisserie",
+ "updated_at": "2026-11-27T00:00:00+00:00",
+ "data": {
+  "name": "Annette Patisserie",
+  "tagline": "Desserts • Bespoke Luxury Hampers",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/brand/mwwggdmz-icw8gr.jpg",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/annettepatisserie/",
+   "google": "https://www.google.com/maps/place/Annette+Patisserie,+C+11,+C+Block,+Sector+10,+Noida,+Uttar+Pradesh+201301/@28.5892574,77.3344187,15z/data=!4m6!3m5!1s0x390ce5a7fb0db9a9:0xd930038c44c985dd!8m2!3d28.5892574!4d77.3344187!16s%2Fg%2F11zcjgkn_p?hl=en&g_ep=Eg1tbF8yMDI2MTEyMl8wIOC7DCoASAJQAg%3D%3D"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Tea Cakes",
+    "match": "Tea Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Cakes",
+    "match": "Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Brownies",
+    "match": "Brownies"
+   },
+   {
+    "type": "category",
+    "label": "Puddings",
+    "match": "Puddings"
+   },
+   {
+    "type": "category",
+    "label": "Cookies",
+    "match": "Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Breads",
+    "match": "Breads"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Vanilla & Nuts",
+    "category": "Tea Cakes"
+   },
+   {
+    "name": "Banana Walnut",
+    "category": "Tea Cakes"
+   },
+   {
+    "name": "Marble Cake",
+    "category": "Tea Cakes"
+   },
+   {
+    "name": "Lemon & Blueberry",
+    "category": "Tea Cakes"
+   },
+   {
+    "name": "Mocha Chocolate Fudge",
+    "category": "Tea Cakes"
+   },
+   {
+    "name": "Citrus Lemon Orange",
+    "category": "Tea Cakes"
+   },
+   {
+    "name": "Parsi Mawa",
+    "category": "Tea Cakes"
+   },
+   {
+    "name": "Belgian Chocolate Decadent",
+    "category": "Cakes"
+   },
+   {
+    "name": "Belgian Chocolate & Salted Caramel",
+    "category": "Cakes"
+   },
+   {
+    "name": "Belgian Chocolate & Raspberries",
+    "category": "Cakes",
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/photos/mwxxw1op-h9qcgp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/photos/mwxxw1op-xqismd.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Silken Choco Mousse Indulgence",
+    "category": "Cakes"
+   },
+   {
+    "name": "Matilda Cake",
+    "category": "Cakes"
+   },
+   {
+    "name": "Hazelnut Crunch",
+    "category": "Cakes"
+   },
+   {
+    "name": "Butterscotch Cake",
+    "category": "Cakes"
+   },
+   {
+    "name": "Lemon & Blueberry Cake",
+    "category": "Cakes"
+   },
+   {
+    "name": "Mixed Fruit Gateau",
+    "category": "Cakes"
+   },
+   {
+    "name": "Opera Cake",
+    "category": "Cakes"
+   },
+   {
+    "name": "Fudge Brownies",
+    "category": "Brownies",
+    "price": 1050
+   },
+   {
+    "name": "Nutella Brownies",
+    "category": "Brownies",
+    "price": 1200
+   },
+   {
+    "name": "Biscoff Brownies",
+    "category": "Brownies",
+    "price": 1150
+   },
+   {
+    "name": "Gluten Free, Refined Sugar free Brownies",
+    "category": "Brownies",
+    "price": 1500
+   },
+   {
+    "name": "Tiramisu",
+    "category": "Puddings",
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/photos/mwxxvy1w-uolz4j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/photos/mwxxvy1w-rhiok7.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mixed Fruit Trifle",
+    "category": "Puddings"
+   },
+   {
+    "name": "Classic Banana",
+    "category": "Puddings"
+   },
+   {
+    "name": "Chocolate Mousse",
+    "category": "Puddings"
+   },
+   {
+    "name": "Chocolate Chip",
+    "category": "Cookies",
+    "price": 900
+   },
+   {
+    "name": "Double Chocolate Chip",
+    "category": "Cookies",
+    "price": 1000
+   },
+   {
+    "name": "Nutella Bomb",
+    "category": "Cookies",
+    "price": 1200
+   },
+   {
+    "name": "Double Chocolate Nutella Blast",
+    "category": "Cookies",
+    "price": 1250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/photos/mwxxw0y5-m2uu7s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/photos/mwxxw0y5-tmzkyi.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Biscoff Blast",
+    "category": "Cookies",
+    "price": 1150
+   },
+   {
+    "name": "Kunafa Dream",
+    "category": "Cookies",
+    "price": 1350
+   },
+   {
+    "name": "Focaccia",
+    "category": "Breads",
+    "price": 500
+   },
+   {
+    "name": "Pesto Babka",
+    "category": "Breads",
+    "price": 850
+   },
+   {
+    "name": "Mini Focaccia",
+    "category": "Breads",
+    "price": 650
+   },
+   {
+    "name": "Cheesy Korean Buns",
+    "category": "Breads",
+    "price": 800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/photos/mwxxvzje-zza2ir.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/annette-patisserie/photos/mwxxvzje-p83qnr.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pesto Korean Buns",
+    "category": "Breads",
+    "price": 950
+   },
+   {
+    "name": "Garlic Pull Apart Loaf",
+    "category": "Breads",
+    "price": 550
+   },
+   {
+    "name": "Sundried Tomato Braided Bread",
+    "category": "Breads",
+    "price": 650
+   }
+  ]
+ }
+}

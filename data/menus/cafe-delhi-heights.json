@@ -1,0 +1,2637 @@
+{
+ "slug": "cafe-delhi-heights",
+ "updated_at": "2026-12-04T09:50:38.038+00:00",
+ "data": {
+  "name": "Cafe Delhi Heights",
+  "tagline": "International, Italian, Chinese, North Indian, Continental",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/brand/mx8kcx77-gkh0ta.jpg",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/cafedelhiheights/",
+   "google": "https://maps.app.goo.gl/mq5tob1h1Tq65h437"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Party Platters",
+    "match": "Party Platters"
+   },
+   {
+    "type": "category",
+    "label": "Classic Coffee · Artisanal Brew",
+    "match": "Classic Coffee · Artisanal Brew"
+   },
+   {
+    "type": "category",
+    "label": "Classic Coffee · Black Coffee",
+    "match": "Classic Coffee · Black Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Classic Coffee · Milk Coffee",
+    "match": "Classic Coffee · Milk Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Signature & Specialty Coffee · Coffee Fusions",
+    "match": "Signature & Specialty Coffee · Coffee Fusions"
+   },
+   {
+    "type": "category",
+    "label": "Signature & Specialty Coffee · Cold Brew",
+    "match": "Signature & Specialty Coffee · Cold Brew"
+   },
+   {
+    "type": "category",
+    "label": "Matcha & Tea · Matcha Collection",
+    "match": "Matcha & Tea · Matcha Collection"
+   },
+   {
+    "type": "category",
+    "label": "Matcha & Tea · Premium Hot Teas",
+    "match": "Matcha & Tea · Premium Hot Teas"
+   },
+   {
+    "type": "category",
+    "label": "Shakes & Smoothies · Indulgent Shakes",
+    "match": "Shakes & Smoothies · Indulgent Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Shakes & Smoothies · Smoothies",
+    "match": "Shakes & Smoothies · Smoothies"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails & Refreshers · Culinary Dry Bar",
+    "match": "Mocktails & Refreshers · Culinary Dry Bar"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "match": "Mocktails & Refreshers · Iced & Frozen Drinks"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "match": "Mocktails & Refreshers · Lemonades & Iced Tea"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails & Refreshers · Freshly Squeezed Juices & Blends",
+    "match": "Mocktails & Refreshers · Freshly Squeezed Juices & Blends"
+   },
+   {
+    "type": "category",
+    "label": "Cocktails",
+    "match": "Cocktails"
+   },
+   {
+    "type": "category",
+    "label": "Specialty Beverages & Refreshments · Soft Drinks & Mixers",
+    "match": "Specialty Beverages & Refreshments · Soft Drinks & Mixers"
+   },
+   {
+    "type": "category",
+    "label": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate",
+    "match": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "match": "Appetizers From Around The Globe · Vegetarian Appetizers"
+   },
+   {
+    "type": "category",
+    "label": "Tasting Menus",
+    "match": "Tasting Menus"
+   },
+   {
+    "type": "category",
+    "label": "CDH Friends Combos",
+    "match": "CDH Friends Combos"
+   },
+   {
+    "type": "category",
+    "label": "All Day Breakfast Menu · Veg Breakfast",
+    "match": "All Day Breakfast Menu · Veg Breakfast"
+   },
+   {
+    "type": "category",
+    "label": "All Day Breakfast Menu · Non-veg Breakfast",
+    "match": "All Day Breakfast Menu · Non-veg Breakfast"
+   },
+   {
+    "type": "category",
+    "label": "Delhi Highways & Railways · Veg Street Food",
+    "match": "Delhi Highways & Railways · Veg Street Food"
+   },
+   {
+    "type": "category",
+    "label": "Delhi Highways & Railways · Non-veg Street Food",
+    "match": "Delhi Highways & Railways · Non-veg Street Food"
+   },
+   {
+    "type": "category",
+    "label": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "match": "Appetizers From Around The Globe · Chicken & Meat Appetizers"
+   },
+   {
+    "type": "category",
+    "label": "Appetizers From Around The Globe · Seafood Appetizers",
+    "match": "Appetizers From Around The Globe · Seafood Appetizers"
+   },
+   {
+    "type": "category",
+    "label": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (veg)",
+    "match": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (veg)"
+   },
+   {
+    "type": "category",
+    "label": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (non Veg)",
+    "match": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (non Veg)"
+   },
+   {
+    "type": "category",
+    "label": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (veg)",
+    "match": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (veg)"
+   },
+   {
+    "type": "category",
+    "label": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (non Veg)",
+    "match": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (non Veg)"
+   },
+   {
+    "type": "category",
+    "label": "Burgers, Sandwiches & Panini · Burgers (veg)",
+    "match": "Burgers, Sandwiches & Panini · Burgers (veg)"
+   },
+   {
+    "type": "category",
+    "label": "Burgers, Sandwiches & Panini · Burgers (non Veg)",
+    "match": "Burgers, Sandwiches & Panini · Burgers (non Veg)"
+   },
+   {
+    "type": "category",
+    "label": "Burgers, Sandwiches & Panini · Club Sandwiches (veg)",
+    "match": "Burgers, Sandwiches & Panini · Club Sandwiches (veg)"
+   },
+   {
+    "type": "category",
+    "label": "Burgers, Sandwiches & Panini · Club Sandwiches (non Veg)",
+    "match": "Burgers, Sandwiches & Panini · Club Sandwiches (non Veg)"
+   },
+   {
+    "type": "category",
+    "label": "Burgers, Sandwiches & Panini · Grilled Paninis (veg)",
+    "match": "Burgers, Sandwiches & Panini · Grilled Paninis (veg)"
+   },
+   {
+    "type": "category",
+    "label": "Burgers, Sandwiches & Panini · Grilled Paninis (non Veg)",
+    "match": "Burgers, Sandwiches & Panini · Grilled Paninis (non Veg)"
+   },
+   {
+    "type": "category",
+    "label": "Soups & Salads · Soups",
+    "match": "Soups & Salads · Soups"
+   },
+   {
+    "type": "category",
+    "label": "Soups & Salads · Salads (veg)",
+    "match": "Soups & Salads · Salads (veg)"
+   },
+   {
+    "type": "category",
+    "label": "Soups & Salads · Salads (non Veg)",
+    "match": "Soups & Salads · Salads (non Veg)"
+   },
+   {
+    "type": "category",
+    "label": "Rice & Noodles · Veg Rice & Noodles",
+    "match": "Rice & Noodles · Veg Rice & Noodles"
+   },
+   {
+    "type": "category",
+    "label": "Rice & Noodles · Non-veg Rice & Noodles",
+    "match": "Rice & Noodles · Non-veg Rice & Noodles"
+   },
+   {
+    "type": "category",
+    "label": "Asian Bowls & Specialties · Veg Asian Bowls",
+    "match": "Asian Bowls & Specialties · Veg Asian Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Asian Bowls & Specialties · Non-veg Asian Bowls",
+    "match": "Asian Bowls & Specialties · Non-veg Asian Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Asian Bowls & Specialties · Veg Asian Specialties",
+    "match": "Asian Bowls & Specialties · Veg Asian Specialties"
+   },
+   {
+    "type": "category",
+    "label": "Asian Bowls & Specialties · Non-veg Asian Specialties",
+    "match": "Asian Bowls & Specialties · Non-veg Asian Specialties"
+   },
+   {
+    "type": "category",
+    "label": "Japanese & Mexican Specialties · Veg Japanese",
+    "match": "Japanese & Mexican Specialties · Veg Japanese"
+   },
+   {
+    "type": "category",
+    "label": "Japanese & Mexican Specialties · Veg Mexican",
+    "match": "Japanese & Mexican Specialties · Veg Mexican"
+   },
+   {
+    "type": "category",
+    "label": "Japanese & Mexican Specialties · Non-veg Mexican",
+    "match": "Japanese & Mexican Specialties · Non-veg Mexican"
+   },
+   {
+    "type": "category",
+    "label": "Indian Curries & Meals · Veg Indian Curries",
+    "match": "Indian Curries & Meals · Veg Indian Curries"
+   },
+   {
+    "type": "category",
+    "label": "Indian Curries & Meals · Non-veg Indian Curries",
+    "match": "Indian Curries & Meals · Non-veg Indian Curries"
+   },
+   {
+    "type": "category",
+    "label": "Rice & Biryanis · Veg Biryanis",
+    "match": "Rice & Biryanis · Veg Biryanis"
+   },
+   {
+    "type": "category",
+    "label": "Rice & Biryanis · Non-veg Biryanis",
+    "match": "Rice & Biryanis · Non-veg Biryanis"
+   },
+   {
+    "type": "category",
+    "label": "Indian Breads",
+    "match": "Indian Breads"
+   },
+   {
+    "type": "category",
+    "label": "Rice & Accompaniments",
+    "match": "Rice & Accompaniments"
+   },
+   {
+    "type": "category",
+    "label": "Grills, Steaks & Seafood · Veg Grills & Steaks",
+    "match": "Grills, Steaks & Seafood · Veg Grills & Steaks"
+   },
+   {
+    "type": "category",
+    "label": "Grills, Steaks & Seafood · Non-veg Grills & Steaks",
+    "match": "Grills, Steaks & Seafood · Non-veg Grills & Steaks"
+   },
+   {
+    "type": "category",
+    "label": "Grills, Steaks & Seafood · Fish & Seafood",
+    "match": "Grills, Steaks & Seafood · Fish & Seafood"
+   },
+   {
+    "type": "category",
+    "label": "Desserts & Bakery · Eggless Desserts",
+    "match": "Desserts & Bakery · Eggless Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Desserts & Bakery · Desserts With Egg",
+    "match": "Desserts & Bakery · Desserts With Egg"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Tandoor Grilled Veg Platter",
+    "description": "Mushrooms Tikka (4 Pieces)+Pineapple Tikka (4 Pieces)+Potatoes Tikka (4 Pieces)+Broccoli Tikka (4 Pieces)+Paneer Tikka (4 Pieces). A generous spread designed for passing around the table, discovering favourite bites and making every get-together more delicious.",
+    "category": "Party Platters",
+    "price": 910,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkrzc-jtqov9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkrzc-rizmlj.webp"
+   },
+   {
+    "name": "Exotic Vegetables Treasure Platter",
+    "description": "Mix of Famous Falafel+Cheese+Potato Croquettes+Baked Mushroom+Capsicum+House Salad. Built for shared cravings and lively conversations, with contrasting textures and flavours to keep every bite interesting.",
+    "category": "Party Platters",
+    "price": 885,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkrz8-6atdjh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkrz8-hk0v09.webp"
+   },
+   {
+    "name": "Chakna Platter",
+    "description": "A delicious assortment of classic chakna favourites, packed with bold flavours and irresistible crunch. Perfect for sharing, casual gatherings and making every get-together more enjoyable.",
+    "category": "Party Platters",
+    "price": 999,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dksos-xyas7v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dksos-p3rmrg.webp"
+   },
+   {
+    "name": "Street Food Starter Pack (serves 6)",
+    "description": "A curated mix of street-style snacks offering bold, chatpata flavours. Perfect for casual parties. A generous spread designed for passing around the table, discovering favourite bites and making every get-together more delicious.",
+    "category": "Party Platters",
+    "price": 1099,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkspw-zilbi5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkspw-87f6pt.webp"
+   },
+   {
+    "name": "Veg Starter Pack (serves 6 – Diy, Choose Any 4 Veg Starters)",
+    "description": "Hosting a gathering? Let the starters steal the show! Choose any four vegetarian starters and create your own flavour-packed party spread. Designed to serve six, this customisable feast brings variety, delicious choices and plenty of reasons to keep the conversations going.",
+    "category": "Party Platters",
+    "price": 1599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dksuh-iqmc5x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dksuh-o1t8zx.webp"
+   },
+   {
+    "name": "Tandoor And Tawa Grills Platter",
+    "description": "A flavourful combination of succulent tandoori chicken tikka, tender fish tikka and perfectly spiced tawa mutton seekh kebabs. A deliciously grilled assortment, perfect for sharing and satisfying every kebab craving.",
+    "category": "Party Platters",
+    "price": 1045,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkt1n-x9dx7f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkt1n-6zfclx.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Starter Party Platter (serves 6)",
+    "description": "Gather your favourite people and build the ultimate non-vegetarian starter feast! Pick any four starters from the available selection and create a delicious spread full of variety. Perfect for serving six and making every get-together a flavour-filled occasion.",
+    "category": "Party Platters",
+    "price": 1999,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dktou-nkhn17.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dktou-o1rm3u.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Exotic Non Veg Starter Pack (serves 6 – Prawns + Fish)",
+    "description": "Make your gathering a seafood celebration! A specially curated starter pack featuring prawns and fish, bringing together delicious coastal-inspired flavours and seafood indulgence. Designed to serve six, it's the perfect way to bring everyone together over a memorable spread.",
+    "category": "Party Platters",
+    "price": 2299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dktm5-ig30s7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dktm5-yza4zh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pour Over",
+    "description": "V60 (makes 1-2 cups) | chemex (makes 3-6 cups). Freshly ground coffee poured in slow, circular motions through a paper filter to get a fruity, clean and flavorful cup of coffee",
+    "category": "Classic Coffee · Artisanal Brew",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkvt8-ovpl6o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkvt8-ctl4rv.webp",
+    "sizes": [
+     {
+      "label": "1 Cup",
+      "price": 295
+     },
+     {
+      "label": "2 Cups",
+      "price": 425
+     }
+    ]
+   },
+   {
+    "name": "Aeropress Brewed Coffee",
+    "description": "Manual high-pressure extraction of freshly roasted and ground Beans to make a strong and delicious cup of coffee",
+    "category": "Classic Coffee · Artisanal Brew",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkw0r-zmu4jt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkw0r-yp6dvg.webp"
+   },
+   {
+    "name": "Syphon Brewed Coffee",
+    "description": "Vacuum pressure and gravity come together to produce a clean and aromatic coffee",
+    "category": "Classic Coffee · Artisanal Brew",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkw53-7hjrnm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkw53-s4a632.webp"
+   },
+   {
+    "name": "Doppio",
+    "description": "Double the intensity with Doppio, a double espresso crafted for a bold, concentrated coffee experience. Rich, aromatic and full of character, this classic choice delivers the unmistakable depth of espresso in a satisfyingly strong serving.",
+    "category": "Classic Coffee · Black Coffee",
+    "price": 215,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkwiq-stf0ys.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkwiq-1hxl8s.webp"
+   },
+   {
+    "name": "Cafe Americano",
+    "description": "Freshly brewed espresso combined with hot water for a smooth, aromatic black coffee with a clean and balanced finish.",
+    "category": "Classic Coffee · Black Coffee",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkwlp-bn8ex6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkwlp-qhubmw.webp"
+   },
+   {
+    "name": "Espresso",
+    "description": "Experience the bold character of espresso, a concentrated coffee decoction extracted under high pressure for a rich, creamy finish. Intense, aromatic and beautifully straightforward, this timeless café classic is perfect for those who appreciate coffee in its purest form.",
+    "category": "Classic Coffee · Black Coffee",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkww6-iyp5sv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkww6-pc1vhf.webp"
+   },
+   {
+    "name": "Americano",
+    "description": "Enjoy the clean, bold flavour of an Americano, prepared by combining hot water with a freshly brewed shot of espresso. Smooth, aromatic and satisfyingly simple, it lets the distinctive character of coffee shine through in every sip.",
+    "category": "Classic Coffee · Black Coffee",
+    "price": 215,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkx8t-o81qmd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkx8t-vvw2wf.webp"
+   },
+   {
+    "name": "Macchiato",
+    "description": "Discover the beauty of simplicity with a rich espresso topped with a delicate dollop of foam. Bold coffee intensity meets a soft, airy finish, creating a classic macchiato that is compact, aromatic and wonderfully satisfying.",
+    "category": "Classic Coffee · Milk Coffee",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxba-bna33g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxba-g0cj0k.webp"
+   },
+   {
+    "name": "Cortado",
+    "description": "Savour the harmonious balance of espresso and gently steamed milk in our classic Cortado. Bold coffee notes are softened by a smooth, creamy touch, creating a beautifully rounded cup that celebrates the flavour of espresso without overpowering it.",
+    "category": "Classic Coffee · Milk Coffee",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxc8-rp4vbl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxc8-ub7mqd.webp"
+   },
+   {
+    "name": "Cappuccino",
+    "description": "Indulge in a comforting cappuccino, where bold espresso meets creamy milk and a generous frothy finish. Smooth, aromatic and beautifully balanced, this café favourite brings together rich coffee flavour and soft, velvety texture in every sip.",
+    "category": "Classic Coffee · Milk Coffee",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxz0-vc85hc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxz0-9xwd5c.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Latte",
+    "description": "Relax with a classic latte, crafted from rich espresso and plenty of gently steamed milk. Smooth, mellow and wonderfully creamy, this much-loved coffee brings a comforting balance of roasted coffee character and silky milk to every cup.",
+    "category": "Classic Coffee · Milk Coffee",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxzd-rg2rkk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxzd-lvlxhs.webp"
+   },
+   {
+    "name": "Flat White",
+    "description": "Discover the refined balance of strong espresso and steamed milk, finished with a delicate layer of foam. Rich, smooth and beautifully textured, our Flat White delivers a satisfying coffee-forward experience with a soft, velvety finish.",
+    "category": "Classic Coffee · Milk Coffee",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxz0-4i2axm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkxz0-e32uiz.webp"
+   },
+   {
+    "name": "Hot Vietnamese Coffee",
+    "description": "Strong, Slow-Dripped Coffee Over Condensed Milk",
+    "category": "Signature & Specialty Coffee · Coffee Fusions",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dky7o-bp6ya1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dky7o-0h4w7g.webp"
+   },
+   {
+    "name": "Iced Vietnamese Coffee",
+    "description": "Strong, Slow-Dripped Coffee Over Condensed Milk",
+    "category": "Signature & Specialty Coffee · Coffee Fusions",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkyom-dyh8yh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkyom-oalcxw.webp"
+   },
+   {
+    "name": "Spanish Latte",
+    "description": "EspressoS Zesty Flair Meets Creamy Indulgence",
+    "category": "Signature & Specialty Coffee · Coffee Fusions",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkymm-hk3llc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkymm-cgt1gp.webp"
+   },
+   {
+    "name": "Flavoured Latte",
+    "description": "Vanilla Caramel Hazelnut Coffee With A Playful Side And A Delightful Burst Of Specific Flavors In Each Cup",
+    "category": "Signature & Specialty Coffee · Coffee Fusions",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkymq-f4arh9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkymq-bi4f7n.webp"
+   },
+   {
+    "name": "Mocha",
+    "description": "CoffeeS Cozy Rendezvous With Rich Chocolate",
+    "category": "Signature & Specialty Coffee · Coffee Fusions",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkz1k-1cpeck.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkz1k-8ckdgw.webp"
+   },
+   {
+    "name": "Tangy Cold Brew Coffee",
+    "description": "Enjoy a refreshing take on cold brew with a lively, tangy flavour profile that brightens its bold roasted character. Smooth coffee depth meets a zesty twist for a distinctive chilled sip.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkz9y-0iqcfz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkz9y-pfwfgo.webp"
+   },
+   {
+    "name": "Ruby Accord",
+    "description": "Cold Brew With Its Lively Dance Partner In A Refreshing, Tangy Duet.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 345
+   },
+   {
+    "name": "Classic Cold Brew Coffee",
+    "description": "Discover the smooth character of classic cold brew, made by steeping freshly roasted, ground coffee in cold water for 14–18 hours. Patiently brewed for a refreshing coffee experience, it delivers rich roasted flavour with an invitingly mellow finish.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkz9l-pthdcs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkz9l-w3vxoa.webp"
+   },
+   {
+    "name": "Strawberry Cold Brew",
+    "description": "Cold Brew, Strawberry, Skimmed Milk Foam",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkzbb-mr53do.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkzbb-7pd4nr.webp"
+   },
+   {
+    "name": "Protein Cold Brew",
+    "description": "Discover a satisfying blend of classic cold brew coffee crowned with protein cold foam. Rich roasted flavour meets a smooth, airy topping, creating a refreshing café drink with an inviting contrast of bold coffee and creamy texture.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkzt6-3u6fae.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkzt6-x6tmuw.webp"
+   },
+   {
+    "name": "Lemon And Mint",
+    "description": "A Hint Of Cool Mint And A Splash Of Citrus, Combined With Bold Cold Brew Coffee",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkzv2-niq5qw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkzv2-q1xpea.webp"
+   },
+   {
+    "name": "Electric Lychee",
+    "description": "Lychee Juice, Lime, Cold Brew Coffee",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkzwq-6bhmyu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkzwq-eujeqx.webp"
+   },
+   {
+    "name": "Mocha Moon",
+    "description": "Cold Brew, Chocolate, Mocha Foam",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl026-q7an1h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl026-ncxnid.webp"
+   },
+   {
+    "name": "Dark Phase",
+    "description": "Dark Phase Crafted With Carefully Prepared Coffee For A Rich, Aromatic And Smooth Cup, Balanced To Deliver A Refined And Satisfying Cafe experience.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl0jl-x1adpz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl0jl-g2kwez.webp"
+   },
+   {
+    "name": "Mint & Citrus Cold Brew",
+    "description": "Refresh your coffee routine with bold cold brew lifted by a cool hint of mint and a bright splash of citrus. Aromatic, lively and beautifully balanced, this chilled favourite brings a refreshing twist to deep roasted coffee notes.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl0jd-xgl9k1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl0jd-i13t6u.webp"
+   },
+   {
+    "name": "Lychee & Lime Cold Brew",
+    "description": "Explore a refreshing fusion of lychee juice, zesty lime and bold cold brew coffee. Delicate fruit sweetness meets bright citrus and deep roasted notes, creating an intriguing chilled coffee with a lively, deliciously unexpected finish.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl0ja-if5vad.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl0ja-p6e8tm.webp"
+   },
+   {
+    "name": "Vanilla Cold Brew Coffee",
+    "description": "Savour the smooth depth of cold brew coffee enhanced with a gentle hint of velvety vanilla. Bold roasted notes and delicate sweetness come together in a refreshing, beautifully balanced cup that feels both comforting and indulgent.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl0r9-hssks0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl0r9-yy13w2.webp"
+   },
+   {
+    "name": "Tiramisu Foam Cold Brew",
+    "description": "Treat yourself to a delicious twist on cold brew with tiramisu and a delicate skimmed milk foam. Bold coffee character meets dessert-inspired sweetness and a light, creamy topping, creating a refreshing drink with a beautifully indulgent finish.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl199-9r5a87.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl199-tolgs4.webp"
+   },
+   {
+    "name": "Bold",
+    "description": "Made By Steepingly Freshly Roasted And Ground Coffee In Cold Water For 14-18 Hours.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl18l-iaawgp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl18l-hkt8ek.webp"
+   },
+   {
+    "name": "Mascarpone Cloud",
+    "description": "Cold Brew, Tiramisu, Skimmed Milk Foam.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl1ba-krl5dh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl1ba-5k89rf.webp"
+   },
+   {
+    "name": "Blush Formula",
+    "description": "Cold Brew, Strawberry, Skimmed Milk Foam.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl1pk-bdc9je.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl1pk-zl3cwn.webp"
+   },
+   {
+    "name": "Minty Maverick",
+    "description": "A Hint Of Cool Mint And A Splash Of Citrus, Combined With Bold Cold Brew Coffee.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl1p7-hsbtjl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl1p7-u5zqql.webp"
+   },
+   {
+    "name": "Vanilla Cloudbrust",
+    "description": "Enjoy This Rich Coffee With A Hint Of Velvety Vanilla.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395
+   },
+   {
+    "name": "Neon Nectar",
+    "description": "Lychee Juice, Lime, Cold Brew Coffee.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395
+   },
+   {
+    "name": "Tropical Eclipse",
+    "description": "Cold Brew, Coconut Foam.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 395
+   },
+   {
+    "name": "The Daily Charge",
+    "description": "Cold Brew Coffee With Protein Cold Foam.",
+    "category": "Signature & Specialty Coffee · Cold Brew",
+    "price": 425
+   },
+   {
+    "name": "Iced Matcha Latte",
+    "description": "Discover the distinctive flavour of premium matcha blended with steamed milk in our classic Matcha Latte. Earthy, smooth and beautifully balanced, this comforting café favourite is available hot or iced to suit your mood.",
+    "category": "Matcha & Tea · Matcha Collection",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl25j-0wpc4z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl25j-n36h17.webp"
+   },
+   {
+    "name": "Hot Matcha Latte",
+    "description": "Discover the distinctive flavour of premium matcha blended with steamed milk in our classic Matcha Latte. Earthy, smooth and beautifully balanced, this comforting café favourite is available hot or iced to suit your mood.",
+    "category": "Matcha & Tea · Matcha Collection",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl28b-84wlgw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl28b-z72zeu.webp"
+   },
+   {
+    "name": "Mango Matcha Latte",
+    "description": "Enjoy a vibrant blend of mango, matcha and milk in a beautifully balanced latte. Sweet tropical fruit notes meet matcha's distinctive earthy character and a smooth, creamy finish, creating a refreshing twist on a modern café favourite.",
+    "category": "Matcha & Tea · Matcha Collection",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl2b6-ism0od.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl2b6-vd2fik.webp"
+   },
+   {
+    "name": "Strawberry Matcha Latte",
+    "description": "Discover the delicious contrast of strawberry, matcha and milk in this colourful latte. Juicy berry sweetness meets the earthy depth of matcha, softened by creamy milk for a refreshing, beautifully layered flavour experience.",
+    "category": "Matcha & Tea · Matcha Collection",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl2d7-cl3qim.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl2d7-s92kxz.webp"
+   },
+   {
+    "name": "Coco Matcha",
+    "description": "Refresh your palate with cool coconut water crowned with a smooth matcha cold foam. Delicate tropical notes meet matcha's distinctive earthy flavour in this light, beautifully layered creation, offering a refreshing alternative to a classic milk latte.",
+    "category": "Matcha & Tea · Matcha Collection",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl2uh-1uba1y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl2uh-ibqa02.webp"
+   },
+   {
+    "name": "Pistachio Dream",
+    "description": "Indulge in a creamy blend of pistachio, honey, matcha and milk. Delicate nutty richness and gentle honey sweetness complement matcha's earthy character, creating a beautifully balanced latte with an elegant, dessert-inspired finish.",
+    "category": "Matcha & Tea · Matcha Collection",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl36t-atpmdi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl36t-cgbisv.webp"
+   },
+   {
+    "name": "Lychee Lift",
+    "description": "Explore the delicate sweetness of lychee and honey blended with matcha and milk. Fruity, floral-inspired notes meet the distinctive earthiness of matcha in a smooth, creamy latte that offers a refreshing twist on a café favourite.",
+    "category": "Matcha & Tea · Matcha Collection",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl32t-06lnrd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl32t-1luyvr.webp"
+   },
+   {
+    "name": "Ginger Lemon & Honey Tea",
+    "description": "A soothing hot infusion of ginger, lemon and honey, offering a refreshing balance of warmth, citrus and gentle natural sweetness.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl33q-n135mt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl33q-g37ttv.webp"
+   },
+   {
+    "name": "Masala Chai",
+    "description": "Experience the timeless charm of masala chai, celebrated for its distinctive blend of traditional country-style spices. Richly aromatic, warmly spiced and full of familiar character, this much-loved tea delivers a comforting burst of flavour with every satisfying sip.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl3qk-0j8j4y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl3qk-qugla6.webp"
+   },
+   {
+    "name": "Classic Tea Selection",
+    "description": "Explore a thoughtfully curated selection of classic teas, featuring Darjeeling, Assam, chamomile, jasmine, peppermint, green, tulsi green and hibiscus. From robust and fragrant to delicate and floral, discover a comforting cup to suit every mood and preference.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl3qy-7rkajy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl3qy-ef9ier.webp"
+   },
+   {
+    "name": "French Earl Grey",
+    "description": "Discover a refined infusion of black tea, zesty Italian bergamot and sweet vanilla, beautifully complemented by vibrant gomphrena flowers. Fragrant, smooth and delicately floral, this elegant blend offers a memorable tea experience with a charming balance of citrus and sweetness.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl3sd-twybim.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl3sd-svg8p0.webp"
+   },
+   {
+    "name": "Pure Chamomile",
+    "description": "Unwind with a delicate infusion of chamomile blossoms, bringing gentle floral aromas and a beautifully mellow character to every cup. Light, comforting and naturally fragrant, this classic herbal tea offers a serene sipping experience, perfect for a peaceful moment.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl3t5-587jk4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl3t5-fj78wl.webp"
+   },
+   {
+    "name": "Moroccan Mint",
+    "description": "Enjoy the refreshing harmony of green tea and vibrant mint leaves in a beautifully balanced infusion. Fresh, aromatic and delightfully soothing, each sip brings together the gentle character of green tea with a lively mint finish for a refreshing escape.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl49m-69e7y3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl49m-uvgul1.webp"
+   },
+   {
+    "name": "Saffron Ambrosia White Tea",
+    "description": "Savour the delicate elegance of rare white tea infused with fragrant rose buds and pure Kashmiri saffron. Floral, aromatic and exquisitely balanced, this refined blend brings together timeless Himalayan-inspired flavours for a luxurious tea experience in every sip.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4do-q9z2ll.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4do-5lnubg.webp"
+   },
+   {
+    "name": "Ashwagandha Green Tea",
+    "description": "Explore a fragrant blend of green tea, ashwagandha roots, aromatic turmeric, zesty lemongrass and a gentle touch of sweet licorice. Earthy, citrusy and beautifully layered, this distinctive infusion offers a comforting combination of herbal flavours and inviting aromas.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4d6-nicvn8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4d6-666bs0.webp"
+   },
+   {
+    "name": "Butterfly Blue Pea Flower",
+    "description": "Discover the captivating indigo-blue hues of butterfly pea flower tea in a beautifully delicate floral infusion. With its gentle aroma, elegant appearance and light, soothing character, every sip turns a simple tea break into a colourful and memorable experience.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4cj-9cawq4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4cj-lrdlhk.webp"
+   },
+   {
+    "name": "Kashmiri Kahwah",
+    "description": "A fragrant green tea infused with traditional Indian spices and finished with grated dry nuts for a warm and aromatic experience.",
+    "category": "Matcha & Tea · Premium Hot Teas",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4s8-5ykre9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4s8-k67y8m.webp"
+   },
+   {
+    "name": "Chocos Brownie Shake",
+    "description": "Satisfy your chocolate cravings with our Choco Brownie Shake, a dessert-inspired treat built around the irresistible appeal of chocolate and brownie flavours. Rich, indulgent and made for a sweet escape, every sip delivers comforting chocolatey goodness.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4ss-5fqf7n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl4ss-ni83yo.webp"
+   },
+   {
+    "name": "Berry Punch",
+    "description": "A thick and creamy blend of hung curd, kiwi and mixed berries, offering a refreshing balance of fruity sweetness and tanginess.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl597-17w19f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl597-168go0.webp"
+   },
+   {
+    "name": "Mango & Banana Shake",
+    "description": "A smooth and refreshing blend of seasonal mango and tropical banana, creating a naturally fruity and creamy shake.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5e5-9t2rct.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5e5-tyg4im.webp"
+   },
+   {
+    "name": "Just Shake Of The Day",
+    "description": "A thick and creamy shake prepared in your choice of chocolate, strawberry or seasonal fruits for a refreshing everyday treat.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5f4-yxj41t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5f4-yowsxv.webp"
+   },
+   {
+    "name": "Biscoff Freak Shake",
+    "description": "Treat yourself to the irresistible combination of Lotus Biscoff, creamy ice cream and milk, topped with whipped cream and a Lotus Biscoff cookie. Rich, smooth and delightfully biscuit-forward, this indulgent shake is made for sweet-tooth moments.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5h6-tc3p3x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5h6-9hrwv1.webp"
+   },
+   {
+    "name": "Peanut Butter Shake",
+    "description": "A rich and creamy shake featuring peanut butter with smooth caf",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5w3-4agivy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5w3-p5zfou.webp"
+   },
+   {
+    "name": "Oreo Cookies Chocolate Shake",
+    "description": "Dive into a delicious blend of Oreo cookies, milk, chocolate and cream for a wonderfully indulgent shake. Smooth, chocolatey and packed with familiar cookie flavour, this crowd-pleasing favourite turns a classic biscuit treat into a delightful sip.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5wl-lzgkjc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl5wl-qclfaz.webp"
+   },
+   {
+    "name": "Coffee Toffee Cookies Shake",
+    "description": "A rich blend of freshly brewed coffee, caramel, chocolate and cookie-inspired flavours, blended into a creamy and indulgent shake.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl604-902gkw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl604-yoyqgh.webp"
+   },
+   {
+    "name": "Caramel Popcorn Shake",
+    "description": "Enjoy a playful blend of caramel popcorn, vanilla ice cream, caramel sauce and milk in one creamy shake. Sweet, buttery and deliciously smooth, this dessert-inspired favourite captures the nostalgic charm of popcorn with a luscious caramel finish.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl66k-qru8vn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl66k-ldtitz.webp"
+   },
+   {
+    "name": "Blue Mosaic",
+    "description": "Start a refreshing flavour journey with banana, white grapes, kiwi, blueberries, yoghurt and honey. Fruity, creamy and gently sweet, this colourful smoothie balances vibrant berry and kiwi notes with the mellow richness of yoghurt in every sip.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 435,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl6dq-mxqotd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl6dq-z4hdok.webp"
+   },
+   {
+    "name": "Minty Avocado Shake",
+    "description": "Discover a creamy combination of avocado, fresh mint leaves, white chocolate, ice cream and milk. Smooth, subtly refreshing and delicately sweet, this unique shake brings together the richness of avocado with cool mint and indulgent white chocolate notes.",
+    "category": "Shakes & Smoothies · Indulgent Shakes",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl6h8-zlx0qu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl6h8-4vd8db.webp"
+   },
+   {
+    "name": "Detox Green Smoothie",
+    "description": "A refreshing green smoothie with avocado, celery, apple and cucumber, naturally sweetened with honey for a smooth and wholesome finish.",
+    "category": "Shakes & Smoothies · Smoothies",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl6ot-oi3i9x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl6ot-zvdcbn.webp"
+   },
+   {
+    "name": "Antioxidant Smoothie",
+    "description": "Discover a nourishing-style blend of yoghurt, fresh banana, strawberries, blueberries, fig, chia seeds, flax seeds, oatmeal, pomegranate and honey. Creamy, fruity and full of interesting textures, this vibrant smoothie offers a deliciously layered way to refresh your day.",
+    "category": "Shakes & Smoothies · Smoothies",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl6v7-m8kul9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl6v7-05rcoz.webp"
+   },
+   {
+    "name": "Sirf Kokum",
+    "description": "A Refreshing Fusion Crafted Around The Distinctive Tang Of Kokum, Balanced For A Bright, Cooling And Vibrant Drink With A Clean Fruity Finish.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl79u-nyclh9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl79u-39vnh9.webp"
+   },
+   {
+    "name": "Sirf Haldi",
+    "description": "A Comforting Fusion Crafted With Aromatic Turmeric Notes, Balanced For A Warm, Earthy And Smooth Drink With A Distinctive Indian Character.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl79e-08zknu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl79e-dosnly.webp"
+   },
+   {
+    "name": "Sirf Khas",
+    "description": "A Refreshing Fusion Highlighting Aromatic Khas Notes, Crafted For A Cooling, Fragrant And Distinctively Indian Drink With A Smooth Finish.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl7bg-sl22am.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl7bg-nhr9d3.webp"
+   },
+   {
+    "name": "Plum & Passion Fruit Sparkler",
+    "description": "Delight in a vibrant mix of fresh plum purée, passion fruit purée, lime juice and honey, lifted with sparkling water. Sweet, tangy and beautifully effervescent, this fruit-forward sparkler brings a refreshing burst of tropical-inspired flavour to every sip.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl7jg-46ph6k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl7jg-8c2sbz.webp"
+   },
+   {
+    "name": "Watermark Mountains",
+    "description": "Refresh your senses with fresh mint leaves, fragrant lime zest and zesty lime juice, brought together with khana and fizzy ginger ale. Bright, aromatic and lively, this cooler offers a delicious balance of citrus freshness and warming ginger notes.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl80c-bfr863.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl80c-a2cswf.webp"
+   },
+   {
+    "name": "Coco Jasmine",
+    "description": "Enjoy a delicate combination of refreshing coconut water and fragrant jasmine tea, crowned with a luscious coconut and white chocolate foam. Light floral notes meet creamy sweetness in this beautifully layered cooler, creating an elegant and refreshing café indulgence.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl82t-b7scp3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl82t-s50ii2.webp"
+   },
+   {
+    "name": "Velvet Bloom",
+    "description": "Savour the tropical sweetness of mango purée blended with refreshing coconut water and vibrant butterfly pea flower tea. Colourful, fruity and delicately floral, this unique cooler offers a refreshing contrast of flavours with a striking visual appeal.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl841-egwst1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl841-j1ttbr.webp"
+   },
+   {
+    "name": "Hibiscus Affair",
+    "description": "Discover a vibrant medley of grape juice, cranberry juice, zesty lime juice and fragrant hibiscus tea. Fruity, tart and gently floral, this refreshing cooler delivers a beautifully balanced burst of flavour that feels bright and inviting from the first sip.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl86y-zllvl1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl86y-2tzg5r.webp"
+   },
+   {
+    "name": "Shadow Sparkle",
+    "description": "Enjoy the bright tang of fresh grapefruit paired with aromatic kaffir lime, lime juice and a touch of agave nectar. Finished with ginger ale, this sparkling cooler brings together citrusy sharpness, gentle sweetness and refreshing fizz in every sip.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl8n9-0k2tqd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl8n9-a6u235.webp"
+   },
+   {
+    "name": "Dragon Fruit & Pomegranate Sparkler",
+    "description": "Discover a colourful blend of fresh dragon fruit, vibrant pomegranate juice, honey and lime juice, topped with soda. Fruity, gently sweet and pleasantly tangy, this sparkling creation is as refreshing to sip as it is inviting to look at.",
+    "category": "Mocktails & Refreshers · Culinary Dry Bar",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl8ps-s5pav0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl8ps-gxv0n9.webp"
+   },
+   {
+    "name": "Berry Passionate",
+    "description": "Enjoy a lively mix of cranberry, strawberry and passion fruit, brightened with lemon and finished with sparkling soda. Fruity, tangy and wonderfully fizzy, this colourful cooler combines berry sweetness and tropical notes for an irresistible refreshing sip.",
+    "category": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl8t6-0noskf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl8t6-ghtz12.webp"
+   },
+   {
+    "name": "Cranberry Colada",
+    "description": "A refreshing tropical-style cooler featuring fruity cranberry notes with a smooth colada-inspired finish, served chilled.",
+    "category": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl8vk-40i03s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl8vk-0i9862.webp"
+   },
+   {
+    "name": "Italian Smooch",
+    "description": "A refreshing fusion of Japanese pickled ginger, fresh mint leaves and lime, balanced with raw cane sugar and a splash of cola.",
+    "category": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl994-82fuko.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl994-k6hk2h.webp"
+   },
+   {
+    "name": "No Hangover Mojito",
+    "description": "Enjoy a refreshing non-alcoholic mojito featuring fresh mint, bright lemon and our signature ADH twist. Zesty, aromatic and wonderfully cooling, this timeless favourite brings lively citrus and herbal notes together for a crisp, easy-drinking café refresher.",
+    "category": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "price": 385,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9cy-53s3ya.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9cy-1fkpik.webp"
+   },
+   {
+    "name": "Nimbu Anar Shikanji",
+    "description": "Give classic shikanji a vibrant twist with fresh mint, lemon, juicy pomegranate and a traditional tadka. Tangy, refreshing and full of familiar Indian-inspired flavour, this lively cooler combines fruity brightness with a distinctive savoury-spiced finish.",
+    "category": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "price": 385,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9gk-uy2sv9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9gk-1vog3l.webp"
+   },
+   {
+    "name": "Rose Paan & Lemon Cooler",
+    "description": "Experience an aromatic fusion of fresh betel leaves, fragrant rose marmalade, bright lemon and anise. Floral, citrusy and unmistakably paan-inspired, this refreshing cooler balances familiar traditional flavours with a playful café-style twist in every delicious sip.",
+    "category": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "price": 385,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9jk-2ncxqq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9jk-kvx6tb.webp"
+   },
+   {
+    "name": "C What I Mean",
+    "description": "Sangria Without The Wine Fruit Chunks Cranberry",
+    "category": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9wq-s2ehdv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9wq-tkhkhr.webp"
+   },
+   {
+    "name": "Cranberry Fruit Sangria",
+    "description": "Celebrate fruity refreshment with our non-alcoholic cranberry sangria, featuring cranberry and delicious fruit chunks. Bright, juicy and easy to enjoy, this alcohol-free take on a classic sangria brings vibrant fruit flavour to every refreshing glass.",
+    "category": "Mocktails & Refreshers · Iced & Frozen Drinks",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9zz-tyvysi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dl9zz-q8nkkr.webp"
+   },
+   {
+    "name": "Shikanji Banta Bottle",
+    "description": "Refreshing lemon-based drink infused with a tangy, zesty flavour and served chilled in a classic banta bottle.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dla3y-8fmhhd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dla3y-xqy87p.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Banta Masala Soda",
+    "description": "Experience the nostalgic charm of Banta Masala Soda, a lively, fizzy refresher with a distinctive masala-inspired character. Tangy, sparkling and full of familiar street-style appeal, this refreshing favourite makes a deliciously spirited companion to your café cravings.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 147.62,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlahn-cu3oza.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlahn-yz39ph.webp"
+   },
+   {
+    "name": "Homemade Lemonade",
+    "description": "Rediscover a timeless favourite with fresh lime juice, salt and simple syrup, finished with your choice of soda or water. Sweet, tangy and delicately balanced, this homemade lemonade delivers familiar citrus refreshment in every satisfying sip.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 265,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlajz-umoyqe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlajz-uv3wj8.webp"
+   },
+   {
+    "name": "Strawberry Lemonade",
+    "description": "Enjoy the bright, fruity combination of strawberry pulp, zesty lime juice and honey, finished with refreshing soda. Sweet berry notes meet lively citrus and gentle fizz, creating a cheerful lemonade that is deliciously refreshing from the first sip.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlam8-57aj78.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlam8-r4byky.webp"
+   },
+   {
+    "name": "Blueberry Basil Lemonade",
+    "description": "Refresh your day with blueberries, fragrant basil, lime juice and sparkling soda. Juicy berry flavour meets aromatic herbal notes and lively citrus tang, creating a colourful lemonade that is both refreshingly familiar and delightfully different.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlaod-s1s2g8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlaod-6n9hkj.webp"
+   },
+   {
+    "name": "Iced Teas",
+    "description": "Discover a refreshing iced tea in your choice of Lemon, Peach & Cherry, Lemon & Mint or Orange & Kaffir Lime. From zesty and cooling to fruity and aromatic, each flavour brings its own delicious twist to a classic chilled favourite.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlbba-1gxwyq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlbba-pmsiyp.webp"
+   },
+   {
+    "name": "Kiwi Cucumber Lemonade",
+    "description": "Enjoy a crisp, refreshing blend of kiwi, cucumber, mint, simple syrup and lime juice, finished with soda. Bright fruit notes and cool green freshness come together with a lively fizz for a beautifully balanced lemonade.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlbeh-1cxoy8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlbeh-i19ybv.webp"
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "description": "Freshly Crafted Iced Tea Brightened With Zesty Lemon, Served Chilled For A Crisp, Light And Refreshingly Balanced Sip.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlb7z-5kfq59.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlb7z-sdfkeo.webp"
+   },
+   {
+    "name": "Peach & Cherry Iced Tea",
+    "description": "Freshly Crafted Iced Tea Layered With Fruity Peach And Cherry Notes, Served Chilled For A Bright, Aromatic And Refreshingly Smooth Sip.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlbdi-s4pmst.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlbdi-uerls4.webp"
+   },
+   {
+    "name": "Lemon & Mint Iced Tea",
+    "description": "Freshly Crafted Iced Tea Infused With Zesty Lemon And Cooling Mint, Served Chilled For A Crisp, Fresh And Invigorating Finish.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlbta-ij1ln8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlbta-swparl.webp"
+   },
+   {
+    "name": "Orange & Kaffir Lime Iced Tea",
+    "description": "Freshly Crafted Iced Tea Lifted With Juicy Orange And Aromatic Kaffir Lime, Creating A Citrusy, Fragrant And Refreshingly Vibrant Sip.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlc4p-o5k3gs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlc4p-n83e3f.webp"
+   },
+   {
+    "name": "Orange Lemonade",
+    "description": "Discover a tropical-citrus twist on lemonade with fresh orange juice, passion fruit purée, lime juice and soda. Fruity, tangy and wonderfully fizzy, this refreshing drink balances juicy orange sweetness with bright passion fruit flavour.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlc5q-sauggp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlc5q-mygc7i.webp"
+   },
+   {
+    "name": "Electric Lemonade",
+    "description": "Escape into a vibrant blend of fresh pineapple juice, blue curaçao, passion fruit, lime juice and soda. Tropical, citrusy and sparkling, this colourful lemonade brings an exciting combination of fruity sweetness and zesty freshness to every sip.",
+    "category": "Mocktails & Refreshers · Lemonades & Iced Tea",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlc5d-ls4zww.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlc5d-mzmdvp.webp"
+   },
+   {
+    "name": "Watermelon",
+    "description": "A refreshing blend of juicy watermelon with crisp celery and pomegranate, freshly prepared for a light, naturally cooling drink.",
+    "category": "Mocktails & Refreshers · Freshly Squeezed Juices & Blends",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlcho-lkm26q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlcho-4eewdx.webp"
+   },
+   {
+    "name": "My Aim To Be Cool",
+    "description": "A refreshing combination of kiwi, apple and cucumber blended with ginger and fresh mint leaves for a crisp, cooling finish.",
+    "category": "Mocktails & Refreshers · Freshly Squeezed Juices & Blends",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlcpo-65ehkd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlcpo-79jm42.webp"
+   },
+   {
+    "name": "A-beet Beauty",
+    "description": "A vibrant blend of beetroot, carrot and apple with raw ginger, lime and a punch of turmeric for a refreshing, earthy finish.",
+    "category": "Mocktails & Refreshers · Freshly Squeezed Juices & Blends",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlcs8-w3gxd2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlcs8-ziogl2.webp"
+   },
+   {
+    "name": "Apple, Beetroot & Carrot Juice",
+    "description": "Enjoy the naturally vibrant flavours of apple, beetroot and carrot brought together in a refreshing juice. Crisp apple sweetness balances the earthy character of beetroot and carrot, creating a colourful, fresh-tasting blend with a satisfying finish.",
+    "category": "Mocktails & Refreshers · Freshly Squeezed Juices & Blends",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlcr6-lrc7bw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlcr6-ltrw88.webp"
+   },
+   {
+    "name": "Frozen Screwdriver",
+    "description": "Vodka and orange, blended icy. Tangy and refreshing.",
+    "category": "Cocktails",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx8id1dv-aqxr06.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx8id1s5-0xbfua.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Soft Drink With Lime (by Glass)",
+    "description": "Refresh your palate with a chilled soft drink served by the glass with a bright touch of lime. Choose from Pepsi, Diet Pepsi or 7UP for a fizzy, citrus-kissed accompaniment that pairs effortlessly with your favourite café dishes.",
+    "category": "Specialty Beverages & Refreshments · Soft Drinks & Mixers",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dld6x-4weq3v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dld6x-lcgzcr.webp"
+   },
+   {
+    "name": "Tonic Water",
+    "description": "Enjoy the crisp, distinctive taste of tonic water, with its lively effervescence and pleasantly bittersweet character. Refreshing and full of fizz, this classic drink makes an easy, palate-cleansing choice to sip alongside a delicious meal.",
+    "category": "Specialty Beverages & Refreshments · Soft Drinks & Mixers",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dldcu-99xg2t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dldcu-hno17p.webp"
+   },
+   {
+    "name": "Ginger Ale",
+    "description": "Sip on the lively sparkle of ginger ale, bringing a distinctive ginger-led flavour and refreshing fizz to every glass. Light, crisp and pleasantly aromatic, this timeless cooler is an easy companion to a relaxed café meal or snack.",
+    "category": "Specialty Beverages & Refreshments · Soft Drinks & Mixers",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dldbd-ltgurz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dldbd-14n87s.webp"
+   },
+   {
+    "name": "Perrier Sparkling Water",
+    "description": "Enjoy the unmistakable sparkle of Perrier, a classic sparkling water with lively bubbles and a crisp, refreshing character. Clean and effortlessly refreshing, it is an elegant choice for a light, fizzy sip alongside your favourite café meal.",
+    "category": "Specialty Beverages & Refreshments · Soft Drinks & Mixers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlde3-ahnjiq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlde3-ee69hr.webp"
+   },
+   {
+    "name": "Kombucha",
+    "description": "Discover the bright, distinctive character of kombucha with a choice of Lavender Blue, Mint Shikanji or Berry flavours. Each option offers its own refreshing personality, from floral and fragrant to zesty or fruity, making every sip an interesting experience.",
+    "category": "Specialty Beverages & Refreshments · Soft Drinks & Mixers",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlduv-0wtrm8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlduv-wa4ft9.webp"
+   },
+   {
+    "name": "Charcoal Latte",
+    "description": "Explore an unconventional latte made with activated charcoal powder and your choice of milk. Striking in appearance and smooth in character, this distinctive café creation offers a modern twist on a comforting milk-based favourite.",
+    "category": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dldxt-wsmys3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dldxt-7ivnso.webp"
+   },
+   {
+    "name": "Blue Butterfly Pea Latte",
+    "description": "Discover a visually captivating Butterfly Pea Flower Milk Latte with delicate floral character and gently sweet notes. Smooth, elegant and beautifully colourful, this unique milk-based drink turns a simple café break into a memorable sipping experience.",
+    "category": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dldzg-stpngs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dldzg-pm6dmu.webp"
+   },
+   {
+    "name": "Turmeric Latte",
+    "description": "Warm up with a comforting Turmeric Latte, combining ground turmeric, fragrant cinnamon and nutmeg with gently steamed milk. Creamy, aromatic and warmly spiced, this golden-hued favourite delivers a soothing blend of familiar, inviting flavours.",
+    "category": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dle1c-yfur1h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dle1c-pkaeel.webp"
+   },
+   {
+    "name": "Golden Latte",
+    "description": "A comforting golden latte infused with turmeric, cinnamon, ginger and black pepper, served with jaggery powder or honey on the side.",
+    "category": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlel0-4yzvvd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlel0-2fggqh.webp"
+   },
+   {
+    "name": "Frozen Hot Chocolate",
+    "description": "Indulge in a frozen café treat that brings together hot chocolate mix and vanilla latte flavours. Rich chocolate notes meet smooth vanilla-coffee character in a refreshingly chilled drink, creating a delicious balance of dessert-like indulgence and café comfort.",
+    "category": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dleke-b4aoqi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dleke-aznc2k.webp"
+   },
+   {
+    "name": "Hot Chocolate",
+    "description": "Indulge in comforting hot chocolate, available in Classic, Peppermint or Sea Salt flavours. Whether you prefer timeless chocolate richness, a refreshing minty twist or a delicate salty contrast, each option promises a deliciously cosy chocolate experience.",
+    "category": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlevo-szdnhg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlevo-2ew0hk.webp"
+   },
+   {
+    "name": "Frappes Classic",
+    "description": "Frappes Classic Crafted With Carefully Prepared Coffee For A Rich, Aromatic And Smooth Cup, Balanced To Deliver A Refined And Satisfying Caf",
+    "category": "Specialty Beverages & Refreshments · Specialty Lattes & Chocolate",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dless-shc1cr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dless-q1165w.webp"
+   },
+   {
+    "name": "Tandoor Grilled Vegetable Platter",
+    "description": "A Selection Of Paneer Tikka, Mushrooms, Pineapple, Broccoli, And Potatoes Cooked In The Tandoor.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 910,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlhgp-6r4m8d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlhgp-m887n2.webp"
+   },
+   {
+    "name": "Hummus, Falafel With Pita",
+    "description": "Creamy Hummus Served With Golden Falafel, Labenese Pickle, And Warm Pita Bread.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 580,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlhip-lrbcfn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlhip-pfgba5.webp"
+   },
+   {
+    "name": "Tandoori Mushrooms",
+    "description": "Char-Grilled Mushrooms Marinated With Indian Spices.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 480,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlhlx-ruayvq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlhlx-zpex8j.webp"
+   },
+   {
+    "name": "Achari Paneer Tikka",
+    "description": "Paneer Marinated With Traditional Pickle Spices And Grilled To Perfection.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlhwg-5b8vkn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlhwg-5msltg.webp"
+   },
+   {
+    "name": "Country Style Cottage Cheese Chilli",
+    "description": "Crispy Paneer Tossed With Spicy Peppers And Oriental Seasonings.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 470,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dli7r-oka2vf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dli7r-djvj0l.webp"
+   },
+   {
+    "name": "Dirty Loaded Fries",
+    "description": "Crispy Fries Topped With Cheese And Indulgent House Toppings.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dli5a-h9owmy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dli5a-oldmdo.webp"
+   },
+   {
+    "name": "Mushroom Bruschetta",
+    "description": "Artisanal Toast Topped With Savoury Mushrooms And Fresh Seasoning, Finished For A Warm, Earthy And Satisfying Bite With Delicate Crunch.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlig6-a7ym5x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlig6-aydy5z.webp"
+   },
+   {
+    "name": "Garlic Bread Cheese",
+    "description": "Garlic Bread Loaf Loaded With Cheese And Fried Garlic",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlihv-krvspx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlihv-qeylq5.webp"
+   },
+   {
+    "name": "Potato Wedges",
+    "description": "Seasoned Wedges Served With A Dipping Sauce.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlip5-184rc2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlip5-s8dskm.webp"
+   },
+   {
+    "name": "Tawa Masala Paneer Tikka",
+    "description": "Soft Paneer Cubes Cooked On A Griddle With Aromatic Spices.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dliuv-sbkcj8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dliuv-57eurw.webp"
+   },
+   {
+    "name": "Cheese Fries",
+    "description": "Crisp fries with cheese sauce, parmesan and parsley.",
+    "category": "Appetizers From Around The Globe · Vegetarian Appetizers",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx8icza8-o947kt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx8iczn1-3uft0c.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cafe Delhi Heights Experience (veg)",
+    "description": "A specially curated vegetarian feast featuring Greek Salad, Tandoori Mushroom, Achari Paneer Tikka (6 pcs), Punjabi Palak Chhole, Lachha Paratha (2 pcs), and Banoffee Pie (Serves 2)",
+    "category": "Tasting Menus",
+    "price": 1000,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkryo-cdjdkr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkryo-enuoii.webp"
+   },
+   {
+    "name": "Cafe Delhi Heights Experience (non-veg)",
+    "description": "A specially curated non-vegetarian feast featuring Chef’s Italian Chicken Salad, Chicken Shish Taouk (5 pcs), Chicken Tikka (6 pcs), Captain Chicken Curry, Lachha Paratha (2 pcs), and Banoffee Pie (Serves 2)",
+    "category": "Tasting Menus",
+    "price": 1200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkryu-aq7o19.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkryu-lzvyo3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The College Reunion Gang",
+    "description": "Comforting North Indian classics featuring CDH Dal Makhan Wala, Jammu Special Rajma Rice, Punjabi Kadhi Chawal and Plain Tandoori Roti, made for reliving old memories and creating new ones over great food. Bring everyone together over a satisfying assortment that turns an everyday meal into a proper occasion.",
+    "category": "CDH Friends Combos",
+    "price": 1260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dktq9-g79shg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dktq9-pdlzxo.webp"
+   },
+   {
+    "name": "Dessert First, Questions Later",
+    "description": "Forget the rules and go straight for dessert with your friends. Dive into Banoffee Pie, Mud Cake Slice and Peanut Butter Shake the ultimate dessert trio made for sharing, stealing bites and making sweet memories together. Bring everyone together over a satisfying assortment that turns an everyday meal into a proper occasion.",
+    "category": "CDH Friends Combos",
+    "price": 1040,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkts2-lpd5m7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkts2-p9980b.webp"
+   },
+   {
+    "name": "The 2am Cravings Group",
+    "description": "Friends dont sleep, and neither do your cravings. Street-food favourites featuring Mumbai Vada Pav, Aloo Tikki Chaat and ISBT Makhani Maggi, brought together for late-night cravings, shared bites and endless conversations with your favourite people. Built for shared cravings and lively conversations, with contrasting textures and flavours to keep every bite interesting.",
+    "category": "CDH Friends Combos",
+    "price": 1075,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkuey-e2s1u1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkuey-8uuh8z.webp"
+   },
+   {
+    "name": "The One Vegan Friend + Everyone Else",
+    "description": "Who says healthy can't steal the show? Buckwheat Quinoa Salad, Tofu with Peppers and Grilled Vegetables come together for a combo that's fresh, wholesome and full of flavour. A generous spread designed for passing around the table, discovering favourite bites and making every get-together more delicious.",
+    "category": "CDH Friends Combos",
+    "price": 1470,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkuh1-rrkwn1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkuh1-49p9ne.webp"
+   },
+   {
+    "name": "The Diet-starts-monday Squad",
+    "description": "Because calories don't count when you're making memories with friends. Indulge in a delicious Margherita Pizza, creamy Alfredo Pasta, and end your feast on a sweet note with our irresistible Banoffee Pie. A generous spread designed for passing around the table, discovering favourite bites and making every get-together more delicious.",
+    "category": "CDH Friends Combos",
+    "price": 1500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkuil-2b3pms.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkuil-dtco2s.webp"
+   },
+   {
+    "name": "The Paneer Loyalists",
+    "description": "Three irresistible paneer favourites featuring Tawa Masala Paneer Tikka, Buttery Tomato Paneer Masala Meal and Palak Paneer Gilli Biryani. Crafted into one wholesome feast for every true paneer lover. Bring everyone together over a satisfying assortment that turns an everyday meal into a proper occasion.",
+    "category": "CDH Friends Combos",
+    "price": 1770,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkumy-tidqfv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkumy-b4cvtj.webp"
+   },
+   {
+    "name": "The Spice Challenge Crew",
+    "description": "Turn up the heat with your friends with Bang Bang Chicken 65, Achari Paneer Tikka and CDH Special Khao Suey a bold trio crafted for those who love big flavours, a spicy kick and sharing every delicious bite. Bring everyone together over a satisfying assortment that turns an everyday meal into a proper occasion.",
+    "category": "CDH Friends Combos",
+    "price": 1600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkv24-mzwp8p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkv24-bdtssy.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Protein Bros",
+    "description": "Make it a feast with your friends and dig into a protein-packed trio featuring Tandoor Roasted Chicken (Half), Grilled Chicken Breast (Single) and Chicken Tikka Kashmiri Lal Mirch a fit, flavour-packed combo made for sharing, satisfying cravings and good times together. Bring everyone together over a satisfying assortment that turns an everyday meal into a proper occasion.",
+    "category": "CDH Friends Combos",
+    "price": 1680,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkvgp-eran8p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkvgp-nkbxiz.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The \"we'll Just Split Everything\" Gang",
+    "description": "Bring your squad together for the ultimate sharing feast featuring Basket of Fries, Cheese Garlic Bread, Chicken Wings (8 pcs) and Nachos Grande. Perfect for the gang that never orders separately, always shares every bite, and makes every meal a whole lot more fun. A generous spread designed for passing around the table, discovering favourite bites and making every get-together more delicious.",
+    "category": "CDH Friends Combos",
+    "price": 1815,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkvf5-y1fs24.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkvf5-p9utz5.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The \"extra Sauce On The Side\" Group",
+    "description": "A flavour-packed combo featuring Chicken Tikka Masala Pizza, Katsu Curry Chicken and Poke Bowl for those who love customising every bite and exploring bold global flavours.",
+    "category": "CDH Friends Combos",
+    "price": 2065,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkvus-lb3sea.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dkvus-mgz9z2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Laccha Parantha.",
+    "description": "Laccha Parantha. Carefully Prepared With Balanced Seasoning And Complementary Textures, Bringing Together Comforting Flavours And A Fresh, Satisfying Finish In Every Bite.",
+    "category": "All Day Breakfast Menu · Veg Breakfast",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlf6u-zstb4e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlf6u-t10o5r.webp"
+   },
+   {
+    "name": "Chilli Cheese Toast",
+    "description": "Golden Toasted Bread Topped With Melted Cheese And A Spicy Kick, Finished With Herbs And Seasonings.",
+    "category": "All Day Breakfast Menu · Veg Breakfast",
+    "price": 305,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlf8x-72x3tp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlf8x-9n0zsy.webp"
+   },
+   {
+    "name": "Spinach And Mushroom",
+    "description": "Spinach And Mushroom Carefully Prepared With Balanced Seasoning And Complementary Textures, Bringing Together Comforting Flavours And A Fresh, Satisfying Finish In Every Bite.",
+    "category": "All Day Breakfast Menu · Veg Breakfast",
+    "price": 465,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlfd2-ckerqk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlfd2-dcm6s6.webp"
+   },
+   {
+    "name": "Masala Omelette Bun",
+    "description": "A Fluffy Masala Omelette Layered In A Soft Bun, Bringing Together Warm Indian Spices, Savoury Flavours And A Comforting Breakfast-Style Bite.",
+    "category": "All Day Breakfast Menu · Non-veg Breakfast",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlfl7-u87wn7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlfl7-tt3euf.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ham (pork) & Sausages",
+    "description": "Classic Eggs Benedict With Smoked Pork Ham And Juicy Sausages For A Hearty Start To The Day.",
+    "category": "All Day Breakfast Menu · Non-veg Breakfast",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlftq-5tdoo3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlftq-to1fvz.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Chicken & Cheese",
+    "description": "Tender Smoked Chicken Paired With Melted Cheese And Creamy Hollandaise On Croissant Toast.",
+    "category": "All Day Breakfast Menu · Non-veg Breakfast",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlfsu-seiols.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlfsu-9s0lfd.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Chicken And Cheese",
+    "description": "Smoked Chicken And Cheese Carefully Prepared With Balanced Seasoning And Complementary Textures, Bringing Together Comforting Flavours And A Fresh, Satisfying Finish In Every Bite.",
+    "category": "All Day Breakfast Menu · Non-veg Breakfast",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlftf-cdmtk8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlftf-htc24u.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "ISBT Makhani Maggi",
+    "description": "IndiaS Favourite Instant Noodles Elevated With Rich Buttery Makhani Flavours, Creating A Comforting Indulgence In Every Bite.",
+    "category": "Delhi Highways & Railways · Veg Street Food",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlg90-5dbvd9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlg90-s4wwga.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Bread Pakora",
+    "description": "Triangular bread slices with spicy gram flour batter stuffed & deep fried served with mint chutney original",
+    "category": "Delhi Highways & Railways · Veg Street Food",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgd8-cqxipj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgd8-lzj18i.webp"
+   },
+   {
+    "name": "Tiptop Market Style Palak Patta Chaat",
+    "description": "Crispy Spinach Leaves Topped With Yoghurt, Tangy Chutneys And A Medley Of Spices, Inspired By The Vibrant Street Markets Of Delhi.",
+    "category": "Delhi Highways & Railways · Veg Street Food",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgc5-teebxu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgc5-wwiam8.webp"
+   },
+   {
+    "name": "Paneer Tikka Kathi Roll",
+    "description": "Soft Cottage Cheese Marinated In Aromatic Spices, Grilled To Perfection And Wrapped In A Flaky Paratha. Served With Mint Chutney & Onion Jam",
+    "category": "Delhi Highways & Railways · Veg Street Food",
+    "price": 420,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgo9-p4j4gw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgo9-ums7yo.webp"
+   },
+   {
+    "name": "Pani Puri Shots",
+    "description": "Handcrafted Crispy Shells Filled With Spicy-Tangy Flavours And Served With Refreshing Jaljeera Water Shots.",
+    "category": "Delhi Highways & Railways · Veg Street Food",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgu2-9kervd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgu2-gvh3cg.webp"
+   },
+   {
+    "name": "Mumbaiya Wada Pao",
+    "description": "Pao is part of the mumbai culture at the local trains & the beaches. Innovating the recipe as close to its original.",
+    "category": "Delhi Highways & Railways · Veg Street Food",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgvc-8k6i36.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlgvc-0taz68.webp"
+   },
+   {
+    "name": "Aloo Tikki Chaat",
+    "description": "Golden Potato Patties Layered With Chilled Yoghurt, Sweet Tamarind Chutney And Traditional Indian Spices For The Perfect Balance Of Flavours.",
+    "category": "Delhi Highways & Railways · Veg Street Food",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlh06-zm42op.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlh07-whtjzg.webp"
+   },
+   {
+    "name": "Chicken Tikka Kathi Roll",
+    "description": "Succulent Chicken Tikka Wrapped In A Traditional Kathi Roll With Fresh Accompaniments And Signature Condiments. Served With Mint Chutney & Onion Jam",
+    "category": "Delhi Highways & Railways · Non-veg Street Food",
+    "price": 460,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlh40-7ym0di.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlh41-6y1vw8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bang Bang Chicken 65",
+    "description": "South Indian-Style Crispy Chicken Tempered With Curry Leaves, Mustard Seeds, And Red Chillies.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 560,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlj0y-xosmzb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlj0y-u4f1y3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Monster Chicken Lollipops",
+    "description": "Flavored with different spices that blends together and gives a lip smacking conventional dish.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 655,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlj1h-s0zq9s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlj1h-pjey9i.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tawa Mutton Seekh Kebab",
+    "description": "Smoky Minced Mutton Skewers Cooked With Traditional Spices.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 635,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dljfa-e6nc8v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dljfa-r8ksy9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kashmiri Lal Mirch Chicken Tikka",
+    "description": "Succulent Boneless Chicken Infused With Kashmiri Red Chillies.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 560,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dljkv-zz9plq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dljkv-ywn4fa.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Galouti Kebab",
+    "description": "Lamb Minced Meat Kebabs With Indian Spices Known For Their Melt-In-The-Mouth Texture.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 635,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dljlm-j35dix.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dljlm-k94tze.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Wings",
+    "description": "Lightly Fried Wings Tossed In Your Choice Of Bbq, Peri Peri, Hot Garlic, Or Cheese Sauce.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlk6j-3pyitl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlk6j-3guv0s.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken & Cheese Bruschetta",
+    "description": "Artisanal Toast Layered With Tender Chicken And Melted Cheese, Finished With Fresh Seasoning For A Rich, Savoury And Satisfying Bite.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkcg-ym55ii.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkcg-pegpkh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoor Roasted Half Chicken",
+    "description": "Traditional Clay Oven Roasted Chicken Marinated With Yogurt And Indian Spices.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 560,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkgr-uk0amu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkgr-gglh8g.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pepper Garlic Chicken Tikka",
+    "description": "Tender Chicken Tikka Marinated With Garlic And Crushed Pepper.",
+    "category": "Appetizers From Around The Globe · Chicken & Meat Appetizers",
+    "price": 560,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkk3-z6en7k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkk3-0tq7yo.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Amritsari Fried Fish",
+    "description": "Deep fried fish marinated with Amritsari marination served with mango mayo",
+    "category": "Appetizers From Around The Globe · Seafood Appetizers",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkr3-c8ucxa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkr3-iwe0ws.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish Fingers & Fries",
+    "description": "Crumb-Fried Fish Strips Accompanied By Tartar Sauce And Home Fries.",
+    "category": "Appetizers From Around The Globe · Seafood Appetizers",
+    "price": 770,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkwi-xqo4d7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlkwi-vxnbkx.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Margherita Pizza",
+    "description": "Classic Pizza With Tomato Sauce, Mozzarella, And Basil.",
+    "category": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (veg)",
+    "price": 480,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dll2n-dxvsi5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dll2n-9su53u.webp"
+   },
+   {
+    "name": "Pizza Al Greco",
+    "description": "Sun-Dried Tomatoes, Olives, Bell Peppers, Onions, Feta Cheese & Fresh Basil Leave.",
+    "category": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (veg)",
+    "price": 705,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dll4c-jgk1cw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dll4c-6a6bzh.webp"
+   },
+   {
+    "name": "Grilled Mushroom, Spinach & Onion Pizza",
+    "description": "Fresh Vegetables With Creamy Cheese And Herbs.",
+    "category": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (veg)",
+    "price": 635,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dllbh-1s0tbe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dllbh-5glz72.webp"
+   },
+   {
+    "name": "Pizza Alla Rustica",
+    "description": "Fresh Tomatoes, Mozzarella, Zucchini, Artichokes, And Rocket Leaves.",
+    "category": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (veg)",
+    "price": 665,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dllj7-szzz0s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dllj7-2worme.webp"
+   },
+   {
+    "name": "Pesto Veg Pizza",
+    "description": "Basil pesto base topped with cheese, bell peppers, corn and fresh greens, baked in our pizza oven.",
+    "category": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (veg)",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx8icunv-qq1nqh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx8icv1w-wjfi7n.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chicken Tikka Masala Pizza",
+    "description": "Indian Flavors Layered Chicken Tikka Over An Italian Classic.",
+    "category": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (non Veg)",
+    "price": 705,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dllll-whuqgf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dllll-hcdxe2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pizza Alla Casalinga",
+    "description": "Grilled Chicken Strips And Green Capsicum, Oregano.",
+    "category": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (non Veg)",
+    "price": 665,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dllsb-gkssca.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dllsb-ru7m4b.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pepperoni Pizza",
+    "description": "Loaded With Mozzarella And Spicy Pork Pepperoni.",
+    "category": "Pizza, Pasta & Risotto · Pizza Thin Crust/sour Dough (non Veg)",
+    "price": 770,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlm1j-qf0pji.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlm1j-1fufvh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Aglio E Olio Peperoncino",
+    "description": "Classic Italian Pasta With Garlic, Olive Oil, Cherry Tomatoes, And Herbs.",
+    "category": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (veg)",
+    "price": 615,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlm2e-xdfg19.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlm2e-332vyi.webp"
+   },
+   {
+    "name": "Fettuccine Pasta",
+    "description": "Fettuccine Pasta Carefully Prepared With Balanced Seasoning And Complementary Textures, Bringing Together Comforting Flavours And A Fresh, Satisfying Finish In Every Bite.",
+    "category": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (veg)",
+    "price": 715,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlm86-fcf1eg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlm86-ni4fcw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Corn Spinach Cannelloni",
+    "description": "Tender Cannelloni Filled With Sweet Corn And Spinach, Layered With Rich Sauce And Baked For A Creamy, Comforting And Satisfying Italian Classic.",
+    "category": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (veg)",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlmdh-8urmc1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlmdh-0l5qga.webp"
+   },
+   {
+    "name": "Spinach & Ricotta Ravioli",
+    "description": "Handcrafted Ravioli Stuffed With Spinach And Ricotta Cheese.",
+    "category": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (veg)",
+    "price": 680,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlmll-57kum4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlmll-loafbf.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Corn Spinach Lasagna",
+    "description": "Corn Spinach Lasagna Carefully Prepared And Presented With Attention To Flavour, Texture And Balance, Creating A Fresh, Satisfying And Well-Rounded Experience From The First Bite To The Finish.",
+    "category": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (veg)",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlmv2-7rmafz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlmv2-pawi9d.webp"
+   },
+   {
+    "name": "Alfredo Pasta",
+    "description": "Rich And Creamy White Sauce Pasta With Mushrooms And Cheese.",
+    "category": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (non Veg)",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlmsr-xu07nm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlmsr-bl4k64.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Herby Chicken Lasagna",
+    "description": "Layered Lasagna Prepared With Tender Herbed Chicken, Rich Sauce And Cheese, Baked Until Comforting, Creamy And Beautifully Golden.",
+    "category": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (non Veg)",
+    "price": 715,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dln0j-qtui1v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dln0j-mgneqp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pasta Carbonara",
+    "description": "Classic Roman Pasta With Bacon, Eggs, And Parmesan.",
+    "category": "Pizza, Pasta & Risotto · Cosmopolitan Delhi (italian) Pasta (non Veg)",
+    "price": 730,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dln7g-n4f6a0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dln7g-up4mdg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Delhi Burger",
+    "description": "Street-Style Burger Inspired By The Flavors Of Delhi.",
+    "category": "Burgers, Sandwiches & Panini · Burgers (veg)",
+    "price": 585
+   },
+   {
+    "name": "Juicy Lucy Lamb Burger",
+    "description": "Stuffed Lamb Burger With Molten Cheese And Jalapenos.",
+    "category": "Burgers, Sandwiches & Panini · Burgers (non Veg)",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dln9d-ap4rsq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dln9d-yexbne.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Open Chicken Burger",
+    "description": "Creamy chicken loaded with cheese, jalapeno",
+    "category": "Burgers, Sandwiches & Panini · Burgers (non Veg)",
+    "price": 665,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlnbm-wm994a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlnbm-ev6qle.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bombay Masala Sandwich",
+    "description": "Not A Club, But A Timeless Mumbai Favourite With Spiced Potato Filling, Fresh Vegetables And Signature Chutneys.",
+    "category": "Burgers, Sandwiches & Panini · Club Sandwiches (veg)",
+    "price": 305,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlnkd-9qc497.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlnkd-tuzgbv.webp"
+   },
+   {
+    "name": "Herbed Vegetables Club",
+    "description": "A Wholesome Combination Of Seasoned Vegetables Layered With Fresh Greens And House Spreads.",
+    "category": "Burgers, Sandwiches & Panini · Club Sandwiches (veg)",
+    "price": 470,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlnrk-g5cbmb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlnrk-fxty1t.webp"
+   },
+   {
+    "name": "Sautéed Chicken Club",
+    "description": "Tender Sauteed Chicken With Crisp Vegetables And Creamy Dressing Stacked Between Toasted Bread.",
+    "category": "Burgers, Sandwiches & Panini · Club Sandwiches (non Veg)",
+    "price": 540,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlnrc-e4dtpl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlnrc-biduhs.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken & Bacon Club (pork)",
+    "description": "A Hearty Classic Featuring Juicy Chicken, Smoky Pork Bacon And Fresh Accompaniments.",
+    "category": "Burgers, Sandwiches & Panini · Club Sandwiches (non Veg)",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlo8s-gyeyyi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlo8s-zq2qac.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mixed Veggie Multigrain Pesto Panini",
+    "description": "A Healthy Medley Of Seasonal Vegetables Complemented By Herbaceous Pesto On Multigrain Bread.",
+    "category": "Burgers, Sandwiches & Panini · Grilled Paninis (veg)",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlo8w-qel3y3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlo8w-as6jf8.webp"
+   },
+   {
+    "name": "Grilled Chicken Breast Panini",
+    "description": "Tender Grilled Chicken Breast With Fresh Vegetables And Melted Goodness In A Warm Toasted Panini.",
+    "category": "Burgers, Sandwiches & Panini · Grilled Paninis (non Veg)",
+    "price": 440,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dloae-un3th7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dloae-0oll2k.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Chicken & Basil Pesto Panini",
+    "description": "Smoky Chicken Paired With Aromatic Basil Pesto And Grilled To Golden Perfection.",
+    "category": "Burgers, Sandwiches & Panini · Grilled Paninis (non Veg)",
+    "price": 465,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlon4-6g17k3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlon4-33syh6.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Home-style Tomato Soup",
+    "description": "Creamy And Comforting Tomato Soup Prepared From Fresh Tomatoes And Finished With Herbs.",
+    "category": "Soups & Salads · Soups",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dloth-7y9hfw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dloth-9t22ra.webp"
+   },
+   {
+    "name": "Chinese Hot & Sour Soup",
+    "description": "A Comforting Chinese Classic With Balanced Flavors, Fresh Vegetables, And Aromatic Spices Served Piping Hot.",
+    "category": "Soups & Salads · Soups",
+    "price": 285,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dloto-xdjjub.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dloto-43gd2w.webp"
+   },
+   {
+    "name": "Miso Soup",
+    "description": "Traditional Japanese Broth Infused With Miso Paste And Delicate Umami Flavors.",
+    "category": "Soups & Salads · Soups",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlox1-klsye6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlox1-fz92gk.webp"
+   },
+   {
+    "name": "The Famous Caesar Salad",
+    "description": "Crisp Lettuce, Parmesan Cheese, Croutons, And Our Signature Homemade Caesar Dressing.",
+    "category": "Soups & Salads · Salads (veg)",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpaz-ldpst9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpaz-m9hxgs.webp"
+   },
+   {
+    "name": "Chefs Italian Chicken Salad",
+    "description": "Grilled Chicken Tossed With Roasted Peppers, Cherry Tomatoes, Cucumber, Olives, And Classic Caesar Dressing Finished With French Dressing.",
+    "category": "Soups & Salads · Salads (non Veg)",
+    "price": 615,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpdu-yjwi45.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpdu-1invhe.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Chilli Garlic Hakka Noodles",
+    "description": "Stir-Fried With Fragrant Garlic And A Touch Of Fiery Chilli, Creating A Bold And Satisfying Noodle Dish.",
+    "category": "Rice & Noodles · Veg Rice & Noodles",
+    "price": 440,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpd5-9gkfgy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpd5-pj7eb6.webp"
+   },
+   {
+    "name": "Veg Hakka Noodles",
+    "description": "Traditional Indo-Chinese Noodles Stir-Fried Over High Heat With Crunchy Vegetables And Aromatic Sauces For A Delightful Smoky Flavour.",
+    "category": "Rice & Noodles · Veg Rice & Noodles",
+    "price": 440,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpdg-qfnjip.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpdg-3f95zc.webp"
+   },
+   {
+    "name": "Chicken Pan Fried Noodles With Chilli Bean",
+    "description": "Our Signature Crispy Pan-Fried Noodles Tossed With Fresh Teppanyaki Vegetables And Finished With A Rich, Spicy Chilli Bean Sauce. A House Favourite With The Perfect Balance Of Crunch And Flavour.",
+    "category": "Rice & Noodles · Non-veg Rice & Noodles",
+    "price": 615,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlq69-h6jgoe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlq69-5wv542.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Hakka Noodles",
+    "description": "Traditional Indo-Chinese Noodles Stir-Fried Over High Heat With Crunchy Vegetables And Aromatic Sauces For A Delightful Smoky Flavour.",
+    "category": "Rice & Noodles · Non-veg Rice & Noodles",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpy5-1z7fo8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlpy5-eytdhl.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Chilli Garlic Hakka Noodles",
+    "description": "Stir-Fried With Fragrant Garlic And A Touch Of Fiery Chilli, Creating A Bold And Satisfying Noodle Dish.",
+    "category": "Rice & Noodles · Non-veg Rice & Noodles",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlq14-ts6mzh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlq14-5g9xmk.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Acai Mango Bowl",
+    "description": "A Refreshing Açaí And Mango Bowl Layered With Bright Fruity Flavours And Fresh Textures, Crafted For A Colourful, Wholesome And Energising Experience.",
+    "category": "Asian Bowls & Specialties · Veg Asian Bowls",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlq2m-cbtq2v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlq2m-md15xa.webp"
+   },
+   {
+    "name": "Spinach, Baby Corn & Mushroom",
+    "description": "Seasonal Vegetables Cooked In Hot Basil Sauce And Served With Rice.",
+    "category": "Asian Bowls & Specialties · Veg Asian Bowls",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlqr4-2tauq8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlqr4-yha4dh.webp"
+   },
+   {
+    "name": "Brown Rice Buddha Bowl",
+    "description": "Wholesome Bowl Featuring Roasted Sweet Potatoes, Vegetables, And Wilted Spinach.",
+    "category": "Asian Bowls & Specialties · Veg Asian Bowls",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlqu5-8vbdbr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlqu5-1v8o8r.webp"
+   },
+   {
+    "name": "Spicy Thai Basil Chicken",
+    "description": "Thai-Style Sliced Chicken Served With Your Choice Of Sticky Or Red Rice.",
+    "category": "Asian Bowls & Specialties · Non-veg Asian Bowls",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlqvv-tk0c2g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlqvv-f91k3b.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Thai Basil Fish",
+    "description": "Fresh Fish Flavored With Thai Basil, Herbs, And Spices.",
+    "category": "Asian Bowls & Specialties · Non-veg Asian Bowls",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlqwj-g3ikgc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlqwj-16nnrq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lemon Tabasco Prawns",
+    "description": "Succulent Prawns Tossed With Bright Lemon And Punchy Tabasco, Creating A Zesty, Spicy And Vibrant Preparation With A Juicy, Flavourful Finish.",
+    "category": "Asian Bowls & Specialties · Non-veg Asian Bowls",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrg6-2uqk3h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrg6-gulihd.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Green Curry",
+    "description": "Authentic Thai Green Curry Served With Steamed Rice.",
+    "category": "Asian Bowls & Specialties · Veg Asian Specialties",
+    "price": 575,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrep-5vjuan.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrep-mrctry.webp"
+   },
+   {
+    "name": "Cdh Special Khao Suey",
+    "description": "Creamy Coconut Curry Noodles Inspired By Burmese Flavors.",
+    "category": "Asian Bowls & Specialties · Veg Asian Specialties",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrip-0rx7fy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrip-y0d2ii.webp"
+   },
+   {
+    "name": "Himalayan Thukpa",
+    "description": "A Hearty Noodle Soup Loaded With Vegetables And Warming Spices.",
+    "category": "Asian Bowls & Specialties · Veg Asian Specialties",
+    "price": 440,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrij-xzlbr1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrij-t98u0x.webp"
+   },
+   {
+    "name": "Thai Red Chicken Curry",
+    "description": "Rich Coconut-Based Red Curry Accompanied By Steamed Rice.",
+    "category": "Asian Bowls & Specialties · Non-veg Asian Specialties",
+    "price": 615,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrxs-itmxly.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlrxs-ym7fpt.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Red Curry Ramen",
+    "description": "Silky Noodles In A Fragrant Coconut Red Curry Broth With Herbs And Lemongrass.",
+    "category": "Japanese & Mexican Specialties · Veg Japanese",
+    "price": 540,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dls2h-dbdlye.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dls2h-1s2ssj.webp"
+   },
+   {
+    "name": "Udon Noodles",
+    "description": "Traditional Thick Japanese Noodles Served In A Light Soy Broth.",
+    "category": "Japanese & Mexican Specialties · Veg Japanese",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dls93-yv0s8p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dls93-mt4mz3.webp"
+   },
+   {
+    "name": "Veg Nachos Grande",
+    "description": "Loaded Nachos Topped With Cheese And Flavorful Toppings.",
+    "category": "Japanese & Mexican Specialties · Veg Mexican",
+    "price": 585,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dls6j-mdwmz6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dls6j-v2dmtt.webp"
+   },
+   {
+    "name": "Veg Burritos",
+    "description": "Soft Tortillas Wrapped Around Flavorful Fillings And Fresh Ingredients.",
+    "category": "Japanese & Mexican Specialties · Veg Mexican",
+    "price": 460,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlsjs-b34d10.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlsjs-m1y07v.webp"
+   },
+   {
+    "name": "Veg Quesadillas",
+    "description": "Cheesy Toasted Tortillas Loaded With Delicious Fillings.",
+    "category": "Japanese & Mexican Specialties · Veg Mexican",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlstz-4x90ie.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlstz-yaonan.webp"
+   },
+   {
+    "name": "Vegetable Fajitas",
+    "description": "Sizzling Grilled Vegetables Served With Warm Tortillas.",
+    "category": "Japanese & Mexican Specialties · Veg Mexican",
+    "price": 460,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlst3-gs6hvk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlst3-atnoi6.webp"
+   },
+   {
+    "name": "Chicken Burritos",
+    "description": "Soft Tortillas Wrapped Around Flavorful Fillings And Fresh Ingredients.",
+    "category": "Japanese & Mexican Specialties · Non-veg Mexican",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlsw3-fvoorv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlsw3-vvhozw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Fajitas",
+    "description": "Marinated Grilled Chicken With Tortillas And Accompaniments.",
+    "category": "Japanese & Mexican Specialties · Non-veg Mexican",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlt62-lcatun.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlt62-dz6q51.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Quesadillas",
+    "description": "Cheesy Toasted Tortillas Loaded With Delicious Fillings.",
+    "category": "Japanese & Mexican Specialties · Non-veg Mexican",
+    "price": 610,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlte3-jdzg5u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlte3-m2cden.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Jummu Special Rajma Rice",
+    "description": "Slow-Cooked Rajma Prepared With Warm Indian Spices And Served With Fragrant Rice, Creating A Hearty, Homestyle And Deeply Comforting Meal.",
+    "category": "Indian Curries & Meals · Veg Indian Curries",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dltfj-cadfvq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dltfj-sr6gcu.webp"
+   },
+   {
+    "name": "Punjabi Kadhi Chawal",
+    "description": "Classic Punjabi Kadhi Prepared With Spiced Yogurt Gravy And Served With Steamed Rice, Bringing Together Tangy, comforting And Homestyle Flavours.",
+    "category": "Indian Curries & Meals · Veg Indian Curries",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlth5-xvgxma.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlth5-nfmanv.webp"
+   },
+   {
+    "name": "Yellow Dal Tadka",
+    "description": "Traditional Yellow Lentils Tempered With Aromatic Spices.",
+    "category": "Indian Curries & Meals · Veg Indian Curries",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dltqp-s6nw33.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dltqp-n9n7kg.webp"
+   },
+   {
+    "name": "Dal Makhan Wala",
+    "description": "Slow-Cooked Black Lentils Finished With Butter And Cream.",
+    "category": "Indian Curries & Meals · Veg Indian Curries",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dltxt-ufkjd9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dltxt-3ndhpo.webp"
+   },
+   {
+    "name": "Punjabi Palak Chhole",
+    "description": "Chickpeas And Spinach Cooked Punjabi Style.",
+    "category": "Indian Curries & Meals · Veg Indian Curries",
+    "price": 710,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dltys-47nbn1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dltys-3klbsg.webp"
+   },
+   {
+    "name": "Buttery Tomato Paneer Masala",
+    "description": "Paneer Cooked In Creamy Tomato Sauce.",
+    "category": "Indian Curries & Meals · Veg Indian Curries",
+    "price": 780,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx5bvnqo-asf1fc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx5bvnyc-8h99g9.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Moms Butter Chicken Tikka Masala",
+    "description": "Classic Butter Chicken With Rich Tomato Gravy.",
+    "category": "Indian Curries & Meals · Non-veg Indian Curries",
+    "price": 835,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlu6n-w64v95.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlu6n-wqy144.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rajasthani Lal Maas",
+    "description": "Fiery Traditional Mutton Curry Served With Bajra Roti.",
+    "category": "Indian Curries & Meals · Non-veg Indian Curries",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlub8-m11abd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlub8-ku3dep.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Palak Paneer Gilli Biryani",
+    "description": "Our Version Of Biryani That Involves Cooking Method As Close To Traditional One",
+    "category": "Rice & Biryanis · Veg Biryanis",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlukm-khb32a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlukm-c7ua6y.webp"
+   },
+   {
+    "name": "Butter Chicken Gilli Biryani",
+    "description": "Our Version Of Biryani That Involves Cooking Method As Close To Traditional One",
+    "category": "Rice & Biryanis · Non-veg Biryanis",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlula-n09ks1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlula-87ba89.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Garlic Bread Loaf",
+    "description": "Garlic Bread Loaf Carefully Prepared With Balanced Seasoning And Complementary Textures, Bringing Together Comforting Flavours And A Fresh, Satisfying Finish In Every Bite.",
+    "category": "Indian Breads",
+    "price": 62.46,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlurz-dayhnu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlurz-izz1k7.webp"
+   },
+   {
+    "name": "Plain Naan",
+    "description": "Freshly prepared traditional breads, baked in the tandoor and finished with butter upon request.",
+    "category": "Indian Breads",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dluuz-so61ka.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dluuz-nbu2zr.webp"
+   },
+   {
+    "name": "Plain Tandoori Roti",
+    "description": "Freshly prepared traditional breads, baked in the tandoor and finished with butter upon request.",
+    "category": "Indian Breads",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlv6j-zkl2qm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlv6j-mjxgqc.webp"
+   },
+   {
+    "name": "Chilli Garlic Naan",
+    "description": "Freshly prepared traditional breads, baked in the tandoor and finished with butter upon request.",
+    "category": "Indian Breads",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlv5r-gl5fhs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlv5r-tnergr.webp"
+   },
+   {
+    "name": "Bajra Roti",
+    "description": "Freshly prepared traditional breads, baked in the tandoor and finished with butter upon request.",
+    "category": "Indian Breads",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlvlk-3924d6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlvlk-doo278.webp"
+   },
+   {
+    "name": "Laccha Parantha",
+    "description": "Freshly prepared traditional breads, baked in the tandoor and finished with butter upon request.",
+    "category": "Indian Breads",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlvgh-f7h6at.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlvgh-75sb0g.webp"
+   },
+   {
+    "name": "Steamed Basmati Rice",
+    "description": "Fragrant Basmati Rice Gently Steamed Until Light And Fluffy, Offering A Delicate, Comforting Accompaniment That Pairs Beautifully With Rich Curries And Gravies.",
+    "category": "Rice & Accompaniments",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlvpb-n08qtz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlvpb-uk0xre.webp"
+   },
+   {
+    "name": "Cottage Cheese Steak",
+    "description": "Thick-Cut Cottage Cheese Steak, Char-Grilled And Served With Classic Accompaniments.",
+    "category": "Grills, Steaks & Seafood · Veg Grills & Steaks",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlvua-11h8ok.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlvua-t5nkbn.webp"
+   },
+   {
+    "name": "Grilled Chicken Breast (single)",
+    "description": "Served With Garlic Mashed Potatoes And Grilled Vegetables. Choice Of Sauce: Red Wine Jus, Crushed Black Pepper Sauce, Rosemary Jus, Mushroom Sauce, Smoked Bbq Sauce, Schezwan Garlic Sauce. Tender, Juicy Chicken Breast Grilled To Perfection And Paired With Your Choice Of Signature Sauce.",
+    "category": "Grills, Steaks & Seafood · Non-veg Grills & Steaks",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlwhn-qk4cox.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlwhn-2sx9w2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken Breast - Double",
+    "description": "Tender, juicy chicken breast grilled to perfection and paired with your choice of signature sauce.",
+    "category": "Grills, Steaks & Seafood · Non-veg Grills & Steaks",
+    "price": 805,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlw92-9br6ag.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlw92-ha6f1r.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Roasted Half Chicken Marengo",
+    "description": "Half Chicken Roasted Until Tender And Juicy, Prepared In A Marengo-Inspired Style For A Rich, Savoury And Comforting Main Course.",
+    "category": "Grills, Steaks & Seafood · Non-veg Grills & Steaks",
+    "price": 820,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlwjm-g6varo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlwjm-35s9ac.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Belgian Pork Chops",
+    "description": "Tender pork chops glazed with a rich Belgian-style sauce, perfectly seared for a juicy, flavour-packed finish.",
+    "category": "Grills, Steaks & Seafood · Non-veg Grills & Steaks",
+    "price": 1025,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlwuy-37ht0a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlwuy-u32p4l.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Salmon",
+    "description": "Premium Salmon Fillet With A Perfectly Crisp Exterior And Tender, Flaky Center.",
+    "category": "Grills, Steaks & Seafood · Fish & Seafood",
+    "price": 975,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlwwc-77sc4j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlwwc-de2vm4.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish N Chips",
+    "description": "Golden Battered Fish Served With Tartar Sauce And House Fries For A Timeless Classic.",
+    "category": "Grills, Steaks & Seafood · Fish & Seafood",
+    "price": 870,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlx1l-cns79v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlx1l-itwx0z.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Prawns",
+    "description": "Succulent Prawns, Expertly Grilled And Finished With Bold Mediterranean Or Indian Flavors.",
+    "category": "Grills, Steaks & Seafood · Fish & Seafood",
+    "price": 955,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlx42-hbekdk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlx42-ym260b.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Sole",
+    "description": "Delicate Sole Fillet Grilled To Perfection And Complemented By Your Choice Of Sauce.",
+    "category": "Grills, Steaks & Seafood · Fish & Seafood",
+    "price": 870,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlxhm-n5ama7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlxhm-ws3fiw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mud Cake (half Kg)",
+    "description": "Rich, Decadent Chocolate Mud Cake Layered With Intense Cocoa Flavours And A Velvety Finish. Perfect For Sharing.",
+    "category": "Desserts & Bakery · Eggless Desserts",
+    "price": 860,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlxhw-q9yhbr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlxhw-ny2uiq.webp"
+   },
+   {
+    "name": "Cdh Ice Cream",
+    "description": "Cdh Ice Cream Prepared With A Focus On Rich Flavour And Delicate Texture, Creating A Comforting, Indulgent And Beautifully Balanced Finish To Your Meal.",
+    "category": "Desserts & Bakery · Eggless Desserts",
+    "price": 170,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlxoz-u0rk51.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlxoz-ffwc6q.webp"
+   },
+   {
+    "name": "Banoffee Pie",
+    "description": "Layers Of Banana, Cream, And Caramel.",
+    "category": "Desserts & Bakery · Eggless Desserts",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlxt9-18spmb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlxt9-psawho.webp"
+   },
+   {
+    "name": "Chocolate Brownie With Ice Cream",
+    "description": "Freshly Baked Brownie Served Warm.",
+    "category": "Desserts & Bakery · Eggless Desserts",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dly4k-qed0rp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dly4k-tqh9yh.webp"
+   },
+   {
+    "name": "Mud Cake Slice",
+    "description": "A Generous Slice Of Our Signature Mud Cake, Moist And Indulgent With Deep Chocolate Notes.",
+    "category": "Desserts & Bakery · Eggless Desserts",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dly2d-58dggz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dly2d-dkgyln.webp"
+   },
+   {
+    "name": "Chocolate Mountain",
+    "description": "Chocolate brownie piled with Oreos and vanilla ice cream, finished with a chocolate drizzle.",
+    "category": "Desserts & Bakery · Eggless Desserts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx8icxau-de6p7v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx8icxsr-gj91pc.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Banana Walnut Cake",
+    "description": "A Soft And Moist Banana Cake Studded With Crunchy Walnuts, Bringing Together Natural Sweetness, Nutty Texture And A Comforting Homemade Finish.",
+    "category": "Desserts & Bakery · Desserts With Egg",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlyc1-ym1jwf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlyc1-swe65k.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Motichoor Laddu Cheesecake",
+    "description": "Fusion Cheesecake Inspired By IndiaS Favorite Sweet.",
+    "category": "Desserts & Bakery · Desserts With Egg",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlyd1-9du3pw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlyd1-ap8z2y.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Espresso Cream Brulee",
+    "description": "Silky espresso-infused custard topped with a crisp caramelized sugar crust, blending rich coffee notes with creamy sweetness.",
+    "category": "Desserts & Bakery · Desserts With Egg",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlypc-93p09f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlypc-czd5mh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pound Cake",
+    "description": "A Classic, Rich And Tender Pound Cake With A Soft Crumb And Comforting Buttery Character, Perfect For A Simple And Satisfying Sweet Treat.",
+    "category": "Desserts & Bakery · Desserts With Egg",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlypi-hyqhfg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlypi-c052yr.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Italian Tiramisu",
+    "description": "Classic Mascarpone Dessert With Espresso And Cognac.",
+    "category": "Desserts & Bakery · Desserts With Egg",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlyvo-wzrlji.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cafe-delhi-heights/photos/mx4dlyvo-4vqvte.webp",
+    "diet": {
+     "veg": false
+    }
+   }
+  ]
+ }
+}

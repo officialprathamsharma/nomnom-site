@@ -1,0 +1,1732 @@
+{
+ "slug": "lobby-co",
+ "updated_at": "2026-12-01T13:48:22.544+00:00",
+ "data": {
+  "name": "Lobby and Co Elgin",
+  "currency": "INR",
+  "links": {},
+  "sections": [
+   {
+    "type": "category",
+    "label": "Pizza And Pasta · Veg Pizza",
+    "match": "Pizza And Pasta · Veg Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Combos",
+    "match": "Combos"
+   },
+   {
+    "type": "category",
+    "label": "Meal",
+    "match": "Meal"
+   },
+   {
+    "type": "category",
+    "label": "Bowls",
+    "match": "Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Soups And Salads · Veg Soups",
+    "match": "Soups And Salads · Veg Soups"
+   },
+   {
+    "type": "category",
+    "label": "Soups And Salads · Non Veg Soups",
+    "match": "Soups And Salads · Non Veg Soups"
+   },
+   {
+    "type": "category",
+    "label": "Soups And Salads · Salads",
+    "match": "Soups And Salads · Salads"
+   },
+   {
+    "type": "category",
+    "label": "Starters · Veg Starters",
+    "match": "Starters · Veg Starters"
+   },
+   {
+    "type": "category",
+    "label": "Starters · Non Veg Starters",
+    "match": "Starters · Non Veg Starters"
+   },
+   {
+    "type": "category",
+    "label": "Main Course",
+    "match": "Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Bread",
+    "match": "Bread"
+   },
+   {
+    "type": "category",
+    "label": "Rice",
+    "match": "Rice"
+   },
+   {
+    "type": "category",
+    "label": "Fried Rice And Noodles · Fried Rice",
+    "match": "Fried Rice And Noodles · Fried Rice"
+   },
+   {
+    "type": "category",
+    "label": "Fried Rice And Noodles · Veg Noodles",
+    "match": "Fried Rice And Noodles · Veg Noodles"
+   },
+   {
+    "type": "category",
+    "label": "Fried Rice And Noodles · Non Veg Noodles",
+    "match": "Fried Rice And Noodles · Non Veg Noodles"
+   },
+   {
+    "type": "category",
+    "label": "Pizza And Pasta · Non Veg Pizza",
+    "match": "Pizza And Pasta · Non Veg Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Pizza And Pasta · Veg Pasta",
+    "match": "Pizza And Pasta · Veg Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Pizza And Pasta · Non Veg Pasta",
+    "match": "Pizza And Pasta · Non Veg Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Burgers And Sandwiches · Burgers",
+    "match": "Burgers And Sandwiches · Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Burgers And Sandwiches · Veg Sandwiches",
+    "match": "Burgers And Sandwiches · Veg Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Burgers And Sandwiches · Non Veg Sandwiches",
+    "match": "Burgers And Sandwiches · Non Veg Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Snacks",
+    "match": "Snacks"
+   },
+   {
+    "type": "category",
+    "label": "Dimsums",
+    "match": "Dimsums"
+   },
+   {
+    "type": "category",
+    "label": "Boa",
+    "match": "Boa"
+   },
+   {
+    "type": "category",
+    "label": "Sushi",
+    "match": "Sushi"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Special Combos",
+    "match": "Special Combos"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Classic Margherita Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Veg Pizza",
+    "price": 985
+   },
+   {
+    "name": "Paneer Tikka Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Veg Pizza",
+    "price": 985
+   },
+   {
+    "name": "Exotic Grilled Vegetable Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Veg Pizza",
+    "price": 995
+   },
+   {
+    "name": "Pesto Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Veg Pizza",
+    "price": 985
+   },
+   {
+    "name": "Fungi Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Veg Pizza",
+    "price": 1095
+   },
+   {
+    "name": "Quattro Formaggi Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Veg Pizza",
+    "price": 985
+   },
+   {
+    "name": "Black Bean Chicken With Jasmine Rice",
+    "category": "Combos",
+    "price": 965,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j46-nemh4o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j46-udn7qr.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Black Bean Fish With Jasmine Rice",
+    "category": "Combos",
+    "price": 1065,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Black Bean Prawns With Jasmine Rice",
+    "category": "Combos",
+    "price": 1195,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish Pamphlet With Jasmine Rice",
+    "category": "Combos",
+    "price": 1185,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5jdc-uz9i1e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5jdc-zvwgb3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hot Garlic Chicken With Jasmine Rice",
+    "category": "Combos",
+    "price": 965,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hot Garlic Fish With Jasmine Rice",
+    "category": "Combos",
+    "price": 1065,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hot Garlic Prawns With Jasmine Rice",
+    "category": "Combos",
+    "price": 1195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j5a-x2pqey.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j5a-8af2jb.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lamb Kofta With Hummus",
+    "description": "Pita and salad.",
+    "category": "Combos",
+    "price": 965,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mongolian Pork With Jasmine Rice",
+    "category": "Combos",
+    "price": 1295,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Malabar Fish Curry With Jasmine Rice",
+    "description": "Elgin's favourite",
+    "category": "Meal",
+    "price": 1295,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Burrito Bowl",
+    "description": "Sour cream, guacamole and salsa.",
+    "category": "Bowls",
+    "price": 895
+   },
+   {
+    "name": "Granola Berry Smoothie Bowl",
+    "category": "Bowls",
+    "price": 695
+   },
+   {
+    "name": "Chicken Healthy Quinoa Bowl",
+    "description": "Sour cream, guacamole, salsa",
+    "category": "Bowls",
+    "price": 965,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Banana Kiwi Smoothie Bowl",
+    "category": "Bowls",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j34-mign01.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j34-naomx8.webp"
+   },
+   {
+    "name": "Chicken Burrito Bowl",
+    "description": "Sour cream, guacamole and salsa.",
+    "category": "Bowls",
+    "price": 925,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Healthy Quinoa Bowl",
+    "description": "Sour cream, guacamole, salsa",
+    "category": "Bowls",
+    "price": 925
+   },
+   {
+    "name": "Khao Suey Veg Soup",
+    "category": "Soups And Salads · Veg Soups",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k55-mj25cn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k55-kk04xj.webp"
+   },
+   {
+    "name": "Asian Hot Veg Soup [1 Bowl]",
+    "category": "Soups And Salads · Veg Soups",
+    "price": 865,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k6e-yp3nce.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k6e-4xfw31.webp"
+   },
+   {
+    "name": "Mushroom And Truffle Soup",
+    "description": "Garlic foccasia",
+    "category": "Soups And Salads · Veg Soups",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k2y-014h0n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k2y-i0nmgx.webp"
+   },
+   {
+    "name": "Asian Hot Chicken Soup [1 Bowl]",
+    "category": "Soups And Salads · Non Veg Soups",
+    "price": 915,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k6i-nu71nv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k6i-ypvihi.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Khao Suey Chicken Soup",
+    "category": "Soups And Salads · Non Veg Soups",
+    "price": 965,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5koh-niat47.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5koh-z6lg2i.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Asian Hot Prawns Soup [1 Bowl]",
+    "category": "Soups And Salads · Non Veg Soups",
+    "price": 1195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5knw-cw1kxa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5knw-urandi.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Khao Suey Prawns Soup",
+    "category": "Soups And Salads · Non Veg Soups",
+    "price": 1195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5kst-lrj1hq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5kst-ds5kdz.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Caesar Chicken Salad",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5kvj-twx2gy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5kvj-t9ueys.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Caesar Veg Salad",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 645
+   },
+   {
+    "name": "Elgin Berries And Green Salad",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 815,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lko-zb5bfj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lko-wh3407.webp"
+   },
+   {
+    "name": "Elgin Burrata And Arugula Salad",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 845,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ldf-trxr18.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ldf-ykqr1n.webp"
+   },
+   {
+    "name": "Grilled Chicken Salad",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ld8-fvh4y5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ld8-82ql5p.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mediterranean Chicken Salad [1 Bowl]",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 865,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lhc-eg6n4x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lhc-5velmt.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mediterranean Veg Salad [1 Bowl]",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lwi-f0dm0w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lwi-tg34gy.webp"
+   },
+   {
+    "name": "Quinoa Avocado Salad",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lub-4e73ns.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lub-vsubby.webp"
+   },
+   {
+    "name": "Som Tam Salad",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lxk-ldl84t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5lxk-7wwdcg.webp"
+   },
+   {
+    "name": "Spring Harvest Salad",
+    "description": "Dressing",
+    "category": "Soups And Salads · Salads",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5m2p-m53htx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5m2p-w96xby.webp"
+   },
+   {
+    "name": "Black Pepper Tofu",
+    "category": "Starters · Veg Starters",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mb6-qnt2g0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mb6-w2cj11.webp"
+   },
+   {
+    "name": "Chilli Citrus Tofu",
+    "category": "Starters · Veg Starters",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mc2-02ibag.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mc2-ohllwg.webp"
+   },
+   {
+    "name": "Cream Cheese And Truffle",
+    "category": "Starters · Veg Starters",
+    "price": 815
+   },
+   {
+    "name": "Burnt Garlic Cottage Cheese",
+    "category": "Starters · Veg Starters",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mge-8iv8vy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mge-yi1cm5.webp"
+   },
+   {
+    "name": "Gluten Free Lo Han Crystal",
+    "category": "Starters · Veg Starters",
+    "price": 745
+   },
+   {
+    "name": "Mushroom And Truffle",
+    "category": "Starters · Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mfk-alzvoy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mfk-y3d7v2.webp"
+   },
+   {
+    "name": "Thai Veg",
+    "category": "Starters · Veg Starters",
+    "price": 575,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mys-i35vle.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mys-rttg3v.webp"
+   },
+   {
+    "name": "Veggies With Chilli Oil",
+    "category": "Starters · Veg Starters",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mwh-bahr56.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5mwh-ig1jp0.webp"
+   },
+   {
+    "name": "Chicken Steak",
+    "description": "Mash potato and vegetable with sauce",
+    "category": "Starters · Non Veg Starters",
+    "price": 985,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5n09-vu1e37.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5n09-r2aq8v.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Teriyaki Glazed Chicken",
+    "description": "Sesame praline.",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5n1b-et8jnh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5n1b-3ez131.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Wings",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nd8-uqg7zh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nd8-ji2jev.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bang Bang Chicken",
+    "description": "Bang bang sauce",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nds-820c5o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nds-qidxlh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Harrisa",
+    "description": "Chimmichuri",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nlk-qt1x3t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nlk-pvzyo5.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Basil Fish",
+    "category": "Starters · Non Veg Starters",
+    "price": 1245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nre-68b5s0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nre-49undn.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Chilli Chicken",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nuo-fc86f7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nuo-0bw3w0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish Milanese",
+    "description": "Wedges, salad and sauce.",
+    "category": "Starters · Non Veg Starters",
+    "price": 1495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Gong Bao Chicken",
+    "description": "Jasmine rice",
+    "category": "Starters · Non Veg Starters",
+    "price": 965,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nwt-i325fp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5nwt-yllmrx.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Gong Bao Fish",
+    "description": "Jasmine rice",
+    "category": "Starters · Non Veg Starters",
+    "price": 1065,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5o8u-s8051p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5o8u-5p3ue1.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled River Sole",
+    "description": "Mash potato and vegetable with sauce",
+    "category": "Starters · Non Veg Starters",
+    "price": 1395,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hot Garlic Chicken",
+    "description": "Jasmine rice",
+    "category": "Starters · Non Veg Starters",
+    "price": 965,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ooq-hk2imy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ooq-mor4if.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kung Pao Chicken",
+    "description": "Peanut",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5og3-i0mj8k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5og4-g05gq0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kung Pao Fish",
+    "description": "Peanut",
+    "category": "Starters · Non Veg Starters",
+    "price": 1145,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5og5-k8mpke.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5og5-ilwiop.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Schezwan Pepper Chicken",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5opp-9wwmx5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5opp-x0jc3b.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Star Anise Chicken With Crackling Spinach",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Basil Chicken",
+    "category": "Starters · Non Veg Starters",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5owf-qq956t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5owf-i0qrma.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Elgins Favourite Chicken Katsu Curry",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 965,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ox5-la5hqn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ox5-8ijc7t.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Krapow Elgins Favourite Chicken",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1025,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pb3-mj3byt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pb3-urk549.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Krapow Elgins Favourite Mushroom",
+    "description": "Jasmine rice.",
+    "category": "Main Course",
+    "price": 955,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5p5m-zwioks.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5p5m-1osybo.webp"
+   },
+   {
+    "name": "Hummus Beiruti",
+    "description": "Pita and salad.",
+    "category": "Main Course",
+    "price": 765,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5plc-2om4g3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5plc-kyne2x.webp"
+   },
+   {
+    "name": "Veg Thai Green Curry",
+    "description": "Jasmine rice.",
+    "category": "Main Course",
+    "price": 955
+   },
+   {
+    "name": "Kung Pao Sauce Prawns",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pfv-5qq9t8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pfv-53fujj.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Harrisa Hummus",
+    "description": "Pita and salad.",
+    "category": "Main Course",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pkj-1zcafu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pkj-wyvwf2.webp"
+   },
+   {
+    "name": "Spinach And Feta With Hummus",
+    "description": "Pita and salad.",
+    "category": "Main Course",
+    "price": 765
+   },
+   {
+    "name": "Asian Punch Prawns",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pv9-l6uk4i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pv9-253in3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Asian Punch Spicy Chicken",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 965,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pxd-83g8pq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5pxd-w76p0u.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Asian Punch Spicy Fish",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1075,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5q31-9761iu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5q31-ehkkdn.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bibimbap Chicken",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 965,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Black Bean Veg Jasmine Fried Rice",
+    "category": "Main Course",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5q6g-7rp0ni.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5q6g-xzwxm8.webp"
+   },
+   {
+    "name": "Elgins Favourite Jack Fruit Katsu Curry",
+    "description": "Jasmine rice.",
+    "category": "Main Course",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5q9r-k6gjyi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5q9r-jw5a6g.webp"
+   },
+   {
+    "name": "Gong Bao Prawns",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5qk5-hppj3j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5qk5-nc9cmb.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Healthy Quinoa Steak",
+    "description": "Mash potato and vegetable with sauce",
+    "category": "Main Course",
+    "price": 845,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5qjj-unang5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5qjj-5vpw7r.webp"
+   },
+   {
+    "name": "Kung Pao Sauce Chicken",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 965,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5qpj-zg090f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5qpj-asgpi6.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kung Pao Sauce Fish",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1065,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5qpw-mng1t3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5qpw-xkky8o.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Layered Cottage Cheese Steak",
+    "description": "Mash potato and vegetable with sauce",
+    "category": "Main Course",
+    "price": 845
+   },
+   {
+    "name": "Spicy Veg Asian Punch",
+    "description": "Jasmine rice.",
+    "category": "Main Course",
+    "price": 895
+   },
+   {
+    "name": "Stir Fried Healthy Vegetables",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 675
+   },
+   {
+    "name": "Thai Green Curry Chicken",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1025,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Green Curry Prawns",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1195,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Red Curry Chicken",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1065,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Red Curry Fish",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 1195,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Bibimbap",
+    "description": "Jasmine rice.",
+    "category": "Main Course",
+    "price": 895
+   },
+   {
+    "name": "Veg Hot Garlic",
+    "description": "Jasmine rice.",
+    "category": "Main Course",
+    "price": 895
+   },
+   {
+    "name": "Veg Kung Pao Sauce",
+    "description": "Jasmine rice.",
+    "category": "Main Course",
+    "price": 895
+   },
+   {
+    "name": "Veg Thai Red Curry",
+    "description": "Jasmine rice.",
+    "category": "Main Course",
+    "price": 995
+   },
+   {
+    "name": "Zattar Chicken Hummus",
+    "description": "Jasmine rice",
+    "category": "Main Course",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bakery Kulcha",
+    "category": "Bread",
+    "price": 64,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5r1i-k8kxg4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5r1i-n26yvw.webp"
+   },
+   {
+    "name": "Jasmine Rice",
+    "category": "Rice",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5r2b-ddrlde.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5r2b-mylpeg.webp"
+   },
+   {
+    "name": "Veg Burnt Garlic Fried Rice",
+    "category": "Fried Rice And Noodles · Fried Rice",
+    "price": 765
+   },
+   {
+    "name": "Chicken Burnt Garlic Fried Rice",
+    "category": "Fried Rice And Noodles · Fried Rice",
+    "price": 795,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Mushroom And Truffle Fried Rice",
+    "category": "Fried Rice And Noodles · Fried Rice",
+    "price": 765,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Nasi Goreng Prawns Fried Rice",
+    "category": "Fried Rice And Noodles · Fried Rice",
+    "price": 1095,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Mushroom And Truffle Fried Rice",
+    "category": "Fried Rice And Noodles · Fried Rice",
+    "price": 695
+   },
+   {
+    "name": "Veg Chilli Garlic Noodles",
+    "category": "Fried Rice And Noodles · Veg Noodles",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5r4q-6f5zzu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5r4q-9lup96.webp"
+   },
+   {
+    "name": "Veg Singapuri Style Stir Fried Noodles",
+    "category": "Fried Rice And Noodles · Veg Noodles",
+    "price": 765
+   },
+   {
+    "name": "Pad Thai Veg Noodles",
+    "category": "Fried Rice And Noodles · Veg Noodles",
+    "price": 825
+   },
+   {
+    "name": "Chicken Chilli Garlic Noodles",
+    "category": "Fried Rice And Noodles · Non Veg Noodles",
+    "price": 765,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Singapuri Style Stir Fried Noodles",
+    "category": "Fried Rice And Noodles · Non Veg Noodles",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Garlic Prawns Noodles",
+    "category": "Fried Rice And Noodles · Non Veg Noodles",
+    "price": 1145,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pad Thai Chicken Noodles",
+    "category": "Fried Rice And Noodles · Non Veg Noodles",
+    "price": 925,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pad Thai Prawns Noodles",
+    "category": "Fried Rice And Noodles · Non Veg Noodles",
+    "price": 1395,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Prawns Singapuri Style Stir Fried Noodles",
+    "category": "Fried Rice And Noodles · Non Veg Noodles",
+    "price": 1175,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Barbeque Chicken Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Non Veg Pizza",
+    "price": 1025,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Non Veg Pizza",
+    "price": 1025,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hot Chicken Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Non Veg Pizza",
+    "price": 1065,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Meat Overload Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Non Veg Pizza",
+    "price": 1225,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peri Peri Chicken Pizza",
+    "description": "[Large]",
+    "category": "Pizza And Pasta · Non Veg Pizza",
+    "price": 1025,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rigatoni Arrabiata With Burrata Pasta",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Veg Pasta",
+    "price": 895
+   },
+   {
+    "name": "Alfredo Veg Penne",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Veg Pasta",
+    "price": 845
+   },
+   {
+    "name": "Linguini Aglio E Olio Veg Pasta",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Veg Pasta",
+    "price": 895
+   },
+   {
+    "name": "Bolognese Spaghetti",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Veg Pasta",
+    "price": 1095
+   },
+   {
+    "name": "Pesto Farfalle Veg Pasta",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Veg Pasta",
+    "price": 895
+   },
+   {
+    "name": "Truffle And Mushroom Fettuccine",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Veg Pasta",
+    "price": 965
+   },
+   {
+    "name": "Wild Mushroom Ravioli",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Veg Pasta",
+    "price": 965
+   },
+   {
+    "name": "Alfredo Chicken Penne",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Non Veg Pasta",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Linguini Aglio E Olio Chicken Pasta",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Non Veg Pasta",
+    "price": 965,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Linguini Aglio E Olio Prawns Pasta",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Non Veg Pasta",
+    "price": 1195,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pesto Farfalle Chicken Pasta",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Non Veg Pasta",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Truffle And Mushroom Chicken Fettuccine",
+    "description": "Garlic bread.",
+    "category": "Pizza And Pasta · Non Veg Pasta",
+    "price": 1025,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Exotic Veg Burger",
+    "description": "Slaw and aioli and fries.",
+    "category": "Burgers And Sandwiches · Burgers",
+    "price": 765
+   },
+   {
+    "name": "Funghi Burger",
+    "category": "Burgers And Sandwiches · Burgers",
+    "price": 795
+   },
+   {
+    "name": "Chicken Burger",
+    "description": "Slaw and aioli and fries.",
+    "category": "Burgers And Sandwiches · Burgers",
+    "price": 855,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Elgin Fried Chicken Burger",
+    "description": "Elgins Favourite. Slaw and aioli and fries.",
+    "category": "Burgers And Sandwiches · Burgers",
+    "price": 855,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smashed Lamb Burger",
+    "description": "Slaw and aioli and fries.",
+    "category": "Burgers And Sandwiches · Burgers",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "BLT Sandwich",
+    "category": "Burgers And Sandwiches · Veg Sandwiches",
+    "price": 845
+   },
+   {
+    "name": "Bombay Masala Sandwich",
+    "category": "Burgers And Sandwiches · Veg Sandwiches",
+    "price": 795
+   },
+   {
+    "name": "Grilled Mushroom Sandwich",
+    "description": "Slaw and aioli and fries.",
+    "category": "Burgers And Sandwiches · Veg Sandwiches",
+    "price": 745
+   },
+   {
+    "name": "Paneer Tikka Sandwich",
+    "description": "Slaw and aioli and fries",
+    "category": "Burgers And Sandwiches · Veg Sandwiches",
+    "price": 745
+   },
+   {
+    "name": "Sloppy Chicken Sandwich",
+    "description": "Slaw and aioli and fries.",
+    "category": "Burgers And Sandwiches · Non Veg Sandwiches",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cajun Spice Chicken Sandwich",
+    "description": "Slaw and aioli and fries.",
+    "category": "Burgers And Sandwiches · Non Veg Sandwiches",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Sandwich",
+    "description": "Slaw and aioli and fries.",
+    "category": "Burgers And Sandwiches · Non Veg Sandwiches",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Truffle Fries",
+    "category": "Snacks",
+    "price": 645
+   },
+   {
+    "name": "Focaccia",
+    "category": "Snacks",
+    "price": 174
+   },
+   {
+    "name": "Pesto Veg Panini",
+    "description": "Slaw and aioli and fries",
+    "category": "Snacks",
+    "price": 725
+   },
+   {
+    "name": "Spicy Veg Slider",
+    "description": "Dips and chips.",
+    "category": "Snacks",
+    "price": 755
+   },
+   {
+    "name": "Brown Bread",
+    "category": "Snacks",
+    "price": 141
+   },
+   {
+    "name": "Bread Loaf",
+    "category": "Snacks",
+    "price": 130
+   },
+   {
+    "name": "Baguette",
+    "category": "Snacks",
+    "price": 108
+   },
+   {
+    "name": "Brioche Slider",
+    "category": "Snacks",
+    "price": 97
+   },
+   {
+    "name": "Classic Fries",
+    "category": "Snacks",
+    "price": 325
+   },
+   {
+    "name": "Corn And Water Chestnut",
+    "category": "Snacks",
+    "price": 765
+   },
+   {
+    "name": "Ginger Snap",
+    "category": "Snacks",
+    "price": 977
+   },
+   {
+    "name": "Lavass",
+    "category": "Snacks",
+    "price": 56
+   },
+   {
+    "name": "Oats Honey And Raisin",
+    "category": "Snacks",
+    "price": 977
+   },
+   {
+    "name": "Pav Bun",
+    "category": "Snacks",
+    "price": 70
+   },
+   {
+    "name": "Peri Peri Chicken Slider",
+    "description": "Dips and chips.",
+    "category": "Snacks",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peri Peri Fries",
+    "category": "Snacks",
+    "price": 345
+   },
+   {
+    "name": "Pita",
+    "category": "Snacks",
+    "price": 119
+   },
+   {
+    "name": "Pulled Chicken Slider",
+    "description": "Dips and chips.",
+    "category": "Snacks",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pulled Mushroom Slider [3 Pieces]",
+    "description": "Dips and chips. Served with potato chips.",
+    "category": "Snacks",
+    "price": 765
+   },
+   {
+    "name": "Slowbake Pave",
+    "category": "Snacks",
+    "price": 2136
+   },
+   {
+    "name": "Soup Stick",
+    "category": "Snacks",
+    "price": 56
+   },
+   {
+    "name": "Sour Dough",
+    "category": "Snacks",
+    "price": 152
+   },
+   {
+    "name": "Super Seedy Sour Dough",
+    "category": "Snacks",
+    "price": 262
+   },
+   {
+    "name": "Chicken Gyoza Dimsums",
+    "category": "Dimsums",
+    "price": 795,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Sui Mui Dimsums",
+    "category": "Dimsums",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5r5y-k3vayp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5r5y-uvlbr0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken With Coriander And Chilli Dimsums",
+    "category": "Dimsums",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5red-hrjpoh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5red-1cva0u.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Five Spice Chicken Dimsums",
+    "category": "Dimsums",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rhb-rd3ed1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rhb-9mlren.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Prawns Har Gao Dimsums",
+    "category": "Dimsums",
+    "price": 945,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rnf-yu20ps.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rnf-nfy3l8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Mutton Gyoza Dimsums",
+    "category": "Dimsums",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rl4-d6dc8h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rl4-iwqnul.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Korean Chicken Bao",
+    "category": "Boa",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Black Pepper Tofu Bao",
+    "category": "Boa",
+    "price": 725
+   },
+   {
+    "name": "Char Siu Pork Belly Bao",
+    "category": "Boa",
+    "price": 875,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Conji Crispy Lamb Bao",
+    "category": "Boa",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mushroom Kra Pao Bao",
+    "category": "Boa",
+    "price": 725
+   },
+   {
+    "name": "Cucumber Avocado Roll Sushi",
+    "description": "Kikoman and wasabi with gari",
+    "category": "Sushi",
+    "price": 1045
+   },
+   {
+    "name": "Gomai Roll Sushi",
+    "category": "Sushi",
+    "price": 925,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ruk-ujfwl3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ruk-sk17pr.webp"
+   },
+   {
+    "name": "Kani And Tobiko Sushi",
+    "category": "Sushi",
+    "price": 1195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rvh-fpek1d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rvh-pygcpn.webp"
+   },
+   {
+    "name": "Kimchi Veg Roll Sushi",
+    "description": "Kikoman and wasabi with gari",
+    "category": "Sushi",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rz2-xobfp7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5rz2-6oumea.webp"
+   },
+   {
+    "name": "Prawns And Mango Jalapeno Sushi",
+    "description": "Kikoman and wasabi with gari",
+    "category": "Sushi",
+    "price": 1195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5s1p-ctqnk6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5s1p-hjh5ze.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rainbow Sushi",
+    "category": "Sushi",
+    "price": 1195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5s9q-2bbatk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5s9q-ru81hr.webp"
+   },
+   {
+    "name": "Spicy Salmon California Roll Sushi",
+    "description": "Kikoman and wasabi with gari",
+    "category": "Sushi",
+    "price": 1325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5sa1-ysmm93.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5sa1-jth4un.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Salmon Sushi",
+    "description": "Kikoman and wasabi with gari",
+    "category": "Sushi",
+    "price": 1295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5scp-u6igme.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5scp-dml8uc.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Sriracha Mushroom Sushi",
+    "description": "Kikoman and wasabi with gari",
+    "category": "Sushi",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5sg8-36qhii.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5sg8-ctsmi4.webp"
+   },
+   {
+    "name": "Tropical Maki Sushi",
+    "category": "Sushi",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5spo-afp7jc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5spo-ctuz28.webp"
+   },
+   {
+    "name": "Burnt Basque Cheesecake",
+    "category": "Desserts",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5sqs-x3n0wd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5sqs-to3g8x.webp"
+   },
+   {
+    "name": "Baked Rasgulla",
+    "category": "Desserts",
+    "price": 889,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ss9-nr2c0b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ss9-m4oqqn.webp"
+   },
+   {
+    "name": "Banoffee Pie",
+    "category": "Desserts",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5suw-jka23a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5suw-xfbe30.webp"
+   },
+   {
+    "name": "Chocolate Hazelnut Salted Caramel Crunch Tart",
+    "category": "Desserts",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5t6a-bw61rm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5t6a-x0ly1w.webp"
+   },
+   {
+    "name": "Gulab Jamun",
+    "category": "Desserts",
+    "price": 559,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5t67-jjqaoo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5t67-trztv4.webp"
+   },
+   {
+    "name": "Malpua",
+    "category": "Desserts",
+    "price": 669,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5t5k-7dv7uv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5t5k-yy9tlq.webp"
+   },
+   {
+    "name": "New York Cheesecake",
+    "category": "Desserts",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5td4-3sbum5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5td4-7jxyj0.webp"
+   },
+   {
+    "name": "Butter Chicken Combo",
+    "description": "Butter chicken curry+ 1 lachha paratha/ 2 plain roti/ steamed rice",
+    "category": "Special Combos",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5tk0-tz9aj1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5tk0-rbljyb.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dal Makhani Combo",
+    "description": "Dal Makhani + 1 lachha paratha/ 2plain roti/ steamed rice",
+    "category": "Special Combos",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5tkf-nqkk2i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5tkf-wawgck.webp"
+   },
+   {
+    "name": "Chicken Curry Combo",
+    "description": "Home style boneless chicken curry + 1 lachha paratha/ 2 plain roti/ steamed rice",
+    "category": "Special Combos",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5tmu-pgo3v3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5tmu-bh9uge.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Lababdaar Combo",
+    "description": "Chicken Lababdaar + 2 plain roti/ 1 lachha paratha/ steamed rice",
+    "category": "Special Combos",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ty2-a2djw4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ty2-rrp8wl.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Keema Naan With Gravy",
+    "description": "1 Mutton keema naan with spicy gravy",
+    "category": "Special Combos",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5u2l-ia6mfp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5u2l-o2qnb3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Paneer Tikka Butter Masala Bowl",
+    "description": "Paneer tikka butter masala + 1 lachha paratha / 2 plain roti/ steamed rice",
+    "category": "Special Combos",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ujf-k956p4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5ujf-xw5jix.webp"
+   },
+   {
+    "name": "Railway Mutton Curry Combo",
+    "description": "Masaledaar mutton curry + 1 lachha paratha/ 2 plain roti/ steamed rice",
+    "category": "Special Combos",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5uda-wro5rh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5uda-4c6nhr.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rara Chicken Combo",
+    "description": "Rara chicken + 1 lachha paratha/ 2 plain roti/ steamed rice",
+    "category": "Special Combos",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5uj9-uao228.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5uj9-eluzb3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rara Paneer Combo",
+    "description": "Rara paneer + 2 plain roti/ 1 lachha paratha/ steamed rice",
+    "category": "Special Combos",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5uiz-6qln06.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5uiz-3hs7ld.webp"
+   },
+   {
+    "name": "Shahi Paneer Combo",
+    "description": "Shahi paneer+ 2 plain roti/ 1 lachha paratha/ steamed rice",
+    "category": "Special Combos",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c63nc-sq6jhd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c63nc-0sskxk.webp"
+   },
+   {
+    "name": "Yellow Dal Ghee Garlic Roast Rice Bowl",
+    "description": "Yellow dal tadka + 1 lachha paratha/ 2 plain roti/ jeera rice",
+    "category": "Special Combos",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5v33-b71wd1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5v33-16d26d.webp"
+   }
+  ]
+ }
+}

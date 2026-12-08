@@ -1,0 +1,1497 @@
+{
+ "slug": "sugar-spice",
+ "updated_at": "2026-12-01T00:00:00+00:00",
+ "data": {
+  "name": "Sugar & Spice",
+  "tagline": "Patisserie | Bakery | Boulangerie",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/brand/mwxjnlf9-xxu2kc.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/sugarandspice.india/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Premium Hampers · Medium Hamper Boxes",
+    "match": "Premium Hampers · Medium Hamper Boxes"
+   },
+   {
+    "type": "category",
+    "label": "Premium Hampers · Grand Hamper Boxes",
+    "match": "Premium Hampers · Grand Hamper Boxes"
+   },
+   {
+    "type": "category",
+    "label": "Premium Hampers · Gift Sets",
+    "match": "Premium Hampers · Gift Sets"
+   },
+   {
+    "type": "category",
+    "label": "Premium Hampers · Small Hamper Boxes",
+    "match": "Premium Hampers · Small Hamper Boxes"
+   },
+   {
+    "type": "category",
+    "label": "Chocolates",
+    "match": "Chocolates"
+   },
+   {
+    "type": "category",
+    "label": "Cakes · Cakes (1 kg)",
+    "match": "Cakes · Cakes (1 kg)"
+   },
+   {
+    "type": "category",
+    "label": "Cakes · Cakes (500 g)",
+    "match": "Cakes · Cakes (500 g)"
+   },
+   {
+    "type": "category",
+    "label": "Cakes · Dry Cakes",
+    "match": "Cakes · Dry Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Bento Cakes · Independence Day Special",
+    "match": "Bento Cakes · Independence Day Special"
+   },
+   {
+    "type": "category",
+    "label": "Pastries, Brownies & Croissant · Pastries",
+    "match": "Pastries, Brownies & Croissant · Pastries"
+   },
+   {
+    "type": "category",
+    "label": "Pastries, Brownies & Croissant · Brownies",
+    "match": "Pastries, Brownies & Croissant · Brownies"
+   },
+   {
+    "type": "category",
+    "label": "Pastries, Brownies & Croissant · Croissant",
+    "match": "Pastries, Brownies & Croissant · Croissant"
+   },
+   {
+    "type": "category",
+    "label": "Sweet Treats · Danish",
+    "match": "Sweet Treats · Danish"
+   },
+   {
+    "type": "category",
+    "label": "Sweet Treats · Doughnuts",
+    "match": "Sweet Treats · Doughnuts"
+   },
+   {
+    "type": "category",
+    "label": "Sweet Treats · Macarons",
+    "match": "Sweet Treats · Macarons"
+   },
+   {
+    "type": "category",
+    "label": "Sweet Treats · Muffins",
+    "match": "Sweet Treats · Muffins"
+   },
+   {
+    "type": "category",
+    "label": "Sweet Treats · Cream Rolls",
+    "match": "Sweet Treats · Cream Rolls"
+   },
+   {
+    "type": "category",
+    "label": "The Sourdough Specials",
+    "match": "The Sourdough Specials"
+   },
+   {
+    "type": "category",
+    "label": "Tart and Cupcakes",
+    "match": "Tart and Cupcakes"
+   },
+   {
+    "type": "category",
+    "label": "Cookies",
+    "match": "Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Lavash",
+    "match": "Lavash"
+   },
+   {
+    "type": "category",
+    "label": "Snacks",
+    "match": "Snacks"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches",
+    "match": "Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Breads and Buns",
+    "match": "Breads and Buns"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Marigold Assorted Festive Hamper",
+    "description": "Chilli Lavash+Spinach Lavash+Beetroot Lavash+Black Pepper Lavash+Salty Cookies+Desi Ghee Atta Cookies+Walnut Loaf+Usable Hamper Box",
+    "category": "Premium Hampers · Medium Hamper Boxes",
+    "price": 1862,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjco9-05zl99.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjco9-g9avmn.webp"
+   },
+   {
+    "name": "Sage Delight Gift Assortment",
+    "description": "Almond Rocher + Cheese Crackers + Pista Biscotti + Garlic Toast + Cheese Straws + French Heart + Re-Usable Hamper Box 11*11",
+    "category": "Premium Hampers · Medium Hamper Boxes",
+    "price": 2143,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjcob-tk75al.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjcob-x2r30j.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Sage Treasure Box",
+    "description": "(veg preparation) Hazelnut Cookies+Cranberry Shortbread Cookies+ Blueberry Loaf+Bistick Almond+Bistick Cashewnut+Fruit Jelly Blood Orange+Super Seed Mixture+Usable Hamper Box 11*11",
+    "category": "Premium Hampers · Medium Hamper Boxes",
+    "price": 2690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjco6-l483r5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjco6-2p14c3.webp"
+   },
+   {
+    "name": "Iris Celebration Gift Hamper",
+    "description": "Hazelnut Cookies+Cranberry Shortbread Cookies+Hazelnut Choco Minis+English Short Bread Cookies+Super Seed Mixture Fruit Jelly+Hazelnut Rocher",
+    "category": "Premium Hampers · Medium Hamper Boxes",
+    "price": 2852,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjcp2-zk09ks.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjcp2-gaxz13.webp"
+   },
+   {
+    "name": "Marigold Gourmet Gift Hamper",
+    "description": "Hazelnut Cookies+Hazelnut Choco-Minia+Orange and Cranberry Choco-Mini'a+Super Seed Mixture+Fruit Jelly+Almond Biscotti+Grandma Jam Cookies+Banana Walnut Loaf+Usable Hamper Box",
+    "category": "Premium Hampers · Medium Hamper Boxes",
+    "price": 3029,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjddc-6cr13j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjddc-rob8uw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Irish Festive Gift Hamper",
+    "description": "(veg preparation) Hazelnut Rocher+Almond Rocher+Autumn Spiced Almond Dragée+Hazelnut Gianduja Dragée+Cranberry Dragée+Espresso Dragée+Hazelnut Choco Mini's+Orange and Cranberry Choco Mini's+Usable Hamper Box 11 11",
+    "category": "Premium Hampers · Medium Hamper Boxes",
+    "price": 3777,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjdgz-bjizpn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjdgz-4nc36r.webp"
+   },
+   {
+    "name": "Ruby Rose Cheer Hamper",
+    "description": "Chilli Lavash + Hazelnut Cookies + English Short Bread Cookies + French Heart + Pista Biscotti + Grandma Jam Cookies + Cheese Straws + Bistick Cashewnut + Bistick Almond + Re-Usable Hamper Box 13*13",
+    "category": "Premium Hampers · Grand Hamper Boxes",
+    "price": 3252,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjddk-b3d7p2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjddk-ijbkg7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ruby Rose Grand Festive Hamper",
+    "description": "(Veg preparation) English Shortbread Cookies+Hazelnut Choco-(Mini)+Orange & Cranberry Choco (Mini)+Chilli Lavash+Spinach Lavash+French Heart+Cranberry Shortbread Cookies+Walnut Loaf+Hazelnut Gianduja Dragee+Pistachio Dragee+Re-Usable Hamper Box 13*13.",
+    "category": "Premium Hampers · Grand Hamper Boxes",
+    "price": 4349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjdij-ufmn1n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjdij-riomcu.webp"
+   },
+   {
+    "name": "Ruby Rose Wholesome Gift Hamper",
+    "description": "Hazelnut Choco-(Mini)+Orange & Cranberry Choco-(Mini)+Autumn Spiced Almond Dragee+Hazelnut Gianduja Dragee+Cranberry Dragee+Hazelnut Cookies+Cranberry Shortbread Cookies+Choco Fudge Cookies+Macarons Box+English Shortbread Cookies+Ruby Rose Belgian Chocolate Box (10 Pieces)+Re-Usable Hamper Box 13*13.",
+    "category": "Premium Hampers · Grand Hamper Boxes",
+    "price": 5643,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjdx3-e3mj3z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjdx3-8voom2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Magnolia Gourmet Gift Hamper",
+    "description": "(veg preparation) Hazelnut Cookies + Cranberry Shortbread Cookies + Choco Fudge Cookies+Macarons Box+English Short Bread Cookies+Autumn Spiced Almond Dragée +Hazelnut Gianduja Dragée+Pistachio Dragée+Espresso Dragée+Hazelnut Choco-Mini's+ Hazelnut Rocher+Usable Hamper Box 13*13",
+    "category": "Premium Hampers · Grand Hamper Boxes",
+    "price": 5449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjje2d-6ra8hz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjje2d-l5rf7i.webp"
+   },
+   {
+    "name": "Magnolia Delicious Delicacy Gift Hamper",
+    "description": "Bistick Cashewnut+Bistick Almond+Garlic Toast+Cheese Straws+French Heart+Autumn Spiced Almond Dragée+Pistachio Dragée+Cranberry Dragée+Assorted Choco Brownie Box+Hazelnut Choco Mini's+Orange and Cranberry Choco Mini's+Hazelnut Rocher+Almond Rocher+Almond Biscotti +Usable Hamper Box 13*13",
+    "category": "Premium Hampers · Grand Hamper Boxes",
+    "price": 5843,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjje4i-ety4uk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjje4i-kqx22r.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Magnolia Festive Gift Hamper",
+    "description": "Garlic Toast + Cheese Straws + French Heart + Bistick Almond + Bistick Cashewnut + Almond Biscotti + Macarons Box + Orange & Cranberry Choco-Mini's + Magnolia Praline Chocolate Box (10pcs) + Re-Usable Hamper Box 13*13",
+    "category": "Premium Hampers · Grand Hamper Boxes",
+    "price": 3938,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjeiw-k0peyt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjeiw-kj9oit.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ruby Rose Indulgence Hamper",
+    "description": "Celebrate Diwali with a luxurious collection of handcrafted treats and artisanal delights. Includes: Pecan Oat Cookies, Almond Florentine, Multigrain Crackers, Morning Rose White Tea, White Jasmine Candle, Gourmet Dates, Honey Noir, Hazelnut Choco-Mini’s, Cranberry Dragee, Hazelnut Gianduja Dragee, Pistachio Dragee, and Autumn Spiced Almond Dragee Made Fresh | Hand-Crafted | Premium Ingredients Contains Egg, Gluten & Nuts.",
+    "category": "Premium Hampers · Grand Hamper Boxes",
+    "price": 5858,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjemh-wxujs4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjemh-i42ec7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Marble Magnolia Gift Bunch",
+    "description": "(Veg preparation) Hand Crafted Bonbons+Marble Magnolia Assortment Gift Hamper",
+    "category": "Premium Hampers · Gift Sets",
+    "price": 2957,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjeo7-sinumk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjeo7-th21wc.webp"
+   },
+   {
+    "name": "Sage Delight Divine Bunch",
+    "description": "Sage Treasure Box+Premium Chocolate Bars",
+    "category": "Premium Hampers · Gift Sets",
+    "price": 3495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjf2b-pggxyt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjf2b-9t609d.webp"
+   },
+   {
+    "name": "Irish Festive Bunch",
+    "category": "Premium Hampers · Gift Sets",
+    "price": 5377,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjf4c-0w5mso.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjf4c-0w13rv.webp"
+   },
+   {
+    "name": "Magnolia Grand Gift Bunch",
+    "description": "Hand Crafted Bonbons+Magnolia Gourmet Gift Hamper",
+    "category": "Premium Hampers · Gift Sets",
+    "price": 6253,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjf6n-92cn7l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjf6n-pp7esd.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Magnolia Choco Divine Gift Bunch",
+    "description": "Hazelnut Choco (Mini)+Hazelnut Rocher+Magnolia Praline Chocolate Box (10 Pieces)",
+    "category": "Premium Hampers · Gift Sets",
+    "price": 1800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjfnt-39m23d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjfnt-9tbund.webp"
+   },
+   {
+    "name": "Marble Irish Assortment Gift Hamper",
+    "description": "(veg preparation) 1 Cheese Crackers+1 Salty Cookies (1 Piece)+1 Desi Ghee Atta Cookies (1 Piece)+1 Blueberry Loaf+1 Super Seed Mixture",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 1619,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjfol-j2aej9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjfol-dbp13u.webp"
+   },
+   {
+    "name": "Marble Irish Celebration Gift Hamper",
+    "description": "1 Beetroot Lavash+1 Chilli Lavash+1 Blueberry Loaf+1 Fruit Jelly+1 Super Seed Mixture",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 1538,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjfpa-x9jz54.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjfpa-0nbkfk.webp"
+   },
+   {
+    "name": "Marble Sage Celebration Gift Hamper",
+    "description": "1 Cheese Crackers+Salty Cookie (1 Piece)+1 Chilli Lavash+1 Super Seed Mixture+1 Hamper (1 Box)+Vanilla Cake (300 g)",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 1543,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjfvy-mvvfxq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjfvy-6u5mxj.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Marble Sage Delight Gift Set",
+    "description": "1 Beetroot Lavash+1 Chilli Lavash+1 Black Pepper Lavash+1 Orange & Cranberry Choco (Mini)",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 1119,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjg6o-fr547t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjg6o-871veq.webp"
+   },
+   {
+    "name": "Marble Magnolia Festive Gift Hamper",
+    "description": "Chocolate Cookie (Small, 1 Piece)+Pista Biscotti (1 Piece)+Autumn Spiced Almond Dragée+Espresso Dragée+Banana Walnut Loaf",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 1952,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjg5w-o73er3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjg5w-ub6zor.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Marble Magnolia Gift Hamper",
+    "description": "Espresso Dragée + Hazelnut Gianduja Dragée + Almond Rocher + Sugar Free Atta Cookie + Super Seed Mixture + Re-Usable Hamper Box 9.5*9.5",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 2315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjg6v-v9yh5r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjg6v-tehogu.webp"
+   },
+   {
+    "name": "Marble Magnolia Assortment Gift Hamper",
+    "description": "Hazelnut Choco+Orange & Cranberry Choco+Autumn Spiced Almond Dragee+Cranberry Dragee+Hazelnut Rocher",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 2152,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjgbi-3cdxe4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjgbi-lbdrd8.webp"
+   },
+   {
+    "name": "Marble Sage Festive Gift Hamper",
+    "description": "1 Cheese Crackers+1 Fruit Jelly+1 Fruit Jelly - Blood Orange+1 Autumn Spiced Almonds Dragée+1 Hazelnut Choco-Mini'a+Hamper Box 9.5*9.5",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 2419,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjgph-07xa31.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjgph-8wf73o.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Marble Sage Assortment Gift Hamper",
+    "description": "Salty Cookies (1 Piece)+Desi Ghee Atta Cookies (1 Piece)+Choco Chip Cookies (1 Piece)+1 Fruit Jelly+1 Blood Orange Fruit Jelly+1 Super Seed Mixture",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 1929,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjgt7-w9qby8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjgt7-sl0kys.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Marble Irish Delight Gift Set",
+    "description": "(veg preparation) 1 Cheese Crackers+1 Salty Cookies (1 Piece)+Sugar Free Atta Cookies (1 Piece)+1 Autumn Spiced Almonds Dragee+1 Pistachio Dragee+1 Super Seed Mixture",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 2405,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjgqk-rxu8gi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjgqk-6wyl9p.webp"
+   },
+   {
+    "name": "Marble Irish Divine Gift Hamper",
+    "description": "(veg preparation) 1 Autumn Spiced Almonds Dragée+1 Hazelnut Gianduja Dragée+1 Espresso Dragée+1 Super Seed Mixture+1 Fruit Jelly+1 Fruit Jelly (Blood Orange)",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 2667,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjguv-1eim2m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjguv-ehyiho.webp"
+   },
+   {
+    "name": "Marble Magnolia Delight Gift Set",
+    "description": "Hazelnut Cookies+Cranberry Shortbread Cookies (1 Piece)+Hazelnut Choco (Mini)+English Short Bread Cookies (1 Piece)",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 1705,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhe1-p099rd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhe1-3hy127.webp"
+   },
+   {
+    "name": "Magnolia Chocolate Bliss Hamper Box",
+    "description": "Espresso Dragee+Cranberry Dragee+Autumn Spiced Almonds Dragee+Hazelnut Gianduja Dragee+Orange Cranberry Choco Minis+Hazelnut Choco Minis (1400 g)",
+    "category": "Premium Hampers · Small Hamper Boxes",
+    "price": 3278,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhe8-to139l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhe8-4m1lw8.webp"
+   },
+   {
+    "name": "Peony Belgian Truffle Chocolate Box",
+    "description": "Hand-crafted with care, this gourmet delicacy features flavors like Crunchy Nutella, White Chocolate & Raspberry, Dark Chocolate & Vanilla Ganache, Salted Caramel, and Caribbean Coconut.",
+    "category": "Chocolates",
+    "price": 1895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhd0-svredj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhd0-g9ycoc.webp"
+   },
+   {
+    "name": "Magnolia Praline Chocolate Box",
+    "description": "A delectable assortment of moulded dark and milk chocolate filled with roasted almonds, raisins, and cranberries.",
+    "category": "Chocolates",
+    "price": 810,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhe0-xedb7b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhe0-gw4ypn.webp"
+   },
+   {
+    "name": "Almond Rocher",
+    "description": "Indulge in our crispy almond clusters dipped in smooth dark chocolate for a delightful blend of texture and taste.",
+    "category": "Chocolates",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhxw-iog9mu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhxw-krbfth.webp"
+   },
+   {
+    "name": "IRIS Praline Chocolates",
+    "description": "Artisanal chocolates enfold divine roasted nuts to create our signature moulded pralines. From the youngest member of the family to those youngest at heart, these moulded pralines are perfectly tempered to perfection.",
+    "category": "Chocolates",
+    "price": 1600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjji0v-iidyf2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjji0v-s1j6yh.webp"
+   },
+   {
+    "name": "Hazelnut Choco (Mini)",
+    "description": "Discover the elegance of creamy milk chocolate studded with crunchy hazelnuts, perfect for a rich, nutty experience.",
+    "category": "Chocolates",
+    "price": 371,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhxy-iq2qtw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhxy-k56s5c.webp"
+   },
+   {
+    "name": "Hazelnut Gianduja Dragee",
+    "description": "Rich, smooth gianduja paired with roasted hazelnuts and coated in luscious couverture chocolate, offering a luxurious nutty experience.",
+    "category": "Chocolates",
+    "price": 715,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhz1-1izul8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjhz1-8m8e7y.webp"
+   },
+   {
+    "name": "Premium Chocolate Bars",
+    "description": "Indulge in an exceptional range of chocolate bars, including the bold Grand Cru, fruity Pistachio and Raspberry, smooth Crispy Vanilla, tropical Caribbean Coconut, nutty Almond Gianduja, and zesty Orange Hazelnut. Each bar is a masterpiece of flavor and craftsmanship.",
+    "category": "Chocolates",
+    "price": 805,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjicd-sod45b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjicd-60trrs.webp"
+   },
+   {
+    "name": "Hand Crafted Bonbons (12 Pieces)",
+    "description": "A curated collection of artisanal bonbons, featuring raspberry and balsamic caramel, milk chocolate and hazelnut, pistachio praline and almond gianduja. Each bonbon is meticulously crafted for a luxurious, flavorful experience.",
+    "category": "Chocolates",
+    "price": 805,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjik8-evvvr1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjik8-fyv67o.webp"
+   },
+   {
+    "name": "Orange & Cranberry Choco (Mini)",
+    "description": "Savor the bold richness of dark chocolate as it mingles with the bright zest of cranberries and the subtle sweetness of candied orange, delivering a symphony of flavours in every bite.",
+    "category": "Chocolates",
+    "price": 371,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjiht-smxvl7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjiht-jkyaby.webp"
+   },
+   {
+    "name": "Autumn Spiced Almonds Dragee",
+    "description": "Crunchy roasted almonds enveloped in velvety milk chocolate, dusted with a blend of warm autumn spices for a seasonal indulgence.",
+    "category": "Chocolates",
+    "price": 405,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjirh-reb0vr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjirh-brg1c6.webp"
+   },
+   {
+    "name": "Pistachio Dragee",
+    "description": "Crisp pistachios encased in creamy festive chocolate for a perfect balance of nutty and sweet.",
+    "category": "Chocolates",
+    "price": 715,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjirp-ecj8mj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjirp-d1zxai.webp"
+   },
+   {
+    "name": "Espresso Dragee",
+    "description": "Bold roasted espresso beans wrapped in rich dark chocolate, delivering an intense coffee chocolate fusion experience.",
+    "category": "Chocolates",
+    "price": 405,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjix4-zhc29s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjix4-r016q1.webp"
+   },
+   {
+    "name": "Cranberry Dragee",
+    "description": "Tart cranberries dipped in silky chocolate, creating a vibrant contrast of fruity and creamy flavors.",
+    "category": "Chocolates",
+    "price": 405,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjiya-peeg42.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjiya-kz769t.webp"
+   },
+   {
+    "name": "Hazelnut Rocher",
+    "category": "Chocolates",
+    "price": 715,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjj7d-ecuxp9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjj7d-0uc7mh.webp"
+   },
+   {
+    "name": "Super Seed Mixture",
+    "description": "Healthy mixture of seeds tossed with himalayan pink salts.",
+    "category": "Chocolates",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjj6n-melfz0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjj6n-079t1e.webp"
+   },
+   {
+    "name": "Mandarin Orange",
+    "description": "Sweet and tangy jelly made with blood orange puree, pectin and sugar.",
+    "category": "Chocolates",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjje1-fc77s1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjje1-bajrwp.webp"
+   },
+   {
+    "name": "Fresh Fruit Gateaux Grande Cake (1 kg)",
+    "description": "Fresh fruit cake made with vanilla sponge, fresh fruits and fresh cream.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 1650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjjgv-2vjll3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjjgv-kr7rsf.webp"
+   },
+   {
+    "name": "Chocolate Truffle Cake (1 kg)",
+    "description": "(veg preparation) Classic chocolate cake made with alternate layers of chocolate sponge and chocolate ganache.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 1550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjjp4-yvoe0t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjjp4-3dla0u.webp"
+   },
+   {
+    "name": "Crackle Grande Cake (1 kg)",
+    "description": "Sugar and spice special chocolate pastry made with chocolate sponge, chocolate ganache, rice krispies and topped with milk chocolate glaze.",
+    "category": "Cakes · Cakes (1 kg)",
+    "price": 1850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjjzr-2ubtke.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjjzr-b8ufmk.webp"
+   },
+   {
+    "name": "Chocolate Truffle Cake Petite (500 g)",
+    "description": "(veg preparation) Classic chocolate cake made with alternate layers of chocolate sponge and chocolate ganache.",
+    "category": "Cakes · Cakes (500 g)",
+    "price": 800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjk4b-1bax0b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjk4b-d0akjd.webp"
+   },
+   {
+    "name": "Fresh Fruit Gateaux Petite (500 g)",
+    "description": "Fresh fruit made with vanilla sponge, fresh fruits and fresh cream.",
+    "category": "Cakes · Cakes (500 g)",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjk5i-mgos1g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjk5i-2gnqyl.webp"
+   },
+   {
+    "name": "Hazelnut and Cream Cake (500 g)",
+    "description": "Vanilla sponge, hazelnut cream and roasted hazelnut.",
+    "category": "Cakes · Cakes (500 g)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjk5p-6xql76.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjk5p-3qt33j.webp"
+   },
+   {
+    "name": "Crackle Petite (500 g)",
+    "description": "Sugar and spice special chocolate cake made with chocolate sponge, chocolate ganache, rice crispies and topped with milk chocolate glaze.",
+    "category": "Cakes · Cakes (500 g)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjklk-jefy26.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjklk-y7s4sz.webp"
+   },
+   {
+    "name": "Soft Chocolate Cake Petite (500 g)",
+    "description": "Chocolate mousse layered between chocolate sponge and coated with nutella, chocolate and cheese frosting.",
+    "category": "Cakes · Cakes (500 g)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjkm3-8dg8w2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjkm3-v3r3si.webp"
+   },
+   {
+    "name": "Blueberry Cheese Cake Petite (500 g)",
+    "description": "(veg preparation) Cold cheese cake made with cream cheese, sugar, lemon juice, orange zest, gelatin and fresh cream on the biscuit base, topped with blueberry compote.",
+    "category": "Cakes · Cakes (500 g)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjkn0-0rb4l8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjkn0-xe5172.webp"
+   },
+   {
+    "name": "Eggless Blueberry Loaf",
+    "description": "Eggless buttery and spongy cake baked with blueberry compote.",
+    "category": "Cakes · Dry Cakes",
+    "price": 333,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjkmw-b4e7su.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjkmw-2e70p2.webp"
+   },
+   {
+    "name": "Eggless Walnut Loaf",
+    "description": "Dense chocolate and walnut loaf, perfect coffee accompaniment.",
+    "category": "Cakes · Dry Cakes",
+    "price": 333,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjl41-iiocs8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjl41-plgphz.webp"
+   },
+   {
+    "name": "Banana Walnut Loaf",
+    "description": "Special, Dense and moist cake made with bananas, walnuts and jaggery.",
+    "category": "Cakes · Dry Cakes",
+    "price": 333,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjl5a-z661r7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjl5a-015ojv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chocolate Loaf",
+    "description": "Moist and dense chocolate cake made with melted chocolate and butter.",
+    "category": "Cakes · Dry Cakes",
+    "price": 333,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjl8q-j2p99o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjl8q-72xpe0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Banana Walnut Slice",
+    "description": "Banana and walnut cake. Made with fresh banana and walnuts.",
+    "category": "Cakes · Dry Cakes",
+    "price": 124,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlfg-3je4ci.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlfg-hixtqb.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lavender Blueberry Bento Cake",
+    "description": "Lavender sponge, blueberry compote and cream cheese frosting.",
+    "category": "Bento Cakes · Independence Day Special",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlk3-h0v125.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlk3-j9o0nv.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pistachio Blueberry Bento Cake",
+    "description": "Pistachio sponge, raspberry confit and pistachio cream.",
+    "category": "Bento Cakes · Independence Day Special",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlmo-1a63oj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlmo-nnaplh.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Moist Truffle Pastry",
+    "description": "(Veg preparation) Classic chocolate pastry made with alternate layers of chocolate sponge and chocolate ganache.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlop-6k2z00.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlop-tzyq2w.webp"
+   },
+   {
+    "name": "Fresh Pineapple Pastry",
+    "description": "Eggless pastry made with vanilla sponge, fresh pineapple and fresh cream.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlv4-lw9ypz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlv4-jh1vi1.webp"
+   },
+   {
+    "name": "Chocolate Crackle Pastry",
+    "description": "(Veg preparation) Chocolate crackle pastry made with chocolate sponge, chocolate ganache, rice crispies and topped with milk chocolate glaze.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlz0-zumycj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjlz0-xw6b9p.webp"
+   },
+   {
+    "name": "Biscoff Cheesecake (100 grams)",
+    "description": "Eggless cream cheese mousse delicately balanced with spiced biscoff butter.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjm4k-4c24bu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjm4k-448j2k.webp"
+   },
+   {
+    "name": "Black Forest Pastry",
+    "description": "Made with chocolate sponge, whipped chocolate ganache, vanilla cream and sour cherry compote.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjm58-t1g74g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjm58-7if2np.webp"
+   },
+   {
+    "name": "Tiramisu Pastry (110 Grams)",
+    "description": "Italian delicacy is made mascarpone cheese mousse and coffee sponge soaked in espresso contains alcohol.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmd4-004arr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmd4-eo082o.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Soft Chocolate Pastry",
+    "description": "(Veg preparation) Chocolate mousse layered between chocolate sponge and coated with Nutella, chocolate and cheese frosting.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmf2-463kwa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmf2-vobbqv.webp"
+   },
+   {
+    "name": "Blueberry Cream Cheese Pastry",
+    "description": "(veg preparation) Cold cheese cake made with cream cheese, sugar, lemon juice, orange zest, gelatin and fresh cream on the biscuit base, topped with blueberry compote.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmku-x15wnh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmku-pzljj3.webp"
+   },
+   {
+    "name": "Banoffee",
+    "description": "Heavenly combination of salted caramel sauce, fresh bananas and whipped cream on biscuit base.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmlh-qqso4q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmlh-o1a3jf.webp"
+   },
+   {
+    "name": "Brownie Chocolate Sundae (140 grams)",
+    "description": "Chocolate mousse is sandwiched with brownie cubes.",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmux-9x2esr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmux-yg9cxx.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rose and Pistachio (Gluten Free)",
+    "description": "Gluten free pastry made with pistachios sponge, pistachios . and rose and white chocolate ganache (100 Grams).",
+    "category": "Pastries, Brownies & Croissant · Pastries",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmvb-h4uzub.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmvb-g7y9z7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Eggless Chocolate Chip Brownie",
+    "description": "(Veg preparation) Classic chocolate chip brownie made with almond flour, chocolate chips, butter and sugar.",
+    "category": "Pastries, Brownies & Croissant · Brownies",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmzg-oozf6j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjmzg-p8696v.webp"
+   },
+   {
+    "name": "Chocolate Fudge Brownie",
+    "description": "Fudgy brownie made with dark chocolate, eggs, sugar and refined flour.",
+    "category": "Pastries, Brownies & Croissant · Brownies",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjn0f-20jbud.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjn0f-zgap91.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Eggless Walnut Brownie",
+    "description": "Eggless brownie is made with butter, icing sugar, melted chocolate, flour, walnuts and milk.",
+    "category": "Pastries, Brownies & Croissant · Brownies",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnb4-lhftfw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnb4-0y9okg.webp"
+   },
+   {
+    "name": "Eggless Cookie Brownie",
+    "description": "Made with chocolate chips cookie dough and eggless brownie mixture.",
+    "category": "Pastries, Brownies & Croissant · Brownies",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnbk-esac1v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnbk-4t7y9g.webp"
+   },
+   {
+    "name": "Oreo cookie Brownie",
+    "category": "Pastries, Brownies & Croissant · Brownies",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnlq-cmdwej.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnlq-cs8yl1.webp"
+   },
+   {
+    "name": "Chocolate Croissant",
+    "description": "A croissant for chocolate lovers.",
+    "category": "Pastries, Brownies & Croissant · Croissant",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnuc-lityii.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnuc-kq0f0o.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Plain Croissant",
+    "description": "Flaky and buttery made with laminated dough.",
+    "category": "Pastries, Brownies & Croissant · Croissant",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnuw-3p5qkj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnuw-2y4113.webp"
+   },
+   {
+    "name": "Almond Croissant",
+    "description": "Rich almond croissant with almond filling and topped with fresh almonds.",
+    "category": "Pastries, Brownies & Croissant · Croissant",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnyi-qbfu8p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjnyi-tca2ak.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cheese Croissant",
+    "description": "Fresh and flaky croissant with cheese filling.",
+    "category": "Pastries, Brownies & Croissant · Croissant",
+    "price": 170,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjo6t-nffkmn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjo6t-laoyo8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cinnamon Roll",
+    "description": "Classic roll with cream cheese and cinnamon filling.",
+    "category": "Sweet Treats · Danish",
+    "price": 172,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjobf-m2dls3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjobf-4upl2b.webp"
+   },
+   {
+    "name": "Blueberry Danish Pastry",
+    "description": "Soft and flaky danish pastry made with blueberry compote.",
+    "category": "Sweet Treats · Danish",
+    "price": 172,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjobb-cvkfw5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjobb-tqmlsi.webp"
+   },
+   {
+    "name": "Sugar Doughnut",
+    "description": "Super soft and spongy doughnuts coated with sugar.",
+    "category": "Sweet Treats · Doughnuts",
+    "price": 124,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjofg-d5l2mq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjofg-fdrxon.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chocolate Doughnut",
+    "description": "Doughnuts for chocolate lovers.",
+    "category": "Sweet Treats · Doughnuts",
+    "price": 143,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjomv-z77a9i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjomv-u3zzri.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Nutella Doughnut",
+    "description": "Filled with nutella hazelnut filling ,dipped in milk chocolate and toasted hazelnuts.",
+    "category": "Sweet Treats · Doughnuts",
+    "price": 143,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjorn-6xa178.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjorn-3twwl8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chocolate Fudge Macaron",
+    "description": "Macarons are made with almond flour, chocolate ganache, icing sugar and egg white coloured as per requirement.",
+    "category": "Sweet Treats · Macarons",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjoul-d3wy3s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjoul-oavclu.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pistachio Macarons",
+    "description": "Macaron shell sandwich rich pistachios nameleka.",
+    "category": "Sweet Treats · Macarons",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjowp-i343u9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjowp-fjtykp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hazelnut Macaron",
+    "description": "Macarons are made with almond flour, hazelnut ganache, icing sugar and egg white coloured as per requirement.",
+    "category": "Sweet Treats · Macarons",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjp5b-pef4ay.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjp5b-awxoom.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Blueberry Muffin",
+    "description": "Soft and tangy blueberry filled muffin.",
+    "category": "Sweet Treats · Muffins",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpdm-ijwnsm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpdm-l4pj0o.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Walnut Muffin",
+    "description": "Classic muffin made with toasted walnuts.",
+    "category": "Sweet Treats · Muffins",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpgp-88veds.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpgp-izh6ai.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rich Chocolate Muffin",
+    "description": "Chocolate muffins filled with chocolate ganache.",
+    "category": "Sweet Treats · Muffins",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpj2-ppl1yn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpj2-qawh80.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Vanilla Cream Roll (2 Pieces)",
+    "category": "Sweet Treats · Cream Rolls",
+    "price": 143,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpl1-p1emym.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpl1-pnavyt.webp"
+   },
+   {
+    "name": "Chocolate Cream Roll Combo",
+    "description": "Pair of cream roll filled with chocolate butter cream.",
+    "category": "Sweet Treats · Cream Rolls",
+    "price": 143,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpui-l9umkw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpui-opead8.webp"
+   },
+   {
+    "name": "Sour Dough Bread",
+    "description": "Crusty sour dough bread made with high hydration and slow fermentation.",
+    "category": "The Sourdough Specials",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpwv-2euddh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjpwv-kzvtqb.webp"
+   },
+   {
+    "name": "Olive & Herb Sourdough",
+    "description": "Crusty bread made wheat flour, black olives and aromatic herbs.",
+    "category": "The Sourdough Specials",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjq0r-mealek.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjq0r-63zweh.webp"
+   },
+   {
+    "name": "Garlic and Cheese Sourdough",
+    "description": "Roasted garlic and cheddar cheese bread made with natural yeast.",
+    "category": "The Sourdough Specials",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjq49-46p57o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjq49-ua04v6.webp"
+   },
+   {
+    "name": "Multigrain Sourdough",
+    "description": "Seeded sourdough bread.",
+    "category": "The Sourdough Specials",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqeb-deh15t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqeb-zzpjgv.webp"
+   },
+   {
+    "name": "Rye Sourdough",
+    "description": "Made with rye ,wholewheat and refined flour.",
+    "category": "The Sourdough Specials",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqi7-a78hkw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqi7-owlddq.webp"
+   },
+   {
+    "name": "Hazelnut Eclair",
+    "description": "Classic choux pastry filled with hazelnut cream, milk chocolate and roasted hazelnuts.",
+    "category": "Tart and Cupcakes",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqkq-rjhzy6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqkq-765p09.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lemon Tart",
+    "description": "Tangy lemon curd made with egg, sugar and lemon juice is filled in the sweet tart shell.",
+    "category": "Tart and Cupcakes",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqsl-q7amas.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqsl-lacttv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Apple and Almond Tart",
+    "description": "Sweet tart shell is filled with almond cream and fresh apples, baked in the oven.",
+    "category": "Tart and Cupcakes",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqun-6zxk2u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjqun-pvpyjp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Coffee Éclair",
+    "description": "Choux pastry with chocolate cream and chocolate ganache.",
+    "category": "Tart and Cupcakes",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjrb1-dqa7pg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjrb1-w53j1l.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Belgian Chocolate Cup Cake",
+    "description": "Chocolate cupcake is filled with chocolate cream and frosted with chocolate ganache.",
+    "category": "Tart and Cupcakes",
+    "price": 175,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjras-g2l7qj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjras-xdtfym.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "French Heart (200 grams)",
+    "description": "Flaky and light puff pastry hearts made with almond powder, coffee and sugar.",
+    "category": "Cookies",
+    "price": 376,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjrgy-t3qgd2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjrgy-b7a4d7.webp"
+   },
+   {
+    "name": "Cheese Straw",
+    "description": "Laminated puff pastry with spicy cheese.",
+    "category": "Cookies",
+    "price": 286,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjruh-r00hgy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjruh-zpt6e7.webp"
+   },
+   {
+    "name": "Almond Biscotti (110 grams)",
+    "description": "Thinly sliced almond biscuits, twice baked.",
+    "category": "Cookies",
+    "price": 333,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjrv0-uf2g2k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjrv0-azohv0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bistick Almond (220 g, 1 Piece)",
+    "description": "Bistick almond (250 g, 1 piece).",
+    "category": "Cookies",
+    "price": 333,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjrv8-lfbnh5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjrv8-rjjqsh.webp"
+   },
+   {
+    "name": "English Shortbread Cookies (1 Tin, 160 grams)",
+    "description": "Made with finest ingredients.",
+    "category": "Cookies",
+    "price": 381,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsdg-h0js7c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsdg-kqjui6.webp"
+   },
+   {
+    "name": "Bistick Cashewnut (220 g, 1 Piece)",
+    "description": "Bistick cashew nut (250 g, 1 piece).",
+    "category": "Cookies",
+    "price": 333,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsd9-q9e2eo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsd9-o4kdk2.webp"
+   },
+   {
+    "name": "Pista Biscotti (100 grams)",
+    "description": "Pista biscotti sliced thinly and baked twice.",
+    "category": "Cookies",
+    "price": 333,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsd6-s3rx29.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsd6-z30yll.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grandma Jam Cookies (200 grams)",
+    "description": "Melt in mouth strawberry jam cookies, grand ma's recipe.",
+    "category": "Cookies",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsjl-4rhy1i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsjl-8af7x3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Multigrain Crackers (150 g)",
+    "description": "Crisp, savory crackers made from a nourishing mix of grains and seeds. Lightly salted and perfectly baked.",
+    "category": "Cookies",
+    "price": 357,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsr9-ytg4l2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsr9-pkbjr4.webp"
+   },
+   {
+    "name": "Cheese Crackers (100 grams)",
+    "description": "Cheddar cheese and cheese flakes savoury delicacy.",
+    "category": "Cookies",
+    "price": 262,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjssn-vjkrmq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjssn-7hnl1d.webp"
+   },
+   {
+    "name": "Small Choco Chip Cookies (100 grams)",
+    "description": "Choco chip cookies made with brown sugar, coconut and almond powder.",
+    "category": "Cookies",
+    "price": 286,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsta-p4ksq7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjsta-cixqis.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Choco Fudge Cookies (1 Tin, 160 grams)",
+    "description": "Chocolate fudge cookies made with chocolate chunks and melted chocolate.",
+    "category": "Cookies",
+    "price": 381,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjt9a-9kwlkt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjt9a-q79zpv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Garlic Toast",
+    "description": "Perfect evening snack made with garlic, butter and French bread.",
+    "category": "Cookies",
+    "price": 190,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjt8x-5iraov.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjt8x-h5n1mi.webp"
+   },
+   {
+    "name": "Sugar Free Atta Cookies (130 grams)",
+    "description": "Sugarfree atta cookies made with desi ghee, sooji and wheat flour.",
+    "category": "Cookies",
+    "price": 262,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjter-u313xi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjter-2ogpi2.webp"
+   },
+   {
+    "name": "Hazelnut Cookies (1 Tin, 160 grams)",
+    "description": "Short and crumbly cookies made with hazelnut flour and coffee powder.",
+    "category": "Cookies",
+    "price": 381,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjtp8-ly79xj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjtp8-vn2opc.webp"
+   },
+   {
+    "name": "Almond Florentine (150 g)",
+    "description": "Delicate, thin almond crisps coated with caramelized sugar and baked until perfectly golden.",
+    "category": "Cookies",
+    "price": 405,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjtpy-n07u7b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjtpy-ge5wwh.webp"
+   },
+   {
+    "name": "Pecan Oat Cookies (150 g)",
+    "description": "A wholesome blend of crunchy pecans and hearty oats, baked to golden perfection. These cookies are lightly sweet, buttery, and rich in texture.",
+    "category": "Cookies",
+    "price": 405,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjtqi-pqu3uw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjtqi-y3k8eg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Salty Cookies (100 grams)",
+    "description": "Roasted cumin cookies made with curd and butter.",
+    "category": "Cookies",
+    "price": 238,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjtuh-cuure2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjtuh-cpbiv8.webp"
+   },
+   {
+    "name": "Cranberry Shortbread Cookies (1 Tin, 160 grams)",
+    "description": "Classic cookies made with butter, sugar and cranberries.",
+    "category": "Cookies",
+    "price": 381,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjju4s-b7npi0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjju4s-ks8o12.webp"
+   },
+   {
+    "name": "Lavash Red Chilli (75 g)",
+    "description": "Chilli flavoured Lavache, much healthy option against chips and nachos.",
+    "category": "Lavash",
+    "price": 186,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjju7k-h43m3m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjju7k-tx4rq2.webp"
+   },
+   {
+    "name": "Lavash Black Pepper (75 g)",
+    "description": "Black pepper flavoured Lavache, much healthy option against chips.",
+    "category": "Lavash",
+    "price": 186,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjudp-t0p3jh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjudp-39khgq.webp"
+   },
+   {
+    "name": "Lavash Spinach (75 g)",
+    "description": "Perfect party snack, made with spinach puree and wheat flour.",
+    "category": "Lavash",
+    "price": 186,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjuhm-fxtzpw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjuhm-cbjkz9.webp"
+   },
+   {
+    "name": "Lavash Beetroot (75 g)",
+    "description": "Perfect party snack, made with beetroot pure and wheat flour.",
+    "category": "Lavash",
+    "price": 186,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjulr-h5imx1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjulr-iogshv.webp"
+   },
+   {
+    "name": "Chicken Keema Puff",
+    "description": "Juicy chicken tikka and cheese in flaky pastry.",
+    "category": "Snacks",
+    "price": 143,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjunh-owzkt9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjunh-ldwzqt.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Patty",
+    "description": "Mixed vegetables in a flaky buttery pastry.",
+    "category": "Snacks",
+    "price": 105,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjuze-ncyw6h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjuze-gxubof.webp"
+   },
+   {
+    "name": "Chilli Chicken Roll",
+    "description": "Puff pastry wraps with juicy chicken chilli filling.",
+    "category": "Snacks",
+    "price": 214,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjuzv-hznyu5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjuzv-0u4d13.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Paneer Roll",
+    "description": "Yummy chilli paneer filling in a puff pastry wrap.",
+    "category": "Snacks",
+    "price": 214,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjv1l-3wqasa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjv1l-bf4k7t.webp"
+   },
+   {
+    "name": "Chicken Salad Sandwich",
+    "description": "Creamy chicken salad sandwich in foccasia bread.",
+    "category": "Sandwiches",
+    "price": 238,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjv5x-lv3tar.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjv5x-0fcesc.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spinach & Corn Sandwich",
+    "description": "Creamy spinach, corn and cottage cheese filling in multigrain panini bread.",
+    "category": "Sandwiches",
+    "price": 238,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjvht-t58rdk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjvht-wvwz6y.webp"
+   },
+   {
+    "name": "Spicy Paneer Roll",
+    "description": "Spicy paneer sub roll made with spicy paneer and vegetable filling.",
+    "category": "Sandwiches",
+    "price": 214,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjvio-fcf7r1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjvio-jkav3y.webp"
+   },
+   {
+    "name": "Grilled Vegetable and Mushroom Sandwich",
+    "category": "Sandwiches",
+    "price": 238,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjvk4-q4d9u6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjvk4-mpm0ua.webp"
+   },
+   {
+    "name": "Neapolitan Pizza Base (12 inches)",
+    "description": "Refined flour, fresh yeast, salt, semolina and water.",
+    "category": "Breads and Buns",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjvy0-jdxkp9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjvy0-z6thwr.webp"
+   },
+   {
+    "name": "Herb Olive & Tomato Focaccia Bread",
+    "description": "Italian bread made with olives, cherry tomatoes and olive oil.",
+    "category": "Breads and Buns",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjw3i-5dqluz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjw3i-i22npb.webp"
+   },
+   {
+    "name": "Burger Bun (Pack of 4)",
+    "description": "Classic burger buns topped with sesame seeds.",
+    "category": "Breads and Buns",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjw8p-9vekha.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjw8p-p7se15.webp"
+   },
+   {
+    "name": "Multi Grainex Bread",
+    "description": "Sugar and special multigrain bread, made with combination healthy grains and flours.",
+    "category": "Breads and Buns",
+    "price": 125,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjwae-y98yvp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjwae-ghn1s6.webp"
+   },
+   {
+    "name": "Masala Cheese Bread",
+    "description": "Classic onion & tomato masala bread topped with cheese.",
+    "category": "Breads and Buns",
+    "price": 175,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjwkd-2g3qpa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjwkd-av3nps.webp"
+   },
+   {
+    "name": "Pao Bun (Pack of 6)",
+    "description": "Fresh and soft buns made with refined flour.",
+    "category": "Breads and Buns",
+    "price": 85,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjwov-rqbllf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjwov-h8tmnx.webp"
+   },
+   {
+    "name": "Whole Wheat Atta Bread",
+    "description": "Made entirely with whole wheat flour.",
+    "category": "Breads and Buns",
+    "price": 115,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjwsr-5y9qq0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjwsr-iwqc2l.webp"
+   },
+   {
+    "name": "Whole Wheat Oat Bread",
+    "description": "Fresh and spongy oat bread made with whole wheat flour and rolled oats.",
+    "category": "Breads and Buns",
+    "price": 115,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxaa-t5tkvp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxaa-6pwvw2.webp"
+   },
+   {
+    "name": "Small Muffin (Pack of 5)",
+    "description": "Tea time muffin, combination of walnut, chocolate and almond.",
+    "category": "Breads and Buns",
+    "price": 190,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjx9s-x0tqsb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjx9t-ilww7p.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Small Crossant (Pack of 5)",
+    "description": "French classic, pack of flaky and buttery croissant.",
+    "category": "Breads and Buns",
+    "price": 190,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxqa-iz4q8d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxqa-t69zas.webp"
+   },
+   {
+    "name": "White Bread (Full)",
+    "description": "Soft and freshly made with the finest ingredients.",
+    "category": "Breads and Buns",
+    "price": 110,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxrb-lqe50d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxrb-3x31ad.webp"
+   },
+   {
+    "name": "Dinner Roll (Pack of 4)",
+    "description": "Dinner rolls made with refined flour, perfect accompaniment for dinner.",
+    "category": "Breads and Buns",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxtg-txsfi3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxtg-z82bt2.webp"
+   },
+   {
+    "name": "Subway Multigrain Bread (Pack of 2)",
+    "description": "Multigrain subway bread, fresh and soft.",
+    "category": "Breads and Buns",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxvg-gnf8go.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjxvg-obrzz3.webp"
+   },
+   {
+    "name": "Garlic Bread",
+    "description": "White bread enhanced with roasted garlic.",
+    "category": "Breads and Buns",
+    "price": 125,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjy67-spfztz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjy67-0qqx6d.webp"
+   },
+   {
+    "name": "Brown Bread",
+    "description": "Healthy brown bread made whole wheat flour and wheat bran.",
+    "category": "Breads and Buns",
+    "price": 70,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjyax-bropu3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/sugar-spice/photos/mwxjjyax-1ja3vl.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 70
+     },
+     {
+      "label": "Full",
+      "price": 110
+     }
+    ]
+   }
+  ]
+ }
+}

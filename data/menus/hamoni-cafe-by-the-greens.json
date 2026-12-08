@@ -1,0 +1,1085 @@
+{
+ "slug": "hamoni-cafe-by-the-greens",
+ "updated_at": "2026-12-06T14:14:33.065+00:00",
+ "data": {
+  "name": "Hamoni : Cafe by the greens",
+  "tagline": "In the midst of chaos, find your calm",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/brand/mx5rbw3s-i9xkty.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/hamonicafeggn/",
+   "google": "https://maps.app.goo.gl/djs3BKbKuxrHtrqW6"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Morning Ritual · Fresh Juices",
+    "match": "Morning Ritual · Fresh Juices"
+   },
+   {
+    "type": "category",
+    "label": "Smoothies",
+    "match": "Drinks (Beverages) · Smoothies"
+   },
+   {
+    "type": "category",
+    "label": "Shakes",
+    "match": "Drinks (Beverages) · Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Spritzers, Sodas & More",
+    "match": "Drinks (Beverages) · Spritzers, Sodas & More"
+   },
+   {
+    "type": "category",
+    "label": "Cold Beverages",
+    "match": "Drinks (Beverages) · Cold Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Soups",
+    "match": "Soups And Salads · Soups"
+   },
+   {
+    "type": "category",
+    "label": "Salads · Greens & Grains",
+    "match": "Soups And Salads · Greens & Grains"
+   },
+   {
+    "type": "category",
+    "label": "Appetisers · Light Plates - Vegetarian",
+    "match": "Appetisers · Light Plates - Vegetarian"
+   },
+   {
+    "type": "category",
+    "label": "Appetisers · Light Plates - Non-vegetarian",
+    "match": "Appetisers · Light Plates - Non-vegetarian"
+   },
+   {
+    "type": "category",
+    "label": "Sushi",
+    "match": "Appetisers · Sushi"
+   },
+   {
+    "type": "category",
+    "label": "Dim Sum",
+    "match": "Appetisers · Dim Sum"
+   },
+   {
+    "type": "category",
+    "label": "Panuozzo",
+    "match": "Between Breads · Panuozzo"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches & Wraps",
+    "match": "Between Breads · Sandwiches & Wraps"
+   },
+   {
+    "type": "category",
+    "label": "Burgers",
+    "match": "Between Breads · Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Pizza",
+    "match": "Pizza & Pasta · Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pizza & Pasta · Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Large Plates · Around The World",
+    "match": "Large Plates · Around The World"
+   },
+   {
+    "type": "category",
+    "label": "Large Plates · Wok & Flame",
+    "match": "Large Plates · Wok & Flame"
+   },
+   {
+    "type": "category",
+    "label": "Large Plates · Indian Table",
+    "match": "Large Plates · Indian Table"
+   },
+   {
+    "type": "category",
+    "label": "Desserts · The Sweet Course",
+    "match": "Desserts · The Sweet Course"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Fresh Valencia Orange Juice",
+    "category": "Morning Ritual · Fresh Juices",
+    "price": 395
+   },
+   {
+    "name": "Fresh Watermelon Juice",
+    "category": "Morning Ritual · Fresh Juices",
+    "price": 345
+   },
+   {
+    "name": "Avocado, Banana & Spinach Smoothie",
+    "category": "Drinks (Beverages) · Smoothies",
+    "price": 455
+   },
+   {
+    "name": "Banana, Chocolate & Peanut Butter Smoothie",
+    "category": "Drinks (Beverages) · Smoothies",
+    "price": 425
+   },
+   {
+    "name": "Berry, Banana & Chia Smoothie",
+    "category": "Drinks (Beverages) · Smoothies",
+    "price": 425
+   },
+   {
+    "name": "Mango & Passionfruit Smoothie",
+    "category": "Drinks (Beverages) · Smoothies",
+    "price": 455
+   },
+   {
+    "name": "Strawberry, Peanut Butter & Banana Smoothie",
+    "category": "Drinks (Beverages) · Smoothies",
+    "price": 425
+   },
+   {
+    "name": "Banana & Salted Caramel Shake",
+    "category": "Drinks (Beverages) · Shakes",
+    "price": 410
+   },
+   {
+    "name": "Belgian Dark Chocolate Shake",
+    "category": "Drinks (Beverages) · Shakes",
+    "price": 410
+   },
+   {
+    "name": "Date & Banana Shake",
+    "category": "Drinks (Beverages) · Shakes",
+    "price": 410
+   },
+   {
+    "name": "Espresso & Nutella Shake",
+    "category": "Drinks (Beverages) · Shakes",
+    "price": 410
+   },
+   {
+    "name": "Madagascar Vanilla Shake",
+    "category": "Drinks (Beverages) · Shakes",
+    "price": 395
+   },
+   {
+    "name": "Berry Fizz",
+    "description": "Cardamom infused mixed berries, ginger ale, sparkling water.",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 345
+   },
+   {
+    "name": "Citrus Cooler",
+    "description": "Orange chunks, mint leaves, ginger beer, soda",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 345
+   },
+   {
+    "name": "Grapefruit Rosemary Fizz",
+    "description": "Rosemary-infused grapefruit, lime, sparkling water.",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 345
+   },
+   {
+    "name": "Masala Coke",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 245
+   },
+   {
+    "name": "Mint Mojito",
+    "description": "Fresh mint, lemon, lime, sparkling water",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 325
+   },
+   {
+    "name": "Passionfruit Soda",
+    "description": "Passionfruit purée, lime, sparkling water.",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 275
+   },
+   {
+    "name": "Picante",
+    "description": "Jalapeño, pineapple, chilli rim.",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xh55f-f8811s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xhjot-eudwyz.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Summer Sands",
+    "description": "Tropical fizzy mix of pineapple, orange, passionfruit, grenadine",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 345
+   },
+   {
+    "name": "Thai Basil Spritz",
+    "description": "Litchi, kaffir lime, thai basil",
+    "category": "Drinks (Beverages) · Spritzers, Sodas & More",
+    "price": 345
+   },
+   {
+    "name": "Kombucha Breathe",
+    "description": "Japanese mint & lemongrass",
+    "category": "Drinks (Beverages) · Cold Beverages",
+    "price": 345
+   },
+   {
+    "name": "Kombucha Stabilise",
+    "description": "Hibiscus, beetroot & moringa",
+    "category": "Drinks (Beverages) · Cold Beverages",
+    "price": 345
+   },
+   {
+    "name": "Clear Broth",
+    "description": "Exotic vegetables, fried garlic, glass noodles, spring onion.",
+    "category": "Soups And Salads · Soups",
+    "price": 395
+   },
+   {
+    "name": "Hot & Sour",
+    "description": "Wild mushroom, silken tofu, crisp scallions.",
+    "category": "Soups And Salads · Soups",
+    "price": 425
+   },
+   {
+    "name": "Super Green Soup",
+    "description": "Broccoli, spinach, green peas & French beans.",
+    "category": "Soups And Salads · Soups",
+    "price": 445
+   },
+   {
+    "name": "Tuscan Minestrone",
+    "description": "Pomodoro tomato, pasta, beans, broccoli, carrot, celery, fresh basil.",
+    "category": "Soups And Salads · Soups",
+    "price": 425
+   },
+   {
+    "name": "Barley Harvest Medley",
+    "description": "Boiled barley, hung curd, orange dressing, onion-tomato jam, fresh mint, fried onion, peanuts.",
+    "category": "Soups And Salads · Greens & Grains",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5ximwv-bo7dvz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xiriq-r9b29k.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Caesar Salad",
+    "description": "Crisp Romaine & Iceberg, herb coated chips, Parmesan shavings, black pepper & oil.",
+    "category": "Soups And Salads · Greens & Grains",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hamoni Power Bowl",
+    "description": "Red & white quinoa, roasted squash, charred cherry tomato, edamame, avocado, kale, pomegranate, feta cheese.",
+    "category": "Soups And Salads · Greens & Grains",
+    "price": 645
+   },
+   {
+    "name": "Hamoni Signature Salad",
+    "description": "Shredded chicken, nuoc cham, mixed leaves, kalamata olives, pickled onion, apple slaw, dried cranberry, coriander.",
+    "category": "Soups And Salads · Greens & Grains",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mediterranean Bowl",
+    "description": "Hummus, quinoa, falafel, chickpeas, tomato, pickled vegetables, arugula, tahini dressing.",
+    "category": "Soups And Salads · Greens & Grains",
+    "price": 635
+   },
+   {
+    "name": "Roasted Squash & Goat Cheese",
+    "description": "Spinach, quinoa, cherry tomatoes, pine nuts, sultanas",
+    "category": "Soups And Salads · Greens & Grains",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xjob3-i8szv7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xjpq7-sasgtf.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Saffron Poached Pear Salad",
+    "description": "Poached pear, roasted beetroot, feta, candied walnut, pumpkin seeds, grapes, mixed leaves.",
+    "category": "Soups And Salads · Greens & Grains",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xig8d-o2xbms.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xiixv-9zukvu.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Thai Crispy Salad",
+    "description": "Peanut dressing, crunchy noodles, lotus stem.",
+    "category": "Soups And Salads · Greens & Grains",
+    "price": 525
+   },
+   {
+    "name": "Bruschetta Board (four Flavours, One Of Each)",
+    "description": "Tomato & Basil; Olive Tapenade; Avocado & Feta; Mushroom & Rocket.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 525
+   },
+   {
+    "name": "Charred Garlic Paneer",
+    "description": "Hung curd, yellow chilli, mint chutney, masala onion.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 575
+   },
+   {
+    "name": "Cheesy Garlic Bread Sticks",
+    "description": "Mozzarella, cheddar, marinara",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 475
+   },
+   {
+    "name": "Fries (classic Salted)",
+    "description": "Classic salted or Peri-Peri, served crispy.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 395
+   },
+   {
+    "name": "Fries (peri-peri)",
+    "description": "Classic salted or Peri-Peri, served crispy.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 395
+   },
+   {
+    "name": "Fries (truffle Parmesan)",
+    "description": "Classic salted or Peri-Peri, served crispy.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 490
+   },
+   {
+    "name": "Hamoni Mezze",
+    "description": "Spinach falafel, baba ghanoush, garlic labneh, batata harra, tzatziki, pickled vegetables, fresh pita, hummus.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 745
+   },
+   {
+    "name": "Hummus & Pita",
+    "description": "Chickpea hummus, sumac onion, falafel, fresh pita.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 495
+   },
+   {
+    "name": "Kungpao Lotus Stem",
+    "description": "Crispy lotus stem, bell peppers, sautéed onion, roasted peanuts",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 525
+   },
+   {
+    "name": "Nachos",
+    "description": "Crispy nachos, guacamole, sour cream, refried beans, pico de gallo, jalapeño mayo.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 525
+   },
+   {
+    "name": "Pizza Spring Rolls",
+    "description": "Spicy marinara",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 495
+   },
+   {
+    "name": "Sesame Honey Potato",
+    "description": "Crispy potato, sesame, spring onion.",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 525
+   },
+   {
+    "name": "Thai Basil Chilli Paneer",
+    "description": "Bhoria chillies",
+    "category": "Appetisers · Light Plates - Vegetarian",
+    "price": 545
+   },
+   {
+    "name": "Cashew Butter Chicken Tikka",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 575,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Adana",
+    "description": "Minced chicken kebab, king chilli, grilled tomato, sumac onion, pickled vegetables, Turkish pita.",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Schnitzel",
+    "description": "Herb crumb, zaatar labneh, crisp potato, salad.",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish & Chips",
+    "description": "Crumb-fried fish, remoulade, tartare, dill, fries, house salad.",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 645,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Golden Fried Prawns",
+    "description": "Panko fried prawns, lemon, eggs, chilli cantonese tanuki, scallion, sweet chilli sauce",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 875,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Harissa Prawns",
+    "description": "Chargrilled prawns, nduja butter, harissa aioli, tzatziki, herb oil, charred lemon.",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 875,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hamoni Non-veg Mezze",
+    "description": "Chicken skewers, lamb shish kebab, baba ghanoush, garlic labneh, pickled vegetables, hummus, tzatziki, fresh pita.",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 875,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Jerk Chicken Skewers",
+    "description": "Slow-marinated chicken thigh, allspice, cinnamon, fresh thyme, citrus, jerk aioli.",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kung Pao Chicken",
+    "description": "Peanuts, bell peppers, dried red chillies",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lamb Adana",
+    "description": "Charcoal grilled lamb mince, king chilli, bell peppers, sumac onion, pickled vegetables, Turkish pita.",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Olive Oil Tandoori Chicken",
+    "description": "Olive oil marinade, Indian spices, fresh coriander, mint chutney, masala onion.",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 695,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Sichuan Chilli Chicken",
+    "description": "Crispy basil, scallion",
+    "category": "Appetisers · Light Plates - Non-vegetarian",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Asparagus Tempura Roll",
+    "description": "Crispy asparagus, tanuki, cucumber, cream cheese, spicy mayo. 8 pieces, served with gari, wasabi, soy sauce",
+    "category": "Appetisers · Sushi",
+    "price": 795
+   },
+   {
+    "name": "Chicken Katsu Roll",
+    "description": "Crispy chicken, lettuce, sriracha, spicy mayo, togarashi. 8 pieces, served with gari, wasabi, soy sauce",
+    "category": "Appetisers · Sushi",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Garden Delight Roll",
+    "description": "Avocado, cucumber, carrot, pickled radish. 8 pieces, served with gari, wasabi, soy sauce",
+    "category": "Appetisers · Sushi",
+    "price": 795
+   },
+   {
+    "name": "Prawn Tempura Roll",
+    "description": "Fried prawn, tanuki, cucumber, cream cheese, spicy mayo, spring onion. 8 pieces, served with gari, wasabi, soy sauce",
+    "category": "Appetisers · Sushi",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xi468-jlpcjp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xie7j-5pzj3u.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Sui Mai",
+    "description": "Gyoza sheet, ginger, garlic, fresh coriander, sesame oil.",
+    "category": "Appetisers · Dim Sum",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Edamame Cream Cheese",
+    "description": "Chopped edamame, cream cheese, truffle oil.",
+    "category": "Appetisers · Dim Sum",
+    "price": 545
+   },
+   {
+    "name": "Shanghai Garden Vegetables",
+    "description": "Zucchini, carrot, broccoli, snow peas, pak choy.",
+    "category": "Appetisers · Dim Sum",
+    "price": 495
+   },
+   {
+    "name": "Thai Basil Chicken",
+    "description": "Minced chicken, fresh basil, Thai red chilli, fried garlic.",
+    "category": "Appetisers · Dim Sum",
+    "price": 575,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Wild Mushroom & Water Chestnut",
+    "description": "Mixed mushroom, water chestnut, cream cheese, truffle oil.",
+    "category": "Appetisers · Dim Sum",
+    "price": 495
+   },
+   {
+    "name": "Burrata Caprese Panuozzo",
+    "description": "Burrata, Mozzarella, cherry tomato, arugula, basil pesto, balsamic.",
+    "category": "Between Breads · Panuozzo",
+    "price": 695
+   },
+   {
+    "name": "Chicken Mortadella Panuozzo",
+    "description": "Mortadella, roasted garlic, jalapeño, arugula, olive oil & garlic mayo.",
+    "category": "Between Breads · Panuozzo",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Creamy Chicken Panuozzo",
+    "description": "Chicken, Mozzarella, creamy sauce, tomato, garlic, mixed leaves.",
+    "category": "Between Breads · Panuozzo",
+    "price": 765,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Truffle Parmesan Panuozzo",
+    "description": "Mushrooms, goat cheese, mozzarella, parmesan, truffle oil, mixed leaves, black pepper, parsley.",
+    "category": "Between Breads · Panuozzo",
+    "price": 725
+   },
+   {
+    "name": "Verdura Panuozzo",
+    "description": "Grilled zucchini, bell peppers, confit garlic, green olives, Mozzarella, basil pesto, Italian herbs, mixed leaves.",
+    "category": "Between Breads · Panuozzo",
+    "price": 595
+   },
+   {
+    "name": "Burrito Wrap (chipotle Chicken)",
+    "description": "Mexican spiced rice, guacamole, refried beans, jalapeño cheese sauce, sour cream, tomato salsa.",
+    "category": "Between Breads · Sandwiches & Wraps",
+    "price": 605,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Burrito Wrap (cottage Cheese)",
+    "description": "Mexican spiced rice, guacamole, refried beans, jalapeño cheese sauce, sour cream, tomato salsa.",
+    "category": "Between Breads · Sandwiches & Wraps",
+    "price": 525
+   },
+   {
+    "name": "Chicken Shawarma Wrap",
+    "description": "Marinated chicken, hummus, pickled vegetables, mixed leaves, tahini.",
+    "category": "Between Breads · Sandwiches & Wraps",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Falafel Wrap",
+    "description": "Crunchy falafel, pickled vegetables, mix lettuce, tahini tarator, hummus",
+    "category": "Between Breads · Sandwiches & Wraps",
+    "price": 525
+   },
+   {
+    "name": "Hamoni Club Sandwich (cottage Cheese)",
+    "description": "Onion, tomato, cucumber, Mozzarella, cheddar, bell peppers.",
+    "category": "Between Breads · Sandwiches & Wraps",
+    "price": 525
+   },
+   {
+    "name": "Hamoni Club Sandwich (grilled Chicken & Egg)",
+    "description": "Onion, tomato, cucumber, mozzarella, cheddar, bell peppers",
+    "category": "Between Breads · Sandwiches & Wraps",
+    "price": 605,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kolkata Kathi Roll (chicken & Egg)",
+    "description": "Capsicum, pickled onion, mint chutney, Indian spices.",
+    "category": "Between Breads · Sandwiches & Wraps",
+    "price": 575,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kolkata Kathi Roll (paneer)",
+    "description": "Capsicum, pickled onion, mint chutney, Indian spices.",
+    "category": "Between Breads · Sandwiches & Wraps",
+    "price": 525
+   },
+   {
+    "name": "Beetroot Goat Cheese Burger",
+    "description": "Quinoa crusted vegetable patty, cheese, spicy slaw",
+    "category": "Between Breads · Burgers",
+    "price": 625
+   },
+   {
+    "name": "Double Smash Lamb Burger",
+    "description": "Crispy bacon, cheese, caramelised onion, fried egg, house sauce.",
+    "category": "Between Breads · Burgers",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Golden Crust Chicken Burger",
+    "description": "Golden fried chicken, mixed greens, tomato, chipotle mayo, shredded vegetable slaw.",
+    "category": "Between Breads · Burgers",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xh4dt-rp61ak.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xhi5h-baqo2e.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Veggie",
+    "description": "Green pea, potato, French beans, baby spinach, mixed greens, tomato, chipotle mayo.",
+    "category": "Between Breads · Burgers",
+    "price": 575
+   },
+   {
+    "name": "Pizza Bianca",
+    "description": "White sauce, sautéed mushroom, caramelised onion, goat cheese, arugula, truffle oil.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xjlav-zji2h4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xjn7n-99l8pm.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chicken Souvlaki",
+    "description": "Marinated chicken, hung curd, roasted garlic, Mozzarella, cherry tomato, kalamata olives, feta, lemon, paprika.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Harvest Supreme",
+    "description": "Bell peppers, mushroom, cherry tomato, olives, onion.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 795
+   },
+   {
+    "name": "Hot Honey Pepperoni",
+    "description": "Pepperoni, Mozzarella, jalapeno, fresh basil, herb oil, hot honey.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Margherita",
+    "description": "Fresh Mozzarella, cherry tomato, basil, extra virgin olive oil.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 755,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xjn83-aph1uf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xjom8-9uv6j2.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Moroccan Chicken",
+    "description": "Marinated chicken, tomato sauce, Mozzarella, fried onion, fresh mint, coriander.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 925,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pesto Burrata",
+    "description": "Cherry tomato, sundried tomato, fresh basil, burrata, basil pesto.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 925
+   },
+   {
+    "name": "Quattro Formaggi",
+    "description": "Mozzarella, Cheddar, Parmesan, goat cheese, tomato sauce.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 945
+   },
+   {
+    "name": "Pizza Verde",
+    "description": "Spinach, charred broccoli, roasted garlic, bell peppers, cherry tomato, fresh basil, jalapeño.",
+    "category": "Pizza & Pasta · Pizza",
+    "price": 825
+   },
+   {
+    "name": "Aglio E Olio Peperoncino",
+    "description": "Roasted garlic, sliced garlic, olive oil, charred baby onion, kalamata olives, broccoli, chilli & basil.",
+    "category": "Pizza & Pasta · Pasta",
+    "price": 645
+   },
+   {
+    "name": "Classic Carbonara",
+    "description": "Al dente pasta tossed in a creamy egg and parmesan cheese sauce with crispy pork and freshly cracked black pepper",
+    "category": "Pizza & Pasta · Pasta",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Green Goddess Pasta",
+    "description": "Basil pesto, roasted garlic, cherry tomato, fresh basil.",
+    "category": "Pizza & Pasta · Pasta",
+    "price": 695
+   },
+   {
+    "name": "Linguine Con Gamberi",
+    "description": "Charred prawn, cherry tomato, capers, garlic, onion, chilli, basil, lemon zest, Parmesan.",
+    "category": "Pizza & Pasta · Pasta",
+    "price": 795,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Penne Alfredo",
+    "description": "Seasonal vegetables, crispy garlic",
+    "category": "Pizza & Pasta · Pasta",
+    "price": 625
+   },
+   {
+    "name": "Penne Burrata",
+    "description": "Burrata cheese, pink sauce, garlic, spinach",
+    "category": "Pizza & Pasta · Pasta",
+    "price": 795
+   },
+   {
+    "name": "Slow-braised Lamb Bolognese",
+    "description": "Braised lamb, tomato sauce, red wine, rosemary, garlic, aged Parmesan.",
+    "category": "Pizza & Pasta · Pasta",
+    "price": 765,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Truffle Mushroom Linguine",
+    "description": "Duxelle truffle sauce",
+    "category": "Pizza & Pasta · Pasta",
+    "price": 725
+   },
+   {
+    "name": "Black Rice Risotto",
+    "description": "Arborio & black rice, mushroom, edamame, asparagus, parmesan snow.",
+    "category": "Large Plates · Around The World",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xi1ho-qkijrk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xi75q-t49f8l.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chimichurri Garden Veg",
+    "description": "Asparagus, carrot, snow peas, broccoli, courgette, bell pepper, chimichurri, herb crumb, labneh.",
+    "category": "Large Plates · Around The World",
+    "price": 695
+   },
+   {
+    "name": "Gnocchi Arrabbiata",
+    "description": "Grilled gnocchi, charred kale, courgette, parmesan snow, basil oil.",
+    "category": "Large Plates · Around The World",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xi896-9x2vy3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xiihf-mfy1er.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken Breast",
+    "description": "Marinated chicken breast, broccoli, zucchini, bell peppers, carrot ginger purée, red wine jus, mash potato.",
+    "category": "Large Plates · Around The World",
+    "price": 845,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Harissa Cottage Cheese Steak",
+    "description": "Harissa-marinated cottage cheese, ricotta cheese, edamame, asparagus, snow peas, broccoli & romesco sauce.",
+    "category": "Large Plates · Around The World",
+    "price": 695
+   },
+   {
+    "name": "Mexican Rice Bowl (chicken)",
+    "description": "Mexican spiced rice, refried beans, guacamole, sweet corn, tomato salsa, sour cream, crispy nachos.",
+    "category": "Large Plates · Around The World",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mexican Rice Bowl (cottage Cheese)",
+    "description": "Mexican spiced rice, refried beans, guacamole, sweet corn, tomato salsa, sour cream, crispy nachos.",
+    "category": "Large Plates · Around The World",
+    "price": 625
+   },
+   {
+    "name": "Plancha River Sole",
+    "description": "Grilled fish, charred kale, asparagus, seasonal vegetables, mash, beurre blanc.",
+    "category": "Large Plates · Around The World",
+    "price": 875,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Burnt Garlic Fried Rice",
+    "description": "Garlic crisps, mushrooms, scallion, kewpie mayo",
+    "category": "Large Plates · Wok & Flame",
+    "price": 575
+   },
+   {
+    "name": "Chilli & Garlic Noodles",
+    "description": "Stir-fried noodles, bell peppers, Chinese cabbage, carrot, scallion.",
+    "category": "Large Plates · Wok & Flame",
+    "price": 675
+   },
+   {
+    "name": "Green Thai Curry (chicken)",
+    "category": "Large Plates · Wok & Flame",
+    "price": 820,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Green Thai Curry (veg)",
+    "description": "Jasmine rice.",
+    "category": "Large Plates · Wok & Flame",
+    "price": 675
+   },
+   {
+    "name": "Hakka Noodles",
+    "category": "Large Plates · Wok & Flame",
+    "price": 575
+   },
+   {
+    "name": "Pad Thai",
+    "category": "Large Plates · Wok & Flame",
+    "price": 645
+   },
+   {
+    "name": "Poke Bowl (chicken)",
+    "description": "Japanese rice, teriyaki, avocado, edamame, pak choy, nori, gari, poke sauce, egg.",
+    "category": "Large Plates · Wok & Flame",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Poke Bowl (tofu)",
+    "description": "Japanese rice, teriyaki, avocado, edamame, pak choy, nori, gari, poke sauce, egg.",
+    "category": "Large Plates · Wok & Flame",
+    "price": 825,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Basil Chicken",
+    "description": "Jasmine rice, sunny side up egg, mince chicken",
+    "category": "Large Plates · Wok & Flame",
+    "price": 675,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Vegetables In Hot Garlic Sauce",
+    "description": "Seasonal vegetables, house chilli sauce, garlic, jasmine rice.",
+    "category": "Large Plates · Wok & Flame",
+    "price": 645
+   },
+   {
+    "name": "Vietnamese Curry",
+    "description": "Seasonal veggies, coconut curry, udon noodles",
+    "category": "Large Plates · Wok & Flame",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xipeh-n5nb04.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xj15e-fbj7ni.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Yaki Udon",
+    "description": "Thick udon noodles, crisp vegetables, soy glaze.",
+    "category": "Large Plates · Wok & Flame",
+    "price": 675
+   },
+   {
+    "name": "Butter Chicken",
+    "description": "Laccha onion, mint chilli dip",
+    "category": "Large Plates · Indian Table",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dal Makhani",
+    "description": "Laccha onion, mint chilli dip",
+    "category": "Large Plates · Indian Table",
+    "price": 545
+   },
+   {
+    "name": "Green Chilli Laccha Parantha",
+    "category": "Large Plates · Indian Table",
+    "price": 170
+   },
+   {
+    "name": "Laccha Paratha",
+    "category": "Large Plates · Indian Table",
+    "price": 160
+   },
+   {
+    "name": "Mutton Rogan Josh",
+    "description": "Braised mutton, Kashmiri spices, yogurt, chilli oil.",
+    "category": "Large Plates · Indian Table",
+    "price": 695,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Paneer Makhani",
+    "description": "Laccha onion, mint chilli dip",
+    "category": "Large Plates · Indian Table",
+    "price": 545
+   },
+   {
+    "name": "Prawn Goan Curry",
+    "description": "Marinated prawns, coconut milk, curry leaves, tamarind, cumin, coriander, steamed rice.",
+    "category": "Large Plates · Indian Table",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xiilj-391hm7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/hamoni-cafe-by-the-greens/photos/mx5xilyd-1pl54q.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Shahi Malai Kofta",
+    "description": "Soft kofta, creamy cashew & tomato gravy.",
+    "category": "Large Plates · Indian Table",
+    "price": 545
+   },
+   {
+    "name": "Steamed Rice",
+    "category": "Large Plates · Indian Table",
+    "price": 175
+   },
+   {
+    "name": "Basque Cheesecake Slice",
+    "description": "Caramelised crust, creamy centre, rich velvety filling.",
+    "category": "Desserts · The Sweet Course",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hamoni Tiramisu",
+    "description": "Mascarpone cream, feuilletine.",
+    "category": "Desserts · The Sweet Course",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Orange Chocolate Cake Jar",
+    "description": "Moist chocolate sponge, chocolate ganache, orange marmalade.",
+    "category": "Desserts · The Sweet Course",
+    "price": 545
+   },
+   {
+    "name": "Raspberry Pistachio Tub",
+    "description": "Vanilla sponge, berry compote, custard cream, pistachio praline.",
+    "category": "Desserts · The Sweet Course",
+    "price": 545
+   }
+  ]
+ }
+}

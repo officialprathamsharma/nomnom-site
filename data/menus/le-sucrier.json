@@ -1,0 +1,377 @@
+{
+ "slug": "le-sucrier",
+ "updated_at": "2026-11-25T00:00:00+00:00",
+ "data": {
+  "name": "Le Sucrier",
+  "tagline": "Made Fresh [Pre-order min 24-48 hrs]",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/brand/mwwdaa4u-j0d49z.webp",
+  "currency": "INR",
+  "links": {},
+  "sections": [
+   {
+    "type": "category",
+    "label": "Tea Cakes",
+    "match": "Tea Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Diwali Gifting",
+    "match": "Diwali Gifting"
+   },
+   {
+    "type": "category",
+    "label": "Bowl Desserts",
+    "match": "Bowl Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Celebration Cakes · Chocolate",
+    "match": "Celebration Cakes · Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Celebration Cakes · Non-Chocolate",
+    "match": "Celebration Cakes · Non-Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Cheesecakes/ Mousse Cakes · CHEESECAKES",
+    "match": "Cheesecakes/ Mousse Cakes · CHEESECAKES"
+   },
+   {
+    "type": "category",
+    "label": "Cookies & Brownies",
+    "match": "Cookies & Brownies"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "VANILLA BEAN TEA CAKE",
+    "description": "A timeless treat - our Vanilla Bean Tea Cake is the essence of simplicity and flavour. · 6 Inch ₹650, 7 Inch ₹850, Regular, Egg- Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Tea Cakes",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7l8e-u85u1n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7l8e-p1hskg.webp"
+   },
+   {
+    "name": "BELGIAN CHOCOLATE CHIP TEA CAKE",
+    "description": "Decadent, rich, soft and irresistible with a mix of milk and dark Belgian chocolate chips. · 6 Inch ₹850, 7 Inch ₹1100, Happy Birthday, Happy Anniversary, None",
+    "category": "Tea Cakes",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7l9g-30fq6z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7l9g-mp5mny.webp"
+   },
+   {
+    "name": "BANANA CHOCO-PECAN TEA CAKE",
+    "description": "Perfect blend of bananas, milk chocolate callets and pecan crunch. · 6 inch ₹1150, 7 Inch ₹1400",
+    "category": "Tea Cakes",
+    "price": 1150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lig-znltxw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lig-cnyqwh.webp"
+   },
+   {
+    "name": "ZESTY LEMON BLUEBERRY TEA CAKE",
+    "description": "Refreshingly sweet and zesty, our lemon blueberry tea cake is a teatime favourite. · 6 Inch ₹1250, 7 Inch ₹1500, None, Happy Birthday, Happy Anniversary",
+    "category": "Tea Cakes",
+    "price": 1250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lsj-tpe4hp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lsj-0yczpm.webp"
+   },
+   {
+    "name": "VANILLA CHOCO-CHIP TEA CAKE",
+    "description": "6 Inch ₹850, 7 Inch ₹1050, None, Happy Birthday, Happy Anniversary",
+    "category": "Tea Cakes",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lqz-syl59g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lqz-pwe250.webp"
+   },
+   {
+    "name": "MANGO VANILLA TEA CAKE",
+    "category": "Tea Cakes"
+   },
+   {
+    "name": "THE FUDGE & FESTIVITY BOX",
+    "description": "Fudgy brownies topped with Nutella & Biscoff spread.",
+    "category": "Diwali Gifting",
+    "price": 800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7hwe-yfy5t0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7hwe-bmc5pj.webp"
+   },
+   {
+    "name": "HAND ROLLED TRUFFLES GIFT BOX",
+    "description": "Elevate your gifting with the timeless charm of hand rolled truffles. · Contains: · Belgian Chocolate Truffles · Milk Chocolate Hazelnut Truffles · White Chocolate Pistachio Truffles",
+    "category": "Diwali Gifting",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7hvu-myq4tq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7hvu-p9pvuv.webp"
+   },
+   {
+    "name": "TEA CAKE GIFT BOX-1",
+    "description": "Our best selling Belgian Chocolate Chip Tea Cake. · Weighs- 700grams",
+    "category": "Diwali Gifting",
+    "price": 1000,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7hvq-62zrc8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7hvq-eyk9de.webp"
+   },
+   {
+    "name": "TEA CAKE GIFT BOX-2",
+    "description": "Nutty, Chocolatey and Oh-so soft , the perfect gift this diwali. · Weighs 700 grams",
+    "category": "Diwali Gifting",
+    "price": 1000,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7hwb-y2bepw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7hwb-ppuhbv.webp"
+   },
+   {
+    "name": "TEA CAKE GIFT BOX-3",
+    "description": "A refreshing twist to festive gifting- our Lemon Blueberry Tea Cake is perfect delight!",
+    "category": "Diwali Gifting",
+    "price": 1200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7imz-z6vfao.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7imz-xd2ca9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "THE SWEET JOY",
+    "description": "500 grams Hazelnut Tea Cake · 2x Belgian Chocolate Brownie",
+    "category": "Diwali Gifting",
+    "price": 1200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7iop-0o082g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7iop-t03mka.webp"
+   },
+   {
+    "name": "CHOCO VANILLA HARMONY",
+    "description": "600 grams Belgian Chocolate Chip Tea Cake · 2x Vanilla Almond Shortbread · 2x Coconut Cookies",
+    "category": "Diwali Gifting",
+    "price": 1200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7iol-yp8v8g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7iol-2g3ids.webp"
+   },
+   {
+    "name": "THE DIWALI DELIGHT BOX",
+    "description": "500 grams Vanilla Choco- Chip Tea Cake · 1x Belgian Chocolate Brownie Jar · 3x Vanilla Almond Shortbread · 3x Coconut Cookies",
+    "category": "Diwali Gifting",
+    "price": 1500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7ip4-4esjh8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7ip4-ztq5o0.webp"
+   },
+   {
+    "name": "THE FESTIVE JARS",
+    "description": "Little jars of joy, perfect for gifting this season!! · Contains four jars: · 1x Almond Rochers · 1x Milk Chocolate Hazelnut Truffles · 1x Classic Vanilla Cookies · 1x Belgian Chocolate Brownies",
+    "category": "Diwali Gifting",
+    "price": 1500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7j4p-0dqduj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7j4q-yzmn68.webp"
+   },
+   {
+    "name": "THE CELEBRATION CHOCOLATE TREATS",
+    "description": "Contains: · 2x Chocolate Chip Cookies · 2x Double Chocolate Chunk Cookies · 2x Belgian Chocolate Brownie · 1x Milk Chocolate Hazelnut Truffles",
+    "category": "Diwali Gifting",
+    "price": 1550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7j4r-cklvx0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7j4r-eemwv0.webp"
+   },
+   {
+    "name": "CLASSIC TIRAMISU",
+    "description": "An indulgent and authentic Italian dessert layered with coffee rum soaked ladyfinger biscuit, rich mascarpone cream, and dusting of cocoa. · Light, luscious and irresistibly decadent- every bite is a taste of pure bliss. · 7 Inch ₹2500",
+    "category": "Bowl Desserts",
+    "price": 2500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7j3q-l8frhr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7j3q-aioay4.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "MANGO TRES LECHES",
+    "description": "This soft and airy sponge cake is soaked in a blend of three milks and infused with richness of fresh mangoes. Light, creamy and bursting with fruity flavours- perfect for summer indulgence. · 8 Inch ₹1800",
+    "category": "Bowl Desserts",
+    "price": 1800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7j52-ibop89.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7j52-asbi5d.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "DECADENT CHOCOLATE CAKE",
+    "description": "Moist layers of chocolate sponge and Belgian chocolate ganache. · 5 Inch ₹900, 6 Inch ₹1400, 7 Inch ₹1800, Regular, Egg-Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Chocolate",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7jm5-2vccfh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7jm5-0h1nl6.webp"
+   },
+   {
+    "name": "BELGIAN CHOCOLATE CRUNCH CAKE",
+    "description": "Moist layers of chocolate sponge, Callebaut feuilletine crunch and Belgian chocolate ganache. · 5 Inch ₹1100, 6 Inch ₹1700, 7 inch ₹2200, Regular, Egg-Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Chocolate",
+    "price": 1100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7jmg-j696af.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7jmg-o1lqi5.webp"
+   },
+   {
+    "name": "BLACK FOREST CAKE (SEASONAL)",
+    "description": "Layers of moist chocolate sponge, in- house fresh cherry compote sandwiched between vanilla mascarpone cream and rich chocolate mousse. · 6 Inch ₹1700, 7 inch ₹2100, Regular, Egg-Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Chocolate",
+    "price": 1700,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7jmr-9uht94.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7jmr-m4pvh3.webp"
+   },
+   {
+    "name": "HAZELNUT CHOCOLATE CAKE",
+    "description": "Moist layers of chocolate sponge, hazelnut chocolate ganache and Nutella spread. · 5 Inch ₹1000, 6 Inch ₹1600, 7 Inch ₹2000, Regular, Egg-Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Chocolate",
+    "price": 1000,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7jnn-x5q8cf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7jnn-u5ab27.webp"
+   },
+   {
+    "name": "BELGIAN CHOCOLATE MOUSSE CAKE",
+    "description": "Moist layers of chocolate sponge with chocolate chips, chocolate mousse and Belgian chocolate ganache. · 5 Inch ₹1000, 6 Inch ₹1500, 7 Inch ₹2000, Regular, Egg-Free, Happy Birthday, Happy Anniversary, None",
+    "category": "Celebration Cakes · Chocolate",
+    "price": 1000,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7k1j-tdqahu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7k1j-g2jpkj.webp"
+   },
+   {
+    "name": "ZESTY ORANGE CHOCOLATE CAKE",
+    "description": "Moist layers of chocolate sponge soaked in fresh orange juice and orange zest infused ganache. · 5 Inch ₹900, 6 Inch ₹1400, 7 Inch ₹1800, Regular, Egg-Free, Happy Birthday, Happy Anniversary, None",
+    "category": "Celebration Cakes · Chocolate",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7k22-af6xm0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7k22-v8b17k.webp"
+   },
+   {
+    "name": "GLUTEN-FREE CHOCOLATE CAKE",
+    "description": "Indulge guilt-free with our rich, moist chocolate cake made entirely gluten free and sweetened naturally-no refined sugar. Crafted with ingredients like almond flour and mix of raw sugar and coconut sugar is perfect for health-conscious chocolate lovers! · 6 Inch ₹2400, 7 Inch ₹2800, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Chocolate",
+    "price": 50,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7k4f-z2w1vz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7k4f-3iotfm.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "MANGO VANILLA CREAM CAKE (SEASONAL)",
+    "description": "Soft layers of Vanilla sponge with vanilla custard, vanilla diplomat, fresh chopped mangoes with a hint of our in-house freshly made mango sauce. · 5 Inch ₹750, 6 Inch ₹1250, 7 Inch ₹1650, Regular, Egg-Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Non-Chocolate",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7k90-7saih8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7k90-l9jgyh.webp"
+   },
+   {
+    "name": "MANGO COCONUT CAKE (SEASONAL)",
+    "description": "Soft layers of Vanilla sponge soaked in coconut milk, , layered with coconut cream and fresh chopped mangoes . · 5 Inch ₹800, 6 Inch ₹1300, 7 Inch ₹1700, Regular, Egg-Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Non-Chocolate",
+    "price": 800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kgd-ne8gbn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kgd-ukozao.webp"
+   },
+   {
+    "name": "VANILLA BEAN CAKE",
+    "description": "Soft layers of Vanilla sponge with vanilla custard and vanilla diplomat. · 5 Inch ₹600, 6 Inch ₹1200, 7 Inch ₹1600, Regular, Egg-Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Non-Chocolate",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kh6-cor5a2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kh6-nwqrt0.webp"
+   },
+   {
+    "name": "VANILLA PINEAPPLE CAKE",
+    "description": "Soft layers of Vanilla sponge with vanilla custard, vanilla diplomat, chopped pineapples and pineapple jam. · 5 Inch ₹700, 6 Inch ₹1500, 7 Inch ₹1900, Regular, Egg- Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Non-Chocolate",
+    "price": 700
+   },
+   {
+    "name": "FRESH FRUIT CAKE",
+    "description": "Soft layers of Vanilla sponge with vanilla custard, vanilla diplomat, fresh chopped mixed fruits. · 6 Inch ₹1800, 7 Inch ₹2200, Regular, Egg- Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Non-Chocolate",
+    "price": 1800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kq6-gh5xjs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kq6-vjp2bu.webp"
+   },
+   {
+    "name": "VANILLA CHOCOLATE CHIP CAKE",
+    "description": "Layers of soft vanilla sponge with chocolate chips and Belgian chocolate ganache. · 5 Inch ₹900, 6 Inch ₹1400, 7 Inch ₹1800, Regular, Egg- Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Non-Chocolate",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kv3-qsilw9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kv3-8er5f8.webp"
+   },
+   {
+    "name": "MOCHA VANILLLA CAKE",
+    "description": "Layers of soft vanilla sponge, Belgian chocolate ganache and creamy coffee mascarpone. · 5 Inch ₹850, 6 Inch ₹1300, 7 Inch ₹1700, Regular, Egg-Free, None, Happy Birthday, Happy Anniversary",
+    "category": "Celebration Cakes · Non-Chocolate",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kw5-729p7s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7kw5-eapmgb.webp"
+   },
+   {
+    "name": "RED VELVET CAKE",
+    "description": "Layers of soft vanilla sponge and cream cheese frosting. · 5 Inch ₹750, 6 Inch ₹1250, 7 Inch ₹1650, Regular, Egg- Free, None, Happy Birthday, Happy Anniversary, Birthday Queen, Half",
+    "category": "Celebration Cakes · Non-Chocolate",
+    "price": 750
+   },
+   {
+    "name": "NUTELLA HAZELNUT COLD-SET CHEESECAKE",
+    "description": "Nutella chocolate cheesecake, cold-set on a buttery biscuit base. · 5 Inch ₹1400, 6 Inch ₹2200, 7 Inch ₹2800, Happy Birthday, Happy Anniversary, None",
+    "category": "Cheesecakes/ Mousse Cakes · CHEESECAKES",
+    "price": 1400,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7l3a-j0x6qd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7l3a-7wuqjs.webp"
+   },
+   {
+    "name": "LOTUS BISCOFF COLD-SET CHEESECAKE",
+    "description": "Creamy Lotus Biscoff cheesecake, cold-set on a buttery Biscoff biscuit base. · 5 Inch ₹1200, 6 Inch ₹1900, 7 Inch ₹2400, Happy Birthday, Happy Anniversary, None",
+    "category": "Cheesecakes/ Mousse Cakes · CHEESECAKES",
+    "price": 1200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7l72-nqhz2b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7l72-90trdd.webp"
+   },
+   {
+    "name": "MARBLE COOKIES",
+    "description": "Indulge in the perfect blend of flavours with our marble cookies. · Box of 6 ₹300",
+    "category": "Cookies & Brownies",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lwf-mglc78.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lwf-cdfuo9.webp"
+   },
+   {
+    "name": "CLASSIC CHOCOLATE CHIP COOKIE",
+    "description": "A classic cookie mixed with semi-sweet chocolate chips that has a delightful balance of crispy edges and chewy, melt in your mouth center, with burst of rich chocolate in every bite. · Box of 6 ₹350",
+    "category": "Cookies & Brownies",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lze-hxju5w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7lze-hco3k8.webp"
+   },
+   {
+    "name": "DOUBLE CHOCOLATE CHUNK COOKIES",
+    "description": "For the ultimate chocolate lover- Rich, decadent and loaded with a mix of milk and dark Belgian chocolate chunks. · Box of 6 ₹375",
+    "category": "Cookies & Brownies",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7m9z-mzj7k6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7m9z-bfo6gj.webp"
+   },
+   {
+    "name": "BELGIAN CHOCOLATE BROWNIE",
+    "description": "Rich, fudgy and made with premium ingredients, our signature brownie is a chocolate lover's dream. Baked to perfection with a crackly top and a soft,gooey centre. · Box of 4 ₹600",
+    "category": "Cookies & Brownies",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7mb5-xuhkat.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7mb5-wqpclo.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "VANILLA ALMOND COOKIES",
+    "description": "Our buttery Vanilla Almond Cookies are delicately crisp, infused with smooth vanilla, and loaded with roasted almonds for that perfect nutty crunch. · Box of 6 ₹300",
+    "category": "Cookies & Brownies",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7mcl-7e0d2i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/le-sucrier/photos/mwwd7mcl-fhit33.webp"
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 # Every morning (6:00 am IST) and on demand: publishes blog posts whose date has arrived, rebuilds the partner
-# restaurant pages from the live menus, updates the sitemap, commits any changes, and pings IndexNow (Bing etc.)
+# restaurant pages from the live menus (paused partners keep theirs from a saved copy), updates the sitemap, commits any changes, and pings IndexNow (Bing etc.)
 # about the pages that changed today.
 name: Daily site build
 on:
@@ -16,8 +16,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node tools/build-pages.mjs
+      # Restaurants first: it writes data/live-partners.json, which the marketing pages' examples read.
       - run: node tools/build-restaurants.mjs
+      - run: node tools/build-pages.mjs
       - name: Commit changes
         id: commit
         run: |

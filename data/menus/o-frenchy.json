@@ -1,0 +1,523 @@
+{
+ "slug": "o-frenchy",
+ "updated_at": "2026-12-03T14:28:54.803+00:00",
+ "data": {
+  "name": "O Frenchy",
+  "tagline": "French tacos · Croissant ice cream sandwiches · Coffee · Galleria Market",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/brand/mx7nhc5t-kjgd33.jpg",
+  "currency": "INR",
+  "links": {},
+  "sections": [
+   {
+    "type": "category",
+    "label": "French Tacos",
+    "match": "French Tacos"
+   },
+   {
+    "type": "category",
+    "label": "Ice Cream Croissant Sandwich",
+    "match": "Ice Cream Croissant Sandwich"
+   },
+   {
+    "type": "category",
+    "label": "Ô Bowls",
+    "match": "Ô Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches",
+    "match": "Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Croques",
+    "match": "Croques"
+   },
+   {
+    "type": "category",
+    "label": "Wraps",
+    "match": "Wraps"
+   },
+   {
+    "type": "category",
+    "label": "Salads",
+    "match": "Salads"
+   },
+   {
+    "type": "category",
+    "label": "Fries",
+    "match": "Fries"
+   },
+   {
+    "type": "category",
+    "label": "Bakery",
+    "match": "Bakery"
+   },
+   {
+    "type": "category",
+    "label": "Cookies",
+    "match": "Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Iced Coffee",
+    "match": "Iced Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Hot Coffee",
+    "match": "Hot Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Frappe",
+    "match": "Frappe"
+   },
+   {
+    "type": "category",
+    "label": "Coolers",
+    "match": "Coolers"
+   },
+   {
+    "type": "category",
+    "label": "Teas",
+    "match": "Teas"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Chicken Tenders Lyonnaise Taco",
+    "description": "Classic French taco with fries, choice of filling and house sauce.",
+    "category": "French Tacos",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5buvwn-r9swb0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5buwa0-3ev9ld.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tenders Marseille Spicy Taco",
+    "description": "Spicy French taco with fries, choice of filling and house sauce.",
+    "category": "French Tacos",
+    "price": 415,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veggie Lyonnaise Taco",
+    "description": "Classic French taco with fries, choice of filling and house sauce.",
+    "category": "French Tacos",
+    "price": 375
+   },
+   {
+    "name": "Veggie Marseille Spicy Taco",
+    "description": "Spicy French taco with fries, choice of filling and house sauce.",
+    "category": "French Tacos",
+    "price": 375
+   },
+   {
+    "name": "Montmartre Croissant Sandwich",
+    "description": "Flaky croissant with nutty magnum and chocolate.",
+    "category": "Ice Cream Croissant Sandwich",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btn1c-k4q6px.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btncz-f1siqt.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Saint Tropez Croissant Sandwich",
+    "description": "Buttery croissant filled with creamy magnum and pistachio.",
+    "category": "Ice Cream Croissant Sandwich",
+    "price": 405,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btnnw-oro049.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btnzk-b4iz4s.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Ô Chopped Tenders Bowl",
+    "description": "Chopped tenders with fries and cheese sauce.",
+    "category": "Ô Bowls",
+    "price": 380,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ô Classique Tenders Bowl",
+    "description": "Classic tenders with fries and house sauce.",
+    "category": "Ô Bowls",
+    "price": 360,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ô Nuggets Classique",
+    "description": "Nuggets and a portion of fries with house sauce.",
+    "category": "Ô Bowls",
+    "price": 350,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ô Perpignan Tenders Bowl",
+    "description": "Tenders and fries with perpignan spice.",
+    "category": "Ô Bowls",
+    "price": 380,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Croque Onion",
+    "description": "Buttery brioche with caramelized onions and melted cheese.",
+    "category": "Sandwiches",
+    "price": 400,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btoaw-eaoo4y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btom8-ybchsb.webp"
+   },
+   {
+    "name": "Hot Honey Mushroom",
+    "category": "Sandwiches",
+    "price": 440
+   },
+   {
+    "name": "Le Petit Paris",
+    "description": "Toasted brioche with grilled chicken and signature sauce",
+    "category": "Sandwiches",
+    "price": 440,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btow5-m1qzkv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btp7p-eh6vwc.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Croque Madame",
+    "category": "Croques",
+    "price": 450,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Croque Monsieur",
+    "category": "Croques",
+    "price": 410
+   },
+   {
+    "name": "Veggie Classique Caesar Wrap",
+    "description": "Crisp lettuce, cherry tomatoes, choice of filling, parmesan, bread crumbs, and caramelised onions in Caesar dressing, wrapped in a warm tortilla.",
+    "category": "Wraps",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btljf-3xsemz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btlzl-tctbo7.webp"
+   },
+   {
+    "name": "Classique Chicken Caesar Wrap",
+    "description": "Crisp lettuce, cherry tomatoes, choice of filling, parmesan, bread crumbs, and caramelised onions in Caesar dressing, wrapped in a warm tortilla.",
+    "category": "Wraps",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btmct-auph4p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btmlx-yxy7ua.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Bordeaux Salad",
+    "description": "Fresh greens with vegetables and house dressing.",
+    "category": "Salads",
+    "price": 410,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Classique Caesar Salad",
+    "description": "Crisp lettuce with Caesar dressing and Parmesan.",
+    "category": "Salads",
+    "price": 420,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veggie Bordeaux Salad",
+    "description": "Fresh greens with vegetables and house dressing.",
+    "category": "Salads",
+    "price": 370,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veggie Classique Caesar Salad",
+    "description": "Crisp lettuce with Caesar dressing and Parmesan.",
+    "category": "Salads",
+    "price": 380,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fromage Frites (cheese)",
+    "category": "Fries",
+    "price": 260
+   },
+   {
+    "name": "Maison Frites (plain)",
+    "category": "Fries",
+    "price": 220
+   },
+   {
+    "name": "Péri Péri Frites",
+    "category": "Fries",
+    "price": 260
+   },
+   {
+    "name": "Croissant",
+    "category": "Bakery",
+    "price": 190,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btqg3-ps772l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btqp4-ea8qzp.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Croissant Creme Brulee",
+    "category": "Bakery",
+    "price": 310
+   },
+   {
+    "name": "Pain Au Chocolat",
+    "category": "Bakery",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btr3u-5hrmnr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btrck-c7sap9.webp"
+   },
+   {
+    "name": "Corsica Chocolate",
+    "description": "Soft baked cookie with dark chocolate chunks.",
+    "category": "Cookies",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btplo-gs7ztg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5btpv8-qd3sev.webp"
+   },
+   {
+    "name": "Café Latte",
+    "category": "Iced Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5buv3d-80golc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5buvbu-la3qa5.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cinnamon Cold Brew",
+    "category": "Iced Coffee",
+    "price": 285
+   },
+   {
+    "name": "Coco Shaken Espresso",
+    "category": "Iced Coffee",
+    "price": 310
+   },
+   {
+    "name": "Iced Américain",
+    "category": "Iced Coffee",
+    "price": 265
+   },
+   {
+    "name": "Iced Café Mocha",
+    "category": "Iced Coffee",
+    "price": 265
+   },
+   {
+    "name": "Iced Cappuccino",
+    "category": "Iced Coffee",
+    "price": 250
+   },
+   {
+    "name": "Iced Cinnamon Latte",
+    "category": "Iced Coffee",
+    "price": 270
+   },
+   {
+    "name": "Iced Classique Ô Café",
+    "category": "Iced Coffee",
+    "price": 265
+   },
+   {
+    "name": "Iced Pistachio Latte",
+    "category": "Iced Coffee",
+    "price": 310
+   },
+   {
+    "name": "Iced Spanish Latte",
+    "category": "Iced Coffee",
+    "price": 265
+   },
+   {
+    "name": "Iced Vietnamese",
+    "category": "Iced Coffee",
+    "price": 265
+   },
+   {
+    "name": "Orange Cinnamon Cold Brew",
+    "category": "Iced Coffee",
+    "price": 285
+   },
+   {
+    "name": "Rocky Espresso",
+    "category": "Iced Coffee",
+    "price": 200
+   },
+   {
+    "name": "Blanc Chocolate Latte",
+    "category": "Hot Coffee",
+    "price": 244
+   },
+   {
+    "name": "Café Américain",
+    "category": "Hot Coffee",
+    "price": 265
+   },
+   {
+    "name": "Café Latte",
+    "category": "Hot Coffee",
+    "price": 222
+   },
+   {
+    "name": "Café Mocha",
+    "category": "Hot Coffee",
+    "price": 265
+   },
+   {
+    "name": "Café Turc",
+    "category": "Hot Coffee",
+    "price": 242
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Hot Coffee",
+    "price": 222
+   },
+   {
+    "name": "Cinnamon Latte",
+    "category": "Hot Coffee",
+    "price": 270
+   },
+   {
+    "name": "Classique Ô Café",
+    "category": "Hot Coffee",
+    "price": 244
+   },
+   {
+    "name": "Espagnol Latte",
+    "category": "Hot Coffee",
+    "price": 244
+   },
+   {
+    "name": "Espresso",
+    "category": "Hot Coffee",
+    "price": 185
+   },
+   {
+    "name": "Pistachio Latte",
+    "category": "Hot Coffee",
+    "price": 310
+   },
+   {
+    "name": "Saffron Latte",
+    "category": "Hot Coffee",
+    "price": 300
+   },
+   {
+    "name": "Vietnamese Iced Coffee",
+    "category": "Hot Coffee",
+    "price": 242
+   },
+   {
+    "name": "Coco Hydro Matcha",
+    "category": "Matcha",
+    "price": 340
+   },
+   {
+    "name": "Iced Mango Matcha",
+    "category": "Matcha",
+    "price": 320
+   },
+   {
+    "name": "Iced Matcha Latte",
+    "category": "Matcha",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5bux0q-2k9aat.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/o-frenchy/photos/mx5bux8d-vkfm58.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Strawberry Matcha",
+    "category": "Matcha",
+    "price": 320
+   },
+   {
+    "name": "Caramel Frappe",
+    "category": "Frappe",
+    "price": 280
+   },
+   {
+    "name": "Hazelnut Frappe",
+    "category": "Frappe",
+    "price": 280
+   },
+   {
+    "name": "Vanilla Frappe",
+    "category": "Frappe",
+    "price": 280
+   },
+   {
+    "name": "Blueberry Citronnade",
+    "category": "Coolers",
+    "price": 260
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "category": "Coolers",
+    "price": 220
+   },
+   {
+    "name": "Orange Citronnade",
+    "category": "Coolers",
+    "price": 220
+   },
+   {
+    "name": "Peach Iced Tea",
+    "category": "Coolers",
+    "price": 220
+   },
+   {
+    "name": "Strawberry Citronnade",
+    "category": "Coolers",
+    "price": 260
+   },
+   {
+    "name": "French Breakfast Tea",
+    "category": "Teas",
+    "price": 220
+   },
+   {
+    "name": "Marco Polo Tea",
+    "category": "Teas",
+    "price": 220
+   }
+  ]
+ }
+}

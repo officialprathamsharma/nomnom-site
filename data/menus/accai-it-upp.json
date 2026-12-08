@@ -1,0 +1,139 @@
+{
+ "slug": "accai-it-upp",
+ "updated_at": "2026-11-27T00:00:00+00:00",
+ "data": {
+  "name": "Acai It Upp",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/brand/mwvrio77-ko2g3q.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/acaiitupp.in/",
+   "google": "https://www.google.com/maps/place/A%C3%A7ai+It+Upp+-+Galleria+Market/data=!4m2!3m1!1s0x0:0x1b21dc3e68a836c?sa=X&ved=1t:2428&ictx=111"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Smoothies",
+    "match": "Smoothies"
+   },
+   {
+    "type": "category",
+    "label": "Acai Bowls",
+    "match": "Acai Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Extra",
+    "match": "Extra"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Flex Upp",
+    "description": "(NO ADDED SUGAR) Strawberries, Banana, Topped with Flaxseeds.",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5mfb-f1cust.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5mfb-d4oept.webp"
+   },
+   {
+    "name": "Fudge Upp",
+    "description": "(NO ADDED SUGAR) Chocolate Powder, Banana, Peanut Butter, Topped with Choco Chips.",
+    "category": "Smoothies",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5myd-o4vkj8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5myd-zg0hez.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Rise Upp",
+    "description": "(NO ADDED SUGAR) Mango Puree, Passion Fruit Puree, Banana, Topped with Sliced Almonds.",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5mz6-pzqqdz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5mz6-6u6sr2.webp"
+   },
+   {
+    "name": "Step Upp",
+    "description": "(NO ADDED SUGAR) Acaí, Blueberries, Strawberries, Banana, Topped with Goji Berries.",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5my5-j2s40w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5my5-frj9wz.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Berry Upp Acai Super Bowl",
+    "description": "(NO ADDED SUGAR) Acai, Mango Purée, Chia Pudding, Granola, fresh Mango, fresh Banana, Peanut Butter swirl, Flax Seeds and Choco Chips.",
+    "category": "Acai Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5l9z-ngiwj4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5l9z-8puzbq.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Build Your Own Acai Bowl",
+    "description": "(NO ADDED SUGAR) Signature Acai Base + your choice of Second Base, Fruits, Drizzle and Finishes",
+    "category": "Acai Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwxj2gr2-8b76ld.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwxj2gr2-9cvl2z.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Choco Upp Acai Super Bowl",
+    "description": "(NO ADDED SUGAR) Acai, Chocolate Chia Pudding, Granola, fresh Blueberry, fresh Banana, Chocolate Sauce drizzle, Pecan Nuts and Choco Chips",
+    "category": "Acai Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5l9r-fe3raw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5l9r-qfd23r.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Glow Upp Acai Super Bowl",
+    "description": "(NO ADDED SUGAR) Acai, mango purée, granola, fresh kiwi, fresh grapes, peanut butter swirl, pumpkin seeds and flax seeds.",
+    "category": "Acai Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5l9r-twfrgm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5l9r-4lvm4p.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Level Upp Acai Super Bowl",
+    "description": "(NO ADDED SUGAR & VEGAN) Acai, Chia Pudding, Granola, fresh Mango, fresh Blueberry, Almond Butter swirl, Hemp Seeds and sliced Almonds.",
+    "category": "Acai Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5lbi-j9qxvw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5lbi-25p146.webp"
+   },
+   {
+    "name": "Passion Upp Acai Super Bowl",
+    "description": "(NO ADDED SUGAR) Acai, Passion Fruit Purée, Granola, fresh Dragon Fruit, fresh Kiwi, Almond Butter swirl, Goji Berry and Chia Seeds.",
+    "category": "Acai Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5lz9-i29mx3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5lz9-x8rp89.webp"
+   },
+   {
+    "name": "Power Upp Acai Super Bowl",
+    "description": "(NO ADDED SUGAR) Acai, Vanilla Whey Protein Oats Pudding, Granola, fresh Blueberry, fresh Banana, Peanut Butter swirl, Chia Seeds and Flax Seeds.",
+    "category": "Acai Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5m18-rq3gtl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5m18-rnb4os.webp"
+   },
+   {
+    "name": "Zen Upp Acai Super Bowl",
+    "description": "(NO ADDED SUGAR & VEGAN) Acai, Matcha Chia Pudding, Granola, fresh Banana, fresh Blueberry, Honey drizzle, Shredded Coconut and Goji Berry.",
+    "category": "Acai Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5lzg-p84w0t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/accai-it-upp/photos/mwvq5lzg-3c09oa.webp"
+   },
+   {
+    "name": "Vanilla Whey Protein Powder",
+    "category": "Extra",
+    "price": 59
+   }
+  ]
+ }
+}

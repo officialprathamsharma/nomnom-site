@@ -1,0 +1,364 @@
+{
+ "slug": "threeoseven-bakehouse",
+ "updated_at": "2026-11-28T00:00:00+00:00",
+ "data": {
+  "name": "ThreeOseven Bakehouse",
+  "tagline": "Donuts. Specialty Coffee. and More!",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/brand/mwwfdtn9-s12qeu.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/307bakehouse/",
+   "google": "https://maps.app.goo.gl/ymjHL4Dga8bpuFgP6"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Bombolini",
+    "match": "Bombolini"
+   },
+   {
+    "type": "category",
+    "label": "Cheesecakes/ Pastries · Cheesecake/ Pastry",
+    "match": "Cheesecakes/ Pastries · Cheesecake/ Pastry"
+   },
+   {
+    "type": "category",
+    "label": "Breads/ Buns · Breads/Buns",
+    "match": "Breads/ Buns · Breads/Buns"
+   },
+   {
+    "type": "category",
+    "label": "Eggless Bombolini",
+    "match": "Eggless Bombolini"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Creme Pat Bombolini",
+    "category": "Bombolini",
+    "price": 205,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaoqv-1wn39j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaoqv-sw108w.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chocolate Brownie",
+    "category": "Bombolini",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfar8i-sumung.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfar8i-u8anef.webp"
+   },
+   {
+    "name": "Pizza",
+    "category": "Bombolini",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfas7v-feacte.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfas7v-impazs.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Nutella Bombolini",
+    "category": "Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaoqg-dmasa9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaoqg-sobdir.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tiramisu Bombolini",
+    "category": "Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfapy6-m0h3nz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfapy6-2he5vd.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chocolate Bombolini",
+    "category": "Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfapur-heti6p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfapur-k1kp6u.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Savoury Dagel Bombolini",
+    "category": "Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfar99-xx7c1v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfar99-xvay9c.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chocolate Caramel Bombolini",
+    "category": "Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfarbm-atbdqg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfarbm-lb8m4n.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Creme Brulee Bombolini",
+    "category": "Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfarww-47zcuk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfarww-8usqkf.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lotus Biscoff Bombolini",
+    "category": "Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfarx5-fvsegn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfarx5-w12beh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lemon Creme Bombolini",
+    "category": "Bombolini",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfarvm-kmf7vl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfarvm-z785qo.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pistachio Cheesecake",
+    "category": "Bombolini",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaswt-07iu04.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaswt-vb8e44.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Blueberry Cheeecake",
+    "category": "Bombolini",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfat11-a2i4ef.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfat11-iyb9s4.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mc & Cheese",
+    "category": "Bombolini",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfasqm-ti3ryb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfasqm-ufxd23.webp"
+   },
+   {
+    "name": "Strawberry & Cream",
+    "category": "Bombolini",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfat8i-vxubzf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfat8i-13liyh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Strawberry Jam",
+    "category": "Bombolini",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfatqu-g7gtzm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfatqu-mfnuz5.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "London Viral Cake",
+    "category": "Cheesecakes/ Pastries · Cheesecake/ Pastry",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfatzv-h208yh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfatzv-l15ya0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Strawberry Swiss Roll",
+    "category": "Cheesecakes/ Pastries · Cheesecake/ Pastry",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfatyn-50bvk0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfatyn-eh8ja0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Decadent Chocolate Pastry",
+    "category": "Cheesecakes/ Pastries · Cheesecake/ Pastry",
+    "price": 305,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaua9-4gt31p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaua9-hxpvgg.webp"
+   },
+   {
+    "name": "Burnt Basque Cheesecake",
+    "category": "Cheesecakes/ Pastries · Cheesecake/ Pastry",
+    "price": 305,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfauqz-f3gn78.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfauqz-bvdjm9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Onion & Cheese Focaccia",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 455
+   },
+   {
+    "name": "Korean Garlic Cheese Bun",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 285,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaumq-i6x3ou.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaumq-yxhepd.webp"
+   },
+   {
+    "name": "Cherry Tomatoes Focaccia",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 435
+   },
+   {
+    "name": "Korean OG Chili Bun",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 304,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfauo3-tfj8vs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfauo3-p4jox8.webp"
+   },
+   {
+    "name": "Classic Maritozzi Bun",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 235
+   },
+   {
+    "name": "Potatoes & Chives Focaccia",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 435
+   },
+   {
+    "name": "Sea Salt Rosemary Focaccia",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 355
+   },
+   {
+    "name": "Classic Cinnamon Roll",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 195
+   },
+   {
+    "name": "Chocolate Cinnamon Roll",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 215
+   },
+   {
+    "name": "Chocolate Maritozzi Bun",
+    "category": "Breads/ Buns · Breads/Buns",
+    "price": 265
+   },
+   {
+    "name": "Eggless Savoury Dagel",
+    "category": "Eggless Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfauuf-cit8uf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfauuf-i58fyl.webp"
+   },
+   {
+    "name": "Eggless Chocolate Caramel",
+    "category": "Eggless Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfavhy-n1s9bg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfavhy-yllh35.webp"
+   },
+   {
+    "name": "Eggless Mac&cheese",
+    "category": "Eggless Bombolini",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfavb6-uioidg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfavb6-j43f6l.webp"
+   },
+   {
+    "name": "Eggless Pizza",
+    "category": "Eggless Bombolini",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfavkp-272tgm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfavkq-xxmxia.webp"
+   },
+   {
+    "name": "Eggless Pistachio Cheesecake",
+    "category": "Eggless Bombolini",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfavn8-4mvj3m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfavn8-hcbbwu.webp"
+   },
+   {
+    "name": "Eggless Choc Brownie",
+    "category": "Eggless Bombolini",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaw2c-snwuos.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaw2c-cam25s.webp"
+   },
+   {
+    "name": "Eggless Blueberry",
+    "category": "Eggless Bombolini",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfawab-kq7f4i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfawab-9ce7fm.webp"
+   },
+   {
+    "name": "Eggless Chocolate",
+    "category": "Eggless Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaw79-19f3pg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfaw79-9kh35e.webp"
+   },
+   {
+    "name": "Eggless Nutella",
+    "category": "Eggless Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfawb3-idjrvc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfawb3-52020i.webp"
+   },
+   {
+    "name": "Eggless Lotus Bicoff",
+    "category": "Eggless Bombolini",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfawly-78qrg8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfawly-8yvyet.webp"
+   },
+   {
+    "name": "Eggless Strawberry & Cream",
+    "category": "Eggless Bombolini",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfax35-d0hp9q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfax35-vc6emy.webp"
+   },
+   {
+    "name": "Eggless Strawberry Jam",
+    "category": "Eggless Bombolini",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfax8e-vqk16o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/threeoseven-bakehouse/photos/mwwfax8e-tmhfw9.webp"
+   }
+  ]
+ }
+}

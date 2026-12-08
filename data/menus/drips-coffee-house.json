@@ -1,0 +1,730 @@
+{
+ "slug": "drips-coffee-house",
+ "updated_at": "2026-11-27T00:00:00+00:00",
+ "data": {
+  "name": "Drips Coffee House",
+  "tagline": "More than a coffee stop.",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/brand/mwweqlxn-j1x2nu.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/dripscoffeehouse_/",
+   "google": "https://maps.app.goo.gl/iaQA57v68H1q7BLS7"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Coffee - Hot Brews",
+    "match": "Coffee - Hot Brews"
+   },
+   {
+    "type": "category",
+    "label": "Coffee - Cold Brews",
+    "match": "Coffee - Cold Brews"
+   },
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Signature Blended Drinks",
+    "match": "Signature Blended Drinks"
+   },
+   {
+    "type": "category",
+    "label": "Refreshers & Coffee Sodas",
+    "match": "Refreshers & Coffee Sodas"
+   },
+   {
+    "type": "category",
+    "label": "Espresso Fizz",
+    "match": "Espresso Fizz"
+   },
+   {
+    "type": "category",
+    "label": "Shakes",
+    "match": "Shakes"
+   },
+   {
+    "type": "category",
+    "label": "All Day Breakfast",
+    "match": "All Day Breakfast"
+   },
+   {
+    "type": "category",
+    "label": "Artisan Pizzas",
+    "match": "Artisan Pizzas"
+   },
+   {
+    "type": "category",
+    "label": "Weekly Pastries",
+    "match": "Weekly Pastries"
+   },
+   {
+    "type": "category",
+    "label": "Brioche Ice Cream Sandwiches",
+    "match": "Brioche Ice Cream Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Drip Open Toasts",
+    "match": "Drip Open Toasts"
+   },
+   {
+    "type": "category",
+    "label": "Pasta Bowls",
+    "match": "Pasta Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Gourmet Sandwiches",
+    "match": "Gourmet Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Wraps",
+    "match": "Wraps"
+   },
+   {
+    "type": "category",
+    "label": "Snacks & Sharing Plates",
+    "match": "Snacks & Sharing Plates"
+   },
+   {
+    "type": "category",
+    "label": "Farm Fresh",
+    "match": "Farm Fresh"
+   },
+   {
+    "type": "category",
+    "label": "Dry Cakes",
+    "match": "Dry Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Cookies",
+    "match": "Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Croissants",
+    "match": "Croissants"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Espresso",
+    "category": "Coffee - Hot Brews",
+    "price": 139,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/photos/mwxxlag8-47j7ul.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/photos/mwxxlag8-wmi55r.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Americano",
+    "category": "Coffee - Hot Brews",
+    "price": 169
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Coffee - Hot Brews",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/photos/mwxxl9k8-bw5gmv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/photos/mwxxl9k8-gfhypr.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Latte",
+    "category": "Coffee - Hot Brews",
+    "price": 189
+   },
+   {
+    "name": "Rose Latte",
+    "category": "Coffee - Hot Brews",
+    "price": 229
+   },
+   {
+    "name": "Caramel Latte",
+    "category": "Coffee - Hot Brews",
+    "price": 249
+   },
+   {
+    "name": "Cookies & Cream Latte",
+    "category": "Coffee - Hot Brews",
+    "price": 239
+   },
+   {
+    "name": "Pistachio Latte",
+    "category": "Coffee - Hot Brews",
+    "price": 259
+   },
+   {
+    "name": "Popcorn Cortado",
+    "category": "Coffee - Hot Brews",
+    "price": 229
+   },
+   {
+    "name": "Café Mocha",
+    "category": "Coffee - Hot Brews",
+    "price": 269
+   },
+   {
+    "name": "Hot Chocolate",
+    "category": "Coffee - Hot Brews",
+    "price": 289,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/photos/mwxxl6y8-tqgpgl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/photos/mwxxl6y8-hekavt.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Flat White",
+    "category": "Coffee - Hot Brews",
+    "price": 229
+   },
+   {
+    "name": "Hazelnut Latte",
+    "category": "Coffee - Hot Brews",
+    "price": 289
+   },
+   {
+    "name": "Vanilla Affogato",
+    "category": "Coffee - Hot Brews",
+    "price": 239
+   },
+   {
+    "name": "Iced Americano",
+    "category": "Coffee - Cold Brews",
+    "price": 209
+   },
+   {
+    "name": "Iced Latte",
+    "category": "Coffee - Cold Brews",
+    "price": 249
+   },
+   {
+    "name": "Australian Mont-Blanc",
+    "category": "Coffee - Cold Brews",
+    "price": 319
+   },
+   {
+    "name": "Tiramisu Latte",
+    "category": "Coffee - Cold Brews",
+    "price": 379
+   },
+   {
+    "name": "Strawberry Latte",
+    "category": "Coffee - Cold Brews",
+    "price": 279
+   },
+   {
+    "name": "Mango Iced Latte",
+    "category": "Coffee - Cold Brews",
+    "price": 279
+   },
+   {
+    "name": "Popcorn Tap Latte",
+    "category": "Coffee - Cold Brews",
+    "price": 299
+   },
+   {
+    "name": "Pistachio Cold Foam Latte",
+    "category": "Coffee - Cold Brews",
+    "price": 319
+   },
+   {
+    "name": "Coconut Espresso Cold Foam",
+    "category": "Coffee - Cold Brews",
+    "price": 319
+   },
+   {
+    "name": "Vietnamese Cold (Milk based)",
+    "category": "Coffee - Cold Brews",
+    "price": 289
+   },
+   {
+    "name": "Iced Cappuccino",
+    "category": "Coffee - Cold Brews",
+    "price": 249
+   },
+   {
+    "name": "Iced Mocha",
+    "category": "Coffee - Cold Brews",
+    "price": 399
+   },
+   {
+    "name": "Hazelnut Iced Latte",
+    "category": "Coffee - Cold Brews",
+    "price": 309
+   },
+   {
+    "name": "Strawberry Foam Cold Brew",
+    "category": "Coffee - Cold Brews",
+    "price": 279
+   },
+   {
+    "name": "Chocolate Foam Cold Brew",
+    "category": "Coffee - Cold Brews",
+    "price": 279
+   },
+   {
+    "name": "Strawberry Coffee Tonic",
+    "category": "Coffee - Cold Brews",
+    "price": 299
+   },
+   {
+    "name": "Jamun Coffee Tonic",
+    "category": "Coffee - Cold Brews",
+    "price": 299
+   },
+   {
+    "name": "Matcha Latte Hot",
+    "category": "Matcha",
+    "price": 239
+   },
+   {
+    "name": "Iced Matcha Latte",
+    "category": "Matcha",
+    "price": 249
+   },
+   {
+    "name": "Strawberry Matcha",
+    "category": "Matcha",
+    "price": 289
+   },
+   {
+    "name": "Mango Matcha",
+    "category": "Matcha",
+    "price": 289
+   },
+   {
+    "name": "Banana Cold Foam Matcha",
+    "category": "Matcha",
+    "price": 289
+   },
+   {
+    "name": "Classic Cold Coffee",
+    "category": "Signature Blended Drinks",
+    "price": 259
+   },
+   {
+    "name": "Banana Frappe",
+    "category": "Signature Blended Drinks",
+    "price": 279
+   },
+   {
+    "name": "Caramel Frappe",
+    "category": "Signature Blended Drinks",
+    "price": 269
+   },
+   {
+    "name": "Hazelnut Frappe",
+    "category": "Signature Blended Drinks",
+    "price": 289
+   },
+   {
+    "name": "Ice Mocha Latte",
+    "category": "Signature Blended Drinks",
+    "price": 279
+   },
+   {
+    "name": "Coconut Frappe",
+    "category": "Signature Blended Drinks",
+    "price": 279
+   },
+   {
+    "name": "Matcha Frappe",
+    "category": "Signature Blended Drinks",
+    "price": 289
+   },
+   {
+    "name": "Dark Choco Chip Frappe",
+    "category": "Signature Blended Drinks",
+    "price": 289
+   },
+   {
+    "name": "Peanut Espresso Frappe",
+    "category": "Signature Blended Drinks",
+    "price": 299
+   },
+   {
+    "name": "Espresso Bomb",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 209
+   },
+   {
+    "name": "Jamun Masala Refresher",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 249
+   },
+   {
+    "name": "Kiwi Lemonade",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 249
+   },
+   {
+    "name": "Creamy Brazilian Lemonade",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 249
+   },
+   {
+    "name": "Gulkand Paan Refresher",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 299
+   },
+   {
+    "name": "Pink Grapefruit Lemon Mojito",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 289
+   },
+   {
+    "name": "Sun-Kissed Summer Americano",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 279
+   },
+   {
+    "name": "Mint Mojito",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 279
+   },
+   {
+    "name": "Fresh Lime Soda",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 279
+   },
+   {
+    "name": "Peach Ice Tea",
+    "category": "Refreshers & Coffee Sodas",
+    "price": 229
+   },
+   {
+    "name": "Fridge Cigarettes (Coke + Espresso)",
+    "category": "Espresso Fizz",
+    "price": 319
+   },
+   {
+    "name": "Citrus Charge (Sprite/7UP + Espresso)",
+    "category": "Espresso Fizz",
+    "price": 299
+   },
+   {
+    "name": "Golden Spark (Ginger Ale + Espresso)",
+    "category": "Espresso Fizz",
+    "price": 319
+   },
+   {
+    "name": "Voltage Espresso (Red Bull + Espresso)",
+    "category": "Espresso Fizz",
+    "price": 339
+   },
+   {
+    "name": "Biscoff",
+    "category": "Shakes",
+    "price": 329
+   },
+   {
+    "name": "Cookies & Cream",
+    "category": "Shakes",
+    "price": 339
+   },
+   {
+    "name": "Chocolate",
+    "category": "Shakes",
+    "price": 319
+   },
+   {
+    "name": "Protein Shake",
+    "category": "Shakes",
+    "price": 445
+   },
+   {
+    "name": "Nutella & Banana Power Shake",
+    "category": "Shakes",
+    "price": 349
+   },
+   {
+    "name": "Strawberry",
+    "category": "Shakes",
+    "price": 229
+   },
+   {
+    "name": "Mango",
+    "category": "Shakes",
+    "price": 299
+   },
+   {
+    "name": "Vanilla Velvet Toast",
+    "category": "All Day Breakfast",
+    "price": 275
+   },
+   {
+    "name": "Midnight Chocolate Toast",
+    "category": "All Day Breakfast",
+    "price": 375
+   },
+   {
+    "name": "Bombay Maska Bun",
+    "category": "All Day Breakfast",
+    "price": 195
+   },
+   {
+    "name": "Malai Cloud Toast",
+    "category": "All Day Breakfast",
+    "price": 225
+   },
+   {
+    "name": "Promate Comfort Toast",
+    "category": "All Day Breakfast",
+    "price": 245
+   },
+   {
+    "name": "The Classic Margherita",
+    "category": "Artisan Pizzas",
+    "price": 445
+   },
+   {
+    "name": "Harvest Garden",
+    "category": "Artisan Pizzas",
+    "price": 545
+   },
+   {
+    "name": "Tandoori Paneer Pizza",
+    "category": "Artisan Pizzas",
+    "price": 625
+   },
+   {
+    "name": "Pesto Confit Tomato",
+    "category": "Artisan Pizzas",
+    "price": 645
+   },
+   {
+    "name": "Truffle Shittake",
+    "category": "Artisan Pizzas",
+    "price": 545
+   },
+   {
+    "name": "Classic Baked Cheesecake Slice",
+    "category": "Weekly Pastries",
+    "price": 325
+   },
+   {
+    "name": "Tiramisu Cake Slice",
+    "category": "Weekly Pastries",
+    "price": 325
+   },
+   {
+    "name": "Classic Baked Cheese Cake",
+    "category": "Weekly Pastries",
+    "price": 1800
+   },
+   {
+    "name": "Filter Coffee Brioche Sandwich",
+    "category": "Brioche Ice Cream Sandwiches",
+    "price": 195
+   },
+   {
+    "name": "Nutella Brioche Sandwich",
+    "category": "Brioche Ice Cream Sandwiches",
+    "price": 215
+   },
+   {
+    "name": "Avocado Cream Cheese",
+    "category": "Drip Open Toasts",
+    "price": 325
+   },
+   {
+    "name": "Chilli Garlic Cheese Toast",
+    "category": "Drip Open Toasts",
+    "price": 425
+   },
+   {
+    "name": "Three Cheese Garlic Toast",
+    "category": "Drip Open Toasts",
+    "price": 445
+   },
+   {
+    "name": "Falafel Hummus Pita",
+    "category": "Drip Open Toasts",
+    "price": 445
+   },
+   {
+    "name": "Cheese Garlic Bread",
+    "category": "Drip Open Toasts",
+    "price": 229
+   },
+   {
+    "name": "Truffle Alfredo",
+    "category": "Pasta Bowls",
+    "price": 545
+   },
+   {
+    "name": "Rosé Blush",
+    "category": "Pasta Bowls",
+    "price": 545
+   },
+   {
+    "name": "Spicy Arrabbiata",
+    "category": "Pasta Bowls",
+    "price": 525
+   },
+   {
+    "name": "Aglio e Olio",
+    "category": "Pasta Bowls",
+    "price": 525
+   },
+   {
+    "name": "Pesto Cream",
+    "category": "Pasta Bowls",
+    "price": 525
+   },
+   {
+    "name": "Bombay Club",
+    "category": "Gourmet Sandwiches",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/photos/mwxxl8ks-ba1lmq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/drips-coffee-house/photos/mwxxl8ks-kcpi80.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tandoori Paneer",
+    "category": "Gourmet Sandwiches",
+    "price": 395
+   },
+   {
+    "name": "The Drip House Mushroom",
+    "category": "Gourmet Sandwiches",
+    "price": 475
+   },
+   {
+    "name": "Green Drip Sandwich",
+    "category": "Gourmet Sandwiches",
+    "price": 395
+   },
+   {
+    "name": "Spinach Corn & Cheese",
+    "category": "Gourmet Sandwiches",
+    "price": 445
+   },
+   {
+    "name": "Pesto Paneer Melt",
+    "category": "Gourmet Sandwiches",
+    "price": 445
+   },
+   {
+    "name": "Veg Wrap",
+    "category": "Wraps",
+    "price": 265
+   },
+   {
+    "name": "Falafel Wrap",
+    "category": "Wraps",
+    "price": 299
+   },
+   {
+    "name": "Paneer Tikka Wrap",
+    "category": "Wraps",
+    "price": 305
+   },
+   {
+    "name": "Bhaji Korean Bun",
+    "category": "Snacks & Sharing Plates",
+    "price": 345
+   },
+   {
+    "name": "Cheese Drip Korean Bun",
+    "category": "Snacks & Sharing Plates",
+    "price": 345
+   },
+   {
+    "name": "Drips Nachos Supreme",
+    "category": "Snacks & Sharing Plates",
+    "price": 395
+   },
+   {
+    "name": "Golden Crisp Fries",
+    "category": "Snacks & Sharing Plates",
+    "price": 235
+   },
+   {
+    "name": "Peri Peri Fries",
+    "category": "Snacks & Sharing Plates",
+    "price": 255
+   },
+   {
+    "name": "Quinoa Detox Salad",
+    "category": "Farm Fresh",
+    "price": 365
+   },
+   {
+    "name": "Rainbow Protein Salad",
+    "category": "Farm Fresh",
+    "price": 355
+   },
+   {
+    "name": "Mediterranean Salad",
+    "category": "Farm Fresh",
+    "price": 385
+   },
+   {
+    "name": "Caesar Salad",
+    "category": "Farm Fresh",
+    "price": 365
+   },
+   {
+    "name": "Raw Papaya Salad",
+    "category": "Farm Fresh",
+    "price": 325
+   },
+   {
+    "name": "Roasted Beetroot Salad",
+    "category": "Farm Fresh",
+    "price": 325
+   },
+   {
+    "name": "Paneer Salad",
+    "category": "Farm Fresh",
+    "price": 345
+   },
+   {
+    "name": "Vanilla Bean Slice",
+    "category": "Dry Cakes",
+    "price": 185
+   },
+   {
+    "name": "Rose & Mawa Tea Cake Slice",
+    "category": "Dry Cakes",
+    "price": 195
+   },
+   {
+    "name": "Warm Chocolate Brownie",
+    "category": "Dry Cakes",
+    "price": 225
+   },
+   {
+    "name": "Rose Mawa Cake",
+    "category": "Dry Cakes",
+    "price": 1200
+   },
+   {
+    "name": "Chocolate Chunk Sea Salt Cookie",
+    "category": "Cookies",
+    "price": 195
+   },
+   {
+    "name": "Plain Butter Croissant",
+    "category": "Croissants",
+    "price": 195
+   },
+   {
+    "name": "Chocolate Croissant",
+    "category": "Croissants",
+    "price": 265
+   },
+   {
+    "name": "Almond Croissant",
+    "category": "Croissants",
+    "price": 245
+   }
+  ]
+ }
+}

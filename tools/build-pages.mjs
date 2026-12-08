@@ -27,6 +27,19 @@ const hideQueued = (html) => html
   .replace(/<a href="(\/blog\/[^"#]+\/)"[^>]*>(.*?)<\/a>/g, (m, href, text) => (QUEUED.has(href) ? text : m));
 const out = (path, html) => { const dir = join(ROOT, path); mkdirSync(dir, { recursive: true }); writeFileSync(join(dir, 'index.html'), hideQueued(html)); };
 
+// "Live examples" link only to partners whose menus are live today (data/live-partners.json, written by
+// tools/build-restaurants.mjs, which the daily build runs first). The section's own picks come first, in order; any
+// that aren't live are replaced by other live partners, so the section keeps its size.
+const LIVE = existsSync(join(ROOT, 'data/live-partners.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/live-partners.json'), 'utf8')) : null;
+const liveExamples = (slugs) => {
+  const row = (slug) => { const p = LIVE?.find((x) => x.slug === slug); return [slug, EXAMPLES[slug]?.[0] || p?.name, EXAMPLES[slug]?.[1] || p?.line]; };
+  if (!LIVE) return slugs.map(row);
+  const live = new Set(LIVE.map((x) => x.slug));
+  const picks = slugs.filter((x) => live.has(x));
+  const spare = [...Object.keys(EXAMPLES), ...LIVE.map((x) => x.slug)].filter((x, i, all) => live.has(x) && !picks.includes(x) && all.indexOf(x) === i);
+  return [...picks, ...spare].slice(0, slugs.length).map(row);
+};
+
 const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 const bookBtn = (label = 'Book a demo', cls = 'btn-heat') => `<a class="btn ${cls}" href="/demo/#book" data-track="cta_book_demo">${label}</a>`;
 const exploreBtn = (label = 'Explore live menu', cls = 'btn-ghost') => `<a class="btn ${cls}" href="/demo/" data-track="cta_explore_menu">${label}</a>`;
@@ -53,10 +66,8 @@ function renderSection(s, page) {
       case 'shots': return `${sectionHead(s)}<div class="shots">${s.items.map((x) => x.wide
         ? `<figure class="wide-shot-fig" style="grid-column: 1 / -1"><div class="wide-shot"><img src="${x.src}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"></div><figcaption><b>${x.title}</b>${x.caption}</figcaption></figure>`
         : `<figure><div class="phone">${x.video ? `<video data-src="${x.video}" poster="${x.src}" muted loop playsinline preload="none" aria-label="${esc(x.alt)}"></video>` : `<img src="${x.src}"${srcset(x.src, '240px')} alt="${esc(x.alt)}" width="780" height="1688" loading="lazy" decoding="async"${x.pos ? ` style="object-position: ${x.pos}"` : ''}>`}</div><figcaption><b>${x.title}</b>${x.caption}</figcaption></figure>`).join('')}</div>`;
-      case 'examples': return `${sectionHead(s)}<div class="examples">${(s.slugs || Object.keys(EXAMPLES)).map((slug) => {
-        const [name, line] = EXAMPLES[slug];
-        return `<a href="/restaurants/${slug}/"><b>${esc(name)}</b><span>${esc(line)}</span><em>See the menu →</em></a>`;
-      }).join('')}</div>`;
+      case 'examples': return `${sectionHead(s)}<div class="examples">${liveExamples(s.slugs || Object.keys(EXAMPLES)).map(([slug, name, line]) =>
+        `<a href="/restaurants/${slug}/"><b>${esc(name)}</b><span>${esc(line)}</span><em>See the menu →</em></a>`).join('')}</div>`;
       case 'compare': return `${sectionHead(s)}<div class="compare"><table><thead><tr>${s.head.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${s.rows.map((r) => `<tr><th scope="row">${r[0]}</th>${r.slice(1).map((c, i) => `<td data-label="${esc(s.head[i + 1])}"${i === r.length - 2 ? ' class="us"' : ''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
       case 'faq': return `${sectionHead({ eyebrow: 'FAQ', h2: s.h2 || 'Questions owners ask', ...s })}${faqHtml(page.faq)}`;
       case 'links': return `${sectionHead(s)}<nav class="links-band" aria-label="${esc(s.label || 'Related pages')}">${s.items.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</nav>`;

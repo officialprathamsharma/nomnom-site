@@ -1,0 +1,587 @@
+{
+ "slug": "mat-co-mo",
+ "updated_at": "2026-11-28T00:00:00+00:00",
+ "data": {
+  "name": "Mat Co Mo",
+  "tagline": "Matcha. Coffee. Protein Lattes.",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/brand/mwwctn82-tywkkk.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/mat.co.mo/",
+   "google": "https://maps.app.goo.gl/rHvpoptYqbFcRqdK9"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Classic Iced Coffee",
+    "match": "Classic Iced Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Mat Co Mo Specials - Iced Coffee",
+    "match": "Mat Co Mo Specials - Iced Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Zero Sugar & Protein Coffee",
+    "match": "Zero Sugar & Protein Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Classic Hot Coffee",
+    "match": "Classic Hot Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Mat Co Mo Specials - Hot Coffee",
+    "match": "Mat Co Mo Specials - Hot Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Zero Sugar Hot Coffee",
+    "match": "Zero Sugar Hot Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Classic Iced Matcha",
+    "match": "Classic Iced Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Mat Co Mo Specials - Iced Matcha",
+    "match": "Mat Co Mo Specials - Iced Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Zero Sugar & Protein Matcha",
+    "match": "Zero Sugar & Protein Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Milkshakes & Hot Chocolate",
+    "match": "Milkshakes & Hot Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Croissants & Bagel",
+    "match": "Croissants & Bagel"
+   },
+   {
+    "type": "category",
+    "label": "Cakes & Brownie",
+    "match": "Cakes & Brownie"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Cold Coffee Frappe",
+    "description": "[350 ml] The Nostalgic Classic. A Creamy, Thick Blend Of Our Signature Specialty-Grade 100 Arabica Espresso, Milk, Ice, And Creamy Coffee Goodness For A Timeless Cafe Experience.",
+    "category": "Classic Iced Coffee",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwc2o-d5jqc8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwc2o-q2qbnq.webp"
+   },
+   {
+    "name": "Iced Americano",
+    "description": "[350 ml] Bold And Crisp. A Double Shot Of Our Single-Origin, Specialty-Grade 100 Arabica Espresso, Medium-Roasted To Perfection And Served Over Ice.",
+    "category": "Classic Iced Coffee",
+    "price": 215,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwc6k-tcnmgd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwc6k-p5lbva.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Caramel Latte",
+    "description": "[350 ml] Rich And Buttery. A Double Shot Of Single-Origin Arabica Espresso Swirled With Premium Monin Caramel Syrup For A Luxurious Finish.",
+    "category": "Classic Iced Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwc2k-hnjs5v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwc2k-kz6rbs.webp"
+   },
+   {
+    "name": "Iced Coconut Latte",
+    "description": "[350 ml] A Creamy Tropical Escape. Specialty-Grade 100 Arabica Espresso Paired With The Subtle, Nutty Sweetness Of Premium Coconut Syrup.",
+    "category": "Classic Iced Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwc5w-jxymch.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwc5w-taa4uo.webp"
+   },
+   {
+    "name": "Iced Hazelnut Latte",
+    "description": "[350 ml] A Nutty Classic. Our Medium-Roasted 100 Arabica Espresso Enhanced With The Rich, Toasted Flavor Of High-Quality Monin Hazelnut Syrup.",
+    "category": "Classic Iced Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwczp-0ex02v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwczp-6jkg9d.webp"
+   },
+   {
+    "name": "Iced Latte",
+    "description": "[350 ml] Smooth And Sophisticated. Medium-Roasted 100 Arabica Specialty-Grade Espresso Balanced With Silky Chilled Milk Over Ice.",
+    "category": "Classic Iced Coffee",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwda2-vorip7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwda2-efnhfy.webp"
+   },
+   {
+    "name": "Iced Mocha",
+    "description": "[350 ml] For The Cocoa Lovers. Our Bold Medium-Roasted 100 Arabica Espresso Blended With Premium Chocolate And Chilled Milk.",
+    "category": "Classic Iced Coffee",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwd3i-y4xncc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwd3i-npmd1x.webp"
+   },
+   {
+    "name": "Iced Vanilla Latte",
+    "description": "[350 ml] Timeless And Smooth. 100 Arabica Specialty Espresso Meets The Silky Sweetness Of Premium Monin Vanilla Syrup And Chilled Milk.",
+    "category": "Classic Iced Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwd6x-7ig6lz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwd6x-rm5j93.webp"
+   },
+   {
+    "name": "Vietnamese Iced Coffee",
+    "description": "[350 ml] Intense And Creamy. A Strong, Bold Brew Of Our Single-Origin Arabica Espresso Balanced With Sweet Condensed Milk For That Authentic Kick.",
+    "category": "Classic Iced Coffee",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwdr4-bp67lt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwdr4-2dgo5i.webp"
+   },
+   {
+    "name": "Iced Banana Latte",
+    "description": "[350 ml] Uniquely Creamy. Banana Fruit Puree Combined With Milk, Ice, And A Smooth Shot Of Medium-Roasted, Specialty-Grade 100 Arabica Espresso.",
+    "category": "Mat Co Mo Specials - Iced Coffee",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwdw9-0sqn2c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwdw9-oscyx0.webp"
+   },
+   {
+    "name": "Iced Biscoff Cheesecake Latte",
+    "description": "[350 ml] Speculoos Magic. Caramelized Biscoff Spread Blended With Milk, Ice, And Our Signature 100 Arabica Espresso, Topped With A Thick, Creamy Cheesecake Layer.",
+    "category": "Mat Co Mo Specials - Iced Coffee",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwdwr-q2xn2r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwdwr-becc2t.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Choco Raspberry Latte",
+    "description": "[350 ml] A Decadent Pairing. Tart Raspberry Puree And Premium Chocolate Meet Our Signature Single-Origin 100 Arabica Espresso Over Milk And Ice.",
+    "category": "Mat Co Mo Specials - Iced Coffee",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwdxu-2a8t0h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwdxu-trhvy9.webp"
+   },
+   {
+    "name": "Iced Coconut Mocha Latte",
+    "description": "[350 ml] A Tropical Chocolate Indulgence. Rich Cocoa And Coconut Notes Blended With Milk, Ice, And Our Specialty-Grade 100 Arabica Espresso.",
+    "category": "Mat Co Mo Specials - Iced Coffee",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwedr-pqrp6c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwedr-xa5s3a.webp"
+   },
+   {
+    "name": "Iced Peanut Butter & Jelly Latte",
+    "description": "[350 ml] Our Iced Peanut Butter Jelly Latte Blends Rich Espresso, Creamy Milk, Peanut Butter, And Blueberry Puree Into One Smooth, Nostalgic Sip.",
+    "category": "Mat Co Mo Specials - Iced Coffee",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcweh6-3tvbz9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcweh6-aa5ptj.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Strawberry Cheesecake Latte",
+    "description": "[350 ml] Dessert In A Glass. Strawberry Puree Blended With Milk, Ice, And Our Specialty-Grade 100 Arabica Espresso, Topped With A Thick, Creamy Cheesecake Layer.",
+    "category": "Mat Co Mo Specials - Iced Coffee",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcweja-2pfoh3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcweja-6p7wqg.webp"
+   },
+   {
+    "name": "Iced Strawberry Latte",
+    "description": "[350 ml] Fruit Meets Caffeine. Vibrant Strawberry Fruit Puree Layered With Milk, Ice, And A Smooth Shot Of Our Specialty-Grade 100 Arabica Espresso.",
+    "category": "Mat Co Mo Specials - Iced Coffee",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwek5-unxy7v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwek5-rxetof.webp"
+   },
+   {
+    "name": "Iced Tiramisu Cheesecake Latte",
+    "description": "[350 ml] An Italian-Inspired Delight. Bold 100 Arabica Espresso Layered With Rich Tiramisu Notes And Topped With A Thick, Creamy Cheesecake Layer.",
+    "category": "Mat Co Mo Specials - Iced Coffee",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwf0f-le5kuz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwf0f-evg0pv.webp"
+   },
+   {
+    "name": "Protein Cold Coffee (18g Protein, Zero Sugar)",
+    "description": "[350 ml] Fuel Your Day. A Powerful Blend Of Our Signature 100 Arabica Espresso, Milk, Ice, And Half A Scoop Of The Whole Truth Whey Concentrate Protein For A Creamy, Protein-Packed Caffeine Boost.",
+    "category": "Zero Sugar & Protein Coffee",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwf4y-x9kyrh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwf4y-yu70zd.webp"
+   },
+   {
+    "name": "Protein Hazelnut Iced Latte (18g Protein, Zero Sugar)",
+    "description": "[350 ml] Performance Meets Flavor. Rich Sugar-Free Hazelnut Notes And A Double Shot Of Arabica Espresso Blended With Milk, Ice, And Half A Scoop Of The Whole Truth Whey Concentrate Protein.",
+    "category": "Zero Sugar & Protein Coffee",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwf7b-azmlnt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwf7b-z8a85p.webp"
+   },
+   {
+    "name": "Protein Iced Americano (26g Protein, Zero Sugar)",
+    "description": "[350 ml] Lean And Clean. Our Bold, Single-Origin 100 Arabica Espresso Served Over Ice And Fortified With A Full Scoop Of The Whole Truth Whey Concentrate Protein For A Smooth, High-Protein Energy Boost.",
+    "category": "Zero Sugar & Protein Coffee",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwf6d-f7udah.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwf6d-xqrurd.webp"
+   },
+   {
+    "name": "Protein Peanut Butter Mocha Latte (26g Protein)",
+    "description": "[350 ml] The Ultimate Recovery. Rich Chocolate, Creamy Peanut Butter, And Our Specialty 100 Arabica Espresso Blended With Milk, Ice, And Half A Scoop Of The Whole Truth Whey Concentrate Protein.",
+    "category": "Zero Sugar & Protein Coffee",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwfre-q43iz7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwfre-eor6xh.webp"
+   },
+   {
+    "name": "Protein Vanilla Iced Latte (18g Protein, Zero Sugar)",
+    "description": "[350 ml] Performance Meets Flavor. Buttery Sugar-Free Vanilla Notes And A Double Shot Of Arabica Espresso Blended With Milk, Ice, And Half A Scoop Of The Whole Truth Whey Concentrate Protein.",
+    "category": "Zero Sugar & Protein Coffee",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwfrf-g0f1va.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwfrf-z71f1k.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Zero Sugar Cold Coffee (monk Fruit,",
+    "description": "[350 ml] Maximum Flavor, Zero Sugar. Our Signature 100 Arabica Specialty Coffee Blended With Milk And Ice To Creamy Perfection, Sweetened With Monk Fruit.",
+    "category": "Zero Sugar & Protein Coffee",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwfre-lfunal.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwfre-ezi7qc.webp"
+   },
+   {
+    "name": "Zero Sugar Hazelnut Iced Latte (",
+    "description": "[350 ml] Guilt-Free Indulgence. Medium-Roasted 100 Arabica Espresso Blended With Milk, Ice, And Rich Sugar-Free Hazelnut Notes.",
+    "category": "Zero Sugar & Protein Coffee",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwftk-f2hpcn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwftk-wbdlu0.webp"
+   },
+   {
+    "name": "Zero Sugar Vanilla Iced Latte (",
+    "description": "[350 ml] Light And Aromatic. Our Specialty-Grade Arabica Espresso Blended With Milk, Ice, And Sugar-Free Vanilla Syrup.",
+    "category": "Zero Sugar & Protein Coffee",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwgfu-tw7ztc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwgfu-3ylyox.webp"
+   },
+   {
+    "name": "Flat White",
+    "description": "[300 ml] For The Purists. A Double Shot Of Our Specialty-Grade 100 Arabica Espresso Blended With Micro-Foam For A Smooth, Intense Texture.",
+    "category": "Classic Hot Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwgib-ndf4ew.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwgib-ofqd5c.webp"
+   },
+   {
+    "name": "Hot Americano",
+    "description": "[300 ml] Pure And Potent. A Clean, Aromatic Brew Of Our Single-Origin, Specialty-Grade 100 Arabica Espresso, Medium-Roasted For A Balanced Finish.",
+    "category": "Classic Hot Coffee",
+    "price": 215,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwgko-bcdgis.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwgko-q280d9.webp"
+   },
+   {
+    "name": "Hot Cappuccino",
+    "description": "[300 ml] The Perfect Froth. A Rich Shot Of 100 Arabica Specialty-Grade Espresso Topped With A Deep Layer Of Velvety Steamed Milk Foam.",
+    "category": "Classic Hot Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwgii-zx1ua3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwgii-czddky.webp"
+   },
+   {
+    "name": "Hot Caramel Latte",
+    "description": "[300 ml] Buttery And Bold. A Luxurious Blend Of Specialty-Grade Arabica Espresso With Premium Monin Caramel Syrup And Steamed Milk.",
+    "category": "Classic Hot Coffee",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwh4i-pj8xd2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwh4i-dyndmg.webp"
+   },
+   {
+    "name": "Hot Coconut Latte",
+    "description": "[300 ml] A Warm Tropical Hug. Our Signature Single-Origin 100 Arabica Coffee With The Subtle, Nutty Sweetness Of Premium Coconut And Steamed Milk.",
+    "category": "Classic Hot Coffee",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwh5h-hfvawp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwh5h-hf09lc.webp"
+   },
+   {
+    "name": "Hot Hazelnut Latte",
+    "description": "[300 ml] Warm And Toasty. Our Signature 100 Arabica Espresso Infused With Premium Monin Hazelnut Syrup And Steamed Milk.",
+    "category": "Classic Hot Coffee",
+    "price": 270
+   },
+   {
+    "name": "Hot Latte",
+    "description": "[300 ml] Smooth And Comforting. Medium-Roasted Single-Origin Arabica Espresso With A Generous Pour Of Silky Steamed Milk.",
+    "category": "Classic Hot Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwh5p-s549v7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwh5p-6hejwa.webp"
+   },
+   {
+    "name": "Hot Mocha",
+    "description": "[300 ml] The Perfect Blend. Rich, Premium Chocolate Melted Into A Shot Of Our Bold 100 Arabica Specialty-Grade Espresso And Steamed Milk.",
+    "category": "Classic Hot Coffee",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhad-jq9vwt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhad-r95u9q.webp"
+   },
+   {
+    "name": "Hot Vanilla Latte",
+    "description": "[300 ml] A Cozy Classic. Steamed Milk And Our Medium-Roasted 100 Arabica Specialty Espresso Flavored With High-Quality Monin Vanilla And Steamed Milk.",
+    "category": "Classic Hot Coffee",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhrl-r2xqlq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhrl-5gf6qv.webp"
+   },
+   {
+    "name": "Hot Coconut Mocha Latte",
+    "description": "[300 ml] Velvety Chocolate Meets Tropical Coconut And Our Specialty-Grade 100 Arabica Espresso And Steamed Milk.. A Rich, Warming Escape.",
+    "category": "Mat Co Mo Specials - Hot Coffee",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhvi-y3iahy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhvi-ekpkbn.webp"
+   },
+   {
+    "name": "Hot Honey & Cinnamon Latte",
+    "description": "[300 ml] Naturally Spiced. A Comforting Mix Of Real Honey, Warming Cinnamon, Steamed Milk And Our Signature Medium-Roasted 100 Arabica Espresso.",
+    "category": "Mat Co Mo Specials - Hot Coffee",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhw0-5zc9x3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhw0-6cgstx.webp"
+   },
+   {
+    "name": "Hot Peppermint Mocha Latte",
+    "description": "[300 ml] Refreshingly Festive. Cool Peppermint And Rich Chocolate Blended With Our Bold 100 Arabica Specialty-Grade Espresso And Steamed Milk.",
+    "category": "Mat Co Mo Specials - Hot Coffee",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhze-097r2p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwhze-r6olr6.webp"
+   },
+   {
+    "name": "Zero Sugar Hot Cappuccino (monk Fruit, < 100 Kcal)",
+    "description": "[300 ml] Classic Froth Without The Sugar. Our 100 Arabica Specialty Espresso Sweetened Naturally With Monk Fruit.",
+    "category": "Zero Sugar Hot Coffee",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwico-5xwqv0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwico-e1jt30.webp"
+   },
+   {
+    "name": "Zero Sugar Hot Hazelnut Latte (< 100 Kcal)",
+    "description": "[300 ml] Sugar-Free Hazelnut Syrup And Bold Arabica Espresso Combined With Steamed Milk For A Rich, Sugar-Free Experience.",
+    "category": "Zero Sugar Hot Coffee",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwiij-qv4kgw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwiij-7v01us.webp"
+   },
+   {
+    "name": "Zero Sugar Hot Vanilla Latte (< 100 Kcal)",
+    "description": "[300 ml] Silky Sugar-Free Vanilla Syrup And Medium-Roasted 100 Arabica Espresso Combined With Steamed Milk For A Smooth, Sugar-Free Experience.",
+    "category": "Zero Sugar Hot Coffee",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwiil-cq1zbe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwiil-3zdq9u.webp"
+   },
+   {
+    "name": "Iced Banana Matcha",
+    "description": "[350 ml] Naturally Sweet. Banana Puree Blended With Our Signature Ceremonial-Grade Matcha, Water, Ice, And Chilled Milk For A Creamy, Wholesome, And Energizing Treat.",
+    "category": "Classic Iced Matcha",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwim9-x41g6a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwim9-z429j0.webp"
+   },
+   {
+    "name": "Iced Classic Matcha",
+    "description": "[350 ml] The Gold Standard. Whisked Japanese Ceremonial-Grade Matcha Served With Water, Ice, And Chilled Milk For A Smooth, Earthy, And Antioxidant-Rich Energy Boost.",
+    "category": "Classic Iced Matcha",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwj2m-zy94mr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwj2m-22127u.webp"
+   },
+   {
+    "name": "Iced Coconut Matcha",
+    "description": "[350 ml] Tropical Tranquility. A Refreshing Blend Of Ceremonial-Grade Matcha, Water, Ice, Chilled Milk, And Creamy Coconut Notes For A Light, Island-Inspired Caffeine Kick.",
+    "category": "Classic Iced Matcha",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwj9c-044smp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwj9c-wh9apw.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Mango Matcha",
+    "description": "[350 ml] Summer In A Cup. Intense Mango Fruit Puree Swirled With Earthy Ceremonial-Grade Japanese Matcha, Water, Ice, And Chilled Milk For A Bold, Tropical Antioxidant Powerhouse.",
+    "category": "Classic Iced Matcha",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwja0-bxgfvz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwja0-bv2hn0.webp"
+   },
+   {
+    "name": "Iced Strawberry Matcha",
+    "description": "[350 ml] A Fan Favorite. Vibrant Layers Of Strawberry Fruit Puree Topped With Premium Japanese Ceremonial-Grade Matcha, Water, Ice, And Chilled Milk. Fresh And Fruity.",
+    "category": "Classic Iced Matcha",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwjek-tyf1iq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwjek-wt10mg.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Vanilla Matcha",
+    "description": "[350 ml] Elegantly Balanced. Our Premium Ceremonial-Grade Japanese Matcha Blended With Water, Ice, Chilled Milk, And The Floral Sweetness Of High-Quality Monin Vanilla Syrup For A Velvety Finish.",
+    "category": "Classic Iced Matcha",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwjpt-0lz8rr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwjpt-fzmiqa.webp"
+   },
+   {
+    "name": "Iced Banoffee Matcha (banana & Caramel)",
+    "description": "[350 ml] Dessert Reimagined. A Sophisticated Blend Of Banana Puree, Caramel Notes, Japanese Ceremonial-Grade Matcha, Water, Ice, And Chilled Milk For Pure Indulgence.",
+    "category": "Mat Co Mo Specials - Iced Matcha",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwjxt-vthgb0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwjxt-dd0uop.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Mango Cheesecake Matcha",
+    "description": "[350 ml] Thick Mango Fruit Puree Blended With Premium Ceremonial-Grade Matcha, Water, Ice, And Chilled Milk, Topped With A Rich And Creamy Cheesecake Layer For A Lush Dessert-Style Matcha Experience.",
+    "category": "Mat Co Mo Specials - Iced Matcha",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwk0o-9xqk41.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwk0o-bmv85t.webp"
+   },
+   {
+    "name": "Iced Mango Matcha Frappe",
+    "description": "[350 ml] The Ultimate Chill. A Thick, Blended Frappe Featuring Mango Fruit Puree, Premium Ceremonial-Grade Matcha, Water, Ice, And Milk For A Refreshingly Bold And Icy Experience.",
+    "category": "Mat Co Mo Specials - Iced Matcha",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwkfm-g3c44d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwkfn-idm4fe.webp"
+   },
+   {
+    "name": "Iced Strawberry Cheesecake Matcha",
+    "description": "[350 ml] Indulgence Meets Wellness. Real Strawberry Puree Layered With Japanese Ceremonial-Grade Matcha, Water, Ice, And Chilled Milk, Topped With A Rich And Creamy Cheesecake Layer For A Decadent Finish.",
+    "category": "Mat Co Mo Specials - Iced Matcha",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwkl9-qluul5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwkl9-ak0yzj.webp"
+   },
+   {
+    "name": "Protein Vanilla Iced Matcha (18g Protein, Zero Sugar)",
+    "description": "[350 ml] Smooth And Floral. Premium Ceremonial-Grade Matcha Blended With Milk, Ice, Monin Vanilla Syrup, And Half A Scoop Of The Whole Truth Whey Concentrate Protein For A Smooth, Energizing Boost.",
+    "category": "Zero Sugar & Protein Matcha",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwklu-ezfbte.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwklu-f05u89.webp"
+   },
+   {
+    "name": "Zero Sugar Classic Iced Matcha (monk Fruit,",
+    "description": "[350 ml] All The Energy, Zero The Guilt. Our Premium Japanese Ceremonial-Grade Matcha Blended With Milk And Ice, Naturally Sweetened With Monk Fruit For A Clean, Low-Calorie, Sugar-Free Lift.",
+    "category": "Zero Sugar & Protein Matcha",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwkrb-koi9dr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwkrb-u3r8lf.webp"
+   },
+   {
+    "name": "Zero Sugar Vanilla Matcha (",
+    "description": "[350 ml] Clean And Floral. Ceremonial-Grade Japanese Matcha Blended With Milk, Ice, And Sugar-Free Vanilla Notes For A Refreshing Low-Calorie Experience.",
+    "category": "Zero Sugar & Protein Matcha",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwl4z-20c7zz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwl4z-qhpwk2.webp"
+   },
+   {
+    "name": "Chocolate Milkshake",
+    "description": "[350 ml] Pure Cocoa Indulgence. A Thick, Creamy Blend Made With Premium Chocolate For The Ultimate Dessert Experience.",
+    "category": "Milkshakes & Hot Chocolate",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwl6o-l1ur0a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwl6o-9wyf25.webp"
+   },
+   {
+    "name": "Cinnamon Hot Chocolate",
+    "description": "[300 ml] Spiced And Cozy. Our Signature Rich Hot Chocolate Infused With Warming Cinnamon For An Extra Layer Of Comfort.",
+    "category": "Milkshakes & Hot Chocolate",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwl7j-tx00ac.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwl7j-jfpr0g.webp"
+   },
+   {
+    "name": "Classic Hot Chocolate",
+    "description": "[300 ml] Warmth In A Cup. Crafted With Premium High-Quality Chocolate And Steamed Milk For A Rich, Silky Texture.",
+    "category": "Milkshakes & Hot Chocolate",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwlf2-nb0k7j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwlf2-p2m7wk.webp"
+   },
+   {
+    "name": "Coconut Hot Chocolate",
+    "description": "[300 ml] A Tropical Twist On A Winter Favorite. Premium Chocolate Meets The Exotic Sweetness Of Coconut.",
+    "category": "Milkshakes & Hot Chocolate",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwltf-8a5vo3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwltf-vb7eqh.webp"
+   },
+   {
+    "name": "Mango Coconut Milkshake",
+    "description": "[350 ml] Island Vibes. Real Mango Fruit Puree Blended With Creamy Coconut Notes For A Refreshing, Thick Tropical Treat.",
+    "category": "Milkshakes & Hot Chocolate",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwlu5-xwjnx9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwlu5-1q1kpw.webp"
+   },
+   {
+    "name": "Nutella Milkshake",
+    "description": "[350 ml] The Hazelnut Hero. A Decadent, Thick Shake Blended With Generous Amounts Of Authentic Nutella.",
+    "category": "Milkshakes & Hot Chocolate",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwm0p-xxd3if.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwm0p-xmqgkv.webp"
+   },
+   {
+    "name": "Peppermint Hot Chocolate",
+    "description": "[300 ml] Cool And Decadent. The Perfect Pairing Of Refreshing Peppermint And Our Premium, Velvety Hot Chocolate.",
+    "category": "Milkshakes & Hot Chocolate",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwm18-niiibg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwm18-mk3tgk.webp"
+   },
+   {
+    "name": "Thick Creamy Mango Shake",
+    "description": "[350 ml] A Tropical Feast. Made With Luscious Real Mango Fruit Puree For A Thick, Velvety, And Naturally Sweet Experience.",
+    "category": "Milkshakes & Hot Chocolate",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwmfl-kh3xkk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwmfl-90h66p.webp"
+   },
+   {
+    "name": "Sesame Cream Cheese Bagel",
+    "description": "[Serves 1] The Artisanal Classic. A Chewy, New York-Style Bagel Encrusted With Toasted Sesame Seeds And Generously Slathered With Silky, Premium Cream Cheese. Perfectly Toasted And Satisfyingly Savory.",
+    "category": "Croissants & Bagel",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwmm5-7yzpvx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwmm5-t8k33h.webp"
+   },
+   {
+    "name": "Dense Chocolate Brownie",
+    "description": "[Serves 1] The Ultimate Cocoa Fix. A Dense, Fudgy, And Decadently Thick Brownie Crafted With Premium Dark Chocolate. Featuring Crispy Edges And A Gooey, Melt-In-Your-Mouth Center For Pure Indulgence.",
+    "category": "Cakes & Brownie",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwmme-4zbvhw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mat-co-mo/photos/mwwcwmme-5sqcnw.webp"
+   }
+  ]
+ }
+}

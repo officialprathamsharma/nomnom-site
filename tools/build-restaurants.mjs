@@ -1,10 +1,12 @@
 #!/usr/bin/env node
 // Builds heynomnom.in/restaurants/ (a list of live partner restaurants) and one page per restaurant with its full
 // menu as plain HTML, so Google can index every dish. Also rewrites sitemap.xml.
-// Data: the public menus in Supabase (the same ones guests see). Paused and archived menus aren't readable with the
-// public key, so they drop out automatically.
+// Data: the public menus in Supabase (the same ones guests see). Each build saves the part of every live menu these
+// pages show to data/menus/<slug>.json. When a partner is paused or archived, its menu is no longer readable with the
+// public key, so its page is built from that saved copy instead, marked as not live on NomNom right now, and kept
+// until the menu is deleted. data/live-partners.json lists the live ones for the marketing pages' examples.
 // Run: node tools/build-restaurants.mjs   (a GitHub Action runs it every day and commits any changes)
-import { writeFileSync, mkdirSync, rmSync, readdirSync, existsSync } from 'node:fs';
+import { writeFileSync, readFileSync, mkdirSync, rmSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { head as siteHead, header, footer, sitemapXml, ORG_ID } from './site.mjs';
@@ -25,6 +27,9 @@ const clean = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 const today = new Date().toISOString().slice(0, 10);
 const rupee = (n) => (Number(n) > 0 ? `₹${new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 }).format(Number(n))}` : '');
 const httpsOnly = (u) => (/^https:\/\//.test(String(u || '')) ? u : '');
+// Saved copies carry hasVideo instead of the video URL.
+const hasVideo = (x) => Boolean(httpsOnly(x.video) || x.hasVideo === true);
+const longDate = (iso) => new Date(`${String(iso).slice(0, 10)}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 async function fetchMenus() {
   const res = await fetch(`${SUPABASE}/rest/v1/menus?select=slug,data,updated_at&order=slug`, {
@@ -32,6 +37,38 @@ async function fetchMenus() {
   });
   if (!res.ok) throw new Error(`Supabase ${res.status}: ${await res.text()}`);
   return res.json();
+}
+
+// True while a menu exists but is paused or archived; false once it is deleted (or if it is live).
+async function unavailable(slug) {
+  const res = await fetch(`${SUPABASE}/rest/v1/rpc/menu_suspended`, {
+    method: 'POST',
+    headers: { apikey: ANON, Authorization: `Bearer ${ANON}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ p_slug: slug }),
+  });
+  if (!res.ok) throw new Error(`Supabase ${res.status}: ${await res.text()}`);
+  return (await res.json()) === true;
+}
+
+// Only what the restaurant page shows: no ordering, payment or contact settings.
+function savedCopy(r) {
+  const d = r.data;
+  const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o?.[k] !== undefined && o[k] !== '').map((k) => [k, o[k]]));
+  return {
+    slug: r.slug,
+    updated_at: r.updated_at,
+    data: {
+      ...pick(d, ['name', 'tagline', 'logo', 'currency', 'footerNote']),
+      links: pick(d.links, ['instagram', 'google']),
+      sections: (d.sections || []).filter((s) => s.type === 'category').map((s) => pick(s, ['type', 'label', 'match'])),
+      dishes: sectionsOf(d).flatMap((s) => s.dishes).map((x) => ({
+        ...pick(x, ['name', 'description', 'category', 'price', 'image', 'thumb']),
+        ...(x.sizes?.length ? { sizes: x.sizes.map((z) => pick(z, ['label', 'price'])) } : {}),
+        ...(hasVideo(x) ? { hasVideo: true } : {}),
+        ...(x.diet?.veg === false ? { diet: { veg: false } } : {}),
+      })),
+    },
+  };
 }
 
 function sectionsOf(d) {
@@ -64,22 +101,24 @@ const foot = `
 </html>
 `;
 
-function restaurantPage(r) {
+function restaurantPage(r, offline = false) {
   const d = r.data;
   const name = clean(d.name);
   const url = `${SITE}/restaurants/${r.slug}/`;
   const menuLink = `${MENU}?r=${encodeURIComponent(r.slug)}`;
   const secs = sectionsOf(d);
   const dishes = secs.flatMap((s) => s.dishes);
-  const videos = dishes.filter((x) => httpsOnly(x.video));
-  const loved = (videos.length ? videos : dishes.filter((x) => httpsOnly(x.image))).slice(0, 8);
+  // An offline menu can't be opened, so its page doesn't promise videos or link to it.
+  const withVideo = dishes.filter(hasVideo);
+  const videos = offline ? [] : withVideo;
+  const loved = (withVideo.length ? withVideo : dishes.filter((x) => httpsOnly(x.image))).slice(0, 8);
   const priced = dishes.filter((x) => Number(x.price) > 0).map((x) => Number(x.price));
   const cover = httpsOnly(loved[0]?.thumb || loved[0]?.image) || httpsOnly(d.logo);
   const tagline = clean(d.tagline);
   const insta = httpsOnly(d.links?.instagram);
   const maps = httpsOnly(d.links?.google);
   const top = dishes.slice(0, 4).map((x) => clean(x.name)).join(', ');
-  const description = `${name} menu with prices: ${dishes.length} items${secs.length ? ` across ${secs.slice(0, 3).map((s) => s.label).join(', ')}` : ''}. ${top ? `Popular: ${top}.` : ''} See every dish on ${name}'s NomNom video menu.`.slice(0, 300);
+  const description = `${name} menu with prices: ${dishes.length} items${secs.length ? ` across ${secs.slice(0, 3).map((s) => s.label).join(', ')}` : ''}. ${top ? `Popular: ${top}.` : ''} ${offline ? `The menu as last published on NomNom.` : `See every dish on ${name}'s NomNom video menu.`}`.slice(0, 300);
   const jsonld = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -99,7 +138,7 @@ function restaurantPage(r) {
         '@type': 'Menu',
         '@id': `${url}#menu`,
         name: `${name} menu`,
-        url: menuLink,
+        url: offline ? url : menuLink,
         inLanguage: 'en-IN',
         hasMenuSection: secs.map((s) => ({
           '@type': 'MenuSection',
@@ -132,7 +171,7 @@ function restaurantPage(r) {
           <li class="dish">
             ${img ? `<img src="${esc(img)}" alt="${esc(clean(x.name))}" loading="lazy" decoding="async" width="72" height="72">` : '<span class="ph" aria-hidden="true"></span>'}
             <div class="dish-main">
-              <h4>${vegMark(x)}${esc(clean(x.name))}${httpsOnly(x.video) ? ' <span class="has-video" title="Has a video on the menu">▶ video</span>' : ''}</h4>
+              <h4>${vegMark(x)}${esc(clean(x.name))}${!offline && hasVideo(x) ? ' <span class="has-video" title="Has a video on the menu">▶ video</span>' : ''}</h4>
               ${x.sizes?.length ? `<p class="sizes">${x.sizes.map((z) => `${esc(clean(z.label))} ${esc(rupee(z.price))}`).join(' · ')}</p>` : ''}
               ${clean(x.description) ? `<p>${esc(clean(x.description))}</p>` : ''}
             </div>
@@ -145,12 +184,13 @@ function restaurantPage(r) {
     <section class="r-hero">
       ${httpsOnly(d.logo) ? `<img class="r-logo" src="${esc(d.logo)}" alt="${esc(name)} logo" width="88" height="88">` : `<span class="r-logo mono" aria-hidden="true">${esc(name[0] || '?')}</span>`}
       <div>
-        <p class="eyebrow">Partner restaurant</p>
+        <p class="eyebrow">${offline ? 'Restaurant menu' : 'Partner restaurant'}</p>
         <h1>${esc(name)} menu</h1>
-        ${tagline ? `<p class="lede">${esc(tagline)}</p>` : ''}
+        ${tagline ? `<p class="lede">${esc(tagline)}</p>` : ''}${offline ? `
+        <p class="offline">${esc(name)}’s menu isn’t live on NomNom right now. This is the menu as last published on ${esc(longDate(r.updated_at))}; dishes and prices may have changed since.</p>` : ''}
         <p class="meta">${dishes.length} items · ${secs.length} sections${videos.length ? ` · ${videos.length} dish videos` : ''}${priced.length ? ` · ${esc(rupee(Math.min(...priced)))}–${esc(rupee(Math.max(...priced)))}` : ''}</p>
         <div class="ctas">
-          <a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener">Open the video menu</a>
+          ${offline ? '' : `<a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener">Open the video menu</a>`}
           ${insta ? `<a class="btn btn-dark" href="${esc(insta)}" target="_blank" rel="noopener">Instagram</a>` : ''}
           ${maps ? `<a class="btn btn-ghost" href="${esc(maps)}" target="_blank" rel="noopener">Google Maps</a>` : ''}
         </div>
@@ -160,11 +200,11 @@ function restaurantPage(r) {
     <section class="loved" aria-labelledby="loved-title">
       <h2 id="loved-title">${videos.length ? 'See them in motion' : 'Highlights'}</h2>
       <div class="rail">${loved.map((x, i) => `
-        <a class="tile" href="${esc(menuLink)}" target="_blank" rel="noopener">
+        ${offline ? '<div class="tile">' : `<a class="tile" href="${esc(menuLink)}" target="_blank" rel="noopener">`}
           ${httpsOnly(x.thumb || x.image) ? `<img src="${esc(x.thumb || x.image)}" alt="${esc(clean(x.name))}" ${i < 2 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : '<span class="ph"></span>'}
-          ${httpsOnly(x.video) ? '<span class="play" aria-hidden="true">▶</span>' : ''}
+          ${!offline && hasVideo(x) ? '<span class="play" aria-hidden="true">▶</span>' : ''}
           <span class="cap"><b>${esc(clean(x.name))}</b>${Number(x.price) > 0 ? `<small>${esc(rupee(x.price))}</small>` : ''}</span>
-        </a>`).join('')}
+        </${offline ? 'div' : 'a'}>`).join('')}
       </div>
     </section>` : ''}
     <nav class="toc" aria-label="Menu sections">${secs.map((s, i) => `<a href="#s${i}">${esc(s.label)}</a>`).join('')}</nav>
@@ -176,11 +216,15 @@ function restaurantPage(r) {
       </section>`).join('')}
     </div>
     ${clean(d.footerNote) ? `<p class="note">${esc(clean(d.footerNote))}</p>` : ''}
-    <section class="cta">
+    ${offline ? `<section class="cta">
+      <h2>A video menu for your restaurant</h2>
+      <p>NomNom turns your menu into a video menu guests open from the table QR, with veg filters, search and table ordering.</p>
+      <div class="ctas"><a class="btn btn-heat" href="/demo/#book" data-track="cta_book_demo">Get NomNom for your restaurant</a><a class="btn btn-dark" href="/restaurants/">See live menus</a></div>
+    </section>` : `<section class="cta">
       <h2>Order the way ${esc(name)}’s guests do</h2>
       <p>Scan the QR at ${esc(name)} or open the live menu to see every dish as a short video, filter veg and non-veg, and order.</p>
       <div class="ctas"><a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener">Open ${esc(name)}’s video menu</a><a class="btn btn-dark" href="/demo/#book" data-track="cta_book_demo">Get NomNom for your restaurant</a></div>
-    </section>
+    </section>`}
   </div></main>${foot}`;
 }
 
@@ -244,8 +288,8 @@ function listPage(list) {
       const d = r.data;
       const secs = sectionsOf(d);
       const dishes = secs.flatMap((s) => s.dishes);
-      const pic = dishes.find((x) => httpsOnly(x.video) && httpsOnly(x.thumb || x.image)) || dishes.find((x) => httpsOnly(x.thumb || x.image));
-      const vids = dishes.filter((x) => httpsOnly(x.video)).length;
+      const pic = dishes.find((x) => hasVideo(x) && httpsOnly(x.thumb || x.image)) || dishes.find((x) => httpsOnly(x.thumb || x.image));
+      const vids = dishes.filter(hasVideo).length;
       return `
       <a class="card" href="/restaurants/${esc(r.slug)}/">
         <span class="card-img">${pic ? `<img src="${esc(pic.thumb || pic.image)}" alt="${esc(clean(pic.name))} at ${esc(clean(d.name))}" loading="lazy" decoding="async" fetchpriority="low">` : ''}${vids ? `<span class="badge">▶ ${vids} videos</span>` : ''}</span>
@@ -279,10 +323,10 @@ function listPage(list) {
 }
 
 // Every marketing page (tools/site.mjs PAGES + blog posts) plus the restaurant pages.
-function sitemap(list) {
+function sitemap(list, kept) {
   const restaurants = [
     { path: '/restaurants/', lastmod: list.map((r) => String(r.updated_at || '').slice(0, 10)).sort().pop() || today },
-    ...list.map((r) => ({ path: `/restaurants/${r.slug}/`, lastmod: String(r.updated_at || today).slice(0, 10) })),
+    ...[...list, ...kept].map((r) => ({ path: `/restaurants/${r.slug}/`, lastmod: String(r.updated_at || today).slice(0, 10) })),
   ];
   return sitemapXml(allPages(), restaurants);
 }
@@ -299,9 +343,26 @@ const list = rows
   });
 
 const out = join(ROOT, 'restaurants');
-// Remove pages of restaurants that are no longer live (paused, archived or deleted).
+const saved = join(ROOT, 'data', 'menus');
+mkdirSync(saved, { recursive: true });
+// Save every live menu, so its page can stay up if the partner is paused later.
+for (const r of list) {
+  const file = join(saved, `${r.slug}.json`);
+  const next = `${JSON.stringify(savedCopy(r), null, 1)}\n`;
+  if (!existsSync(file) || readFileSync(file, 'utf8') !== next) writeFileSync(file, next);
+}
+// Paused or archived partners keep their page from the saved copy; deleted menus lose both.
+const kept = [];
+for (const f of readdirSync(saved).filter((f) => f.endsWith('.json')).sort()) {
+  const slug = f.slice(0, -5);
+  if (list.some((r) => r.slug === slug) || SKIP.has(slug)) continue;
+  if (await unavailable(slug)) kept.push(JSON.parse(readFileSync(join(saved, f), 'utf8')));
+  else rmSync(join(saved, f));
+}
+
+// Remove pages of restaurants that are neither live nor kept.
 if (existsSync(out)) for (const dir of readdirSync(out, { withFileTypes: true })) {
-  if (dir.isDirectory() && !list.some((r) => r.slug === dir.name)) rmSync(join(out, dir.name), { recursive: true });
+  if (dir.isDirectory() && ![...list, ...kept].some((r) => r.slug === dir.name)) rmSync(join(out, dir.name), { recursive: true });
 }
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'index.html'), listPage(list));
@@ -309,5 +370,12 @@ for (const r of list) {
   mkdirSync(join(out, r.slug), { recursive: true });
   writeFileSync(join(out, r.slug, 'index.html'), restaurantPage(r));
 }
-writeFileSync(join(ROOT, 'sitemap.xml'), sitemap(list));
+for (const r of kept) {
+  mkdirSync(join(out, r.slug), { recursive: true });
+  writeFileSync(join(out, r.slug, 'index.html'), restaurantPage(r, true));
+}
+writeFileSync(join(ROOT, 'sitemap.xml'), sitemap(list, kept));
+// For the marketing pages' "Live examples" (tools/build-pages.mjs).
+writeFileSync(join(ROOT, 'data', 'live-partners.json'), `${JSON.stringify(list.map((r) => ({ slug: r.slug, name: clean(r.data.name), line: clean(r.data.tagline) || sectionsOf(r.data).slice(0, 3).map((x) => x.label).join(' · ') })), null, 1)}\n`);
 console.log(`Built ${list.length} restaurant pages: ${list.map((r) => r.slug).join(', ')}`);
+if (kept.length) console.log(`Kept ${kept.length} paused or archived from saved copies: ${kept.map((r) => r.slug).join(', ')}`);

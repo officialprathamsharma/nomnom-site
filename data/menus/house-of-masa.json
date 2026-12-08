@@ -1,0 +1,354 @@
+{
+ "slug": "house-of-masa",
+ "updated_at": "2026-12-01T00:00:00+00:00",
+ "data": {
+  "name": "House of Masa",
+  "tagline": "Artisanal Bakehouse | Coffee & Matcha",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/brand/mwwef2gq-gc9jts.webp",
+  "currency": "INR",
+  "links": {
+   "google": "https://maps.app.goo.gl/rD3PRcPtHvKc9RPH7"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "The Tiramisu Edit",
+    "match": "The Tiramisu Edit"
+   },
+   {
+    "type": "category",
+    "label": "The Brownie Edit",
+    "match": "The Brownie Edit"
+   },
+   {
+    "type": "category",
+    "label": "The Coffee Edit",
+    "match": "The Coffee Edit"
+   },
+   {
+    "type": "category",
+    "label": "The Chunky Cookies Edit",
+    "match": "The Chunky Cookies Edit"
+   },
+   {
+    "type": "category",
+    "label": "The Croissant Edit",
+    "match": "The Croissant Edit"
+   },
+   {
+    "type": "category",
+    "label": "The Cheesecake Edit",
+    "match": "The Cheesecake Edit"
+   },
+   {
+    "type": "category",
+    "label": "The Cake Edit",
+    "match": "The Cake Edit"
+   },
+   {
+    "type": "category",
+    "label": "The Artisanal Breads Edit",
+    "match": "The Artisanal Breads Edit"
+   },
+   {
+    "type": "category",
+    "label": "The Savoury Edit",
+    "match": "The Savoury Edit"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Espresso Me Up Tiramisu",
+    "description": "(Veg preparation) (Serves 2) (Non Alcoholic) Coffee-soaked layers, silky mascarpone cream and a generous dusting of cocoa. Some classics need no introduction.",
+    "category": "The Tiramisu Edit",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwec9ch-yj0wux.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwec9ch-2mkunf.webp",
+    "sizes": [
+     {
+      "label": "180 g",
+      "price": 340
+     },
+     {
+      "label": "250 g",
+      "price": 470
+     }
+    ]
+   },
+   {
+    "name": "Fudge Around - Classic Fudgy Chocolate Brownie",
+    "description": "(Veg preparation) Rich, dense, deeply chocolatey. Nothing extra, nothing missing.",
+    "category": "The Brownie Edit",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwec9ch-e6tfj5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwec9ch-wgpxyo.webp"
+   },
+   {
+    "name": "Masa OG Brownie - Chocolate Ganache Brownie",
+    "description": "(Veg preparation) Our signature fudgy brownie, dressed in a silky layer of chocolate ganache. Because sometimes more is more.",
+    "category": "The Brownie Edit",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwec9do-zn0k1g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwec9do-fvdhio.webp"
+   },
+   {
+    "name": "Little Trouble - Brownie Bites with Hot Fudge (8 Pieces)",
+    "description": "(Veg preparation) Eight little squares of fudgy goodness, with warm chocolate fudge for dipping. Sharing is optional.",
+    "category": "The Brownie Edit",
+    "price": 420
+   },
+   {
+    "name": "The Brownie Gift Box",
+    "description": "(Veg Preparation) A little box of brownie happiness! Four rich, fudgy brownies featuring Nutella, Biscoff, Belgian chocolate ganache and our classic fudgy brownie. Perfect for gifting, sharing or keeping all to yourself.",
+    "category": "The Brownie Edit",
+    "price": 790
+   },
+   {
+    "name": "Iced Americano",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 184
+   },
+   {
+    "name": "Iced Latte",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 235
+   },
+   {
+    "name": "Iced Mocha",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 275
+   },
+   {
+    "name": "Iced Spanish Latte",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 285
+   },
+   {
+    "name": "Iced Vietnamese Latte",
+    "category": "The Coffee Edit",
+    "price": 265
+   },
+   {
+    "name": "Iced Bombon",
+    "category": "The Coffee Edit",
+    "price": 275
+   },
+   {
+    "name": "Espresso with Mixers",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 310
+   },
+   {
+    "name": "Classic Cold Brew",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 287
+   },
+   {
+    "name": "Coconut Cold Brew",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 322
+   },
+   {
+    "name": "Strawberry Coconut Cold Brew",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 368
+   },
+   {
+    "name": "Vanilla Sea Salt Cold Brew",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 356
+   },
+   {
+    "name": "Mont Blanc",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 379
+   },
+   {
+    "name": "Cold Brew and Mixers",
+    "description": "(Veg Preparation)",
+    "category": "The Coffee Edit",
+    "price": 330
+   },
+   {
+    "name": "Nightkiller",
+    "description": "(Veg preparation) Three juices. One espresso. Cranberry, pineapple & orange collide. Sleep is overrated.",
+    "category": "The Coffee Edit",
+    "price": 330
+   },
+   {
+    "name": "Biscoff Baddie - Lotus Biscoff White Chocolate Cookie",
+    "description": "(Veg Preparation) Buttery Biscoff, creamy white chocolate and a soft, chunky centre. A little too easy to fall for.",
+    "category": "The Chunky Cookies Edit",
+    "price": 220
+   },
+   {
+    "name": "Scoop The Brookie",
+    "description": "(Veg Preparation) The best of both worlds! A rich, fudgy brownie meets a soft, chewy chocolate chip cookie in this indulgent dessert. Crisp edges, gooey centre and double the chocolate goodness.",
+    "category": "The Chunky Cookies Edit",
+    "price": 300
+   },
+   {
+    "name": "Nutella Business — Nutella Croissant",
+    "description": "(Veg preparation) Our buttery croissant meets rich, creamy Nutella. A very good reason to mind your own business.",
+    "category": "The Croissant Edit",
+    "price": 340
+   },
+   {
+    "name": "Butter Me Up — 72H Butter Croissant",
+    "description": "(veg preparation) Golden, buttery, beautifully flaky. Nothing to hide behind.",
+    "category": "The Croissant Edit",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwweca73-76e741.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwweca73-dy7u1r.webp"
+   },
+   {
+    "name": "Almond Affair - Almond Frangipane Croissant",
+    "description": "(Veg Preparation) Flaky layers, rich almond frangipane and toasted almonds. A little French romance.",
+    "category": "The Croissant Edit",
+    "price": 370
+   },
+   {
+    "name": "Biscoff After Dark - Lotus Biscoff Cookie Croissant",
+    "description": "(Veg preparation) Buttery croissant, Biscoff cookie goodness and creamy white chocolate. Two cravings, one very good idea.",
+    "category": "The Croissant Edit",
+    "price": 399
+   },
+   {
+    "name": "Choco Therapy",
+    "description": "(Veg preparation) Pain au Chocolat. Delicate flaky layers wrapped around rich Callebaut chocolate batons.",
+    "category": "The Croissant Edit",
+    "price": 350
+   },
+   {
+    "name": "Masa OG Noir - Chocolate Baked Cheesecake",
+    "description": "(Veg preparation) Deep, dark chocolate meets rich, velvety cheesecake. Decadence in its darkest form.",
+    "category": "The Cheesecake Edit",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwweca4v-5lfn6b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwweca4v-ekcqi0.webp"
+   },
+   {
+    "name": "Blue Crush - Blueberry Baked Cheesecake",
+    "description": "(Veg preparation) Silky cheesecake, juicy blueberries and a little tang. Sweet, but never boring.",
+    "category": "The Cheesecake Edit",
+    "price": 300
+   },
+   {
+    "name": "Plain & Simple - Classic Newyork Baked Cheesecake",
+    "description": "(Veg preparation) Rich, creamy and beautifully uncomplicated. Sometimes simple wins.",
+    "category": "The Cheesecake Edit",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwweca50-ug8bie.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwweca50-whlpws.webp"
+   },
+   {
+    "name": "Nuts About You - Nutella Baked Cheesecake",
+    "description": "(veg preparation) Creamy cheesecake with all that chocolate-hazelnut goodness. It's a little bit of a love story.",
+    "category": "The Cheesecake Edit",
+    "price": 320
+   },
+   {
+    "name": "Strawberry Fields - Strawberry Cheesecake",
+    "description": "(Veg Preparation) Rich, velvety cheesecake layered with a sweet-tart strawberry topping.",
+    "category": "The Cheesecake Edit",
+    "price": 320
+   },
+   {
+    "name": "London Calling - London Salted Caramel Cake Slice",
+    "description": "(Veg Preparation) Soft cake, luscious salted caramel and layers worth slowing down for. One slice, many feelings.",
+    "category": "The Cake Edit",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwecagx-ckbdrq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwecagx-7kcrpy.webp"
+   },
+   {
+    "name": "Chocolate Hazelnut Praline Cake Slice",
+    "description": "(Veg preparation) A decadent slice of rich chocolate cake layered with smooth hazelnut praline, offering the perfect balance of deep cocoa and nutty indulgence.",
+    "category": "The Cake Edit",
+    "price": 350
+   },
+   {
+    "name": "The Daily Loaf - Paigambari Flour Sourdough",
+    "description": "(Veg Preparation) Slow-fermented, beautifully crusty and soft where it counts. Good bread takes time.",
+    "category": "The Artisanal Breads Edit",
+    "price": 299
+   },
+   {
+    "name": "Ciao Ciabatta",
+    "description": "(Veg Preparation) Freshly baked Italian-style ciabatta with a crisp, golden crust and a soft, airy interior. Perfect for sandwiches, toast or pairing with your favourite dips.",
+    "category": "The Artisanal Breads Edit",
+    "price": 100
+   },
+   {
+    "name": "Hot Mess - Thecha Grilled Cheese Sourdough Sandwich",
+    "description": "(Veg preparation) Molten cheese, fiery thecha & caramelised onions. A little heat never hurt anybody.",
+    "category": "The Savoury Edit",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwecalp-14tky5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwecalp-9z1wj8.webp"
+   },
+   {
+    "name": "Ciao Pesto (Pesto Sourdough Toast)",
+    "description": "(Veg Preparation) House basil pesto, creamy fior de latte, juicy blistered tomatoes, jalapenos and crispy chilli crunch on sourdough. Love at first pesto.",
+    "category": "The Savoury Edit",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwecar5-3q9zjj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwecar5-bxt7vh.webp"
+   },
+   {
+    "name": "Smash Hit (Smashed Potatoes)",
+    "description": "(Veg Preparation) Crispy golden potato edges, fluffy centres, garlic herb butter and creamy house dip. smashing expectations.",
+    "category": "The Savoury Edit",
+    "price": 340
+   },
+   {
+    "name": "Avo's Green Flag (Avocado Toast)",
+    "description": "(Veg preparation) Whipped avocado, basil blistered tomatoes, pineapple chilli jam, feta and savory granola crunch on toasted sourdough.",
+    "category": "The Savoury Edit",
+    "price": 420,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwecb94-2oqhh2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/house-of-masa/photos/mwwecb94-zzeegt.webp"
+   },
+   {
+    "name": "Shroom Trip (Sourdough Mushroom Toast)",
+    "description": "(Veg preparation) Garlicky mushrooms, silky black eyed pea hummus, zesty chimichurri and rich Parmesan cream on golden sourdough.",
+    "category": "The Savoury Edit",
+    "price": 425
+   },
+   {
+    "name": "Hot Take (Paneer Thecha Sandwich)",
+    "description": "(Veg Preparation) Paneer ciabatta sandwich. Fiery thecha paneer, mellow roasted pepper sauce, molten Mozzarella and tangy pickled onion in toasted ciabatta.",
+    "category": "The Savoury Edit",
+    "price": 440
+   },
+   {
+    "name": "Couch Potato (Potato Shokupan Sandwich)",
+    "description": "(Veg Preparation) Potato shokupan sandwich. Crispy herb potatoes, tangy roasted red pepper spread, gooey Cheddar and sweet caramelised onion in buttery shokupan.",
+    "category": "The Savoury Edit",
+    "price": 420
+   },
+   {
+    "name": "Twirl Trouble ( Aglio e Olio)",
+    "description": "(Veg Preparation) Al dente spaghetti, garlic-infused olive oil, chilly flakes, fresh parsley & golden garlic crunch",
+    "category": "The Savoury Edit",
+    "price": 368
+   },
+   {
+    "name": "Shroom Service (Creamy Mushroom Pasta)",
+    "description": "(Veg Preparation) Al dente fettuccine, silky mushroom cream, golden garlic mushrooms & Parmesan. Your comfort zone, upgraded.",
+    "category": "The Savoury Edit",
+    "price": 430
+   }
+  ]
+ }
+}

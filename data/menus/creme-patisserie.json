@@ -1,0 +1,258 @@
+{
+ "slug": "creme-patisserie",
+ "updated_at": "2026-12-08T07:55:51.998+00:00",
+ "data": {
+  "name": "Creme Patisserie",
+  "tagline": "Artisanal Patisserie | Ludhiana",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/brand/mwys2lzf-zi054h.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/thecremepatisserie/",
+   "google": "https://maps.app.goo.gl/aKvNDYfiWRbjt6wd7"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Hot Coffee",
+    "match": "Hot Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Iced Coffee",
+    "match": "Iced Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Iced Tea",
+    "match": "Iced Tea"
+   },
+   {
+    "type": "category",
+    "label": "Beverages",
+    "match": "Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Coffee Add-ons",
+    "match": "Coffee Add-ons"
+   },
+   {
+    "type": "category",
+    "label": "Crème Tins",
+    "match": "Crème Tins"
+   },
+   {
+    "type": "category",
+    "label": "Crème Bakes - Dry Cakes",
+    "match": "Crème Bakes - Dry Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Crème Bakes - Brownies",
+    "match": "Crème Bakes - Brownies"
+   },
+   {
+    "type": "category",
+    "label": "Scoopable Cookies",
+    "match": "Scoopable Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Soft Serve Ice Cream",
+    "match": "Soft Serve Ice Cream"
+   },
+   {
+    "type": "category",
+    "label": "Soft Serve Ice Cream - Add-ons",
+    "match": "Soft Serve Ice Cream - Add-ons"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Espresso",
+    "category": "Hot Coffee",
+    "price": 150
+   },
+   {
+    "name": "Americano",
+    "category": "Hot Coffee",
+    "price": 180
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Hot Coffee",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt2394g-ah65ak.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt2394g-tuqpk5.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Creme Latte",
+    "category": "Hot Coffee",
+    "price": 230
+   },
+   {
+    "name": "Flat White",
+    "category": "Hot Coffee",
+    "price": 230
+   },
+   {
+    "name": "Iced Americano",
+    "category": "Iced Coffee",
+    "price": 220
+   },
+   {
+    "name": "Iced Latte",
+    "category": "Iced Coffee",
+    "price": 260
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "category": "Iced Tea",
+    "price": 180
+   },
+   {
+    "name": "Peach Iced Tea",
+    "category": "Iced Tea",
+    "price": 200
+   },
+   {
+    "name": "Water",
+    "category": "Beverages",
+    "price": 220
+   },
+   {
+    "name": "Oat Milk",
+    "category": "Coffee Add-ons",
+    "price": 40
+   },
+   {
+    "name": "Almond Milk",
+    "category": "Coffee Add-ons",
+    "price": 40
+   },
+   {
+    "name": "Vanilla",
+    "category": "Coffee Add-ons",
+    "price": 40
+   },
+   {
+    "name": "Caramel",
+    "category": "Coffee Add-ons",
+    "price": 40
+   },
+   {
+    "name": "Hazelnut",
+    "category": "Coffee Add-ons",
+    "price": 40
+   },
+   {
+    "name": "Tiramisu",
+    "category": "Crème Tins",
+    "price": 1100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt23sn4-rdvcy4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt23sn4-givlfd.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Basque Cheesecake",
+    "category": "Crème Tins",
+    "price": 1200
+   },
+   {
+    "name": "Pistachio Tres Leches",
+    "category": "Crème Tins",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt242wl-7ac2yt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt242wl-h60pmg.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hazelnut Chocolate Mousse Crunch",
+    "category": "Crème Tins",
+    "price": 900
+   },
+   {
+    "name": "Cookie Tin",
+    "category": "Crème Tins",
+    "price": 1350,
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Brookie Tin",
+    "category": "Crème Tins",
+    "price": 1550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt24whf-049pwc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt24whf-mo6kt4.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Belgian Chocolate Chip Dry Cake",
+    "category": "Crème Bakes - Dry Cakes",
+    "price": 1000
+   },
+   {
+    "name": "Walnut Almond Dry Cake",
+    "category": "Crème Bakes - Dry Cakes",
+    "price": 1100
+   },
+   {
+    "name": "Brownies - Box of 4",
+    "category": "Crème Bakes - Brownies",
+    "price": 800
+   },
+   {
+    "name": "Brownies - Box of 9",
+    "category": "Crème Bakes - Brownies",
+    "price": 1500
+   },
+   {
+    "name": "Cookie",
+    "category": "Scoopable Cookies",
+    "price": 600
+   },
+   {
+    "name": "Brookie",
+    "category": "Scoopable Cookies",
+    "price": 650
+   },
+   {
+    "name": "Molten Brownie",
+    "category": "Scoopable Cookies",
+    "price": 550
+   },
+   {
+    "name": "Vanilla",
+    "category": "Soft Serve Ice Cream",
+    "price": 120
+   },
+   {
+    "name": "Latte",
+    "category": "Soft Serve Ice Cream",
+    "price": 130
+   },
+   {
+    "name": "Espresso",
+    "category": "Soft Serve Ice Cream",
+    "price": 140
+   },
+   {
+    "name": "Waffle Cone Upgrade",
+    "category": "Soft Serve Ice Cream - Add-ons",
+    "price": 30
+   }
+  ]
+ }
+}
