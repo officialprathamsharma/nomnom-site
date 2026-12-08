@@ -86,7 +86,7 @@ const BASE_POSTS = [
 
       <h2>3. Show them, don’t just describe them</h2>
       <p>A name and a price can’t compete with seeing the dish. A photo helps; a short clip helps more, because it shows the texture, the size and how it’s served: the cheese pull, the pour, the brownie cut open. If you already post food reels on Instagram, trim them to the few seconds where the dish is the star and use them on the menu.</p>
-      ${clip('pizza', 'A pizza being sliced, as a menu clip', 'A few seconds of video shows what a photo can’t.')}
+      ${clip('chocolate-mountain', 'Chocolate Mountain, a brownie dessert with dripping vanilla, as a menu clip', 'A few seconds of video shows what a photo can’t.')}
 
       <h2>4. Write descriptions that help people choose</h2>
       <p>One or two lines: what it is, what makes it yours, and anything a guest would ask (spicy? sweet? how big?). Pills such as prep time, hot or cold, and spice level answer the common questions without making guests read a paragraph.</p>

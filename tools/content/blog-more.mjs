@@ -172,7 +172,7 @@ export const MORE_POSTS = [
 
       <h2>Step 3: Photos aur videos</h2>
       <p>Shuru mein har dish ki photo zaroori nahi. Apni 10–20 sabse best-selling ya sabse sundar dikhne wali dishes se shuru karo. Phone se din ki roshni mein, ek dish ek clip, 3–8 second ka video kaafi hai. Instagram par jo reels daali hain, unka best hissa bhi kaam aata hai.</p>
-      ${clip('pizza', 'Pizza slice hote hue, NomNom menu par', 'Ek chhota video wo dikhata hai jo photo nahi dikha sakti.')}
+      ${clip('gnocchi', 'Gnocchi ki plate, NomNom menu par', 'Ek chhota video wo dikhata hai jo photo nahi dikha sakti.')}
 
       <h2>Step 4: Menu ko online daalo</h2>
       <p>Teen tareeke hain:</p>

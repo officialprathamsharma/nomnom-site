@@ -89,7 +89,7 @@ export const LANDING = [
         ['See what video sells', 'Insights show video dishes’ share of sales and how a video dish sells compared with a photo-only dish.'],
       ] },
       { type: 'shots', alt: true, eyebrow: 'In motion', h2: 'Food reels, on the menu at the table', lede: 'The same kind of clips you post on Instagram, shown at the moment guests decide what to order.', items: [
-        { src: '/assets/clips/pizza.jpg', video: '/assets/clips/pizza.mp4', alt: 'A chicken pizza being sliced, as a NomNom menu clip', title: 'Signature dishes', caption: 'Show the texture and size that a photo can’t.' },
+        { src: '/assets/clips/chocolate-mountain.jpg', video: '/assets/clips/chocolate-mountain.mp4', alt: 'Chocolate Mountain, a brownie dessert with dripping vanilla, as a NomNom menu clip', title: 'Signature dishes', caption: 'Show the texture and size that a photo can’t.' },
         { src: '/assets/clips/cappuccino.jpg', video: '/assets/clips/cappuccino.mp4', alt: 'A cappuccino being poured, as a NomNom menu clip', title: 'Drinks', caption: 'Pours and latte art sell coffee better than a list of names.' },
         { ...S.sheet, title: 'The dish page', caption: 'The clip plays at the top, with the price, diet mark and what goes well with it.' },
       ] },
@@ -565,7 +565,7 @@ export const LANDING = [
       eyebrow: 'About NomNom',
       h1: 'Menus that make people <span class="heat">hungry.</span>',
       lede: 'NomNom (you may know us as Hey NomNom, from our web address) makes video-first QR menus for modern restaurants and cafés in India. We started from one question: your Instagram makes people hungry, so why doesn’t your menu?',
-      visual: { type: 'clip', src: '/assets/clips/pizza.mp4', poster: '/assets/clips/pizza.jpg', alt: 'A pizza being sliced on a NomNom menu' },
+      visual: { type: 'clip', src: '/assets/clips/gnocchi.mp4', poster: '/assets/clips/gnocchi.jpg', alt: 'A plate of gnocchi served outdoors, on a NomNom menu' },
     },
     sections: [
       { type: 'html', eyebrow: 'Why we exist', h2: 'The moment that decides the order', html: `
