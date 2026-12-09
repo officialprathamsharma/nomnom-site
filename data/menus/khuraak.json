@@ -1,0 +1,939 @@
+{
+ "slug": "khuraak",
+ "updated_at": "2026-12-09T09:39:37.829+00:00",
+ "data": {
+  "name": "Khuraak Stay Healthy",
+  "tagline": "Healthy bowls · protein meals · shakes",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/brand/mxfesv86-tmg23s.png",
+  "currency": "INR",
+  "footerNote": "Calories are per serving. We also make monthly diet plans around your daily routine. Delivery +91 99530 83518.",
+  "links": {
+   "instagram": "https://www.instagram.com/khuraak_stay_healthy/",
+   "google": "https://maps.app.goo.gl/PMNqLkG19Z1FGxZW6"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Contest Prep Meals",
+    "match": "Contest Prep Meals"
+   },
+   {
+    "type": "category",
+    "label": "Lean Meals",
+    "match": "Lean Meals"
+   },
+   {
+    "type": "category",
+    "label": "Packed On Meals",
+    "match": "Packed On Meals"
+   },
+   {
+    "type": "category",
+    "label": "Salads",
+    "match": "Salads"
+   },
+   {
+    "type": "category",
+    "label": "Mexican Burrito Rice Bowls",
+    "match": "Mexican Burrito Rice Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Seaside Selection",
+    "match": "Seaside Selection"
+   },
+   {
+    "type": "category",
+    "label": "Lebanese Food",
+    "match": "Lebanese Food"
+   },
+   {
+    "type": "category",
+    "label": "Whole Wheat Wraps",
+    "match": "Whole Wheat Wraps"
+   },
+   {
+    "type": "category",
+    "label": "Multigrain Sub Sandwiches",
+    "match": "Multigrain Sub Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Grilled Sandwiches",
+    "match": "Grilled Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Pita Sandwiches",
+    "match": "Pita Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Quesadillas",
+    "match": "Quesadillas"
+   },
+   {
+    "type": "category",
+    "label": "Eggs to Order",
+    "match": "Eggs to Order"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Shakes",
+    "match": "Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Smoothies",
+    "match": "Smoothies"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Boiled Chicken with Veggies",
+    "description": "Lean boiled chicken with steamed broccoli, carrots and zucchini, lightly seasoned. Low-calorie.",
+    "category": "Contest Prep Meals",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqq7r-0yd1re.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqq7r-j7mzrc.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Boiled Fish Meals with Fresh Veggies",
+    "description": "Lean, tender boiled fish with steamed vegetables. Light, nutritious and low-calorie.",
+    "category": "Contest Prep Meals",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfequzo-2n8k6y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfequzo-ugh949.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Boiled Tofu with Fresh Veggies",
+    "description": "Protein-rich boiled tofu with steamed bell peppers, broccoli and carrots.",
+    "category": "Contest Prep Meals",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqwas-oen45h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqwas-1g3h6k.webp"
+   },
+   {
+    "name": "Paneer Veggi",
+    "description": "Paneer cubes sautéed with bell peppers, tomatoes and spinach, seasoned with aromatic spices.",
+    "category": "Contest Prep Meals",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqxme-bs2ttu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqxme-fx240h.webp"
+   },
+   {
+    "name": "Scrambled Egg",
+    "description": "Fluffy scrambled eggs with a touch of butter, salt and pepper, with optional herbs or veggies.",
+    "category": "Contest Prep Meals",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqywf-bd2atv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqywf-nlxdt2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Boiled Vegetables",
+    "description": "Steamed carrots, broccoli, beans and peas, lightly seasoned. Simple, wholesome and low-calorie.",
+    "category": "Contest Prep Meals",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer26x-97a1t3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer26x-jx03yh.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chicken Fit Fuel Brown Rice Bowl",
+    "description": "Tender seasoned chicken (150 g) on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
+    "category": "Lean Meals",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq0p9-fqwo4r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq0p9-zhd5m2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg Fit Fuel Brown Rice Bowl",
+    "description": "Three scrambled eggs on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
+    "category": "Lean Meals",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq2cv-w8hgsh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq2cv-o9py8v.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tofu Fit Fuel Brown Rice Bowl",
+    "description": "Grilled tofu (150 g) on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
+    "category": "Lean Meals",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq46m-x9cvek.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq46m-rlniz2.webp"
+   },
+   {
+    "name": "Paneer Fit Fuel Brown Rice Bowl",
+    "description": "Grilled paneer (150 g) on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
+    "category": "Lean Meals",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq67s-wxnqo1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq67t-ra3m3b.webp"
+   },
+   {
+    "name": "Vegetable & Mushroom Fit Fuel Brown Rice Bowl",
+    "description": "Grilled mushrooms (100 g) on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
+    "category": "Lean Meals",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq7hs-2cnz72.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq7hs-jifbvn.webp"
+   },
+   {
+    "name": "Grilled Chicken with Salsa",
+    "description": "Grilled shredded chicken with brown rice and assorted veggies (carrots, beans, sweet corn, zucchini, bell peppers, cucumber, mushrooms, cherry tomatoes and broccoli), served with a salsa of tomatoes, onions and herbs. Comes with lemon, celery and herb water.",
+    "category": "Lean Meals",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq944-ahc5tc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq944-pl773a.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken with Pepperoni Sauce",
+    "description": "Grilled chicken with brown rice and assorted veggies (carrots, beans, sweet corn, zucchini, bell peppers, cucumber, mushrooms, cherry tomatoes and broccoli), served with pepperoni sauce. Comes with lemon, celery and herb water.",
+    "category": "Lean Meals",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqal4-65bdqt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqal4-p3lu2n.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken with Lemon Butter",
+    "description": "Grilled chicken in lemon butter with French beans, carrot, zucchini, bell peppers, baby corn, mushroom, lemon and black pepper. Served with brown rice.",
+    "category": "Lean Meals",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqbqr-us4emi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqbqr-w8hwn3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Crock Pot Chicken with Brown Rice",
+    "description": "Juicy chicken, brown rice, carrots, onions, garlic, chicken broth and seasonings, slow-cooked to perfection. A hearty, wholesome meal.",
+    "category": "Packed On Meals",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqcra-s4x8jm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqcra-ehb598.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Lemon and Pepper Chicken",
+    "description": "Chicken breast marinated in lemon juice, cracked black pepper, garlic, olive oil and fresh herbs, grilled to a smoky finish.",
+    "category": "Packed On Meals",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqdzd-8kldnx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqdzd-3zc2fz.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken with Marinara Sauce",
+    "description": "Grilled chicken breast topped with a rich marinara of ripe tomatoes, garlic, olive oil and Italian herbs.",
+    "category": "Packed On Meals",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqf84-o4taty.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqf84-w93016.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken with Honey Mustard",
+    "description": "Grilled chicken breast glazed with honey, Dijon mustard, garlic and a hint of lemon.",
+    "category": "Packed On Meals",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqgez-s4yusc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqgez-ln9b89.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken with Creamy Mushroom",
+    "description": "Juicy grilled chicken breast in a velvety mushroom sauce of cream, garlic, onions and fresh herbs.",
+    "category": "Packed On Meals",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqli1-88wo8r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqli1-0pp7ue.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Herb Roasted Chicken with Peri Peri Sauce",
+    "description": "Roasted chicken with aromatic herbs, served with a spicy, tangy peri peri sauce of chillies, garlic and citrus.",
+    "category": "Packed On Meals",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqmtc-j80nch.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqmtc-2c2b09.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Steak with Rice Bowl",
+    "description": "Seasoned chicken steak over steamed rice, with sautéed vegetables and a savoury sauce.",
+    "category": "Packed On Meals",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqo07-dsc02f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqo07-56iw30.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Paneer Platter",
+    "description": "Paneer cubes marinated in yogurt, spices and herbs, grilled and served with fresh veggies, mint chutney and a sprinkle of chaat masala.",
+    "category": "Packed On Meals",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqp6a-7clgdl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeqp6a-7z4s6h.webp"
+   },
+   {
+    "name": "Falafel Platter",
+    "description": "White chana slow-cooked with brown rice, carrots, onions, garlic, chicken broth and mild spices. A comforting one-pot meal.",
+    "category": "Packed On Meals",
+    "price": 349,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Warm Roasted Chicken Salad",
+    "description": "Roasted chicken on mixed greens with veggies and a light dressing.",
+    "category": "Salads",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer3an-bvr9yv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer3an-cxj38j.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Caesar Salad",
+    "description": "Grilled chicken, crisp romaine, Parmesan and a light Caesar dressing.",
+    "category": "Salads",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer4oe-hecz3l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer4oe-azlo6w.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Chipotle Salad",
+    "description": "Grilled chicken, mixed greens, corn, black beans and a smoky chipotle dressing.",
+    "category": "Salads",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer5zr-jgejkx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer5zr-ljivwp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kidney Bean Salad",
+    "description": "Kidney beans with tomatoes, onions and cucumbers in a tangy vinaigrette.",
+    "category": "Salads",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer7f6-7vg0u0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer7f6-66gkum.webp"
+   },
+   {
+    "name": "Grilled Tofu Salad",
+    "description": "Grilled tofu on mixed greens with cucumbers, tomatoes and a light dressing.",
+    "category": "Salads",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer8eo-nwa3ff.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer8eo-vdnhk5.webp"
+   },
+   {
+    "name": "Paneer Salad",
+    "description": "Paneer cubes with cucumbers, tomatoes and onions in a tangy vinaigrette.",
+    "category": "Salads",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer9np-awqixk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfer9np-krrwzq.webp"
+   },
+   {
+    "name": "Chicken Burrito Rice Bowl",
+    "description": "Grilled chicken, seasoned rice, black beans, veggies and salsa, served in a bowl.",
+    "category": "Mexican Burrito Rice Bowls",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferb1d-kmhg5a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferb1d-qkg182.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Paneer Burrito Rice Bowl",
+    "description": "Soft paneer cubes, seasoned rice, black beans, veggies and salsa, served in a bowl.",
+    "category": "Mexican Burrito Rice Bowls",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfercag-yqxnv9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfercag-ehnj3j.webp"
+   },
+   {
+    "name": "Tofu Burrito Rice Bowl",
+    "description": "Grilled tofu, seasoned rice, black beans, veggies and salsa, served in a bowl.",
+    "category": "Mexican Burrito Rice Bowls",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferd9w-n8o9zb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferd9w-66889b.webp"
+   },
+   {
+    "name": "Egg Burrito Rice Bowl",
+    "description": "Scrambled eggs, seasoned rice, black beans, veggies and salsa, served in a bowl.",
+    "category": "Mexican Burrito Rice Bowls",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfere8e-f3zlz4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfere8e-0th4i7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mushroom Burrito Rice Bowl",
+    "description": "Sautéed mushrooms over seasoned rice, topped with fresh herbs.",
+    "category": "Mexican Burrito Rice Bowls",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferfbj-mjwwy0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferfbj-i18w2l.webp"
+   },
+   {
+    "name": "Grilled Fish with Hollandaise Sauce",
+    "description": "Fresh water basa with hummus, pita bread, assorted veggies, nachos and oriental rice, cooked in hollandaise sauce.",
+    "category": "Seaside Selection",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferh2e-51k9fs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferh2e-e6ckry.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Fish with Marinara Sauce",
+    "description": "Fresh water basa with hummus, pita bread, assorted veggies, nachos and oriental rice, cooked in a marinara of tomatoes, garlic, herbs and onions.",
+    "category": "Seaside Selection",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferi0x-a54zn7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferi0x-u5zih4.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Fish with Mushroom Sauce",
+    "description": "Fresh water basa with hummus, pita bread, assorted veggies, nachos and oriental rice, cooked in mushroom sauce with garlic, herbs and onions.",
+    "category": "Seaside Selection",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferj7l-zhkjpw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferj7l-trhfwy.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Steam Fish Italian Sauce",
+    "description": "Fresh water basa with hummus, pita bread, assorted veggies, nachos and oriental rice, in an Italian tomato sauce with garlic, herbs and onions.",
+    "category": "Seaside Selection",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferke1-n7gs9b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferke1-aw5x8m.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Fish with Cocktail Sauce",
+    "description": "Tender grilled fish with a tangy cocktail sauce of ketchup, horseradish and lemon juice.",
+    "category": "Seaside Selection",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferlm7-ttnp6i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferlm7-jq8hoq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Salmon Avocado Bowl",
+    "description": "Pan-seared salmon with sliced avocado, edamame, green beans, broccoli and black sesame rice.",
+    "category": "Seaside Selection",
+    "price": 1090,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxff27oi-0bj9tq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxff27oi-wrfbld.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken with Hummus & Greek Salad",
+    "description": "Grilled chicken with creamy hummus and a Greek salad of cucumbers, tomatoes, olives and feta.",
+    "category": "Lebanese Food",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferokq-51g9ja.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferokq-0kkhr9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Shish Kebab Chicken with Labneh & Fattoush Salad",
+    "description": "Grilled chicken skewers with creamy labneh and a fattoush salad of mixed greens, crispy pita and tangy dressing.",
+    "category": "Lebanese Food",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferqbt-cye83a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferqbt-w0wdh1.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fasolia with Green Beans, Tomato & Onion with Rice",
+    "description": "Fasolia beans with sautéed green beans, tomatoes and onions, served over rice.",
+    "category": "Lebanese Food",
+    "price": 349,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferre9-r4bdga.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferre9-47b4an.webp"
+   },
+   {
+    "name": "Hummus & Pita Bread",
+    "description": "Creamy hummus with warm, soft pita bread. A snack or a starter.",
+    "category": "Lebanese Food",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfersj5-n6n9bk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfersj5-57tlk9.webp"
+   },
+   {
+    "name": "Protein Power Paneer Wrap",
+    "description": "Whole wheat wrap with grilled paneer, veggies and a protein-packed sauce.",
+    "category": "Whole Wheat Wraps",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfervdm-y1j41u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfervdm-mv6u3d.webp"
+   },
+   {
+    "name": "Protein Power Egg Wrap",
+    "description": "Whole wheat wrap with scrambled eggs, veggies and a light dressing.",
+    "category": "Whole Wheat Wraps",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferwb5-zbe6uj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferwb5-88hpbc.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Protein Power Chicken Wrap",
+    "description": "Grilled chicken, fresh veggies and a light sauce in a whole wheat tortilla.",
+    "category": "Whole Wheat Wraps",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferxhm-4z2yro.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferxhm-a8qln0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lean & Tofu Wrap",
+    "description": "Soft tofu, fresh veggies and a light sauce in a whole wheat tortilla.",
+    "category": "Whole Wheat Wraps",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferyoz-5648ip.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferyoz-vw38o8.webp"
+   },
+   {
+    "name": "Tofu Tango Sandwich",
+    "description": "Grilled tofu, lettuce, tomato, cucumber, avocado and a light sauce on whole grain bread. Protein 18 g · carbs 32 g · fat 14 g.",
+    "category": "Multigrain Sub Sandwiches",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferzzq-eegqn0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferzzq-6mf1qd.webp"
+   },
+   {
+    "name": "Herb Grilled Chicken Sandwich",
+    "description": "Grilled chicken, lettuce, tomato, cucumber and herb-infused mayo on whole grain bread. Protein 30 g · carbs 28 g · fat 15 g.",
+    "category": "Multigrain Sub Sandwiches",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes183-qb3cwd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes183-pf3ic2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Paneer Paradise Sandwich",
+    "description": "Grilled paneer, lettuce, tomato, cucumber and mint yogurt sauce on multigrain bread. Protein 18 g · carbs 34 g · fat 14 g.",
+    "category": "Multigrain Sub Sandwiches",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes272-bgo0v0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes272-74vdtx.webp"
+   },
+   {
+    "name": "Eggstravaganza Sandwich",
+    "description": "Boiled eggs, lettuce, tomato, cucumber and light mayo on whole wheat bread. Protein 18 g · carbs 22 g · fat 16 g.",
+    "category": "Multigrain Sub Sandwiches",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes3fu-3zqwx0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes3fu-775bfg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Farmhouse Sandwich",
+    "description": "Grilled bell peppers, zucchini and mushrooms, lettuce, tomato, cucumber and avocado on whole grain bread. Protein 10 g · carbs 35 g · fat 12 g.",
+    "category": "Grilled Sandwiches",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes4sj-0loiyf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes4sj-ojsv1u.webp"
+   },
+   {
+    "name": "Chicken Sandwich",
+    "description": "Grilled chicken, lettuce, tomato, cucumber and light mayo on whole wheat bread. Protein 25 g · carbs 30 g · fat 12 g.",
+    "category": "Grilled Sandwiches",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes5r9-c3a1dk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes5r9-iro54w.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Paneer Sandwich",
+    "description": "Grilled paneer, lettuce, tomato, cucumber and mint yogurt sauce on multigrain bread. Protein 18 g · carbs 32 g · fat 14 g.",
+    "category": "Grilled Sandwiches",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes703-n550w3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes703-h5adgq.webp"
+   },
+   {
+    "name": "Tofu Mushroom Sandwich",
+    "description": "Grilled tofu, lettuce, tomato, cucumber and avocado on whole grain bread. Protein 20 g · carbs 28 g · fat 14 g.",
+    "category": "Grilled Sandwiches",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes8el-nyrc5i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes8el-gs792r.webp"
+   },
+   {
+    "name": "Paneer Pita Sandwich with Hummus",
+    "description": "Paneer pita sandwich with creamy hummus.",
+    "category": "Pita Sandwiches",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes9c5-yamban.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfes9c5-yn4gqs.webp"
+   },
+   {
+    "name": "Chicken Pita Sandwich with Hummus",
+    "description": "Chicken pita sandwich with creamy hummus.",
+    "category": "Pita Sandwiches",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesamg-29mxtt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesamg-ad3vub.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg Pita Sandwich with Hummus",
+    "description": "Scrambled eggs and creamy hummus in a soft pita.",
+    "category": "Pita Sandwiches",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesbnl-qlevv1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesbnl-mfryaa.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tofu Pita Sandwich with Hummus",
+    "description": "Grilled tofu and creamy hummus in a soft pita.",
+    "category": "Pita Sandwiches",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfescla-ytoghn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfescla-jeczqm.webp"
+   },
+   {
+    "name": "Veg Quesadilla",
+    "description": "Cheesy veg quesadilla, crisp and savoury.",
+    "category": "Quesadillas",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesdid-sof1ni.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesdid-voikjk.webp"
+   },
+   {
+    "name": "Chicken Quesadilla",
+    "description": "Cheesy chicken quesadilla.",
+    "category": "Quesadillas",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesek6-a1rvu4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesek6-hd7siv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg Quesadilla",
+    "description": "Eggs and cheese in crisp tortillas.",
+    "category": "Quesadillas",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesfrh-1hcdos.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesfrh-ftmxbs.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Tofu Quesadilla",
+    "description": "Grilled tofu quesadilla, crisp and plant-based.",
+    "category": "Quesadillas",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesgs5-ybx9lg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesgs5-v6k5hk.webp"
+   },
+   {
+    "name": "Chicken Omelette",
+    "description": "Chicken and egg omelette. Hearty and protein-packed.",
+    "category": "Eggs to Order",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeshq0-mhu2ey.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeshq0-yh4zdm.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mushroom Omelette",
+    "description": "Mushroom and egg omelette. Wholesome and protein-rich.",
+    "category": "Eggs to Order",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesimy-m4u6ko.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesimy-j0p608.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Vegetable Omelette",
+    "description": "Vegetable and egg omelette. Tasty and protein-packed.",
+    "category": "Eggs to Order",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesjno-z9evbb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesjno-n5js5e.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pasta in Alfredo Sauce",
+    "description": "Pasta in alfredo sauce. Veg, or with chicken.",
+    "category": "Pasta",
+    "price": 179,
+    "sizes": [
+     {
+      "label": "Veg",
+      "price": 179
+     },
+     {
+      "label": "With chicken",
+      "price": 199
+     }
+    ]
+   },
+   {
+    "name": "Pasta in Tomato Sauce",
+    "description": "Pasta in tomato sauce. Veg, or with chicken.",
+    "category": "Pasta",
+    "price": 179,
+    "sizes": [
+     {
+      "label": "Veg",
+      "price": 179
+     },
+     {
+      "label": "With chicken",
+      "price": 199
+     }
+    ]
+   },
+   {
+    "name": "Pasta in Mushroom Sauce",
+    "description": "Pasta in mushroom sauce. Veg, or with chicken.",
+    "category": "Pasta",
+    "price": 179,
+    "sizes": [
+     {
+      "label": "Veg",
+      "price": 179
+     },
+     {
+      "label": "With chicken",
+      "price": 199
+     }
+    ]
+   },
+   {
+    "name": "Pasta in Pink Sauce",
+    "description": "Pasta in pink sauce. Veg, or with chicken.",
+    "category": "Pasta",
+    "price": 179,
+    "sizes": [
+     {
+      "label": "Veg",
+      "price": 179
+     },
+     {
+      "label": "With chicken",
+      "price": 199
+     }
+    ]
+   },
+   {
+    "name": "Pasta in Grilled Broccoli Sauce",
+    "description": "Pasta in grilled broccoli sauce. Veg, or with chicken.",
+    "category": "Pasta",
+    "price": 179,
+    "sizes": [
+     {
+      "label": "Veg",
+      "price": 179
+     },
+     {
+      "label": "With chicken",
+      "price": 199
+     }
+    ]
+   },
+   {
+    "name": "Fudgy Chewy Brownies",
+    "description": "Raw wheat brownies with dark chocolate, choco chips and dry fruits.",
+    "category": "Desserts",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeskod-i3grl4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeskod-89ft8o.webp"
+   },
+   {
+    "name": "Protein Pancakes",
+    "description": "Raw oats, banana, peanut butter and honey blended into soft pancakes.",
+    "category": "Desserts",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeslm8-m3cubr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeslm8-pnifdw.webp"
+   },
+   {
+    "name": "Exotic Custard",
+    "description": "Fruit custard with seasonal fruits, low-fat milk and minimal sugar.",
+    "category": "Desserts",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesmlm-vvbx55.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesmlm-zn8pnt.webp"
+   },
+   {
+    "name": "Muscle Man Protein Shake",
+    "description": "One scoop of isolated whey protein and one scoop of zero-sugar peanut butter, blended with soya milk. 350 ml, 35 g protein.",
+    "category": "Shakes",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesnrp-tqzsup.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesnrp-akdpjh.webp"
+   },
+   {
+    "name": "Strawberry Banana Shake",
+    "description": "Fresh strawberry pulp with only 10% sugar and honey. Handcrafted with soya milk. 350 ml.",
+    "category": "Shakes",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesorm-7u8rh0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesorm-q5cnf1.webp"
+   },
+   {
+    "name": "Blueberry Lavender Shake",
+    "description": "Handcrafted with soya milk. 350 ml.",
+    "category": "Shakes",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfespmi-xhu5vq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfespmi-88vq9k.webp"
+   },
+   {
+    "name": "Cold Coffee",
+    "description": "Handcrafted with soya milk.",
+    "category": "Shakes",
+    "price": 129,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesqp2-fdjr8d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesqp2-sk0y09.webp"
+   },
+   {
+    "name": "Blueberry Bliss",
+    "description": "Blueberry and cranberry. Handcrafted with soya milk.",
+    "category": "Smoothies",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesrki-u798dp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesrki-csfb91.webp"
+   },
+   {
+    "name": "Kiwi Vitality Burst",
+    "description": "Kiwi, green apple and Greek yogurt. Handcrafted with soya milk.",
+    "category": "Smoothies",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfessfy-1thp4c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfessfy-ta55ld.webp"
+   },
+   {
+    "name": "Nutty Bliss",
+    "description": "Walnut, peanut, cashew, anjeer, almond and yogurt, sweetened with brown sugar. Handcrafted with soya milk. Protein 30 g · carbs 40 g.",
+    "category": "Smoothies",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfestdt-p475us.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfestdt-9xwrdf.webp"
+   },
+   {
+    "name": "Strawberry Smoothie",
+    "description": "Fresh strawberries, banana, apple and yogurt. Handcrafted with soya milk. Protein 10 g · carbs 44 g.",
+    "category": "Smoothies",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesubo-9h5ogu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesubo-0tf2nr.webp"
+   },
+   {
+    "name": "Protein Scoop (add-on)",
+    "description": "Add a scoop of protein to any shake or smoothie.",
+    "category": "Smoothies",
+    "price": 100
+   }
+  ]
+ }
+}
