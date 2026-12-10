@@ -1,6 +1,6 @@
 {
  "slug": "arabico",
- "updated_at": "2026-12-03T06:14:01.241+00:00",
+ "updated_at": "2026-12-09T18:45:36.48+00:00",
  "data": {
   "name": "Arabico",
   "tagline": "Specialty coffee · Janakpuri",
@@ -14,13 +14,18 @@
   "sections": [
    {
     "type": "category",
-    "label": "Matcha",
-    "match": "matcha"
+    "label": "Winter Menu",
+    "match": "winter-menu"
    },
    {
     "type": "category",
     "label": "Specialty Coffee",
     "match": "specialty"
+   },
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "matcha"
    },
    {
     "type": "category",
@@ -75,54 +80,12 @@
   ],
   "dishes": [
    {
-    "name": "OG Matcha",
-    "description": "Ceremonial-grade matcha whisked smooth and poured over steamed milk.",
-    "category": "matcha",
-    "price": 259,
-    "image": "https://assets.mixkit.co/videos/21882/21882-thumb-720-0.jpg",
-    "hasVideo": true
-   },
-   {
-    "name": "Berry Dreams",
-    "description": "Iced matcha layered over a house berry compote and cold milk.",
-    "category": "matcha",
-    "price": 299,
-    "image": "https://images.unsplash.com/photo-1717398804998-ad2d48822518?w=900&q=70&auto=format&fit=crop"
-   },
-   {
-    "name": "Coco Cloud",
-    "description": "Iced matcha crowned with whipped coconut foam.",
-    "category": "matcha",
-    "price": 279,
-    "image": "https://images.unsplash.com/photo-1717603545758-88cc454db69b?w=900&q=70&auto=format&fit=crop"
-   },
-   {
-    "name": "Oat Gold",
-    "description": "Matcha shaken with creamy oat milk and a touch of honey.",
-    "category": "matcha",
-    "price": 299,
-    "image": "https://images.unsplash.com/photo-1749280447307-31a68eb38673?w=900&q=70&auto=format&fit=crop"
-   },
-   {
-    "name": "Summer Glow",
-    "description": "A bright iced matcha with tropical fruit notes — sunshine in a glass.",
-    "category": "matcha",
-    "price": 299,
-    "image": "https://images.unsplash.com/photo-1775846933630-3c1531299e5a?w=900&q=70&auto=format&fit=crop"
-   },
-   {
-    "name": "Sweet Vanilla",
-    "description": "Matcha latte sweetened with real vanilla bean.",
-    "category": "matcha",
-    "price": 279,
-    "image": "https://images.unsplash.com/photo-1766426910014-63a302fa137e?w=900&q=70&auto=format&fit=crop"
-   },
-   {
     "name": "Iced Coco Latte",
     "description": "Chilled espresso topped with thick, velvety coconut foam.",
     "category": "specialty",
     "price": 369,
-    "image": "https://assets.mixkit.co/videos/796/796-thumb-720-0.jpg",
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/arabico/photos/mxgh06ho-3obchy.jpg",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/arabico/photos/mxgh06ho-18woxa.jpg",
     "hasVideo": true
    },
    {
@@ -166,6 +129,49 @@
     "category": "specialty",
     "price": 339,
     "image": "https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Berry Dreams",
+    "description": "Iced matcha layered over a house berry compote and cold milk.",
+    "category": "matcha",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1717398804998-ad2d48822518?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "OG Matcha",
+    "description": "Ceremonial-grade matcha whisked smooth and poured over steamed milk.",
+    "category": "matcha",
+    "price": 259,
+    "image": "https://assets.mixkit.co/videos/21882/21882-thumb-720-0.jpg",
+    "hasVideo": true
+   },
+   {
+    "name": "Coco Cloud",
+    "description": "Iced matcha crowned with whipped coconut foam.",
+    "category": "matcha",
+    "price": 279,
+    "image": "https://images.unsplash.com/photo-1717603545758-88cc454db69b?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Oat Gold",
+    "description": "Matcha shaken with creamy oat milk and a touch of honey.",
+    "category": "matcha",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1749280447307-31a68eb38673?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Summer Glow",
+    "description": "A bright iced matcha with tropical fruit notes — sunshine in a glass.",
+    "category": "matcha",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1775846933630-3c1531299e5a?w=900&q=70&auto=format&fit=crop"
+   },
+   {
+    "name": "Sweet Vanilla",
+    "description": "Matcha latte sweetened with real vanilla bean.",
+    "category": "matcha",
+    "price": 279,
+    "image": "https://images.unsplash.com/photo-1766426910014-63a302fa137e?w=900&q=70&auto=format&fit=crop"
    },
    {
     "name": "Americano",

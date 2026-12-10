@@ -1,0 +1,883 @@
+{
+ "slug": "harrys-cake",
+ "updated_at": "2026-12-10T14:08:23.379+00:00",
+ "data": {
+  "name": "Harry's Cake & Bake",
+  "tagline": "Cakes · brownies · cookies · gift hampers",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/brand/mxhjk1ey-62xxuc.jpg",
+  "currency": "INR",
+  "footerNote": "Freshly baked in Mayapuri, New Delhi. Orders and custom cakes: +91 92209 52209 (WhatsApp), Mon–Sat 9 am–7 pm. Free delivery on orders above ₹2,000 before GST. Prices before GST.",
+  "links": {
+   "instagram": "https://www.instagram.com/harrys.cake.bake/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Christmas Specials",
+    "match": "Christmas Specials"
+   },
+   {
+    "type": "category",
+    "label": "Cream Cakes",
+    "match": "Cream Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Bento Cakes",
+    "match": "Bento Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Brownies",
+    "match": "Brownies"
+   },
+   {
+    "type": "category",
+    "label": "Tea Cakes",
+    "match": "Tea Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Cupcakes",
+    "match": "Cupcakes"
+   },
+   {
+    "type": "category",
+    "label": "Muffins",
+    "match": "Muffins"
+   },
+   {
+    "type": "category",
+    "label": "Cookies",
+    "match": "Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Chocolates",
+    "match": "Chocolates"
+   },
+   {
+    "type": "category",
+    "label": "Savoury Collection",
+    "match": "Savoury Collection"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Merry Chocolate Bar",
+    "description": "Smooth artisan chocolate bar wrapped in a cheerful Merry Christmas festive sleeve. 70 g.",
+    "category": "Christmas Specials",
+    "price": 119,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8miz-9gne60.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8miz-uvyw0x.webp"
+   },
+   {
+    "name": "Treasure Box",
+    "description": "Charming holiday treat box pairing Cookie Cinnamon Treasure Jar with Korean Dry Fruit Makhana Mix Jar.",
+    "category": "Christmas Specials",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8oz0-rb5csg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8oz0-skdb5n.webp"
+   },
+   {
+    "name": "Golden Treats Box",
+    "description": "Golden window treat box containing Cookie Cinnamon Treasure Jar and Signature Brownie Royale Jar.",
+    "category": "Christmas Specials",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8qgu-i1vvbt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8qgu-wthzpx.webp"
+   },
+   {
+    "name": "Crave Box",
+    "description": "Compact festive treat box featuring Cookie Cinnamon Treasure Jar and Spicy Masala Berries Jar.",
+    "category": "Christmas Specials",
+    "price": 459,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8s7x-ahwsgt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8s7x-2qsujr.webp"
+   },
+   {
+    "name": "Santa's Merry Hut",
+    "description": "Delightful cottage gift box with signature muffins, 2 cake pops, Chocolate Orchard Dry Fruit Rocks jar, and Signature Brownie Royale jar. Includes: Signature Vanilla Choco Chip Muffin, Chocolate Delight Muffin, 2 Cake Pops, Chocolate Orchard Dry Fruit Rocks Jar, Signature Brownie Royale Jar.",
+    "category": "Christmas Specials",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8u4l-lc1o92.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8u4l-xurlfo.webp"
+   },
+   {
+    "name": "Harry's Golden Christmas Hamper",
+    "description": "Handcrafted festive curation featuring our traditional plum cake, jumbo artisan cookies, signature muffins, and classic chocolate bar. Includes: Plum Cake, Signature Butter Elegance Jumbo Cookie, Artisan Choco Chip Jumbo Cookie, Classic Artisan Chocolate Bar, Signature Vanilla Choco Chip Muffin, Chocolate Delight Muffin.",
+    "category": "Christmas Specials",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8ywd-u7wyox.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj8ywd-d6lqa5.webp"
+   },
+   {
+    "name": "Santa's Little Cottage",
+    "description": "Charming festive hut box filled with signature muffins, 2 cake pops, and our Chocolate Orchard Dry Fruit Rocks jar. Includes: Signature Vanilla Choco Chip Muffin, Chocolate Delight Muffin, 2 Cake Pops, Chocolate Orchard Dry Fruit Rocks Jar.",
+    "category": "Christmas Specials",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj95zv-tc1o5y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj95zv-8tmvnf.webp"
+   },
+   {
+    "name": "Winter Indulgence Plum Cake",
+    "description": "Warm, comforting alcohol-free 500 g plum cake crafted with holiday spices and rich dry fruits.",
+    "category": "Christmas Specials",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9bun-v7zy7p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9bun-u63xae.webp"
+   },
+   {
+    "name": "Harry's Christmas Heritage Box",
+    "description": "Festive rum cake curation featuring jumbo artisan cookies, signature muffins, and our classic artisan chocolate bar. Includes: Rum Cake, Signature Butter Elegance Jumbo Cookie, Artisan Choco Chip Jumbo Cookie, Classic Artisan Chocolate Bar, Signature Vanilla Choco Chip Muffin, Chocolate Delight Muffin.",
+    "category": "Christmas Specials",
+    "price": 699,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9f53-jo6kpj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9f53-6f1p8m.webp"
+   },
+   {
+    "name": "Signature Christmas Plum Cake",
+    "description": "Alcohol-free 500 g signature plum cake bursting with candied fruits, spices, and roasted nuts in a festive gift box.",
+    "category": "Christmas Specials",
+    "price": 699,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9lkf-bsl8tp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9lkf-pvzow8.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Winter Wishes Rum Cake",
+    "description": "Classic 500 g rum-infused Christmas cake baked with spiced fruits and caramelized flavours. Contains alcohol.",
+    "category": "Christmas Specials",
+    "price": 699,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9p41-do7e0y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9p41-0nbt8o.webp"
+   },
+   {
+    "name": "Christmas Cheer Rum Cake",
+    "description": "Festive 500 g rum cake presented in a holiday red tin, steeped in spiced rum and dried fruits. Contains alcohol.",
+    "category": "Christmas Specials",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9ta8-uvuwje.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9ta8-jsjqmt.webp"
+   },
+   {
+    "name": "Sweet Moments Hamper",
+    "description": "Classic holiday gift pairing Almond Honey Crunch Tea Cake with Cookie Cinnamon Treasure Jar and Korean Dry Fruit Makhana Mix Jar.",
+    "category": "Christmas Specials",
+    "price": 799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9wvw-7avc46.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9wvw-48io6t.webp"
+   },
+   {
+    "name": "Sweet Stories Hamper",
+    "description": "Curated trio of Almond Honey Crunch Tea Cake, Cookie Cinnamon Treasure Jar, and Signature Brownie Royale Jar.",
+    "category": "Christmas Specials",
+    "price": 849,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9z4r-beyyub.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhj9z4r-xwbo4d.webp"
+   },
+   {
+    "name": "Sweet Wishes Hamper",
+    "description": "Elegant festive box pairing Almond Honey Crunch Tea Cake with Korean Dry Fruit Makhana Mix Jar and Signature Brownie Royale Jar.",
+    "category": "Christmas Specials",
+    "price": 899,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhja1ei-x944vp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhja1ei-6xfclz.webp"
+   },
+   {
+    "name": "Heart of Happiness Hamper",
+    "description": "Signature classic hamper with Almond Honey Crunch Tea Cake, Signature Brownie Royale, Cookie Cinnamon Treasure Jar, Korean Dry Fruit Makhana Mix Jar, and Butter Elegance Jumbo Cookie.",
+    "category": "Christmas Specials",
+    "price": 999,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhja46w-n2t850.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhja46w-d10jda.webp"
+   },
+   {
+    "name": "Christmas Tradition Rum Cake",
+    "description": "Rich, celebratory 1 kg rum cake aged with macerated fruits, warm Christmas spices, and toasted nuts. Contains alcohol.",
+    "category": "Christmas Specials",
+    "price": 1299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhja6mv-770i3j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhja6mv-urv7qk.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pure Delight Hamper",
+    "description": "Generous festive box combining Almond Honey Crunch Tea Cake, Signature Brownie Royale, two Jumbo Cookies, Korean Dry Fruit Makhana Mix Jar, and Cookie Cinnamon Treasure Jar.",
+    "category": "Christmas Specials",
+    "price": 1299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhja98f-4yw0f6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhja98f-ug29uw.webp"
+   },
+   {
+    "name": "Joy Basket Hamper",
+    "description": "Festive basket filled with Almond Honey Crunch Tea Cake, Signature Brownie Royale, Chocolate Orchard Dry Fruit Rocks Jar, Korean Dry Fruit Makhana Mix Jar, and Cookie Cinnamon Treasure Jar.",
+    "category": "Christmas Specials",
+    "price": 1359,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjaeke-vmc7cz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjaeke-7rsdm6.webp"
+   },
+   {
+    "name": "Special Moments Hamper",
+    "description": "Warm holiday hamper featuring Almond Honey Crunch Tea Cake, Signature Brownie Royale, Butter Elegance Jumbo Cookie, Chocolate Orchard Dry Fruit Rocks Jar, and Cookie Cinnamon Treasure Jar.",
+    "category": "Christmas Specials",
+    "price": 1359,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjaiy3-fdymzz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjaiy3-zcbz28.webp"
+   },
+   {
+    "name": "Precious Moments Hamper",
+    "description": "Thoughtful gifting box combining Almond Honey Crunch Tea Cake, Signature Brownie Royale, two Jumbo Cookies, Korean Dry Fruit Makhana Mix Jar, and Chocolate Orchard Dry Fruit Rocks Jar.",
+    "category": "Christmas Specials",
+    "price": 1399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjammr-8e560r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjammr-gsogh4.webp"
+   },
+   {
+    "name": "Golden Delights Hamper",
+    "description": "Lavish holiday assortment with Almond Honey Crunch Tea Cake, Signature Brownie Royale, two Jumbo Cookies, Spicy Masala Berries Jar, and Cookie Cinnamon Treasure Jar.",
+    "category": "Christmas Specials",
+    "price": 1449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjaolt-g3hqxg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjaolt-zncqmc.webp"
+   },
+   {
+    "name": "Sweet Harmony Hamper",
+    "description": "Balanced festive box with Almond Honey Crunch Tea Cake, Signature Brownie Royale, Butter Elegance Jumbo Cookie, Spicy Masala Berries Jar, and Cookie Cinnamon Treasure Jar.",
+    "category": "Christmas Specials",
+    "price": 1449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjatao-4e5xed.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjatao-lrt25y.webp"
+   },
+   {
+    "name": "Harry's Collection Hamper",
+    "description": "Curated gourmet collection pairing Almond Honey Crunch Tea Cake and Signature Brownie Royale with three signature jars (Chocolate Orchard Dry Fruit Rocks, Lime & Basil Cashew, Cookie Cinnamon Treasure).",
+    "category": "Christmas Specials",
+    "price": 1599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjavui-goenxd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjavui-mchro5.webp"
+   },
+   {
+    "name": "Harry's Signature Hamper",
+    "description": "Our pinnacle festive gift box featuring Almond Honey Crunch Tea Cake, Signature Brownie Royale, two Jumbo Cookies, Lime & Basil Cashew Jar, and Chocolate Orchard Dry Fruit Rocks Jar.",
+    "category": "Christmas Specials",
+    "price": 1599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjaz5g-p58akv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjaz5g-qrk04r.webp"
+   },
+   {
+    "name": "Signature Pineapple",
+    "description": "A tropical masterpiece that marries the golden sweetness of ripe pineapple with layers of airy sponge and velvety cream.",
+    "category": "Cream Cakes",
+    "price": 649,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjb1xl-y2xmz8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjb1xl-l72lxp.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 649
+     },
+     {
+      "label": "1 kg",
+      "price": 1298
+     }
+    ]
+   },
+   {
+    "name": "Strawberry Élégance",
+    "description": "An opulent creation where strawberry charm blends seamlessly with silky cream.",
+    "category": "Cream Cakes",
+    "price": 649,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjb5ew-b69clk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjb5ew-tc86gg.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 649
+     },
+     {
+      "label": "1 kg",
+      "price": 1298
+     }
+    ]
+   },
+   {
+    "name": "Black Forest Signature",
+    "description": "An iconic creation where dark chocolate sponge meets silky cream.",
+    "category": "Cream Cakes",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjb8zx-gp8vop.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjb8zx-yabmrg.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 675
+     },
+     {
+      "label": "1 kg",
+      "price": 1350
+     }
+    ]
+   },
+   {
+    "name": "Blueberry Royale Charm",
+    "description": "A regal delight where blueberry royale charm blends seamlessly with velvety cream.",
+    "category": "Cream Cakes",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbg0v-cqpc2e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbg0v-1sv0yw.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 675
+     },
+     {
+      "label": "1 kg",
+      "price": 1350
+     }
+    ]
+   },
+   {
+    "name": "Butterscotch Crunch",
+    "description": "A lavish fusion of buttery caramel cream and irresistible crunchy layers.",
+    "category": "Cream Cakes",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbjpn-pnz9og.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbjpn-c1ng8v.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 675
+     },
+     {
+      "label": "1 kg",
+      "price": 1350
+     }
+    ]
+   },
+   {
+    "name": "Chocolate Mousse Royale",
+    "description": "A royal treat where airy chocolate mousse meets silky cream in layers of irresistible decadence.",
+    "category": "Cream Cakes",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbmlz-h91l8d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbmlz-a529oa.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 675
+     },
+     {
+      "label": "1 kg",
+      "price": 1350
+     }
+    ]
+   },
+   {
+    "name": "Chocolate Truffle Opulence",
+    "description": "A luxurious masterpiece crafted for true chocolate connoisseurs.",
+    "category": "Cream Cakes",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbqv7-z5mdn9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbqv7-frf6wc.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 675
+     },
+     {
+      "label": "1 kg",
+      "price": 1350
+     }
+    ]
+   },
+   {
+    "name": "Fresh Fruit Treasure",
+    "description": "A vibrant celebration of nature’s finest, adorned with a medley of seasonal fruits resting on a bed of luscious cream.",
+    "category": "Cream Cakes",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbuk8-7eoc48.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbuk8-8k94bn.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 750
+     },
+     {
+      "label": "1 kg",
+      "price": 1500
+     }
+    ]
+   },
+   {
+    "name": "Red Velvet Charm",
+    "description": "A timeless classic draped in elegance, with crimson sponge layers caressed by smooth cream cheese frosting.",
+    "category": "Cream Cakes",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbzmk-ks9lqd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjbzmk-sil76a.webp",
+    "sizes": [
+     {
+      "label": "500 g",
+      "price": 750
+     },
+     {
+      "label": "1 kg",
+      "price": 1500
+     }
+    ]
+   },
+   {
+    "name": "Anniversary Kiss",
+    "description": "A 300 g bento cake for one or two, finished by hand for birthdays, anniversaries and small celebrations.",
+    "category": "Bento Cakes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjc5q4-2c2hss.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjc5q4-dn4f9q.webp"
+   },
+   {
+    "name": "Birthday Bliss 1",
+    "description": "A 300 g bento cake for one or two, finished by hand for birthdays, anniversaries and small celebrations.",
+    "category": "Bento Cakes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcagj-06hrp0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcagj-q2d5z9.webp"
+   },
+   {
+    "name": "Birthday Bliss 2",
+    "description": "A 300 g bento cake for one or two, finished by hand for birthdays, anniversaries and small celebrations.",
+    "category": "Bento Cakes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjceyh-pu0o8t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjceyh-pl964n.webp"
+   },
+   {
+    "name": "Birthday Bliss 3",
+    "description": "A 300 g bento cake for one or two, finished by hand for birthdays, anniversaries and small celebrations.",
+    "category": "Bento Cakes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcifl-1szk2h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcifl-xhf0za.webp"
+   },
+   {
+    "name": "Midnight Choco Mini",
+    "description": "A 300 g bento cake for one or two, finished by hand for birthdays, anniversaries and small celebrations.",
+    "category": "Bento Cakes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcmi5-8my2we.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcmi5-ddok8r.webp"
+   },
+   {
+    "name": "Pineapple Bliss Mini",
+    "description": "A 300 g bento cake for one or two, finished by hand for birthdays, anniversaries and small celebrations.",
+    "category": "Bento Cakes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcrod-81t1n2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcrod-maz3lo.webp"
+   },
+   {
+    "name": "Strawberry Silk Mini",
+    "description": "A 300 g bento cake for one or two, finished by hand for birthdays, anniversaries and small celebrations.",
+    "category": "Bento Cakes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcu4r-j9olb5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcu4r-9s41h3.webp"
+   },
+   {
+    "name": "Caramel Élite",
+    "description": "Golden ribbons of caramel cascade over dense chocolate layers, blending sweetness with bold intensity.",
+    "category": "Brownies",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcyjb-xsmmvy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjcyjb-r5d7ih.webp",
+    "sizes": [
+     {
+      "label": "250 g",
+      "price": 425
+     },
+     {
+      "label": "500 g",
+      "price": 850
+     }
+    ]
+   },
+   {
+    "name": "Signature Brownie Royale",
+    "description": "A crown jewel of indulgence, this brownie elevates the classic into a royal masterpiece.",
+    "category": "Brownies",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjd26q-a2lq5w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjd26q-4a60js.webp",
+    "sizes": [
+     {
+      "label": "250 g",
+      "price": 425
+     },
+     {
+      "label": "500 g",
+      "price": 850
+     }
+    ]
+   },
+   {
+    "name": "Truffle Bliss",
+    "description": "An exquisite celebration of chocolate in its most decadent form.",
+    "category": "Brownies",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdacq-55artr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdacq-0r65hr.webp",
+    "sizes": [
+     {
+      "label": "250 g",
+      "price": 425
+     },
+     {
+      "label": "500 g",
+      "price": 850
+     }
+    ]
+   },
+   {
+    "name": "Assorted Brownies Collection",
+    "description": "A curated ensemble of opulent delights, bringing together the finest flavours in one indulgent showcase.",
+    "category": "Brownies",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdf9k-3dw04c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdf9k-xsdm1e.webp",
+    "sizes": [
+     {
+      "label": "250 g",
+      "price": 475
+     },
+     {
+      "label": "500 g",
+      "price": 950
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Biscoff Indulgence",
+    "description": "A modern icon of luxury, where the sweetness of Biscoff meets the richness of chocolate.",
+    "category": "Brownies",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdkbb-352l1j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdkbb-sj7eg4.webp",
+    "sizes": [
+     {
+      "label": "250 g",
+      "price": 475
+     },
+     {
+      "label": "500 g",
+      "price": 950
+     }
+    ]
+   },
+   {
+    "name": "Hazelnut Nutella Royale",
+    "description": "A luxurious fusion of velvety chocolate and the irresistible charm of Nutella.",
+    "category": "Brownies",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdo2q-rpebyn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdo2q-qme9q7.webp",
+    "sizes": [
+     {
+      "label": "250 g",
+      "price": 475
+     },
+     {
+      "label": "500 g",
+      "price": 950
+     }
+    ]
+   },
+   {
+    "name": "Majestic Walnut Bliss",
+    "description": "A timeless classic reimagined with grandeur.",
+    "category": "Brownies",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdsf9-wm9y8e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdsf9-3qaee6.webp",
+    "sizes": [
+     {
+      "label": "250 g",
+      "price": 475
+     },
+     {
+      "label": "500 g",
+      "price": 950
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Double Choco Temptation",
+    "description": "A graceful indulgence where chocolate intensity blends seamlessly with soft sponge. 250 g.",
+    "category": "Tea Cakes",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdy1a-xgckon.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjdy1a-bpyl7a.webp"
+   },
+   {
+    "name": "Signature Vanilla Choco Chip Butter",
+    "description": "Classic yet elevated, this cake is the epitome of refined simplicity. 250 g.",
+    "category": "Tea Cakes",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhje4j6-l8bm2e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhje4j6-7ml3pq.webp"
+   },
+   {
+    "name": "Irani Mawa",
+    "description": "Inspired by Persian patisseries, this tea cake is a rich embrace of tradition. 250 g.",
+    "category": "Tea Cakes",
+    "price": 324,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhje9eq-xzx3je.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhje9eq-yjop0v.webp"
+   },
+   {
+    "name": "Almond Honey Crunch",
+    "description": "A luxurious fusion of roasted almonds and golden honey, this cake offers both crunch and melt-in-the-mouth bliss. 250 g.",
+    "category": "Tea Cakes",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjeeh2-axk7tj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjeeh2-v0rwmv.webp"
+   },
+   {
+    "name": "Fruit Nut Harmony",
+    "description": "An exquisite balance of candied fruits and roasted nuts, this creation celebrates abundance and elegance. 250 g.",
+    "category": "Tea Cakes",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjekkw-lp1ltf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjekkw-oamwzu.webp"
+   },
+   {
+    "name": "Midnight Chocolate Truffle",
+    "description": "Dark, intense, and irresistibly smooth, this cupcake is the epitome of indulgence.",
+    "category": "Cupcakes",
+    "price": 119,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjer9l-tvv326.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjer9l-pn8f3x.webp"
+   },
+   {
+    "name": "Signature Chocolate Divina",
+    "description": "An opulent celebration of chocolate, this cupcake is pure divinity.",
+    "category": "Cupcakes",
+    "price": 119,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjeu4f-2rcslu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjeu4f-du8inm.webp"
+   },
+   {
+    "name": "Signature Vanilla",
+    "description": "A timeless classic elevated to perfection.",
+    "category": "Cupcakes",
+    "price": 119,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjez1b-6fmiuh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjez1b-klrsrb.webp"
+   },
+   {
+    "name": "Vanilla Truffle",
+    "description": "Where delicate vanilla flavour meets decadent truffle, this cupcake is crafted for those who crave sophistication.",
+    "category": "Cupcakes",
+    "price": 119,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjf2hw-r97do6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjf2hw-mmj7vj.webp"
+   },
+   {
+    "name": "Chocolate Delight",
+    "description": "An opulent celebration of cocoa, this muffin is crafted for true chocolate connoisseurs.",
+    "category": "Muffins",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjf7rv-s1lvfk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjf7rv-ci2iz3.webp"
+   },
+   {
+    "name": "Signature Vanilla Choco Chip",
+    "description": "Where classic vanilla flavour meets irresistible chocolate, this muffin is a symphony of contrasts.",
+    "category": "Muffins",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjfdn2-27t2l6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjfdn2-8crhi7.webp"
+   },
+   {
+    "name": "Vanilla Delight",
+    "description": "A golden sponge infused with the gentle warmth of vanilla; this muffin is a timeless indulgence.",
+    "category": "Muffins",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjfixi-trjec1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjfixi-rqc6l8.webp"
+   },
+   {
+    "name": "Artisan Choco Chip",
+    "description": "An artisanal twist on a beloved favourite.",
+    "category": "Cookies",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjfotf-8yhkls.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjfotf-0whd6a.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Golden Oatmeal Raisin",
+    "description": "Wholesome yet indulgent, this cookie blends golden oats, wheat flour, and raisins into rustic perfection.",
+    "category": "Cookies",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjfyy2-mvi60l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjfyy2-52xeh9.webp"
+   },
+   {
+    "name": "Midnight Double Chocolate",
+    "description": "Dark, intense, and irresistibly smooth, this cookie is a cocoa lover’s dream.",
+    "category": "Cookies",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjg5hy-vfkkpr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjg5hy-1ivp32.webp"
+   },
+   {
+    "name": "Cinnamon Treasure",
+    "description": "Crafted with the finest creamery butter, this cookie is the epitome of refined simplicity.",
+    "category": "Cookies",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjgeix-hwmm1q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjgeix-4hqobm.webp",
+    "sizes": [
+     {
+      "label": "150 g",
+      "price": 225
+     },
+     {
+      "label": "350 g",
+      "price": 525
+     },
+     {
+      "label": "500 g",
+      "price": 750
+     }
+    ]
+   },
+   {
+    "name": "Signature Butter Elegance",
+    "description": "Crafted with the finest creamery butter, this cookie is the epitome of refined simplicity.",
+    "category": "Cookies",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjgjqq-hrbo87.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjgjqq-v0bdn2.webp",
+    "sizes": [
+     {
+      "label": "150 g",
+      "price": 225
+     },
+     {
+      "label": "350 g",
+      "price": 525
+     },
+     {
+      "label": "500 g",
+      "price": 750
+     }
+    ]
+   },
+   {
+    "name": "Bakehouse Fruit & Nut",
+    "description": "A celebration of abundance, this cookie blends buttery richness with candied fruits and roasted nuts.",
+    "category": "Cookies",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjgol2-tg53nv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjgol2-isbcep.webp",
+    "sizes": [
+     {
+      "label": "150 g",
+      "price": 300
+     },
+     {
+      "label": "350 g",
+      "price": 700
+     },
+     {
+      "label": "500 g",
+      "price": 1000
+     }
+    ]
+   },
+   {
+    "name": "Classic Artisan Chocolate Bar",
+    "description": "A timeless masterpiece crafted with premium cocoa, this bar is pure elegance in its simplest form. 70 g.",
+    "category": "Chocolates",
+    "price": 119,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjgt3n-kitty0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjgt3n-whixvj.webp"
+   },
+   {
+    "name": "Assorted Treasures",
+    "description": "A curated collection of indulgence, this box brings together a medley of flavours and textures. 250 g.",
+    "category": "Chocolates",
+    "price": 499,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjh0es-dldw0a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjh0es-r0qqvf.webp"
+   },
+   {
+    "name": "Orchard Dry Fruit Bytes",
+    "description": "Inspired by orchard abundance, these bites combine luscious dry fruits with rich chocolate. 250 g.",
+    "category": "Chocolates",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjh5yq-l762tt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjh5yq-rvoecn.webp"
+   },
+   {
+    "name": "Signature Almond Rocks",
+    "description": "Crunch meets melt in this indulgent creation. 250 g.",
+    "category": "Chocolates",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjhf3x-tff4bt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjhf3x-a1iew4.webp"
+   },
+   {
+    "name": "Cheese Topped Focaccia with Mayo Mustard Dip",
+    "description": "Soft, fluffy focaccia bread generously topped with melted cheese, black olives and aromatic Italian herbs. A deliciously cheesy bite served with a creamy, tangy Mayo Mustard Dip. 100 g.",
+    "category": "Savoury Collection",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjhlk2-b1zdq6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjhlk2-p43drs.webp"
+   },
+   {
+    "name": "Crispy Lavash",
+    "description": "Thin, crunchy and perfectly baked lavash crackers, seasoned with a delicious blend of herbs and spices. An irresistible savoury snack. 100 g.",
+    "category": "Savoury Collection",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjhqtv-ccvqhq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjhqtv-zkzdmi.webp"
+   },
+   {
+    "name": "Korean Dry Fruit Makhana Mix",
+    "description": "Light and crunchy roasted makhana tossed with premium dry fruits, nuts and seeds, finished with a delicious Korean-inspired seasoning. 70 g.",
+    "category": "Savoury Collection",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjhwsg-mqnoks.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjhwsg-ie6bws.webp"
+   },
+   {
+    "name": "Golden Cheese Crackers",
+    "description": "Crispy, golden-baked cheese crackers with a delightful crunch, served with a delicious dip. A perfect savoury treat for every snack craving. 100 g.",
+    "category": "Savoury Collection",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhji3yf-8l09ft.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhji3yf-9tuvkp.webp"
+   },
+   {
+    "name": "Savory Cheese Biscotti",
+    "description": "Crunchy, twice-baked savoury biscotti infused with rich cheese, herbs and seasoning. A delightful gourmet snack with every bite. 125 g.",
+    "category": "Savoury Collection",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjicx3-b327w8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjicx3-4l3j0w.webp"
+   },
+   {
+    "name": "Lime and Basil Cashew",
+    "description": "Premium roasted cashews infused with refreshing lime and aromatic basil. A delightful balance of citrusy freshness and savoury flavour. 200 g.",
+    "category": "Savoury Collection",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjij7s-ou8jvi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/harrys-cake/photos/mxhjij7s-2xrdmg.webp"
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 {
  "slug": "khuraak",
- "updated_at": "2026-12-09T09:39:37.829+00:00",
+ "updated_at": "2026-12-10T08:07:18.597+00:00",
  "data": {
   "name": "Khuraak Stay Healthy",
   "tagline": "Healthy bowls · protein meals · shakes",
@@ -566,6 +566,7 @@
     "price": 199,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferxhm-4z2yro.webp",
     "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxferxhm-a8qln0.webp",
+    "hasVideo": true,
     "diet": {
      "veg": false
     }
@@ -870,7 +871,8 @@
     "category": "Shakes",
     "price": 149,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesnrp-tqzsup.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesnrp-akdpjh.webp"
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfesnrp-akdpjh.webp",
+    "hasVideo": true
    },
    {
     "name": "Strawberry Banana Shake",
@@ -918,7 +920,8 @@
     "category": "Smoothies",
     "price": 149,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfestdt-p475us.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfestdt-9xwrdf.webp"
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfestdt-9xwrdf.webp",
+    "hasVideo": true
    },
    {
     "name": "Strawberry Smoothie",

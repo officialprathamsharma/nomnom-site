@@ -25,9 +25,19 @@
   "line": "Baking for Body, Mind and Soul"
  },
  {
+  "slug": "khuraak",
+  "name": "Khuraak Stay Healthy",
+  "line": "Healthy bowls · protein meals · shakes"
+ },
+ {
   "slug": "waffle-de-paris",
   "name": "Waffle De Paris",
   "line": "London's Strawberry Cups, Waffles & More"
+ },
+ {
+  "slug": "accai-it-upp",
+  "name": "Acai It Upp",
+  "line": "Smoothies · Acai Bowls · Extra"
  },
  {
   "slug": "beholden",
@@ -45,9 +55,9 @@
   "line": "Artisanal Patisserie | Ludhiana"
  },
  {
-  "slug": "khuraak",
-  "name": "Khuraak Stay Healthy",
-  "line": "Healthy bowls · protein meals · shakes"
+  "slug": "harrys-cake",
+  "name": "Harry's Cake & Bake",
+  "line": "Cakes · brownies · cookies · gift hampers"
  },
  {
   "slug": "the-sugar-affair",

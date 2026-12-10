@@ -1,6 +1,6 @@
 {
  "slug": "ahaara",
- "updated_at": "2026-12-08T17:51:47.92+00:00",
+ "updated_at": "2026-12-09T17:35:32.551+00:00",
  "data": {
   "name": "Ahaara",
   "tagline": "Baking for Body, Mind and Soul",
@@ -220,29 +220,42 @@
     "hasVideo": true
    },
    {
-    "name": "Tiramisu Tub",
-    "category": "Winter Menu",
-    "price": 900
-   },
-   {
-    "name": "Chocolate Hazelnut Tub",
+    "name": "Millet Tiramisu Tub",
     "category": "Winter Menu",
     "price": 900,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkha7r-l98o5r.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkha7r-4tim2l.webp",
+    "sizes": [
+     {
+      "label": "450",
+      "price": 900
+     }
+    ]
+   },
+   {
+    "name": "Millet Chocolate Hazelnut Tub",
+    "category": "Winter Menu",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mxgeqvwm-4hlmca.jpg",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mxgeqvwm-9hffc9.jpg",
+    "sizes": [
+     {
+      "label": "450",
+      "price": 900
+     }
+    ],
     "hasVideo": true
    },
    {
-    "name": "Almond Raspberry Crumble Bar",
-    "category": "Winter Menu",
-    "price": 625
-   },
-   {
-    "name": "Chocolate mousse cake",
+    "name": "Millet Chocolate Truffle tin",
     "category": "Mousse Cakes",
-    "price": 1650,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkgrl1-gs8n0b.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mwxkgrl1-g6c9ov.webp",
+    "price": 1500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mxgec2al-vwiojf.jpg",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mxgec2al-uwwecw.jpg",
+    "sizes": [
+     {
+      "label": "650",
+      "price": 1500
+     }
+    ],
     "hasVideo": true
    }
   ]
