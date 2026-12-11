@@ -1,0 +1,1776 @@
+{
+ "slug": "food-overloaded",
+ "updated_at": "2026-12-11T08:05:30.417+00:00",
+ "data": {
+  "name": "Food Overloaded",
+  "tagline": "Café & dining · Paschim Vihar",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/brand/mxipb3hz-agcytl.webp",
+  "currency": "INR",
+  "footerNote": "B1, Paschim Vihar, New Delhi. Open daily from 10 am. Breakfast sets served till 2 pm; soups after 12 noon. Pancakes are 100% eggless. Prices exclude GST.",
+  "links": {
+   "instagram": "https://www.instagram.com/fo_foodoverloded/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "F.O Breakfast Sets",
+    "match": "F.O Breakfast Sets"
+   },
+   {
+    "type": "category",
+    "label": "Eggs Classics",
+    "match": "Eggs Classics"
+   },
+   {
+    "type": "category",
+    "label": "Eggs All Day",
+    "match": "Eggs All Day"
+   },
+   {
+    "type": "category",
+    "label": "Café Nibbles",
+    "match": "Café Nibbles"
+   },
+   {
+    "type": "category",
+    "label": "Breakfast on Toast",
+    "match": "Breakfast on Toast"
+   },
+   {
+    "type": "category",
+    "label": "Soups",
+    "match": "Soups"
+   },
+   {
+    "type": "category",
+    "label": "Salads",
+    "match": "Salads"
+   },
+   {
+    "type": "category",
+    "label": "Veg Appetisers",
+    "match": "Veg Appetisers"
+   },
+   {
+    "type": "category",
+    "label": "Non-veg Appetisers",
+    "match": "Non-veg Appetisers"
+   },
+   {
+    "type": "category",
+    "label": "Signature Sandwiches",
+    "match": "Signature Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Momos",
+    "match": "Momos"
+   },
+   {
+    "type": "category",
+    "label": "Pastas",
+    "match": "Pastas"
+   },
+   {
+    "type": "category",
+    "label": "Thin Crust Pizzas",
+    "match": "Thin Crust Pizzas"
+   },
+   {
+    "type": "category",
+    "label": "Large Plates & Protein Bowls",
+    "match": "Large Plates & Protein Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Pan Asian Mains",
+    "match": "Pan Asian Mains"
+   },
+   {
+    "type": "category",
+    "label": "Indian Mains",
+    "match": "Indian Mains"
+   },
+   {
+    "type": "category",
+    "label": "Biryanis",
+    "match": "Biryanis"
+   },
+   {
+    "type": "category",
+    "label": "Rice & Noodles",
+    "match": "Rice & Noodles"
+   },
+   {
+    "type": "category",
+    "label": "Naans & Parathas",
+    "match": "Naans & Parathas"
+   },
+   {
+    "type": "category",
+    "label": "Pancakes",
+    "match": "Pancakes"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Thick Shakes",
+    "match": "Thick Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Iced Tea & Mojitos",
+    "match": "Iced Tea & Mojitos"
+   },
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Lemonades & Mocktails",
+    "match": "Lemonades & Mocktails"
+   },
+   {
+    "type": "category",
+    "label": "Chilled Brews",
+    "match": "Chilled Brews"
+   },
+   {
+    "type": "category",
+    "label": "Blended Frappes",
+    "match": "Blended Frappes"
+   },
+   {
+    "type": "category",
+    "label": "Drinking Chocolate",
+    "match": "Drinking Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Hot Coffee & Tea",
+    "match": "Hot Coffee & Tea"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Hearty Homestyle Breakfast",
+    "description": "Paneer or tofu bhurjee, butter toast, sautéed mushrooms and broccoli, side salad, masala fries. Served till 2 pm.",
+    "category": "F.O Breakfast Sets",
+    "price": 525
+   },
+   {
+    "name": "The Old English Breakfast",
+    "description": "Eggs your way, sourdough toast, chicken sausage, baked beans, sautéed mushrooms and broccoli, hash brown. Served till 2 pm.",
+    "category": "F.O Breakfast Sets",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grandmama's Breakfast",
+    "description": "Eggs your way, 2 pancakes with maple syrup, whipped cream, fresh fruits, hash brown. Served till 2 pm.",
+    "category": "F.O Breakfast Sets",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Lazy Morning Breakfast",
+    "description": "Eggs your way, sourdough toast, fresh guac, baked beans, sautéed mushrooms and broccoli, hash brown. Served till 2 pm.",
+    "category": "F.O Breakfast Sets",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Avo-Eggs Benedict",
+    "description": "Poached eggs, creamy avocado and rich hollandaise on sourdough.",
+    "category": "Eggs Classics",
+    "price": 445,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The FO Benedict",
+    "description": "F.O's twist on the classic: smoked chicken, poached eggs and buttery hollandaise on toasted sourdough.",
+    "category": "Eggs Classics",
+    "price": 445,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The O.G Shakshuka",
+    "description": "Eggs poached in pomodoro sauce, simmered with garlic and paprika.",
+    "category": "Eggs Classics",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi37iqx-o5m83f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi37ltp-aku36x.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Turkish Eggs",
+    "description": "Poached eggs on creamy garlic yoghurt, finished with chilli butter and dill, served with sourdough.",
+    "category": "Eggs Classics",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Indian Masala Omelette",
+    "description": "Indian-style omelette with green chillies, onions and tomatoes. Comes with toasted bread and hash brown.",
+    "category": "Eggs All Day",
+    "price": 325,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spinach, Mushroom & Cheese Omelette",
+    "description": "Fluffy omelette filled with sautéed spinach, mushrooms and melted cheese. Comes with toasted bread and hash brown.",
+    "category": "Eggs All Day",
+    "price": 375,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Double Chicken Omelette",
+    "description": "Smoked chicken, chicken sausages and melted cheese folded into a hearty omelette. Comes with toasted bread and hash brown.",
+    "category": "Eggs All Day",
+    "price": 395,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Eggs Your Way",
+    "description": "Sunny side up, poached, scrambled or boiled. Comes with toasted bread and hash brown.",
+    "category": "Eggs All Day",
+    "price": 285,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cheesy Garlic Bread",
+    "category": "Café Nibbles",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3aj6g-3fb8fe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3aqz6-uvjesk.webp"
+   },
+   {
+    "name": "Spicy Thecha Toasts",
+    "category": "Café Nibbles",
+    "price": 435
+   },
+   {
+    "name": "Avocado Chaat Papdi",
+    "description": "Fresh guacamole with a hint of mint and tamarind chutney, topped with namkeen sev, pomegranate and wheat papdi.",
+    "category": "Café Nibbles",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3a99s-nw6owa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3ae6h-r8cc2x.webp"
+   },
+   {
+    "name": "Loaded Baked Nachos",
+    "description": "Nachos topped with salsa, jalapeños and corn, loaded with cheese and baked in the oven.",
+    "category": "Café Nibbles",
+    "price": 485,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3a9ap-lvfsgk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3ahcb-d7lu28.webp"
+   },
+   {
+    "name": "The Hummus Plate",
+    "description": "Creamy hummus, warm pitas and crunchy falafels.",
+    "category": "Café Nibbles",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3a9a1-ksidl7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3ah1v-gzs0x4.webp"
+   },
+   {
+    "name": "Fries Your Way",
+    "category": "Café Nibbles",
+    "price": 385,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3a2nh-pya88l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3a6t5-3g2s5p.webp",
+    "sizes": [
+     {
+      "label": "Salted",
+      "price": 385
+     },
+     {
+      "label": "Peri-peri",
+      "price": 395
+     },
+     {
+      "label": "Truffle & Parmesan",
+      "price": 425
+     }
+    ]
+   },
+   {
+    "name": "Molten Cheese Masala Fries",
+    "category": "Café Nibbles",
+    "price": 485,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3aj6j-iqbdc0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3aq5b-cplj06.webp"
+   },
+   {
+    "name": "Hostel Wali Maggi",
+    "category": "Café Nibbles",
+    "price": 275
+   },
+   {
+    "name": "Smashed Avocado Toast",
+    "description": "Sourdough toasties topped with fresh avocado guac, feta, sun-dried tomatoes and chilli oil.",
+    "category": "Breakfast on Toast",
+    "price": 495
+   },
+   {
+    "name": "Truffle Mushroom Toast",
+    "description": "Toasted sourdough loaded with a velvety mushroom mix, finished with parmesan and truffle oil.",
+    "category": "Breakfast on Toast",
+    "price": 495
+   },
+   {
+    "name": "Cherry Tomato & Burrata",
+    "description": "Rustic sourdough topped with house-made pesto, juicy cherry tomatoes, olives and burrata, drizzled with balsamic.",
+    "category": "Breakfast on Toast",
+    "price": 495
+   },
+   {
+    "name": "Cream of Mushroom Soup",
+    "description": "Served after 12 noon.",
+    "category": "Soups",
+    "price": 295
+   },
+   {
+    "name": "Cream of Chicken Soup",
+    "description": "Served after 12 noon.",
+    "category": "Soups",
+    "price": 325,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Roasted Tomato & Basil Soup",
+    "description": "Served after 12 noon.",
+    "category": "Soups",
+    "price": 315
+   },
+   {
+    "name": "Veg Manchow Soup",
+    "description": "Served after 12 noon.",
+    "category": "Soups",
+    "price": 295
+   },
+   {
+    "name": "Chicken Manchow Soup",
+    "description": "Served after 12 noon.",
+    "category": "Soups",
+    "price": 325,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Himalayan Thukpa",
+    "description": "Served after 12 noon.",
+    "category": "Soups",
+    "price": 295
+   },
+   {
+    "name": "Chicken Himalayan Thukpa",
+    "description": "Served after 12 noon.",
+    "category": "Soups",
+    "price": 325,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Quinoa x Avocado",
+    "description": "Quinoa tossed with creamy avocado, crunchy veggies and a lemon–olive oil dressing.",
+    "category": "Salads",
+    "price": 525
+   },
+   {
+    "name": "Mexican Salad with Crunchy Peanuts (Cottage Cheese)",
+    "description": "Bell pepper, onions and crispy nachos, topped with cottage cheese and crunchy peanuts in a house dressing.",
+    "category": "Salads",
+    "price": 485
+   },
+   {
+    "name": "Mexican Salad with Crunchy Peanuts (Chicken)",
+    "description": "Bell pepper, onions and crispy nachos, topped with chicken and crunchy peanuts in a house dressing.",
+    "category": "Salads",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "BBQ Grilled Chicken Salad",
+    "description": "High-protein salad of fresh greens, watermelon cubes, grilled chicken, herbed tomato and cucumber in a spicy lemon dressing.",
+    "category": "Salads",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mexican Veg Quesadillas",
+    "description": "Flour tortillas stuffed with pico de gallo, fresh veggies, jalapeños, corn, beans and mozzarella, served with house salsa and sour cream.",
+    "category": "Veg Appetisers",
+    "price": 545
+   },
+   {
+    "name": "Kolkata Style Chilli Paneer",
+    "description": "Crispy paneer tossed in chilli sauce, Kolkata street style.",
+    "category": "Veg Appetisers",
+    "price": 565
+   },
+   {
+    "name": "Gochujang Mushrooms",
+    "description": "Mushroom cubes tossed in spicy gochujang sauce, Korean style.",
+    "category": "Veg Appetisers",
+    "price": 555
+   },
+   {
+    "name": "Manchurian Dry",
+    "category": "Veg Appetisers",
+    "price": 495
+   },
+   {
+    "name": "Tandoori Veg Spring Roll",
+    "description": "Veggie-stuffed spring rolls served with Asian hot sauce.",
+    "category": "Veg Appetisers",
+    "price": 485
+   },
+   {
+    "name": "Honey Chilli Potatoes",
+    "description": "Fried potato fingers tossed in a sweet and spicy sesame honey chilli sauce.",
+    "category": "Veg Appetisers",
+    "price": 495
+   },
+   {
+    "name": "Chaap Tikka (Tandoori / Malai)",
+    "description": "Chaap tikka marinated in yoghurt and spices, roasted to perfection.",
+    "category": "Veg Appetisers",
+    "price": 525
+   },
+   {
+    "name": "Tandoori Stuffed Mushrooms",
+    "description": "Stuffed button mushrooms marinated in tandoori masala and roasted in the clay oven.",
+    "category": "Veg Appetisers",
+    "price": 555
+   },
+   {
+    "name": "Dynamite Broccoli",
+    "description": "Crispy fried broccoli florets coated in F.O's signature dynamite glaze. Must try.",
+    "category": "Veg Appetisers",
+    "price": 575
+   },
+   {
+    "name": "Paneer Tikka Amritsari Thecha",
+    "description": "Must try.",
+    "category": "Veg Appetisers",
+    "price": 565
+   },
+   {
+    "name": "Dahi Ke Sholay",
+    "description": "Golden fried bread rolls filled with thick hung curd and bell peppers. Must try.",
+    "category": "Veg Appetisers",
+    "price": 495
+   },
+   {
+    "name": "Chicken Shawarma Wrap",
+    "description": "Juicy chicken shawarma in a fresh tortilla with tzatziki, Arabic pickle and a hint of sumac.",
+    "category": "Non-veg Appetisers",
+    "price": 525,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dynamite Chicken Lollypop",
+    "description": "Crispy chicken lollipops tossed in F.O's house dynamite sauce.",
+    "category": "Non-veg Appetisers",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "British Fish & Chips",
+    "description": "Crispy golden battered fish with fries and tartare sauce.",
+    "category": "Non-veg Appetisers",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Chilli Basil Fish",
+    "description": "Tender fish tossed in Thai chilli sauce with fresh basil.",
+    "category": "Non-veg Appetisers",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Shanghai Chilli Chicken",
+    "description": "Succulent chicken, crisp fried and tossed in a spicy sauce.",
+    "category": "Non-veg Appetisers",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Amritsari Chicken Tikka",
+    "description": "Juicy chicken tikka marinated in robust Amritsari spices.",
+    "category": "Non-veg Appetisers",
+    "price": 585,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Fish Tikka",
+    "description": "Soft fish tikka served with spicy mint chutney.",
+    "category": "Non-veg Appetisers",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Southwest Chicken Tenders",
+    "description": "Golden fried chicken tenders marinated in smoky Southwest seasoning. Must try.",
+    "category": "Non-veg Appetisers",
+    "price": 555,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chipotle Chicken Quesadillas",
+    "description": "Grilled tortilla stuffed with chipotle chicken and cheese. Must try.",
+    "category": "Non-veg Appetisers",
+    "price": 565,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Stir Fried Chicken with Bird's Eye Chilli",
+    "description": "Wok-tossed chicken with Thai bird's eye chillies. Must try.",
+    "category": "Non-veg Appetisers",
+    "price": 585,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Grilled Cheese Melt",
+    "description": "Loads of mozzarella between perfectly toasted bread slices.",
+    "category": "Signature Sandwiches",
+    "price": 445
+   },
+   {
+    "name": "Bombay Masala Sandwich",
+    "description": "Classic Bombay-style sandwich layered with spiced potato masala, cucumber, onion, tomato and cheese.",
+    "category": "Signature Sandwiches",
+    "price": 455
+   },
+   {
+    "name": "The Roman Holiday Sandwich",
+    "description": "Onion, tomato, bell pepper, mushrooms, fresh mozzarella and pesto.",
+    "category": "Signature Sandwiches",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/image/mxi3pe7i-w65ubt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/image/mxi3plmv-akfmf0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tandoori Paneer Grill",
+    "description": "Tandoori-spiced paneer tikka layered with tomato, capsicum, onion and cheese.",
+    "category": "Signature Sandwiches",
+    "price": 475
+   },
+   {
+    "name": "Smoked Chicken & Cheese Sandwich",
+    "description": "Smoked chicken and melted cheese, layered and grilled.",
+    "category": "Signature Sandwiches",
+    "price": 475,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Grill",
+    "description": "Juicy chicken tikka, tomato, capsicum, onion and cheese, grilled to perfection.",
+    "category": "Signature Sandwiches",
+    "price": 485,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken and Pesto",
+    "description": "Grilled chicken, pesto mayo, sun-dried tomatoes, olives and fresh mozzarella, grilled until warm and melty.",
+    "category": "Signature Sandwiches",
+    "price": 475,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Himalayan Veg Momos",
+    "description": "Choose your style: steamed, chilli oil kothey, tandoori, bhatti, kurkure or jhol.",
+    "category": "Momos",
+    "price": 425,
+    "sizes": [
+     {
+      "label": "Steamed",
+      "price": 425
+     },
+     {
+      "label": "Chilli oil kothey",
+      "price": 425
+     },
+     {
+      "label": "Tandoori",
+      "price": 425
+     },
+     {
+      "label": "Bhatti",
+      "price": 425
+     },
+     {
+      "label": "Kurkure",
+      "price": 425
+     },
+     {
+      "label": "Jhol",
+      "price": 425
+     }
+    ]
+   },
+   {
+    "name": "Classic Paneer Momos",
+    "description": "Choose your style: steamed, chilli oil kothey, tandoori, bhatti, kurkure or jhol.",
+    "category": "Momos",
+    "price": 455,
+    "sizes": [
+     {
+      "label": "Steamed",
+      "price": 455
+     },
+     {
+      "label": "Chilli oil kothey",
+      "price": 455
+     },
+     {
+      "label": "Tandoori",
+      "price": 455
+     },
+     {
+      "label": "Bhatti",
+      "price": 455
+     },
+     {
+      "label": "Kurkure",
+      "price": 455
+     },
+     {
+      "label": "Jhol",
+      "price": 455
+     }
+    ]
+   },
+   {
+    "name": "Juicy Chicken Momos",
+    "description": "Choose your style: steamed, chilli oil kothey, tandoori, bhatti, kurkure or jhol.",
+    "category": "Momos",
+    "price": 475,
+    "sizes": [
+     {
+      "label": "Steamed",
+      "price": 475
+     },
+     {
+      "label": "Chilli oil kothey",
+      "price": 475
+     },
+     {
+      "label": "Tandoori",
+      "price": 475
+     },
+     {
+      "label": "Bhatti",
+      "price": 475
+     },
+     {
+      "label": "Kurkure",
+      "price": 475
+     },
+     {
+      "label": "Jhol",
+      "price": 475
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Momos Mania",
+    "description": "A mix of steamed and fried dumplings with fiery chutneys: 2 pieces each of tandoori, Afghani, steamed and kurkure.",
+    "category": "Momos",
+    "price": 555,
+    "sizes": [
+     {
+      "label": "Veg",
+      "price": 555
+     },
+     {
+      "label": "Paneer",
+      "price": 575
+     }
+    ]
+   },
+   {
+    "name": "Chicken Momos Mania",
+    "description": "A mix of steamed and fried chicken dumplings with fiery chutneys: 2 pieces each of tandoori, Afghani, steamed and kurkure.",
+    "category": "Momos",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spaghetti Aglio e Olio",
+    "description": "Spaghetti tossed in extra virgin olive oil, garlic and a kiss of chilli, finished with parmesan.",
+    "category": "Pastas",
+    "price": 545
+   },
+   {
+    "name": "Alfredo Classico",
+    "description": "Rich, creamy alfredo sauce tossed with penne.",
+    "category": "Pastas",
+    "price": 565
+   },
+   {
+    "name": "Spicy Arrabiata",
+    "description": "Bold, fiery tomato chilli sauce with penne.",
+    "category": "Pastas",
+    "price": 565
+   },
+   {
+    "name": "Pink Pasta",
+    "description": "Creamy alfredo meets tangy marinara.",
+    "category": "Pastas",
+    "price": 575
+   },
+   {
+    "name": "Truffle Mushroom Spaghetti",
+    "description": "Spaghetti in a creamy mushroom sauce with parmesan flakes and truffle oil.",
+    "category": "Pastas",
+    "price": 595
+   },
+   {
+    "name": "Spaghetti Pesto Basilico",
+    "description": "Fresh basil pesto swirled into spaghetti with a touch of cream.",
+    "category": "Pastas",
+    "price": 595
+   },
+   {
+    "name": "Mac & Cheese",
+    "description": "Macaroni folded into a rich, velvety cheddar sauce, finished with parmesan.",
+    "category": "Pastas",
+    "price": 595
+   },
+   {
+    "name": "Baked Pasta",
+    "description": "Pink sauce pasta baked with oodles of cheese.",
+    "category": "Pastas",
+    "price": 595
+   },
+   {
+    "name": "Veg Lasagne",
+    "description": "Layers of pasta, rich tomato sauce and creamy béchamel, topped with cheese and baked.",
+    "category": "Pastas",
+    "price": 595
+   },
+   {
+    "name": "Chicken Lasagne",
+    "description": "Layers of pasta, chicken in rich tomato sauce and creamy béchamel, topped with cheese and baked.",
+    "category": "Pastas",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Traditional Margherita",
+    "description": "Classic Italian pizza with tomato sauce, fresh basil and cheese.",
+    "category": "Thin Crust Pizzas",
+    "price": 545
+   },
+   {
+    "name": "Farmer's Style Pizza",
+    "description": "Topped with onions, tomatoes, capsicum, mushroom and olives.",
+    "category": "Thin Crust Pizzas",
+    "price": 575
+   },
+   {
+    "name": "Peppy Paneer Pizza",
+    "description": "Spiced paneer, capsicum, red paprika, jalapeños and onion rings.",
+    "category": "Thin Crust Pizzas",
+    "price": 595
+   },
+   {
+    "name": "Truffle Mushroom Bianco",
+    "description": "Creamy white sauce base with mushrooms and a drizzle of truffle.",
+    "category": "Thin Crust Pizzas",
+    "price": 625
+   },
+   {
+    "name": "Sundried Tomato Pesto Pizza",
+    "description": "Pesto sauce, sun-dried tomato, olives and mozzarella.",
+    "category": "Thin Crust Pizzas",
+    "price": 595
+   },
+   {
+    "name": "Chicken Tikka Power Pizza",
+    "description": "Succulent chicken tikka, capsicum, tomatoes, onions and mozzarella, with a tinge of lemon.",
+    "category": "Thin Crust Pizzas",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The B.C Pizza",
+    "description": "Rich butter chicken on a pizza.",
+    "category": "Thin Crust Pizzas",
+    "price": 645,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fire in the Hole Pizza",
+    "description": "Fiery pulled chicken, peppers, onions and loads of cheese.",
+    "category": "Thin Crust Pizzas",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoky BBQ Chicken Pizza",
+    "description": "BBQ grilled chicken, caramelised onions and mozzarella.",
+    "category": "Thin Crust Pizzas",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Overloded Chicken Pizza",
+    "description": "Peri-peri chicken, smoked chicken, sausages, onions and jalapeños.",
+    "category": "Thin Crust Pizzas",
+    "price": 665,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cottage Cheese Steak",
+    "description": "In a creamy mushroom sauce, with herbed rice, mashed potatoes or quinoa.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 645,
+    "sizes": [
+     {
+      "label": "Herbed rice",
+      "price": 645
+     },
+     {
+      "label": "Mashed potatoes",
+      "price": 645
+     },
+     {
+      "label": "Quinoa",
+      "price": 645
+     }
+    ]
+   },
+   {
+    "name": "Grilled Chicken Steak",
+    "description": "With black pepper jus, and quinoa, herbed rice or mashed potatoes.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 675,
+    "sizes": [
+     {
+      "label": "Quinoa",
+      "price": 675
+     },
+     {
+      "label": "Herbed rice",
+      "price": 675
+     },
+     {
+      "label": "Mashed potatoes",
+      "price": 675
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Stuffed Chicken Steak in Mushroom Sauce",
+    "description": "Chicken steak in mushroom sauce with sautéed veggies and herbed rice.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 685,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pan Seared Fish in Lemon Butter Sauce",
+    "description": "Sole fillet grilled in lemon butter sauce, with sautéed vegetables and mashed potatoes.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chipotle Burrito Bowl (Cottage Cheese)",
+    "description": "Chipotle-marinated cottage cheese with Mexican rice, guacamole, beans, pico de gallo, corn, sour cream, side salad and jalapeños.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 555
+   },
+   {
+    "name": "Chipotle Burrito Bowl (Chicken)",
+    "description": "Chipotle-marinated chicken with Mexican rice, guacamole, beans, pico de gallo, corn, sour cream, side salad and jalapeños.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 585,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mediterranean Power Bowl (Falafel)",
+    "description": "Falafel with herbed rice, hummus, chickpea salad, grilled veggies, queen olives, tomato-basil sauce and baby potatoes.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 525
+   },
+   {
+    "name": "Mediterranean Power Bowl (Lebanese Chicken)",
+    "description": "Lebanese chicken with herbed rice, hummus, chickpea salad, grilled veggies, queen olives, tomato-basil sauce and baby potatoes.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 555,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked BBQ Protein Bowl (Tofu)",
+    "description": "BBQ tofu with herbed rice or quinoa, roasted baby potatoes, grilled vegetables and chimichurri.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 555
+   },
+   {
+    "name": "Smoked BBQ Protein Bowl (Chicken)",
+    "description": "BBQ chicken with herbed rice or quinoa, roasted baby potatoes, grilled vegetables and boiled eggs.",
+    "category": "Large Plates & Protein Bowls",
+    "price": 575,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Manchurian Gravy",
+    "category": "Pan Asian Mains",
+    "price": 525
+   },
+   {
+    "name": "Chilli Paneer Gravy",
+    "category": "Pan Asian Mains",
+    "price": 585
+   },
+   {
+    "name": "Exotic Veggies in Hot Garlic Sauce",
+    "category": "Pan Asian Mains",
+    "price": 565
+   },
+   {
+    "name": "Chilli Chicken Gravy",
+    "category": "Pan Asian Mains",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Stir Fry Chicken in Hot Garlic Sauce",
+    "category": "Pan Asian Mains",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pan Seared Fish in Hot Garlic Sauce",
+    "category": "Pan Asian Mains",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Burmese Khao Suey",
+    "category": "Pan Asian Mains",
+    "price": 595
+   },
+   {
+    "name": "Veg Green Thai Curry Bowl",
+    "description": "Served with jasmine rice.",
+    "category": "Pan Asian Mains",
+    "price": 545
+   },
+   {
+    "name": "Chicken Green Thai Curry Bowl",
+    "description": "Served with jasmine rice.",
+    "category": "Pan Asian Mains",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Red Thai Curry Bowl",
+    "description": "Served with jasmine rice.",
+    "category": "Pan Asian Mains",
+    "price": 545
+   },
+   {
+    "name": "Chicken Red Thai Curry Bowl",
+    "description": "Served with jasmine rice.",
+    "category": "Pan Asian Mains",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Basil Chicken Rice Bowl",
+    "description": "Pad kra pao: minced chicken, jasmine rice and a fried egg.",
+    "category": "Pan Asian Mains",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dilli Wala Butter Paneer",
+    "description": "Chargrilled cottage cheese cooked in a rich Punjabi-style gravy.",
+    "category": "Indian Mains",
+    "price": 565
+   },
+   {
+    "name": "Paneer Lababdar",
+    "description": "Diced cottage cheese tossed in a chunky onion-tomato masala.",
+    "category": "Indian Mains",
+    "price": 565
+   },
+   {
+    "name": "Mixed Vegetable",
+    "description": "A homely mix of seasonal veggies sautéed with Indian spices.",
+    "category": "Indian Mains",
+    "price": 495
+   },
+   {
+    "name": "Chaap Tikka Masala",
+    "category": "Indian Mains",
+    "price": 545
+   },
+   {
+    "name": "Dal Makhani",
+    "description": "Slow-cooked black lentils and kidney beans in a rich, buttery tomato cream gravy.",
+    "category": "Indian Mains",
+    "price": 495
+   },
+   {
+    "name": "Punjabi Dal Tadka",
+    "description": "Dhaba-style yellow dal tempered with ghee and spices.",
+    "category": "Indian Mains",
+    "price": 455
+   },
+   {
+    "name": "Butter Chicken",
+    "description": "Smoky tandoori chicken in F.O's signature makhani gravy.",
+    "category": "Indian Mains",
+    "price": 485,
+    "sizes": [
+     {
+      "label": "2 pcs",
+      "price": 485
+     },
+     {
+      "label": "4 pcs",
+      "price": 665
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dhaba Chicken Curry",
+    "description": "Juicy chicken simmered in a traditional curry gravy.",
+    "category": "Indian Mains",
+    "price": 485,
+    "sizes": [
+     {
+      "label": "2 pcs",
+      "price": 485
+     },
+     {
+      "label": "4 pcs",
+      "price": 665
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rara Chicken",
+    "description": "Slow-cooked chicken on the bone with spiced minced chicken.",
+    "category": "Indian Mains",
+    "price": 485,
+    "sizes": [
+     {
+      "label": "2 pcs",
+      "price": 485
+     },
+     {
+      "label": "4 pcs",
+      "price": 665
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kadhai Chicken",
+    "category": "Indian Mains",
+    "price": 485,
+    "sizes": [
+     {
+      "label": "2 pcs",
+      "price": 485
+     },
+     {
+      "label": "4 pcs",
+      "price": 665
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ludhiana Cream Chicken",
+    "category": "Indian Mains",
+    "price": 495,
+    "sizes": [
+     {
+      "label": "2 pcs",
+      "price": 495
+     },
+     {
+      "label": "4 pcs",
+      "price": 675
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dal Makhani + Junglee Paratha Meal",
+    "category": "Indian Mains",
+    "price": 445
+   },
+   {
+    "name": "Butter Chicken + Junglee Paratha Meal",
+    "category": "Indian Mains",
+    "price": 485,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Vegetable Dum Biryani",
+    "description": "Served with house gravy and raita.",
+    "category": "Biryanis",
+    "price": 555
+   },
+   {
+    "name": "Murgh Dum Biryani",
+    "description": "Served with house gravy and raita.",
+    "category": "Biryanis",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hakka Noodles",
+    "category": "Rice & Noodles",
+    "price": 395,
+    "sizes": [
+     {
+      "label": "Hakka",
+      "price": 395
+     },
+     {
+      "label": "Chilli garlic",
+      "price": 395
+     }
+    ]
+   },
+   {
+    "name": "Street Style Noodles",
+    "category": "Rice & Noodles",
+    "price": 395
+   },
+   {
+    "name": "Fried Rice",
+    "category": "Rice & Noodles",
+    "price": 395,
+    "sizes": [
+     {
+      "label": "Fried rice",
+      "price": 395
+     },
+     {
+      "label": "Burnt garlic fried rice",
+      "price": 395
+     }
+    ]
+   },
+   {
+    "name": "Jeera Rice",
+    "category": "Rice & Noodles",
+    "price": 385,
+    "sizes": [
+     {
+      "label": "Jeera rice",
+      "price": 385
+     },
+     {
+      "label": "Steamed rice",
+      "price": 385
+     }
+    ]
+   },
+   {
+    "name": "Roti",
+    "category": "Naans & Parathas",
+    "price": 60,
+    "sizes": [
+     {
+      "label": "Plain",
+      "price": 60
+     },
+     {
+      "label": "Butter",
+      "price": 70
+     }
+    ]
+   },
+   {
+    "name": "Naan",
+    "category": "Naans & Parathas",
+    "price": 90,
+    "sizes": [
+     {
+      "label": "Plain",
+      "price": 90
+     },
+     {
+      "label": "Butter",
+      "price": 100
+     },
+     {
+      "label": "Garlic",
+      "price": 120
+     },
+     {
+      "label": "Aloo pyaaz",
+      "price": 175
+     }
+    ]
+   },
+   {
+    "name": "Lachcha Paratha",
+    "category": "Naans & Parathas",
+    "price": 95,
+    "sizes": [
+     {
+      "label": "Plain",
+      "price": 95
+     },
+     {
+      "label": "Pudina",
+      "price": 95
+     },
+     {
+      "label": "Green chilli",
+      "price": 95
+     }
+    ]
+   },
+   {
+    "name": "Junglee Paratha",
+    "description": "An F.O special.",
+    "category": "Naans & Parathas",
+    "price": 225
+   },
+   {
+    "name": "Chilli Thecha Naan",
+    "description": "An F.O special.",
+    "category": "Naans & Parathas",
+    "price": 145
+   },
+   {
+    "name": "Chilli Thecha Paratha",
+    "description": "An F.O special.",
+    "category": "Naans & Parathas",
+    "price": 105
+   },
+   {
+    "name": "Nutella Hazelnut Pancake",
+    "description": "A stack of 3 pancakes, 100% eggless.",
+    "category": "Pancakes",
+    "price": 445
+   },
+   {
+    "name": "Mixed Berry Pancake",
+    "description": "A stack of 3 pancakes, 100% eggless.",
+    "category": "Pancakes",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi38mz6-62ufzt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi38sbv-100gfr.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Lotus Biscoff Pancake",
+    "description": "A stack of 3 pancakes, 100% eggless.",
+    "category": "Pancakes",
+    "price": 465
+   },
+   {
+    "name": "Classic Tiramisu",
+    "description": "The O.G tiramisu: layers of coffee-soaked ladyfingers and mascarpone cream, dusted with cocoa.",
+    "category": "Desserts",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi38muw-dcdqib.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi38pjm-thmpjr.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Choco Melt Drop Cookie",
+    "description": "A warm, gooey cookie filled with Nutella, topped with a scoop of ice cream.",
+    "category": "Desserts",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi38mvn-32ocxs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi38qi7-4wc1i5.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Nutella Fudge Brownie",
+    "description": "A rich, gooey chocolate fudge brownie topped generously with Nutella.",
+    "category": "Desserts",
+    "price": 395
+   },
+   {
+    "name": "Belgian Blackout Shake",
+    "description": "Belgian chocolate overload with crumbled brownie.",
+    "category": "Thick Shakes",
+    "price": 425
+   },
+   {
+    "name": "Dubai Chocolate Kunafa Shake",
+    "description": "Creamy chocolate blended with pistachio, topped with crunchy kunafa.",
+    "category": "Thick Shakes",
+    "price": 445
+   },
+   {
+    "name": "Banoffee Pie Shake",
+    "description": "Banana, toffee and biscuit crumble in a creamy dessert shake.",
+    "category": "Thick Shakes",
+    "price": 445
+   },
+   {
+    "name": "Berry Blast Shake",
+    "description": "Mixed berries swirled into a thick, velvety shake.",
+    "category": "Thick Shakes",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39qvd-dps2eo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39u55-bdzzl8.webp"
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "description": "Classic lemony chill.",
+    "category": "Iced Tea & Mojitos",
+    "price": 275
+   },
+   {
+    "name": "Peach Iced Tea",
+    "description": "Smooth and fruity.",
+    "category": "Iced Tea & Mojitos",
+    "price": 275
+   },
+   {
+    "name": "Strawberry Iced Tea",
+    "description": "Light, sweet and strawberry-kissed.",
+    "category": "Iced Tea & Mojitos",
+    "price": 275
+   },
+   {
+    "name": "Virgin Mojito",
+    "category": "Iced Tea & Mojitos",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39v9m-mwnc7j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39x7h-o3ruwa.webp",
+    "sizes": [
+     {
+      "label": "Classic mint",
+      "price": 275
+     },
+     {
+      "label": "Watermelon",
+      "price": 285
+     },
+     {
+      "label": "Blueberry",
+      "price": 285
+     }
+    ]
+   },
+   {
+    "name": "Classic Matcha Latte",
+    "description": "Earthy Japanese matcha whisked into smooth milk.",
+    "category": "Matcha",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39ni7-idmryy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39pu1-o5fqb7.webp"
+   },
+   {
+    "name": "Strawberries & Cream Freddo",
+    "description": "A matcha latte dressed up with strawberry cream foam.",
+    "category": "Matcha",
+    "price": 375
+   },
+   {
+    "name": "Vanilla Honey Matcha Latte",
+    "description": "Smooth matcha whisked with French vanilla and wild honey.",
+    "category": "Matcha",
+    "price": 375
+   },
+   {
+    "name": "Masala Banta",
+    "description": "Delhi street-style banta soda.",
+    "category": "Lemonades & Mocktails",
+    "price": 245
+   },
+   {
+    "name": "Passion Pop",
+    "description": "Passion fruit pops with lemonade.",
+    "category": "Lemonades & Mocktails",
+    "price": 255
+   },
+   {
+    "name": "Pink Lemonade",
+    "description": "Sweet, zesty and pretty in pink.",
+    "category": "Lemonades & Mocktails",
+    "price": 255
+   },
+   {
+    "name": "Passionate Mango",
+    "description": "Mango and tangy passion fruit, topped with chia seeds.",
+    "category": "Lemonades & Mocktails",
+    "price": 285,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39z4h-0vl87a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi3a0k5-3lndw3.webp"
+   },
+   {
+    "name": "Cucumber Basil Smash",
+    "description": "Clean with cucumber, green with basil.",
+    "category": "Lemonades & Mocktails",
+    "price": 285
+   },
+   {
+    "name": "Jamun Eclipse",
+    "description": "A desi jamun drink that tastes just like kala khatta.",
+    "category": "Lemonades & Mocktails",
+    "price": 285
+   },
+   {
+    "name": "Aerated Drinks",
+    "category": "Lemonades & Mocktails",
+    "price": 159,
+    "sizes": [
+     {
+      "label": "Coke",
+      "price": 159
+     },
+     {
+      "label": "Diet Coke",
+      "price": 159
+     },
+     {
+      "label": "Red Bull",
+      "price": 259
+     }
+    ]
+   },
+   {
+    "name": "Iced Americano",
+    "category": "Chilled Brews",
+    "price": 275
+   },
+   {
+    "name": "Iced Latte",
+    "category": "Chilled Brews",
+    "price": 275,
+    "sizes": [
+     {
+      "label": "Classic",
+      "price": 275
+     },
+     {
+      "label": "Roasted hazelnut",
+      "price": 295
+     },
+     {
+      "label": "Caramel",
+      "price": 295
+     },
+     {
+      "label": "French vanilla",
+      "price": 295
+     }
+    ]
+   },
+   {
+    "name": "Vietnamese Iced Latte",
+    "description": "Robust coffee mellowed with sweet condensed milk, shaken over ice.",
+    "category": "Chilled Brews",
+    "price": 345
+   },
+   {
+    "name": "Tiramisu Iced Latte",
+    "description": "Tiramisu-inspired iced latte finished with mascarpone cream and a dusting of cocoa.",
+    "category": "Chilled Brews",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39hhr-4l95f6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39k4z-elya26.webp"
+   },
+   {
+    "name": "Pistachio Iced Latte",
+    "description": "A luxe latte with a pistachio twist.",
+    "category": "Chilled Brews",
+    "price": 375
+   },
+   {
+    "name": "Classic Cold Coffee",
+    "category": "Blended Frappes",
+    "price": 345
+   },
+   {
+    "name": "Mocha Chocochip Frappe",
+    "category": "Blended Frappes",
+    "price": 355
+   },
+   {
+    "name": "Salted Caramel Frappe",
+    "category": "Blended Frappes",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39lcv-kvnpir.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/food-overloaded/photos/mxi39mno-363ixf.webp"
+   },
+   {
+    "name": "Hazelnut Frappe",
+    "category": "Blended Frappes",
+    "price": 355
+   },
+   {
+    "name": "Classic Belgian Cocoa",
+    "description": "Iced or hot.",
+    "category": "Drinking Chocolate",
+    "price": 345,
+    "sizes": [
+     {
+      "label": "Iced",
+      "price": 345
+     },
+     {
+      "label": "Hot",
+      "price": 345
+     }
+    ]
+   },
+   {
+    "name": "Nutella Hot Chocolate",
+    "description": "Iced or hot.",
+    "category": "Drinking Chocolate",
+    "price": 355,
+    "sizes": [
+     {
+      "label": "Iced",
+      "price": 355
+     },
+     {
+      "label": "Hot",
+      "price": 355
+     }
+    ]
+   },
+   {
+    "name": "Brownie Melt",
+    "description": "Iced or hot.",
+    "category": "Drinking Chocolate",
+    "price": 365,
+    "sizes": [
+     {
+      "label": "Iced",
+      "price": 365
+     },
+     {
+      "label": "Hot",
+      "price": 365
+     }
+    ]
+   },
+   {
+    "name": "Pistachio Hot Chocolate",
+    "description": "Iced or hot.",
+    "category": "Drinking Chocolate",
+    "price": 385,
+    "sizes": [
+     {
+      "label": "Iced",
+      "price": 385
+     },
+     {
+      "label": "Hot",
+      "price": 385
+     }
+    ]
+   },
+   {
+    "name": "Affogato",
+    "description": "Scoops of vanilla ice cream drowned in espresso, with your choice of flavour.",
+    "category": "Drinking Chocolate",
+    "price": 365,
+    "sizes": [
+     {
+      "label": "Classic",
+      "price": 365
+     },
+     {
+      "label": "Nutella",
+      "price": 425
+     },
+     {
+      "label": "Pistachio",
+      "price": 445
+     }
+    ]
+   },
+   {
+    "name": "Americano",
+    "category": "Hot Coffee & Tea",
+    "price": 265
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Hot Coffee & Tea",
+    "price": 285
+   },
+   {
+    "name": "Latte",
+    "category": "Hot Coffee & Tea",
+    "price": 285
+   },
+   {
+    "name": "French Vanilla Latte",
+    "category": "Hot Coffee & Tea",
+    "price": 305
+   },
+   {
+    "name": "Belgian Mocha",
+    "category": "Hot Coffee & Tea",
+    "price": 305
+   },
+   {
+    "name": "Hazelnut Latte",
+    "category": "Hot Coffee & Tea",
+    "price": 305
+   },
+   {
+    "name": "Caramel Latte",
+    "category": "Hot Coffee & Tea",
+    "price": 305
+   },
+   {
+    "name": "Kadak Chai",
+    "category": "Hot Coffee & Tea",
+    "price": 185
+   },
+   {
+    "name": "Organic Green Tea Pot",
+    "category": "Hot Coffee & Tea",
+    "price": 245
+   },
+   {
+    "name": "Botanical Awakening Tea Pot",
+    "description": "A calming, aromatic infusion of vetiver, sage, peppermint and rose.",
+    "category": "Hot Coffee & Tea",
+    "price": 275
+   },
+   {
+    "name": "Hot Matcha Latte",
+    "category": "Hot Coffee & Tea",
+    "price": 295
+   }
+  ]
+ }
+}

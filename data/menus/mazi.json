@@ -1,0 +1,1353 @@
+{
+ "slug": "mazi",
+ "updated_at": "2026-12-11T08:14:55.293+00:00",
+ "data": {
+  "name": "Mazi",
+  "tagline": "Rooftop café · Rajouri Garden",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mazi/brand/mxi3bjkf-mv0xn0.webp",
+  "currency": "INR",
+  "footerNote": "Shivaji Enclave District Centre, Rajouri Garden, New Delhi. Open daily from 12 noon. Prices exclude GST.",
+  "links": {
+   "instagram": "https://www.instagram.com/mazi.delhi/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Soups",
+    "match": "Soups"
+   },
+   {
+    "type": "category",
+    "label": "Salads & Raita",
+    "match": "Salads & Raita"
+   },
+   {
+    "type": "category",
+    "label": "Starters",
+    "match": "Starters"
+   },
+   {
+    "type": "category",
+    "label": "Dimsums",
+    "match": "Dimsums"
+   },
+   {
+    "type": "category",
+    "label": "Open Bao",
+    "match": "Open Bao"
+   },
+   {
+    "type": "category",
+    "label": "Sushi Uramaki",
+    "match": "Sushi Uramaki"
+   },
+   {
+    "type": "category",
+    "label": "Bruschetta & Garlic Bread",
+    "match": "Bruschetta & Garlic Bread"
+   },
+   {
+    "type": "category",
+    "label": "Pizza & Pasta",
+    "match": "Pizza & Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Global Cuisines",
+    "match": "Global Cuisines"
+   },
+   {
+    "type": "category",
+    "label": "Main Course",
+    "match": "Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Breads",
+    "match": "Breads"
+   },
+   {
+    "type": "category",
+    "label": "Rice",
+    "match": "Rice"
+   },
+   {
+    "type": "category",
+    "label": "Fried Rice & Noodles",
+    "match": "Fried Rice & Noodles"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Non-veg Burnt Garlic Soup",
+    "description": "Chicken Preparation",
+    "category": "Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Cream Of Tomato",
+    "description": "An All Time Favourite Creamy Soup Of Fresh Tomatoes",
+    "category": "Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Hot & Sour Soup",
+    "description": "Chicken Preparation",
+    "category": "Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Lemon Coriander Soup",
+    "description": "Chicken Preparation",
+    "category": "Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Manchow Soup",
+    "description": "Chicken Preparation",
+    "category": "Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Oriental Clear Broth",
+    "description": "Chicken Preparation",
+    "category": "Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Sweet Corn Soup",
+    "description": "Chicken Preparation",
+    "category": "Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Talumein Soup",
+    "description": "Chicken Preparation",
+    "category": "Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Burnt Garlic Soup",
+    "category": "Soups",
+    "price": 250
+   },
+   {
+    "name": "Veg Cream Of Tomato",
+    "description": "An All Time Favourite Creamy Soup Of Fresh Tomatoes",
+    "category": "Soups",
+    "price": 250
+   },
+   {
+    "name": "Veg Hot & Sour Soup",
+    "category": "Soups",
+    "price": 250
+   },
+   {
+    "name": "Veg Lemon Coriander Soup",
+    "category": "Soups",
+    "price": 250
+   },
+   {
+    "name": "Veg Manchow Soup",
+    "category": "Soups",
+    "price": 250
+   },
+   {
+    "name": "Veg Oriental Clear Broth",
+    "category": "Soups",
+    "price": 250
+   },
+   {
+    "name": "Veg Sweet Corn Soup",
+    "category": "Soups",
+    "price": 250
+   },
+   {
+    "name": "Veg Talumein Soup",
+    "category": "Soups",
+    "price": 250
+   },
+   {
+    "name": "Boondi Raita",
+    "category": "Salads & Raita",
+    "price": 250
+   },
+   {
+    "name": "Garden Green Salad",
+    "category": "Salads & Raita",
+    "price": 225
+   },
+   {
+    "name": "Mix Veg Raita",
+    "category": "Salads & Raita",
+    "price": 250
+   },
+   {
+    "name": "Non-veg Classic Caesar",
+    "description": "Chicken Preparation",
+    "category": "Salads & Raita",
+    "price": 325,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Peanut Masala",
+    "description": "Chicken Preparation",
+    "category": "Salads & Raita",
+    "price": 295,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Quinoa Salad",
+    "description": "Chicken Preparation",
+    "category": "Salads & Raita",
+    "price": 250,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pineapple Raita",
+    "category": "Salads & Raita",
+    "price": 250
+   },
+   {
+    "name": "Smoked Chicken Salad",
+    "category": "Salads & Raita",
+    "price": 325,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Classic Caesar",
+    "category": "Salads & Raita",
+    "price": 245
+   },
+   {
+    "name": "Veg Peanut Masala",
+    "category": "Salads & Raita",
+    "price": 295
+   },
+   {
+    "name": "Veg Quinoa Salad",
+    "category": "Salads & Raita",
+    "price": 250
+   },
+   {
+    "name": "Dahi Kabab",
+    "description": "A Must Try Snack. Hung Curd Mixed With Cheese And Indian Spices",
+    "category": "Starters",
+    "price": 525
+   },
+   {
+    "name": "Mushroom Galouti",
+    "description": "Melt In Mouth Kebabs Made Of Mushroom And Spices",
+    "category": "Starters",
+    "price": 525
+   },
+   {
+    "name": "Paneer Malai Seekh",
+    "description": "Finely Minced Cottage Cheese Mixed With Aromatic Spices,Skewered & Cooked In Tandoor",
+    "category": "Starters",
+    "price": 550
+   },
+   {
+    "name": "Paneer Pudina Tikka",
+    "description": "Roasted Cottage Cheese Marinated With Yoghurt, Spices & Mint Leaves",
+    "category": "Starters",
+    "price": 550
+   },
+   {
+    "name": "Soya Malai Chaap",
+    "description": "Roasted Creamy Cashew Nut Paste Marinated Soya Chaap",
+    "category": "Starters",
+    "price": 490
+   },
+   {
+    "name": "Tandoor Broccoli",
+    "category": "Starters",
+    "price": 525
+   },
+   {
+    "name": "Tandoori Mushroom",
+    "description": "Mushrooms Cooked In Tandoor",
+    "category": "Starters",
+    "price": 525
+   },
+   {
+    "name": "Veg Seekh Kabab",
+    "description": "Finely Minced Mix Vegetable, Skewered & Cooked In Tandoor",
+    "category": "Starters",
+    "price": 495
+   },
+   {
+    "name": "Afghani Murgh",
+    "description": "Marination Of Cream Mixed With Rich Cashews And Melon Seeds Along With Pepper Infused In Chicken And Roasted To Perfection",
+    "category": "Starters",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ajwani Fish Tikka",
+    "description": "Boneless Fish Marinated, Flavoured With Ajwain & Finished In Tandoor",
+    "category": "Starters",
+    "price": 695,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Seekh Kabab",
+    "description": "Minced Chicken Mix With Traditional Indian Herbs And Spices Done In Claypot Oven",
+    "category": "Starters",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish Amritsari",
+    "description": "A Popular Amritsar Street Food Having Unique Combination Of Spices & Herbs",
+    "category": "Starters",
+    "price": 695,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kalmi Kabab (4 Pcs.)",
+    "description": "Chicken Marinated With Indian Spices, Hung Curd Cooked In Tandoor",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Murgh Lasooni Tikka",
+    "description": "Roasted Boneless Chicken Pieces Marinated In Yogurt,Ginger, Garlic & Peri Peri Spice",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Murgh Malai Tikka",
+    "description": "Roasted Boneless Chicken Pieces Marinated In Yogurt, Lemon,Ginger, Garlic & Spices",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Murgh Tikka",
+    "description": "Roasted Boneless Chicken Pieces Marinated In Yogurt, Lemon,Ginger, Garlic & Spices",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peri-peri Chicken Tikka",
+    "description": "Roasted Boneless Chicken Pieces Marinated In Yogurt, Lemon,Ginger, Garlic & Peri Peri Spice",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Reshmi Kebab",
+    "description": "Succulent Chicken Tikka Marinated With Cashew Paste, Fresh Cream Cheese And Coated With Egg",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Chicken",
+    "description": "All Time Popular Amritsar Street Food Having Unique Combination Of Spices & Herbs",
+    "category": "Starters",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Prawns (5 Pcs.)",
+    "description": "Marinated Prawns Cooked In Tandoor",
+    "category": "Starters",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Beijing Chilli Cottage Cheese",
+    "description": "A Popular Recipe From The Indian Chinese Cuisine",
+    "category": "Starters",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mazi/photos/mxi3b0th-tx7881.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/mazi/photos/mxi3b279-4lt9x3.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Beijing Chilli Cottage Tofu",
+    "description": "A Popular Recipe From The Indian Chinese Cuisine",
+    "category": "Starters",
+    "price": 525
+   },
+   {
+    "name": "Chilli Mushrooms",
+    "description": "A Dish Made With Batter Fried Mushrooms And Stir Fried With Veggies",
+    "category": "Starters",
+    "price": 495
+   },
+   {
+    "name": "Cigar Rolls",
+    "category": "Starters",
+    "price": 495
+   },
+   {
+    "name": "Corn Salt N Pepper",
+    "description": "A Dish Made With Batter Fried Corn Kernels & Stir Fried With Fresh Veggies",
+    "category": "Starters",
+    "price": 525
+   },
+   {
+    "name": "Crispy Honey Chilli Potato",
+    "description": "A Sweet & Spicy Dish Of Fried Chilli Potato Fingers Tossed In Sesame Honey Chilli Sauce",
+    "category": "Starters",
+    "price": 475
+   },
+   {
+    "name": "Veg Manchurian Dry",
+    "description": "An Indo Chinese Starter Dish Of Fried Vegetable Balls Coated With Thick Sesame Honey Chilli Sauce",
+    "category": "Starters",
+    "price": 475
+   },
+   {
+    "name": "Veg Spring Rolls",
+    "description": "An All-Time Popular Asian Appetizer",
+    "category": "Starters",
+    "price": 495
+   },
+   {
+    "name": "Veg. Salt N Pepper",
+    "description": "An Indo Chinese Starter Dish Of Fried Vegetable Balls Coated With Thick, Flavourful Sauce",
+    "category": "Starters",
+    "price": 475
+   },
+   {
+    "name": "Beijing Chilli Chicken",
+    "description": "A Popular Recipe From The Indian Chinese Cuisine",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Garlic Prawns",
+    "description": "Prawns Sauteed In Lemon, Butter, Garlic, & A Rich Creamy House Special Paste",
+    "category": "Starters",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Salt & Pepper",
+    "description": "Tomato I Lemon | Chilli | Schezwan | Pepper 'N Salt",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Prawns",
+    "description": "Prawns With Bell Peppers & OrPage 3 o&ked-n QSt & Chilli Flavoured Sauce",
+    "category": "Starters",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Drums Of Heaven [Chicken Lollypop]",
+    "description": "Chicken Lollipops Tossed In A Sweet, Spicy Sauce",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish (sole Fish)",
+    "category": "Starters",
+    "price": 795,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Golden Fried Prawns",
+    "description": "Crispy Deep-Fried Prawns Served With Tartar Sauce",
+    "category": "Starters",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Honey Chicken",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kung Pao Chicken",
+    "description": "Chicken Thigh With Nutty Sauce Served On A Bed Of Chinese Cabbage",
+    "category": "Starters",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Prawns Pepper 'n' Salt",
+    "description": "Crispy Golden-Fried Prawns Tossed With Cracked Black Pepper, Sea Salt, And Aromatic Spices, A Delightful Crunchy Treat.",
+    "category": "Starters",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Chicken [6pcs]",
+    "description": "Steam | Aglio e Olio I Yellow Curry",
+    "category": "Dimsums",
+    "price": 690,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Veg [6pcs]",
+    "description": "Steam | Aglio e Olio | Yellow Curry",
+    "category": "Dimsums",
+    "price": 625
+   },
+   {
+    "name": "Deluxe Mushroom [6pcs]",
+    "category": "Dimsums",
+    "price": 625
+   },
+   {
+    "name": "Mushroom Truffle Oil [6pcs]",
+    "category": "Dimsums",
+    "price": 625
+   },
+   {
+    "name": "Thai Style Chicken Dimsum [6pcs]",
+    "description": "Chicken With Thai Herbs, Coriander & Fresh Red Chilli",
+    "category": "Dimsums",
+    "price": 690,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Asparagus Tempura",
+    "category": "Open Bao",
+    "price": 590
+   },
+   {
+    "name": "Crunchy Chicken",
+    "category": "Open Bao",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Crunchy Tofu",
+    "category": "Open Bao",
+    "price": 590
+   },
+   {
+    "name": "Shimeji Mushroom",
+    "category": "Open Bao",
+    "price": 590
+   },
+   {
+    "name": "Sweet Chilli Chicken Bao",
+    "category": "Open Bao",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Asparagus Tempura Avocado",
+    "description": "Crispy Tempura Asparagus And Creamy Avocado In An Uramaki Roll, Topped With Japanese Mayo And Sesame Seeds.",
+    "category": "Sushi Uramaki",
+    "price": 895
+   },
+   {
+    "name": "Chicken Teriyaki",
+    "description": "Teriyaki-Glazed Chicken With Cucumber And Carrot, Finished With Japanese Mayo And A Teriyaki Drizzle.",
+    "category": "Sushi Uramaki",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Prawns Tempura",
+    "description": "Crispy Fried Prawns With Spicy Mayo, Japanese Mayo, And Crunchy Tempura Flakes.",
+    "category": "Sushi Uramaki",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg California",
+    "description": "A Refreshing Roll Of Avocado, Asparagus, Cucumber, Carrot, And Cream Cheese.",
+    "category": "Sushi Uramaki",
+    "price": 895
+   },
+   {
+    "name": "Avocado Bruschetta",
+    "category": "Bruschetta & Garlic Bread",
+    "price": 690
+   },
+   {
+    "name": "Cheesy Garlic Bread",
+    "category": "Bruschetta & Garlic Bread",
+    "price": 345
+   },
+   {
+    "name": "Chicken Bruschetta",
+    "category": "Bruschetta & Garlic Bread",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikkagarlic Bread",
+    "category": "Bruschetta & Garlic Bread",
+    "price": 375,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Garlic Bread",
+    "category": "Bruschetta & Garlic Bread",
+    "price": 275
+   },
+   {
+    "name": "Veg Bruschetta",
+    "category": "Bruschetta & Garlic Bread",
+    "price": 395
+   },
+   {
+    "name": "Classic Margherita Pizza",
+    "description": "Regular](Fresh Cheese Topped With Fresh Basil)",
+    "category": "Pizza & Pasta",
+    "price": 595
+   },
+   {
+    "name": "Corn & Mushroom Pizza",
+    "description": "Regular](Delectable Combination Of Juicy Sweet Corn And Mushroom)",
+    "category": "Pizza & Pasta",
+    "price": 645
+   },
+   {
+    "name": "Fresh Green Gardenia Pizza",
+    "description": "Regular](Bell Pepper, Onion, Tomato, Mushroom, Corns & Mozzarella Cheese)",
+    "category": "Pizza & Pasta",
+    "price": 645
+   },
+   {
+    "name": "Pesto Pizza",
+    "description": "Regular](Topped With Tomato, Bell Pepper, Olives, Red Onion, & Mozzarella Cheese)",
+    "category": "Pizza & Pasta",
+    "price": 645
+   },
+   {
+    "name": "Special Paneer Makhani Pizza",
+    "description": "Regular](In House Makhani Sauce With Chunks Of Cottage Cheese)",
+    "category": "Pizza & Pasta",
+    "price": 645
+   },
+   {
+    "name": "Bbq, Chicken Pizza",
+    "description": "Regular](Barbecue Sauce, Diced Chicken, Peppers, Onion, & Cilantro, Covered With Cheese)",
+    "category": "Pizza & Pasta",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Pizza",
+    "description": "Regular](Traditional Chicken Tikka Topped With Italian Herbs)",
+    "category": "Pizza & Pasta",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Chicken Pizza",
+    "description": "Regular](Spicy barbecue sauce, diced chicken, poppers, onions, and fresh cilantro - all covered with melted cheese.)",
+    "category": "Pizza & Pasta",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Chicken Peri-peri Pizza",
+    "description": "Regular](Peri-Peri Sauce, Diced Chicken, Peppers, Onion, & Cilantro, Covered With Cheese)",
+    "category": "Pizza & Pasta",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spl. Butter Chicken Pizza",
+    "description": "Regular](In House Butter Chicken Sauce With Chunks Of Chicken)",
+    "category": "Pizza & Pasta",
+    "price": 745,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Alfredo Pasta",
+    "description": "Chicken Preparation",
+    "category": "Pizza & Pasta",
+    "price": 675,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Arrabiata Pasta",
+    "description": "Chicken Preparation",
+    "category": "Pizza & Pasta",
+    "price": 675,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Mushroom Pasta",
+    "description": "Chicken Preparation",
+    "category": "Pizza & Pasta",
+    "price": 675,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Pesto Pasta",
+    "description": "Chicken Preparation",
+    "category": "Pizza & Pasta",
+    "price": 675,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Alfredo Pasta",
+    "category": "Pizza & Pasta",
+    "price": 515
+   },
+   {
+    "name": "Veg Arrabiata Pasta",
+    "category": "Pizza & Pasta",
+    "price": 515
+   },
+   {
+    "name": "Veg Mushroom Pasta",
+    "category": "Pizza & Pasta",
+    "price": 515
+   },
+   {
+    "name": "Veg Pesto Pasta",
+    "category": "Pizza & Pasta",
+    "price": 515
+   },
+   {
+    "name": "Cheesy Fries",
+    "category": "Global Cuisines",
+    "price": 450
+   },
+   {
+    "name": "Chicken Wings With BBQ (8 Wings)",
+    "description": "Chicken Wings With A Peri-Peri Or BBQ Marinade Fried, Nice And Crispy",
+    "category": "Global Cuisines",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Wings With Peri Peri",
+    "description": "Chicken Wings With A Peri-Peri Or BBQ Marinade Fried, Nice And Crispy",
+    "category": "Global Cuisines",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Fries",
+    "category": "Global Cuisines",
+    "price": 350
+   },
+   {
+    "name": "Exotic Grilled Veggies",
+    "category": "Global Cuisines",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish Orly",
+    "description": "Fish Fingers Dipped In Semi Thick Egg-Flour Batter & Deep Fried Until Golden Brown And Crispy, Served With Tartar Sauce",
+    "category": "Global Cuisines",
+    "price": 790,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish-n-chips",
+    "description": "A Popular British Dish Consisting Ol Fried Fish In Crispy Batter, Served With Potato Fries",
+    "category": "Global Cuisines",
+    "price": 845,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Fish",
+    "description": "With Mashed Potato & Mushroom | Butter Garlic Sauce",
+    "category": "Global Cuisines",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Loaded Nacho's",
+    "description": "Chicken Preparation",
+    "category": "Global Cuisines",
+    "price": 475,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peri Peri Fries",
+    "category": "Global Cuisines",
+    "price": 450
+   },
+   {
+    "name": "Pita Bread With Hummus",
+    "category": "Global Cuisines",
+    "price": 545
+   },
+   {
+    "name": "Truffle Fries",
+    "category": "Global Cuisines",
+    "price": 550
+   },
+   {
+    "name": "Veg Loaded Nacho's",
+    "category": "Global Cuisines",
+    "price": 375
+   },
+   {
+    "name": "Dal Makhani",
+    "description": "Need We Say Anything \"An In House Chef's Special\"",
+    "category": "Main Course",
+    "price": 525
+   },
+   {
+    "name": "Dal Tadka",
+    "description": "Home Style Yellow Lentils Cooked & Tempered With Ghee Fried Spices & Herbs",
+    "category": "Main Course",
+    "price": 495
+   },
+   {
+    "name": "Hing Aloo",
+    "description": "Chunks Of Boiled Potato Sauteed With Asafoetida & Cumin",
+    "category": "Main Course",
+    "price": 525
+   },
+   {
+    "name": "Kadhai Paneer",
+    "description": "Cottage Cheese Cubes Cooked With Tomato, Capsicums & Onion Finished With Fresh Herbs & Spices",
+    "category": "Main Course",
+    "price": 690
+   },
+   {
+    "name": "Malai Kofta",
+    "description": "Cottage Cheese & Nut Dumplings Cooked In A Cashew Paste Curry With A Touch Of Saffron",
+    "category": "Main Course",
+    "price": 690
+   },
+   {
+    "name": "Mattar Mushroom",
+    "description": "Popular Mushroom Recipe Cooked In Onion Based Gravy With Or Without Peas",
+    "category": "Main Course",
+    "price": 590
+   },
+   {
+    "name": "Mix Jalfrezi",
+    "description": "A Tasty And Flavored Dry Curry Recipe Made With A Combination Of Veggies In a Unique Street Style Tomato Sauce",
+    "category": "Main Course",
+    "price": 550
+   },
+   {
+    "name": "Mushroom Masala",
+    "description": "Popular Mushroom Recipe Cooked In Onion Based Gravy With Or Without Peas",
+    "category": "Main Course",
+    "price": 590
+   },
+   {
+    "name": "Palak (kofta | Corn I Paneer)",
+    "description": "Spinach Cooked With Listed Choice",
+    "category": "Main Course",
+    "price": 645
+   },
+   {
+    "name": "Paneer Khurchan",
+    "description": "A Semi-Dry Creamy Dish Made With Indian Cottage Cheese In A Onion-Tomato-Capsicum Base. An In-House Speciality TM",
+    "category": "Main Course",
+    "price": 690
+   },
+   {
+    "name": "Paneer Makhani",
+    "description": "An All-Time Favourite Dish Of Cottage Cheese Cubes Cooked In Rich Tomato Gravy",
+    "category": "Main Course",
+    "price": 725
+   },
+   {
+    "name": "Balti Meat",
+    "description": "Slow Cooked Mutton Mix With Blend Of Spices And Herbs Done In House Special Gravy",
+    "category": "Main Course",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bhuna Meat",
+    "category": "Main Course",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Chicken",
+    "description": "\"Need We Say Anything\" An In House Chef's Special With A Choice Of Boneless Or With Bones",
+    "category": "Main Course",
+    "price": 775,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Khurchan",
+    "description": "A Semi-Dry Creamy Dish Made With Boneless Chicken In An Onion-Tomato-Capsicum Base \"An In-House Speciality\"",
+    "category": "Main Course",
+    "price": 775,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Masala",
+    "description": "Chicken Tikka Made With Rich Tomato, Cashew Nut Gravy And Indian Spices",
+    "category": "Main Course",
+    "price": 690,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Handi Mutton",
+    "description": "Best Flavors Of Mutton Cooked On Slow Fire",
+    "category": "Main Course",
+    "price": 790,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kadhai Chicken",
+    "description": "Choice Of Boneless Or With Bone Chicken Cooked With Tomato, Capsicum Onion Finished With Fresh Herbs & Spices",
+    "category": "Main Course",
+    "price": 775,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Murg Rara",
+    "description": "Chicken With Chicken Minced & Spices",
+    "category": "Main Course",
+    "price": 690,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Rogan Josh",
+    "description": "A Delicacy Of Tender Lamb Cooked With Traditional Herbs And Spices",
+    "category": "Main Course",
+    "price": 690,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Saag Meat",
+    "description": "Tender Lamb Cooked In Smooth Spinach Gravy",
+    "category": "Main Course",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Assorted Vegetable In",
+    "description": "Hot Garlic | Black Bean | Kung Pao | Sweet & Sour Sauce | Schezwan Sauce",
+    "category": "Main Course",
+    "price": 550
+   },
+   {
+    "name": "Chilli Paneer In Gravy",
+    "description": "Cottage Cheese Battered Fried In A Delicious Hot & Sour Sauce",
+    "category": "Main Course",
+    "price": 595
+   },
+   {
+    "name": "Thai Curry Green",
+    "description": "Serve With Rice",
+    "category": "Main Course",
+    "price": 625
+   },
+   {
+    "name": "Thai Curry Red",
+    "description": "Serve With Rice",
+    "category": "Main Course",
+    "price": 625
+   },
+   {
+    "name": "Vegetable Manchurian Gravy",
+    "description": "Vegetable Dumplings In Delicious Manchurian Sauce",
+    "category": "Main Course",
+    "price": 550
+   },
+   {
+    "name": "Chicken In",
+    "description": "Hot Garlic | Black Bean | Kung Pao I Sweet & Sour | Schezwan Sauce",
+    "category": "Main Course",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Thai Curry Green",
+    "description": "Serve With Rice",
+    "category": "Main Course",
+    "price": 795,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Thai Curry Red",
+    "description": "Serve With Rice",
+    "category": "Main Course",
+    "price": 795,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Chicken Gravy",
+    "description": "Chicken Fritters In A Delicious Hot & Sour Sauce",
+    "category": "Main Course",
+    "price": 625,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish In",
+    "description": "Hot Garlic | Black Bean | Kung Pao I Sweet & Sour | Schezwan Sauce",
+    "category": "Main Course",
+    "price": 790,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Naan",
+    "category": "Breads",
+    "price": 170
+   },
+   {
+    "name": "Butter Roti",
+    "category": "Breads",
+    "price": 70
+   },
+   {
+    "name": "Garlic Naan",
+    "category": "Breads",
+    "price": 195
+   },
+   {
+    "name": "Garlic Parantha",
+    "category": "Breads",
+    "price": 135
+   },
+   {
+    "name": "Lachha Parantha",
+    "category": "Breads",
+    "price": 135
+   },
+   {
+    "name": "Mirchi Parantha",
+    "category": "Breads",
+    "price": 135
+   },
+   {
+    "name": "Missi Roti",
+    "category": "Breads",
+    "price": 85
+   },
+   {
+    "name": "Plain Naan",
+    "category": "Breads",
+    "price": 125
+   },
+   {
+    "name": "Pudina Parantha",
+    "category": "Breads",
+    "price": 135
+   },
+   {
+    "name": "Stuffed Kulcha",
+    "category": "Breads",
+    "price": 210
+   },
+   {
+    "name": "Tandoori Roti",
+    "category": "Breads",
+    "price": 60
+   },
+   {
+    "name": "Jeera",
+    "category": "Rice",
+    "price": 450
+   },
+   {
+    "name": "Murgh Biryani",
+    "description": "A Delicacy Made By Layering Marinated Chicken At Bottom Layered With Rice, Herbs & Spices Infused With Saffron Served With Raita Or Mirch Salan",
+    "category": "Rice",
+    "price": 695,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Biryani",
+    "description": "A Delicacy Made By Layering Marinated Mutton At Bottom Layered With Rice, Herb & Spices Infused With Saffron Served With Raita Or Mirch Salan",
+    "category": "Rice",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peas Pulav",
+    "category": "Rice",
+    "price": 450
+   },
+   {
+    "name": "Steam Rice",
+    "category": "Rice",
+    "price": 350
+   },
+   {
+    "name": "Veg Biryani",
+    "description": "A Delicacy Made By Layering Veggies At Bottom Layered With Rice, Herbs & Spices Infused With Saffron Served With Raita Or Mirch Salan",
+    "category": "Rice",
+    "price": 550
+   },
+   {
+    "name": "Veg",
+    "category": "Rice",
+    "price": 450
+   },
+   {
+    "name": "Non-veg American Chopsuey",
+    "description": "Chicken Preparation",
+    "category": "Fried Rice & Noodles",
+    "price": 525,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Chilli Garlic Noodles",
+    "description": "Chicken Preparation",
+    "category": "Fried Rice & Noodles",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Fried Rice",
+    "description": "Chicken Preparation",
+    "category": "Fried Rice & Noodles",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Hakka Noodles",
+    "description": "Chicken Preparation",
+    "category": "Fried Rice & Noodles",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Pad Thai Noodles",
+    "description": "Chicken Preparation",
+    "category": "Fried Rice & Noodles",
+    "price": 525,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg American Chopsuey",
+    "category": "Fried Rice & Noodles",
+    "price": 495
+   },
+   {
+    "name": "Veg Chilli Garlic Noodles",
+    "category": "Fried Rice & Noodles",
+    "price": 445
+   },
+   {
+    "name": "Veg Fried Rice",
+    "category": "Fried Rice & Noodles",
+    "price": 445
+   },
+   {
+    "name": "Veg Hakka Noodles",
+    "category": "Fried Rice & Noodles",
+    "price": 445
+   },
+   {
+    "name": "Veg Pad Thai Noodles",
+    "category": "Fried Rice & Noodles",
+    "price": 495
+   },
+   {
+    "name": "Brownie With Ice Cream",
+    "category": "Desserts",
+    "price": 325
+   },
+   {
+    "name": "Choice Of Ice Cream (2 Scoops)",
+    "category": "Desserts",
+    "price": 195
+   },
+   {
+    "name": "Choice Of Kulfi",
+    "category": "Desserts",
+    "price": 295
+   },
+   {
+    "name": "Dhaba Special Tutti Frutti Ice Cream",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Gulab Jamun",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Rasmalai",
+    "category": "Desserts",
+    "price": 295
+   }
+  ]
+ }
+}

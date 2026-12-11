@@ -1,0 +1,433 @@
+{
+ "slug": "daybreak-pantry",
+ "updated_at": "2026-12-11T08:36:41.18+00:00",
+ "data": {
+  "name": "Daybreak Pantry",
+  "tagline": "Where days begin better · Chandigarh Tri-City",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/brand/mxi37c3q-n6jnwn.webp",
+  "currency": "INR",
+  "footerNote": "All bakes are eggless. Home bakery delivering across the Chandigarh Tri-City. Cookies come in boxes of 4, 6 or 8 and brownies in boxes of 4, 6 or 9; prices shown are for a box of 4.",
+  "links": {
+   "instagram": "https://www.instagram.com/daybreakpantry/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Cookies",
+    "match": "Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Brownies",
+    "match": "Brownies"
+   },
+   {
+    "type": "category",
+    "label": "Tea Cakes",
+    "match": "Tea Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Gluten-free Cookies & Crumbles",
+    "match": "Gluten-free Cookies & Crumbles"
+   },
+   {
+    "type": "category",
+    "label": "Pantry Collection",
+    "match": "Pantry Collection"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Vanilla NYC Cookies",
+    "description": "Price for a box of 4.",
+    "category": "Cookies",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi31r9h-vyfnhe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi31u54-w747qp.webp"
+   },
+   {
+    "name": "Double Chocolate Cookies",
+    "description": "Price for a box of 4.",
+    "category": "Cookies",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi31r97-7t9g18.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi31tez-hdsdrv.webp"
+   },
+   {
+    "name": "White Chocolate Raspberry Cookies",
+    "description": "Price for a box of 4.",
+    "category": "Cookies",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi31ra7-hs83gb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi31vt0-bx2u40.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Lotus Biscoff Cookies",
+    "description": "Price for a box of 4.",
+    "category": "Cookies",
+    "price": 420,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi31r9m-6jhhkz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi31uwp-49xhhi.webp"
+   },
+   {
+    "name": "Pistachio Kunafa Cookies",
+    "description": "Price for a box of 4.",
+    "category": "Cookies",
+    "price": 420,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32adh-yucb29.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32fi4-3r7gb7.webp"
+   },
+   {
+    "name": "Brookie",
+    "description": "Price for a box of 4.",
+    "category": "Cookies",
+    "price": 480,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32ae6-4xa780.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32h22-sn6r70.webp"
+   },
+   {
+    "name": "S'mores Cookies",
+    "description": "Price for a box of 4.",
+    "category": "Cookies",
+    "price": 480,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32adv-49hlhm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32isj-4htmgd.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mawa Gulkand Cookies",
+    "description": "Price for a box of 4.",
+    "category": "Cookies",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32aen-ublb3s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32hvl-2a7s5n.webp"
+   },
+   {
+    "name": "Jeera Ajwain Cookies",
+    "description": "500 g pack.",
+    "category": "Cookies",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32q8f-c7i26v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32xks-uxls6w.webp"
+   },
+   {
+    "name": "Matcha Cookie Sandwich",
+    "description": "100 g pack.",
+    "category": "Cookies",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32q67-uxiwqj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32rjb-ep82ij.webp"
+   },
+   {
+    "name": "Kaju Katli Nankhatai",
+    "description": "100 g pack.",
+    "category": "Cookies",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32q6e-ilotkn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32rnj-u0q9tw.webp"
+   },
+   {
+    "name": "Signature Fudgy Brownies",
+    "description": "Price for a box of 4.",
+    "category": "Brownies",
+    "price": 400,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32q75-8g1c1z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32vc5-722nvq.webp"
+   },
+   {
+    "name": "Espresso Fudge Brownies",
+    "description": "Price for a box of 4.",
+    "category": "Brownies",
+    "price": 440,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32yz9-e0j9m7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi336e5-bjztag.webp"
+   },
+   {
+    "name": "Salted Caramel Brownies",
+    "description": "Price for a box of 4.",
+    "category": "Brownies",
+    "price": 500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32yzq-ecrd9a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi336w1-vnumu6.webp"
+   },
+   {
+    "name": "Lotus Biscoff Brownies",
+    "description": "Price for a box of 4.",
+    "category": "Brownies",
+    "price": 640,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32yz3-f3sqdh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi3357n-jo331z.webp"
+   },
+   {
+    "name": "Red Velvet Cheesecake Brownies",
+    "description": "Price for a box of 4.",
+    "category": "Brownies",
+    "price": 760,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi32yyj-4w2iag.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi331it-3gpml2.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chocolate Chunk Butter Cake",
+    "description": "Price as listed for the loaf.",
+    "category": "Tea Cakes",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi33cvl-pe78nf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi33fxn-a55990.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Orange Almond Tea Cake",
+    "description": "Price as listed for the loaf.",
+    "category": "Tea Cakes",
+    "price": 500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi33cvo-9o8wzk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi33h2t-9zpfjj.webp"
+   },
+   {
+    "name": "Whole Wheat Banana Walnut Cake",
+    "description": "Whole wheat with banana and walnuts.",
+    "category": "Tea Cakes",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi33cvp-dlg974.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi33j81-i65mfg.webp"
+   },
+   {
+    "name": "Whole Wheat Date Walnut Cake",
+    "description": "Whole wheat with dates and walnuts.",
+    "category": "Tea Cakes",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi33cwc-e9e6ry.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi33jjx-fwrevw.webp"
+   },
+   {
+    "name": "Whole Wheat Date Walnut Raisin Cake",
+    "description": "Whole wheat with dates, walnuts and raisins. No added sugar.",
+    "category": "Tea Cakes",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi346vt-wq13dc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34bdn-7c95wu.webp"
+   },
+   {
+    "name": "Lemon Curd Pistachio Cake",
+    "description": "Price as listed for the loaf.",
+    "category": "Tea Cakes",
+    "price": 749,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi346vu-n3cbxh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi349vc-s4hrwz.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Blueberry Crumble Cake",
+    "description": "Price as listed for the loaf.",
+    "category": "Tea Cakes",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi346w1-yto5oh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34byb-i3wpek.webp"
+   },
+   {
+    "name": "Apple Crumble Cake",
+    "description": "Price as listed for the loaf.",
+    "category": "Tea Cakes",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi346vw-oh5bap.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34aye-cu65rg.webp"
+   },
+   {
+    "name": "Tutti Frutti Cake",
+    "description": "Price as listed for the loaf.",
+    "category": "Tea Cakes",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34np8-w67v7p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34xp8-11yh75.webp"
+   },
+   {
+    "name": "Mawa Cake",
+    "description": "Price as listed for the loaf.",
+    "category": "Tea Cakes",
+    "price": 500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34nph-2uvv0p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34yrz-3jsold.webp"
+   },
+   {
+    "name": "Almond Tea Cake",
+    "description": "Price as listed for the loaf.",
+    "category": "Tea Cakes",
+    "price": 500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34np3-iub560.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34vpa-9sue2y.webp"
+   },
+   {
+    "name": "Chocolate Jowar Cookies",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34now-wkt42i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi34yyw-rgmwzw.webp"
+   },
+   {
+    "name": "Double Chocolate Ragi Cookies",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi350vr-4e0l3b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35fph-r9oacz.webp"
+   },
+   {
+    "name": "Jeera Ajwain Jowar Cookies",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi350ve-6ujhiu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35bf7-16sels.webp"
+   },
+   {
+    "name": "Protein Ragi Cookies",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi350vk-kvm65t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35dpk-eb88fp.webp"
+   },
+   {
+    "name": "Peanut Butter Ragi Cookies",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 700,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi350vc-m3ecge.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35c1n-9oasud.webp"
+   },
+   {
+    "name": "Healthy Oatmeal Cookies",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35gxt-7893gw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35vwy-kvwe1k.webp"
+   },
+   {
+    "name": "Coconut Sesame Jowar Cookies",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35gy1-i8s7ak.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35y6h-hxa4w5.webp"
+   },
+   {
+    "name": "Pistachio Cardamom Jowar Cookies",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35gy8-25z7cn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35w6o-xohvom.webp"
+   },
+   {
+    "name": "Ragi Crumble",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35gww-x9wsrt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35r5t-sp1ko7.webp"
+   },
+   {
+    "name": "Jowar Crumble",
+    "description": "Gluten-free. 500 g pack.",
+    "category": "Gluten-free Cookies & Crumbles",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35zrt-rtcinj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi363hi-3w94sw.webp"
+   },
+   {
+    "name": "Chocolate Kunafa Barfi",
+    "description": "450 g pack.",
+    "category": "Pantry Collection",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35zqi-uim55k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi360xy-01ilk4.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Masala Kaju & Pecans",
+    "description": "100 g pack.",
+    "category": "Pantry Collection",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35zqj-xqhltv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi360te-hifuys.webp"
+   },
+   {
+    "name": "Edamame Sriracha Snack Mix",
+    "description": "1 kg pack.",
+    "category": "Pantry Collection",
+    "price": 2000,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi35zql-knddus.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi361ai-ci52k6.webp"
+   },
+   {
+    "name": "Baked Bakharwadi",
+    "description": "100 g pack.",
+    "category": "Pantry Collection",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36rxr-lv45zp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36tdu-bimg2e.webp"
+   },
+   {
+    "name": "Chocolate Coffee Biscotti",
+    "description": "100 g pack.",
+    "category": "Pantry Collection",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36rxp-wcoacd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36t3d-p5eju1.webp"
+   },
+   {
+    "name": "Almond Praline Rochers",
+    "description": "100 g pack.",
+    "category": "Pantry Collection",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36ry0-8vfg3y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36tjh-96ucca.webp"
+   },
+   {
+    "name": "Mawa Gujiya Sticks",
+    "description": "100 g pack.",
+    "category": "Pantry Collection",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36s0d-xcu2ek.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36xly-x9tosh.webp"
+   },
+   {
+    "name": "Makhana Truffles",
+    "description": "100 g pack.",
+    "category": "Pantry Collection",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36z6m-wex81d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi379wh-q4mcyy.webp"
+   },
+   {
+    "name": "Bajra Trail Mix",
+    "description": "1 kg pack.",
+    "category": "Pantry Collection",
+    "price": 1500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36z6r-5990ar.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi379we-13dmr2.webp"
+   },
+   {
+    "name": "Chatpata Khajoor Mukhwas",
+    "description": "135 g pack.",
+    "category": "Pantry Collection",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36z4s-hi4gbd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi371lc-ouxxxr.webp"
+   },
+   {
+    "name": "Baked & Spicy Mathris",
+    "description": "100 g pack.",
+    "category": "Pantry Collection",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi36z4r-30vcn1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/daybreak-pantry/photos/mxi372a4-ufneea.webp"
+   }
+  ]
+ }
+}

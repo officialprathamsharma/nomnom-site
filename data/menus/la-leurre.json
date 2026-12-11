@@ -1,0 +1,451 @@
+{
+ "slug": "la-leurre",
+ "updated_at": "2026-12-11T08:20:11.134+00:00",
+ "data": {
+  "name": "La Leurre",
+  "tagline": "Artisanal bakery · Gurugram",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/brand/mxi49g79-y57w1j.webp",
+  "currency": "INR",
+  "footerNote": "Golf Course Road, Gurugram. Artisanal eggless bakery. Orders: +91 98103 84284. Open daily from 9:30 am. Prices exclude GST.",
+  "links": {
+   "instagram": "https://www.instagram.com/laleurrecakes/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Christmas Collection",
+    "match": "Christmas Collection"
+   },
+   {
+    "type": "category",
+    "label": "Teacakes",
+    "match": "Teacakes"
+   },
+   {
+    "type": "category",
+    "label": "Cake Slices",
+    "match": "Cake Slices"
+   },
+   {
+    "type": "category",
+    "label": "Brownies",
+    "match": "Brownies"
+   },
+   {
+    "type": "category",
+    "label": "Cookies",
+    "match": "Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Bakery",
+    "match": "Bakery"
+   },
+   {
+    "type": "category",
+    "label": "Kid Special",
+    "match": "Kid Special"
+   },
+   {
+    "type": "category",
+    "label": "Gift Packs",
+    "match": "Gift Packs"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Teacake in a Festive Wrap",
+    "description": "Pick a flavour: Honey Almond, Sicilian Lemon, Chocolate Chip, Coconut White Chocolate or 16 Ingredient Chocolate. The festive wrap is reusable cloth with a red peony.",
+    "category": "Christmas Collection",
+    "price": 1300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6w5uu-03hm5g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6w5uu-7aeevs.webp",
+    "sizes": [
+     {
+      "label": "Teacake",
+      "price": 1300
+     },
+     {
+      "label": "With festive wrap",
+      "price": 1550
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Brittle & Brownie Gift Box",
+    "description": "Our signature pairing: a brittle box of 12 and a brownie box of 6.",
+    "category": "Christmas Collection",
+    "price": 1630,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6w91f-exle7o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6w91f-c52y0n.webp"
+   },
+   {
+    "name": "Hot Chocolate Mix",
+    "description": "A jar that makes 6 cups.",
+    "category": "Christmas Collection",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6wpfx-apugjx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6wpfx-7z9fmz.webp"
+   },
+   {
+    "name": "Snack Board",
+    "description": "Wasabi peanuts, roasted pistachios, strawberries, Muscat grapes, nutties, potato crackers, smoked cheese, dill cream cheese, picante dip, Valencia oranges and pretzel sticks.",
+    "category": "Christmas Collection",
+    "price": 2100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6wwrg-6fdnmz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6wwrg-ndbpkl.webp"
+   },
+   {
+    "name": "Chocolate Bars",
+    "description": "Choose from: roasted almond and sesame dark chocolate; pecan and candied orange white chocolate; roasted cashew and strawberry milk chocolate; candied orange and pumpkin seed dark chocolate.",
+    "category": "Christmas Collection",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6x9c4-lfkukg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6x9c4-yz8cg7.webp"
+   },
+   {
+    "name": "Tarts",
+    "description": "Chocolate ganache, chocolate ganache with strawberries, Belgian chocolate brownie or chocolate fudge. In 3, 6 or 8 inch. Price on request.",
+    "category": "Christmas Collection",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6xhnc-nv5usp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6xhnc-p6z5qg.webp"
+   },
+   {
+    "name": "Baked Nutella Cheesecake (whole)",
+    "description": "Topped with toasted hazelnuts, fresh strawberries or fresh blueberries. Serves 8 to 10.",
+    "category": "Christmas Collection",
+    "price": 3200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6xqus-php197.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6xqus-wtx858.webp",
+    "sizes": [
+     {
+      "label": "6 inch",
+      "price": 3200
+     },
+     {
+      "label": "8 inch",
+      "price": 3900
+     }
+    ]
+   },
+   {
+    "name": "Yule Log",
+    "description": "Chocolate gooey cake, or chocolate gooey cake with cherry compote. Price on request.",
+    "category": "Christmas Collection",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6y0fh-xtpkje.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6y0fh-jrefm7.webp"
+   },
+   {
+    "name": "Prancer Cake (1 kg)",
+    "description": "A celebration cake with Prancer the reindeer flying across the top.",
+    "category": "Christmas Collection",
+    "price": 2200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6y6v9-q81ogw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6y6v9-n3onod.webp",
+    "sizes": [
+     {
+      "label": "Chocolate gooey cake",
+      "price": 2200
+     },
+     {
+      "label": "Chocolate rum cake",
+      "price": 2600
+     }
+    ]
+   },
+   {
+    "name": "Strawberry Cake",
+    "description": "Crowned with fresh strawberry petals.",
+    "category": "Christmas Collection",
+    "price": 2400,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6yb9z-jl1f86.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6yba0-1n6ow3.webp",
+    "sizes": [
+     {
+      "label": "Strawberry cream cake",
+      "price": 2400
+     },
+     {
+      "label": "Strawberry chocolate cake",
+      "price": 2600
+     }
+    ]
+   },
+   {
+    "name": "Tres Leches",
+    "description": "The Mexican three-milk cake. Serves 8 to 10.",
+    "category": "Christmas Collection",
+    "price": 2600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6ygw8-910v1q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6ygw8-bcclb7.webp",
+    "sizes": [
+     {
+      "label": "Kesar Pista",
+      "price": 2600
+     },
+     {
+      "label": "Biscoff",
+      "price": 2600
+     },
+     {
+      "label": "Bailey's",
+      "price": 3000
+     },
+     {
+      "label": "Berries",
+      "price": 3000
+     }
+    ]
+   },
+   {
+    "name": "Travel Box 1",
+    "description": "DIY cookie kit, Viennese butter cookies, a hot chocolate bomb (serves 2) and a reindeer candle.",
+    "category": "Christmas Collection",
+    "price": 1850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6ymxa-t1hzkr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6ymxa-kbl8vd.webp"
+   },
+   {
+    "name": "Travel Box 2",
+    "description": "350 g plum cake, almond biscotti, hot chocolate mix (6 cups) and a reindeer candle. Serves 4 to 6.",
+    "category": "Christmas Collection",
+    "price": 2200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6yt7r-xoou9i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6yt7r-ttu097.webp"
+   },
+   {
+    "name": "Rudolph Tray",
+    "description": "DIY cookie kit, 350 g plum cake, almond biscotti, hot chocolate mix (6 cups), chocolate fudge and a reindeer candle.",
+    "category": "Christmas Collection",
+    "price": 3500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6yzuf-nn8e6j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6yzuf-r3ql4s.webp"
+   },
+   {
+    "name": "Merry Tray 1",
+    "description": "Box of brittles, 350 g plum cake, sweet potato crackers, picante dip, almond biscotti, mulled wine premix, peri peri cashews, candied orange, and rum & raisin truffles or fudge. Wine not included.",
+    "category": "Christmas Collection",
+    "price": 4900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6z48y-jk344e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6z48z-mtoaah.webp"
+   },
+   {
+    "name": "Merry Tray 2",
+    "description": "Box of brittles, 500 g plum cake, sweet potato crackers, picante dip, almond biscotti, mulled wine premix, peri peri cashews, candied orange, and rum & raisin truffles.",
+    "category": "Christmas Collection",
+    "price": 5950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6zay5-oecf2j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6zay5-69sv9x.webp"
+   },
+   {
+    "name": "Starling Tray",
+    "description": "Sweet potato crackers, picante dip, wasabi peanuts, box of brownies, 500 g plum cake, hot chocolate mix (6 cups), almond biscotti, a set of 2 cake serves and a reindeer candle.",
+    "category": "Christmas Collection",
+    "price": 6990,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6zgtg-yquwvz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6zgtg-uyynj1.webp"
+   },
+   {
+    "name": "1 Year Plum Cake",
+    "description": "Fruit soaked in red wine for a year, folded into a rum-drenched batter spiced with our house all-spice blend. Topped with a sugar cookie, rosemary, candied orange and a pine cone. Eggless or gluten-free on pre-order.",
+    "category": "Teacakes",
+    "price": 800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6w0p4-x0dlw7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6w0p4-z63ont.webp",
+    "sizes": [
+     {
+      "label": "350 grams",
+      "price": 800
+     },
+     {
+      "label": "500 grams",
+      "price": 1500
+     },
+     {
+      "label": "1 kg",
+      "price": 2800
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Arabic Honey Almond Teacake",
+    "description": "Almond Teacake With A Moist Crumb, Inspired By The Honey Cakes In The Middle East. Topped With Caramelised Almonds, Pistachio Dust And Orange Candy- This Cinnamon Forward Cake Is Perfect For Teatime & Gifting!",
+    "category": "Teacakes",
+    "price": 1300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi47uky-wts3im.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi4835l-61jtde.webp"
+   },
+   {
+    "name": "Belgian Chocolate Chip Teacake",
+    "description": "Indulge In Our Classic Vanilla Belgian Chocolate Cake. The Cake Offers A Buttery Vanilla Sponge Which Is Incorporated & Studded With Yummy Dark Belgian Chocolate Chips. It",
+    "category": "Teacakes",
+    "price": 1300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi47ul0-ypwdxh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi4833p-fcs1ob.webp"
+   },
+   {
+    "name": "Sicilian Lemon Teacake",
+    "description": "Lemon Cake That Packs A Punch. The Teacake Is Moist And A Complete Flavour Bomb. The Cake Uses The Zest And Juice Of Italian Lemons To Impart Flavour, It Is Topped With A Lemon Icing And A Sprig Of Rosemary.",
+    "category": "Teacakes",
+    "price": 1300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi47ul4-oft35r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi483zw-jvrd0i.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tom Cruise Coconut Teacake",
+    "description": "Indulge in the legendary Tom Cruise Coconut Cake where the cake is moist & infused with the perfect blend of white chocolate chips and coconut. Topped with velvety cream cheese frosting, a sprinkle of coconut flakes, and fresh shredded coconut, this cake is a tropical treat in every bite!",
+    "category": "Teacakes",
+    "price": 1300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi485v0-e1t5wj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48flq-d21du6.webp"
+   },
+   {
+    "name": "Baked Nutella Cheesecake",
+    "description": "The ultimate Nutella Cheesecake! True indulgence in every bite, this baked cheesecake celebrates nutella in every way. A buttery biscuit base, a creamy filling, and a topping of toasted hazelnuts and Nutella is a sure shot way to heaven.",
+    "category": "Cake Slices",
+    "price": 400,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi485uu-w2kq9y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48cxh-1khrrf.webp"
+   },
+   {
+    "name": "Honey Almond Cake",
+    "description": "Almond teacake with a moist crumb, inspired by the Honey cakes from the Middle East. Topped with caramelized almonds, pistachio dust, and rose petals, this cinnamon-forward teacake is perfect for tea time.",
+    "category": "Cake Slices",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi485uw-a69pkx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48duf-v37tgt.webp"
+   },
+   {
+    "name": "Sicilian Lemon Cake.",
+    "description": "Lemon-flavoured cake that packs a punch! This lemon teacake is super-moist and a complete flavour bomb! The cake uses the zest and juice of aromatic Italian lemons to impart flavour. It is topped with lemon icing and a fragrant sprig of rosemary.",
+    "category": "Cake Slices",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi485v5-4wcxdp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48esn-uhiu9n.webp"
+   },
+   {
+    "name": "Double Chocolate Chip Brownies (eggless)",
+    "description": "The best chocolate brownies you’ll ever eat! Eat them once and you’ll never look at another brownie twice.",
+    "category": "Brownies",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48gzw-9xm0mu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48p5y-9fsyz2.webp"
+   },
+   {
+    "name": "Almond Biscotti",
+    "description": "Enjoy the classic crunch of our eggless Almond Biscotti. Perfectly crisp and studded with roasted almonds, makes for a delightful evening snack paired with coffee or tea.",
+    "category": "Cookies",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48gzw-spppsy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48r23-p483pu.webp"
+   },
+   {
+    "name": "Chunky Chocolate Chip Cookies",
+    "description": "Chocolate chip cookies that hit the spot. They are chunky, full of chocolate, and are a great way to keep the sweet cravings satisfied.",
+    "category": "Cookies",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48gzi-tp6ib6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48m9d-gia5sp.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chocolate Filled Donut",
+    "description": "Fresh bombolonis that will take your breath away! These fluffy donuts are filled to the brim with a chocolate ganache that oozes with every bite. (1pc)",
+    "category": "Bakery",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48gz2-c98l17.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48ob1-ooy4db.webp"
+   },
+   {
+    "name": "DIY Cookie Kit",
+    "description": "7 large sugar cookies, 3 icing bags (red, white and green), 2 sprinkles and an instruction card. Decorate them at home.",
+    "category": "Kid Special",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6wd6o-wmsbd8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6wd6o-y88hbh.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Hot Chocolate Bomb",
+    "description": "Drop it in hot milk and watch it melt open.",
+    "category": "Kid Special",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6wpfx-apugjx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi6wpfx-7z9fmz.webp",
+    "sizes": [
+     {
+      "label": "Small (serves 1)",
+      "price": 250
+     },
+     {
+      "label": "Large (serves 2)",
+      "price": 400
+     },
+     {
+      "label": "Combo (serves 4)",
+      "price": 750
+     }
+    ]
+   },
+   {
+    "name": "Hot Chocolate Bomb (pack Of 4)",
+    "description": "Serves 2. Warm up your winter with our magical Hot Chocolate Bombs. Just drop, pour, and watch the chocolatey goodness unfold. Perfect for cozy nights or gifting some holiday cheer! ",
+    "category": "Kid Special",
+    "price": 1650
+   },
+   {
+    "name": "Hot Chocolate Bomb (pack Of 6)",
+    "description": "Serves 2. Warm up your winter with our magical Hot Chocolate Bombs. Just drop, pour, and watch the chocolatey goodness unfold. Perfect for cozy nights or gifting some holiday cheer! ",
+    "category": "Kid Special",
+    "price": 2400
+   },
+   {
+    "name": "9 Brownie Box",
+    "description": "La Leurre signature double chocolate chip brownies.",
+    "category": "Gift Packs",
+    "price": 1050,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48ssa-67zn6l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi496fe-ody9dd.webp"
+   },
+   {
+    "name": "Assorted Brownie Gift Box",
+    "description": "Box of our best-selling Double Chocolate Chip Brownies and Pistachio Cranberry Bondies in a La Leurre gift box for special occasions. (3 pieces of each flavour)",
+    "category": "Gift Packs",
+    "price": 715,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48ss4-j6b38v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi492be-bimumk.webp"
+   },
+   {
+    "name": "Brownie Gift Box",
+    "description": "Box of our best-selling double chocolate chip brownies in a La Leurre gift box for special occasions. (6 pieces)",
+    "category": "Gift Packs",
+    "price": 700,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48sra-c7umxo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi492iu-9t6yy1.webp"
+   },
+   {
+    "name": "Large Brownie Gift Box",
+    "description": "6 Double chocolate chip brownies 6 pistachio cranberry blondies",
+    "category": "Gift Packs",
+    "price": 1250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48sqx-2pt4et.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi48znb-nplghw.webp"
+   },
+   {
+    "name": "Toffee Brittle Box",
+    "description": "Crunchy, Nutty and coated with a delish chocolate.",
+    "category": "Gift Packs",
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi497w7-2qb1yt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/la-leurre/photos/mxi49eaz-6fbi76.webp"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1094 @@
+{
+ "slug": "afeto",
+ "updated_at": "2026-12-11T08:22:12.498+00:00",
+ "data": {
+  "name": "Afeto",
+  "tagline": "All-day café · Basaidarapur",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/brand/mxi71g9a-bdi8cn.png",
+  "currency": "INR",
+  "footerNote": "Ground floor, ESI-Basaidarapur Metro Station, New Delhi. Open daily 8 am to midnight. 100% vegetarian; dishes with egg are marked. Everything is made fresh, so allow 15 to 20 minutes. 5% GST extra.",
+  "links": {
+   "instagram": "https://www.instagram.com/afetocafe_/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "All Day Breakfast",
+    "match": "All Day Breakfast"
+   },
+   {
+    "type": "category",
+    "label": "Savoury Lentil Pancakes",
+    "match": "Savoury Lentil Pancakes"
+   },
+   {
+    "type": "category",
+    "label": "Waffles",
+    "match": "Waffles"
+   },
+   {
+    "type": "category",
+    "label": "Toasts",
+    "match": "Toasts"
+   },
+   {
+    "type": "category",
+    "label": "Small Plates",
+    "match": "Small Plates"
+   },
+   {
+    "type": "category",
+    "label": "Croffles",
+    "match": "Croffles"
+   },
+   {
+    "type": "category",
+    "label": "Salads",
+    "match": "Salads"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches",
+    "match": "Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Pasta & Risotto",
+    "match": "Pasta & Risotto"
+   },
+   {
+    "type": "category",
+    "label": "Pizza",
+    "match": "Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Large Plates",
+    "match": "Large Plates"
+   },
+   {
+    "type": "category",
+    "label": "Build Your Own Bowl",
+    "match": "Build Your Own Bowl"
+   },
+   {
+    "type": "category",
+    "label": "Le Sucrier Desserts",
+    "match": "Le Sucrier Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Hot Coffee",
+    "match": "Hot Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Iced Coffee",
+    "match": "Iced Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Nitro Cold Brew",
+    "match": "Nitro Cold Brew"
+   },
+   {
+    "type": "category",
+    "label": "Tea & Matcha",
+    "match": "Tea & Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Shakes",
+    "match": "Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Signature Sips",
+    "match": "Signature Sips"
+   },
+   {
+    "type": "category",
+    "label": "Quenchers",
+    "match": "Quenchers"
+   },
+   {
+    "type": "category",
+    "label": "Protein Shakes",
+    "match": "Protein Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Pre-Workout Drinks",
+    "match": "Pre-Workout Drinks"
+   },
+   {
+    "type": "category",
+    "label": "Vegan Smoothies",
+    "match": "Vegan Smoothies"
+   },
+   {
+    "type": "category",
+    "label": "Gut Health & Shots",
+    "match": "Gut Health & Shots"
+   },
+   {
+    "type": "category",
+    "label": "Pressed Juices",
+    "match": "Pressed Juices"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Tofu Bhurji Scramble",
+    "description": "Tofu bhurji with multigrain muffins, cashew hollandaise, hash brown and mushrooms.",
+    "category": "All Day Breakfast",
+    "price": 425
+   },
+   {
+    "name": "Overnight Oats Bowl",
+    "description": "Overnight oats in almond milk with seasonal fruit and chia.",
+    "category": "All Day Breakfast",
+    "price": 415
+   },
+   {
+    "name": "Eggs Your Way",
+    "description": "Two eggs as an omelette, scrambled or boiled, with toast, hash brown, mushrooms and salad.",
+    "category": "All Day Breakfast",
+    "price": 415,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Afeto Eggs Benni",
+    "description": "Poached eggs and hollandaise on English muffins.",
+    "category": "All Day Breakfast",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/brand/mxi71i0j-as5xvl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/photos/mxi71jrr-21kaqo.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Parmesan Sunny Side Up",
+    "description": "Two sunny-side eggs with parmesan and avocado on toasted tortillas.",
+    "category": "All Day Breakfast",
+    "price": 415,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Italian Baked Eggs",
+    "description": "Eggs baked in tomato-basil sauce with parmesan, served with sourdough.",
+    "category": "All Day Breakfast",
+    "price": 415,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fresh Fruit Bowl",
+    "description": "Seasonal fruit with roasted nuts and honey.",
+    "category": "All Day Breakfast",
+    "price": 375
+   },
+   {
+    "name": "Tiramisu French Toast",
+    "description": "Custard-soaked brioche with mascarpone and coffee sauce.",
+    "category": "All Day Breakfast",
+    "price": 400,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Boiled Eggs",
+    "description": "Five hard-boiled eggs.",
+    "category": "All Day Breakfast",
+    "price": 190,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Broken Falafel Pancake",
+    "description": "Lentil pancake with beetroot hummus, feta, rocket, pumpkin seeds and tzatziki.",
+    "category": "Savoury Lentil Pancakes",
+    "price": 425
+   },
+   {
+    "name": "Crispy Paneer Pancake",
+    "description": "Lentil pancake with seared cottage cheese, kidney bean casserole, guacamole and tzatziki.",
+    "category": "Savoury Lentil Pancakes",
+    "price": 495
+   },
+   {
+    "name": "Garlic Mushroom Pancake",
+    "description": "Lentil pancake with pesto, mozzarella, walnuts, sundried tomato and tzatziki.",
+    "category": "Savoury Lentil Pancakes",
+    "price": 495
+   },
+   {
+    "name": "Seasonal Fresh Fruit Waffle",
+    "description": "Classic waffle with whipped mascarpone, seasonal fruit and honey.",
+    "category": "Waffles",
+    "price": 425,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Nutella Banana Waffle",
+    "description": "Classic waffle with Nutella ganache, almonds, banana and vanilla ice cream.",
+    "category": "Waffles",
+    "price": 425,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Avo Toast",
+    "description": "Smashed avocado, sesame chilli oil, feta and pumpkin seeds.",
+    "category": "Toasts",
+    "price": 475
+   },
+   {
+    "name": "Burrata and Spicy Tomato Toast",
+    "description": "Burrata, cherry tomatoes, tamarind tadka and almonds.",
+    "category": "Toasts",
+    "price": 475
+   },
+   {
+    "name": "Silken Tofu, Miso and Edamame Toast",
+    "description": "Tofu-miso spread, glazed edamame and hot honey.",
+    "category": "Toasts",
+    "price": 475
+   },
+   {
+    "name": "Edamame",
+    "description": "Steamed edamame.",
+    "category": "Small Plates",
+    "price": 375,
+    "sizes": [
+     {
+      "label": "Sea Salt",
+      "price": 375
+     },
+     {
+      "label": "Garlic and Chilli",
+      "price": 395
+     }
+    ]
+   },
+   {
+    "name": "Fries",
+    "description": "Crisp fries, three ways.",
+    "category": "Small Plates",
+    "price": 225,
+    "sizes": [
+     {
+      "label": "Classic Salted",
+      "price": 225
+     },
+     {
+      "label": "Piri Piri",
+      "price": 255
+     },
+     {
+      "label": "Truffle Parmesan",
+      "price": 275
+     }
+    ]
+   },
+   {
+    "name": "Vegan Golden Fingers",
+    "description": "Sweet potato fries with sambal and chipotle mayo.",
+    "category": "Small Plates",
+    "price": 325
+   },
+   {
+    "name": "Hummus and Falafel",
+    "description": "Classic or beetroot hummus with falafel, pita and pomegranate.",
+    "category": "Small Plates",
+    "price": 495
+   },
+   {
+    "name": "Crispy Chimichurri Potatoes",
+    "description": "Crispy potatoes with sour cream, chimichurri and piri piri mayo.",
+    "category": "Small Plates",
+    "price": 355
+   },
+   {
+    "name": "Eggs and Chilli Croffle",
+    "description": "Croissant waffle with boiled egg, sambal and sour cream.",
+    "category": "Croffles",
+    "price": 425,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Avocado and Cheese Croffle",
+    "description": "Croissant waffle with mashed avocado, cheese sauce and chilli flakes.",
+    "category": "Croffles",
+    "price": 455
+   },
+   {
+    "name": "Parmesan and Garlic Mushroom Croffle",
+    "description": "Croissant waffle with garlic mushrooms and parmesan sauce.",
+    "category": "Croffles",
+    "price": 425
+   },
+   {
+    "name": "Classic Caesar Salad",
+    "description": "Greens, house caesar dressing, croutons and parmesan.",
+    "category": "Salads",
+    "price": 425
+   },
+   {
+    "name": "Beets and Burrata",
+    "description": "Caramelised beets, burrata, pistachios, citrus and balsamic.",
+    "category": "Salads",
+    "price": 455
+   },
+   {
+    "name": "Basil Chickpea Salad",
+    "description": "Chickpeas, basil and vegetables in a zesty dressing.",
+    "category": "Salads",
+    "price": 450
+   },
+   {
+    "name": "Grilled Vegetable Pesto Sandwich",
+    "description": "Grilled vegetables, pesto and cottage cheese on your choice of bread, with salad and fries.",
+    "category": "Sandwiches",
+    "price": 425
+   },
+   {
+    "name": "Afeto Mushroom Melt",
+    "description": "Mushrooms, caramelised onion, bocconcini and sambal on your choice of bread, with salad and fries.",
+    "category": "Sandwiches",
+    "price": 445
+   },
+   {
+    "name": "Tofu and Egg Katsu Sando",
+    "description": "Brioche with battered tofu, jalapeños, mashed egg and chipotle mayo, with fries.",
+    "category": "Sandwiches",
+    "price": 455,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Caprese Croissant",
+    "description": "Croissant with mozzarella, tomato, pesto, sundried tomato and rocket.",
+    "category": "Sandwiches",
+    "price": 480
+   },
+   {
+    "name": "Aglio Olio",
+    "description": "Linguine with garlic, chilli, parmesan and olive oil.",
+    "category": "Pasta & Risotto",
+    "price": 525
+   },
+   {
+    "name": "Arrabbiata",
+    "description": "Spicy tomato sauce with sundried tomato. Spaghetti or rigatoni.",
+    "category": "Pasta & Risotto",
+    "price": 575
+   },
+   {
+    "name": "Pasta Alfredo",
+    "description": "White cream sauce with parmesan, broccoli and edamame. Spaghetti or rigatoni.",
+    "category": "Pasta & Risotto",
+    "price": 615
+   },
+   {
+    "name": "Basil Pesto Pasta",
+    "description": "Hand-pounded pesto with pine nuts. Spaghetti or rigatoni.",
+    "category": "Pasta & Risotto",
+    "price": 625
+   },
+   {
+    "name": "Braised Soya Bolognese with Fettuccine",
+    "description": "Soya chunks in tomato-basil sauce over fettuccine, with parmesan.",
+    "category": "Pasta & Risotto",
+    "price": 615
+   },
+   {
+    "name": "Wild Truffle Mushroom Risotto",
+    "description": "Arborio rice in wild mushroom cream with parmesan and truffle oil.",
+    "category": "Pasta & Risotto",
+    "price": 625
+   },
+   {
+    "name": "Pull Apart Pesto Garlic Bread",
+    "description": "Garlic bread with basil pesto and melted cheese.",
+    "category": "Pizza",
+    "price": 495
+   },
+   {
+    "name": "The OG Margherita",
+    "description": "Basil, tomato sauce and mozzarella.",
+    "category": "Pizza",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7fzdl-w6625d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7g213-lpkqyt.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Magic Shrooms Pizza",
+    "description": "Mushrooms, truffle oil, white sauce and thyme.",
+    "category": "Pizza",
+    "price": 655
+   },
+   {
+    "name": "Super Vegetables Pizza",
+    "description": "Zucchini, broccoli, mushrooms, spinach, roasted garlic and tomato.",
+    "category": "Pizza",
+    "price": 675
+   },
+   {
+    "name": "Quattro Formaggi",
+    "description": "Mozzarella, parmesan, cheddar and bocconcini.",
+    "category": "Pizza",
+    "price": 695
+   },
+   {
+    "name": "Pesto and Burrata Pizza",
+    "description": "Pesto, pine nuts, burrata, rocket and basil oil.",
+    "category": "Pizza",
+    "price": 755
+   },
+   {
+    "name": "Eggplant Katsu Steak",
+    "description": "Chettinad-spiced eggplant with tomato jam, chimichurri and almonds. With herbed rice or masala quinoa.",
+    "category": "Large Plates",
+    "price": 615
+   },
+   {
+    "name": "Miso Peanut Ramen",
+    "description": "Ramen noodles in miso-peanut broth with a soft-boiled egg and vegetables.",
+    "category": "Large Plates",
+    "price": 615,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Vegetable and Lentil Kofta",
+    "description": "Lentil kofta in mushroom sauce with hummus, tabbouleh and chilli oil. With herbed rice or masala quinoa.",
+    "category": "Large Plates",
+    "price": 625
+   },
+   {
+    "name": "Mexican Cottage Cheese Burrito Bowl",
+    "description": "Seared cottage cheese, guacamole, beans, salsa, feta and tortilla chips over herbed rice or quinoa.",
+    "category": "Large Plates",
+    "price": 525
+   },
+   {
+    "name": "Build Your Own Bowl",
+    "description": "Pick a protein (eggs, cottage cheese, tofu, falafel, beans, lentils, edamame), vegetables, a base (sourdough, muffin, brioche, ramen, linguine, herbed rice, hash browns), cheese, a sauce and a dip. Made fresh.",
+    "category": "Build Your Own Bowl",
+    "price": 555
+   },
+   {
+    "name": "Chocolate Fondant",
+    "description": "Baked chocolate lava cake with blueberries and ganache.",
+    "category": "Le Sucrier Desserts",
+    "price": 355
+   },
+   {
+    "name": "Chocolate Strawberry Cup",
+    "description": "Fresh strawberries in a cup, drenched in warm melted chocolate.",
+    "category": "Le Sucrier Desserts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7o54u-oxppr0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7o7ok-kypykr.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tiramisu Tub",
+    "description": "Espresso-soaked ladyfingers, mascarpone cream and cocoa. Contains rum.",
+    "category": "Le Sucrier Desserts",
+    "price": 400
+   },
+   {
+    "name": "Nutella Cookie Cake",
+    "description": "Warm cookie cake with ice cream and Nutella ganache.",
+    "category": "Le Sucrier Desserts",
+    "price": 300
+   },
+   {
+    "name": "Matcha Fondant",
+    "description": "Matcha fondant with a lemon dressing.",
+    "category": "Le Sucrier Desserts",
+    "price": 375
+   },
+   {
+    "name": "Decadent Chocolate Cake Slice",
+    "description": "Chocolate sponge layered with Belgian chocolate ganache.",
+    "category": "Le Sucrier Desserts",
+    "price": 375
+   },
+   {
+    "name": "Lemon Blueberry Tea Cake Slice",
+    "description": "Lemon and blueberry tea cake.",
+    "category": "Le Sucrier Desserts",
+    "price": 325
+   },
+   {
+    "name": "Apple Cinnamon Tea Cake Slice",
+    "description": "Moist tea cake with apple and cinnamon.",
+    "category": "Le Sucrier Desserts",
+    "price": 275
+   },
+   {
+    "name": "Whole Wheat Jaggery Cake Slice",
+    "description": "Wholewheat cake sweetened with jaggery.",
+    "category": "Le Sucrier Desserts",
+    "price": 275
+   },
+   {
+    "name": "Espresso",
+    "description": "A single shot.",
+    "category": "Hot Coffee",
+    "price": 195
+   },
+   {
+    "name": "Macchiato",
+    "description": "Espresso marked with milk foam.",
+    "category": "Hot Coffee",
+    "price": 215
+   },
+   {
+    "name": "Americano",
+    "description": "Espresso over hot water.",
+    "category": "Hot Coffee",
+    "price": 235
+   },
+   {
+    "name": "Cappuccino",
+    "description": "Espresso, steamed milk and foam.",
+    "category": "Hot Coffee",
+    "price": 255
+   },
+   {
+    "name": "Flat White",
+    "description": "A double shot with silky steamed milk.",
+    "category": "Hot Coffee",
+    "price": 275
+   },
+   {
+    "name": "Cafe Latte",
+    "description": "Espresso and steamed milk.",
+    "category": "Hot Coffee",
+    "price": 295
+   },
+   {
+    "name": "Spiced Cafe Latte",
+    "description": "Latte with the house spiced syrup.",
+    "category": "Hot Coffee",
+    "price": 325
+   },
+   {
+    "name": "Cafe Mocha",
+    "description": "Espresso, steamed milk and dark chocolate ganache.",
+    "category": "Hot Coffee",
+    "price": 350
+   },
+   {
+    "name": "Belgian Hot Chocolate",
+    "description": "Chocolate fudge, cocoa and Callebaut chocolate in hot milk.",
+    "category": "Hot Coffee",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7dxga-6plyk0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7dz99-9p8vw9.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Americano",
+    "description": "Espresso over ice and chilled water.",
+    "category": "Iced Coffee",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7fkmz-bri45c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7fnfx-v4jym0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Latte",
+    "description": "Espresso and chilled milk over ice.",
+    "category": "Iced Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7efm5-ew38sf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7ehy2-exlmnl.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Kopiccino",
+    "description": "Blended Indian-style cold coffee.",
+    "category": "Iced Coffee",
+    "price": 345
+   },
+   {
+    "name": "Shaken Espresso Latte",
+    "description": "Espresso shaken with ice and brown sugar, topped with milk.",
+    "category": "Iced Coffee",
+    "price": 345
+   },
+   {
+    "name": "Iced Mocha",
+    "description": "Espresso, chocolate ganache and milk over ice.",
+    "category": "Iced Coffee",
+    "price": 350
+   },
+   {
+    "name": "Vietnamese Iced Coffee",
+    "description": "Espresso with condensed milk and coconut milk over ice.",
+    "category": "Iced Coffee",
+    "price": 355
+   },
+   {
+    "name": "Tiramisu Latte",
+    "description": "Chilled coffee with mascarpone-style cream, tiramisu style.",
+    "category": "Iced Coffee",
+    "price": 375
+   },
+   {
+    "name": "Iced Belgian Chocolate",
+    "description": "Chocolate fudge, cocoa and Callebaut chocolate over ice.",
+    "category": "Iced Coffee",
+    "price": 375
+   },
+   {
+    "name": "Classic Nitro",
+    "description": "Nitro cold brew, served chilled.",
+    "category": "Nitro Cold Brew",
+    "price": 395
+   },
+   {
+    "name": "Vanilla Sweet Nitro",
+    "description": "Nitro cold brew with vanilla syrup and cold milk foam.",
+    "category": "Nitro Cold Brew",
+    "price": 425
+   },
+   {
+    "name": "Coconut Nitro Foam",
+    "description": "Nitro cold brew with coconut water and coconut foam.",
+    "category": "Nitro Cold Brew",
+    "price": 425
+   },
+   {
+    "name": "Citrus Mint Nitro",
+    "description": "Nitro cold brew with mint and sparkling orange.",
+    "category": "Nitro Cold Brew",
+    "price": 425
+   },
+   {
+    "name": "Masala Chai",
+    "description": "Black tea with milk, ginger, cardamom, cinnamon and cloves.",
+    "category": "Tea & Matcha",
+    "price": 245
+   },
+   {
+    "name": "Hibiscus Tea",
+    "description": "A rosella flower infusion.",
+    "category": "Tea & Matcha",
+    "price": 255
+   },
+   {
+    "name": "Apple Cinnamon Tea",
+    "description": "Black tea with apple, cinnamon and spices.",
+    "category": "Tea & Matcha",
+    "price": 225
+   },
+   {
+    "name": "Blue Pea Tea",
+    "description": "Caffeine-free butterfly pea infusion.",
+    "category": "Tea & Matcha",
+    "price": 255
+   },
+   {
+    "name": "Earl Grey Orange and Basil Iced Tea",
+    "description": "Earl Grey with orange juice and basil.",
+    "category": "Tea & Matcha",
+    "price": 375
+   },
+   {
+    "name": "Iced Masala Chai Latte",
+    "description": "Masala chai with chilled milk and condensed milk.",
+    "category": "Tea & Matcha",
+    "price": 375
+   },
+   {
+    "name": "Fresh Mango Hibiscus Iced Tea",
+    "description": "Hibiscus with ripe mango.",
+    "category": "Tea & Matcha",
+    "price": 375
+   },
+   {
+    "name": "Passionfruit Iced Tea",
+    "description": "Darjeeling with passionfruit purée.",
+    "category": "Tea & Matcha",
+    "price": 375
+   },
+   {
+    "name": "Matcha Latte",
+    "description": "Ceremonial matcha with oat milk. Hot or iced.",
+    "category": "Tea & Matcha",
+    "price": 380
+   },
+   {
+    "name": "Vanilla Bean Matcha Latte",
+    "description": "Matcha, oat milk and vanilla bean syrup. Hot or iced.",
+    "category": "Tea & Matcha",
+    "price": 425
+   },
+   {
+    "name": "Iced Mango Matcha",
+    "description": "Matcha and mango purée with oat milk over ice.",
+    "category": "Tea & Matcha",
+    "price": 425
+   },
+   {
+    "name": "Strawberry Matcha Latte",
+    "description": "Ceremonial matcha over oat milk and ice, on a layer of strawberry purée.",
+    "category": "Tea & Matcha",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7nlm7-ubfdnm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/afeto/image/mxi7nn0u-qgmoa7.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Matcha Coconut Cloud",
+    "description": "Coconut water over ice under a matcha cold foam.",
+    "category": "Tea & Matcha",
+    "price": 425
+   },
+   {
+    "name": "Hot Hojicha Latte",
+    "description": "Roasted hojicha with oat milk.",
+    "category": "Tea & Matcha",
+    "price": 385
+   },
+   {
+    "name": "Biscoff Shake",
+    "description": "Biscoff, vanilla ice cream and milk.",
+    "category": "Shakes",
+    "price": 395
+   },
+   {
+    "name": "Jaggery Sattu Shake",
+    "description": "Roasted sattu, jaggery, milk and cardamom.",
+    "category": "Shakes",
+    "price": 395
+   },
+   {
+    "name": "Vanilla Almond Shake",
+    "description": "Vanilla ice cream, almond milk and almond flakes.",
+    "category": "Shakes",
+    "price": 395
+   },
+   {
+    "name": "Le Sucrier's Cookie Shake",
+    "description": "Vanilla ice cream, ganache and chocolate cookies.",
+    "category": "Shakes",
+    "price": 400
+   },
+   {
+    "name": "Banana and Nutella Shake",
+    "description": "Nutella, banana, ice cream and milk.",
+    "category": "Shakes",
+    "price": 395
+   },
+   {
+    "name": "Raspberry and Blueberry Shake",
+    "description": "Raspberry, blueberry, ice cream and milk.",
+    "category": "Shakes",
+    "price": 395
+   },
+   {
+    "name": "Thyme To Spice",
+    "description": "Cucumber juice, thyme, tajin, maple and jalapeño brine.",
+    "category": "Signature Sips",
+    "price": 405
+   },
+   {
+    "name": "The Red Snap",
+    "description": "Tomato and celery juice with salt, pepper and chilli.",
+    "category": "Signature Sips",
+    "price": 395
+   },
+   {
+    "name": "Jasmine Cloud",
+    "description": "Jasmine tea, apple juice and honey cinnamon syrup under a foam (vegan or egg white).",
+    "category": "Signature Sips",
+    "price": 415
+   },
+   {
+    "name": "Sunset Blossom",
+    "description": "Orange juice, strawberry purée, coconut rosemary water and soda.",
+    "category": "Signature Sips",
+    "price": 415
+   },
+   {
+    "name": "Ginger Tropic Fizz",
+    "description": "Pineapple juice, ginger syrup and ginger ale.",
+    "category": "Signature Sips",
+    "price": 415
+   },
+   {
+    "name": "Blue Lavender Tonic",
+    "description": "Blueberry purée, lavender syrup and tonic.",
+    "category": "Signature Sips",
+    "price": 415
+   },
+   {
+    "name": "Date Night Spritz",
+    "description": "Coconut water, date syrup, grapefruit and tonic.",
+    "category": "Signature Sips",
+    "price": 415
+   },
+   {
+    "name": "Non-Alcoholic Mojito",
+    "description": "Mint, lime, sugar syrup and sparkling water.",
+    "category": "Quenchers",
+    "price": 295
+   },
+   {
+    "name": "Fresh Lime Soda",
+    "description": "Sweet, salted or mixed.",
+    "category": "Quenchers",
+    "price": 225
+   },
+   {
+    "name": "Cold Drinks",
+    "description": "Coke, Diet Coke, Coke Zero, Sprite, Limca or Fanta.",
+    "category": "Quenchers",
+    "price": 250
+   },
+   {
+    "name": "Red Bull",
+    "description": "Energy drink.",
+    "category": "Quenchers",
+    "price": 295
+   },
+   {
+    "name": "Ginger Ale",
+    "description": "Ginger ale.",
+    "category": "Quenchers",
+    "price": 215
+   },
+   {
+    "name": "Tonic Water",
+    "description": "Tonic water.",
+    "category": "Quenchers",
+    "price": 215
+   },
+   {
+    "name": "Mineral Water (Vedica)",
+    "description": "Still mineral water.",
+    "category": "Quenchers",
+    "price": 40
+   },
+   {
+    "name": "Lumina Berry Ritual",
+    "description": "Mixed berries, vanilla protein and almond milk. 25 g protein.",
+    "category": "Protein Shakes",
+    "price": 525
+   },
+   {
+    "name": "Coco Sculpt Elixir",
+    "description": "Almond butter, vanilla protein and coconut milk. 25 g protein.",
+    "category": "Protein Shakes",
+    "price": 525
+   },
+   {
+    "name": "Tropical Nectar",
+    "description": "Pineapple, banana, coconut water and vanilla protein. 25 g protein.",
+    "category": "Protein Shakes",
+    "price": 475
+   },
+   {
+    "name": "Primal Mass Builder",
+    "description": "Banana, peanut butter, oat milk and chocolate protein. 25 g protein.",
+    "category": "Protein Shakes",
+    "price": 495
+   },
+   {
+    "name": "Coconut Rebuild Shake",
+    "description": "Coconut water, banana and chocolate protein. 25 g protein.",
+    "category": "Protein Shakes",
+    "price": 445
+   },
+   {
+    "name": "Mango Gold Recovery",
+    "description": "Mango, almond milk, turmeric and vanilla protein. 25 g protein.",
+    "category": "Protein Shakes",
+    "price": 445
+   },
+   {
+    "name": "Dark Cacao Muscle Reset",
+    "description": "Raw cacao, protein powder and oat milk. 25 g protein.",
+    "category": "Protein Shakes",
+    "price": 445
+   },
+   {
+    "name": "Berry Recovery Blend",
+    "description": "Mixed berries, Greek yogurt and almond milk.",
+    "category": "Protein Shakes",
+    "price": 445
+   },
+   {
+    "name": "Protein Powder Drink",
+    "description": "A scoop of protein, mixed with water or milk.",
+    "category": "Protein Shakes",
+    "price": 225,
+    "sizes": [
+     {
+      "label": "With Water",
+      "price": 225
+     },
+     {
+      "label": "With Milk",
+      "price": 250
+     }
+    ]
+   },
+   {
+    "name": "Matcha Ignite Tonic",
+    "description": "Ceremonial matcha, lemon, coconut water and pink salt.",
+    "category": "Pre-Workout Drinks",
+    "price": 425
+   },
+   {
+    "name": "Beet Nitro Flow",
+    "description": "Cold-pressed beetroot, green apple and ginger.",
+    "category": "Pre-Workout Drinks",
+    "price": 415
+   },
+   {
+    "name": "Citrus Espresso Spark",
+    "description": "Orange juice, espresso and tonic water.",
+    "category": "Pre-Workout Drinks",
+    "price": 415
+   },
+   {
+    "name": "Tropical Electrolyte Boost",
+    "description": "Pineapple, tender coconut water and lime.",
+    "category": "Pre-Workout Drinks",
+    "price": 415
+   },
+   {
+    "name": "Watermelon Electrolyte Drift",
+    "description": "Cold-pressed watermelon, lime and pink salt.",
+    "category": "Pre-Workout Drinks",
+    "price": 435
+   },
+   {
+    "name": "Almond Berry Nourish",
+    "description": "Berries, almond milk, banana, chia and agave.",
+    "category": "Vegan Smoothies",
+    "price": 415
+   },
+   {
+    "name": "Tropic Cream Dream",
+    "description": "Mango, coconut milk, soaked nuts and banana.",
+    "category": "Vegan Smoothies",
+    "price": 415
+   },
+   {
+    "name": "Fig Spice Comfort",
+    "description": "Figs, banana, cinnamon almond milk and maple.",
+    "category": "Vegan Smoothies",
+    "price": 415
+   },
+   {
+    "name": "Afeto X Train High House Smoothie",
+    "description": "Figs, munakka, dates, walnuts, almonds, seeds and rose petals in almond milk.",
+    "category": "Vegan Smoothies",
+    "price": 525
+   },
+   {
+    "name": "Beetroot Carrot Kanji",
+    "description": "Fermented carrot and beetroot drink with mustard seeds.",
+    "category": "Gut Health & Shots",
+    "price": 315
+   },
+   {
+    "name": "Chaas Reset",
+    "description": "Yogurt with roasted cumin, mint and black salt.",
+    "category": "Gut Health & Shots",
+    "price": 295
+   },
+   {
+    "name": "The Ignite Shot",
+    "description": "Espresso, orange and pink salt.",
+    "category": "Gut Health & Shots",
+    "price": 155
+   },
+   {
+    "name": "Nitric Flow Shot",
+    "description": "Beetroot, apple, lime and ginger.",
+    "category": "Gut Health & Shots",
+    "price": 155
+   },
+   {
+    "name": "The Digest Shot",
+    "description": "Roasted cumin, fennel, mint and black salt.",
+    "category": "Gut Health & Shots",
+    "price": 155
+   },
+   {
+    "name": "The Golden Shot",
+    "description": "Turmeric, black pepper, honey and lemon.",
+    "category": "Gut Health & Shots",
+    "price": 155
+   },
+   {
+    "name": "The Reset Shot",
+    "description": "Amla, mint, cucumber and lemon.",
+    "category": "Gut Health & Shots",
+    "price": 155
+   },
+   {
+    "name": "Orange Juice",
+    "description": "Freshly pressed. Seasonal.",
+    "category": "Pressed Juices",
+    "price": 325
+   },
+   {
+    "name": "Watermelon Juice",
+    "description": "Freshly pressed. Seasonal.",
+    "category": "Pressed Juices",
+    "price": 325
+   },
+   {
+    "name": "ABC Revive",
+    "description": "Apple, beetroot and carrot.",
+    "category": "Pressed Juices",
+    "price": 395
+   },
+   {
+    "name": "Inner Calm Press",
+    "description": "Coconut water, watermelon, pineapple and lemon.",
+    "category": "Pressed Juices",
+    "price": 395
+   },
+   {
+    "name": "Kale Clean Current",
+    "description": "Kale, cucumber, green apple and lemon.",
+    "category": "Pressed Juices",
+    "price": 395
+   },
+   {
+    "name": "Sun Reset Press",
+    "description": "Orange, apple and ginger.",
+    "category": "Pressed Juices",
+    "price": 375
+   }
+  ]
+ }
+}

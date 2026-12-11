@@ -1,8 +1,8 @@
 {
  "slug": "creme-patisserie",
- "updated_at": "2026-12-08T07:55:51.998+00:00",
+ "updated_at": "2026-12-10T19:04:00.363+00:00",
  "data": {
-  "name": "Creme Patisserie",
+  "name": "Crème Patisserie",
   "tagline": "Artisanal Patisserie | Ludhiana",
   "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/brand/mwys2lzf-zi054h.webp",
   "currency": "INR",
@@ -65,18 +65,36 @@
     "type": "category",
     "label": "Soft Serve Ice Cream - Add-ons",
     "match": "Soft Serve Ice Cream - Add-ons"
+   },
+   {
+    "type": "category",
+    "label": "Winter Menu",
+    "match": "winter-menu"
+   },
+   {
+    "type": "category",
+    "label": "Signature Hot Chocolate",
+    "match": "signature-hot-chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Smores Hot Chocolate",
+    "match": "smores-hot-chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Strawberry Dipped Chocolate",
+    "match": "strawberry-dipped-chocolate"
    }
   ],
   "dishes": [
    {
     "name": "Espresso",
     "category": "Hot Coffee",
-    "price": 150
-   },
-   {
-    "name": "Americano",
-    "category": "Hot Coffee",
-    "price": 180
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhur3hk-7ht2ux.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhur3hk-i7647x.webp",
+    "hasVideo": true
    },
    {
     "name": "Cappuccino",
@@ -87,39 +105,90 @@
     "hasVideo": true
    },
    {
+    "name": "Americano",
+    "category": "Hot Coffee",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhurt2c-z9kx5e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhurt2c-no23nv.webp",
+    "hasVideo": true
+   },
+   {
     "name": "Creme Latte",
     "category": "Hot Coffee",
-    "price": 230
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhus72g-2uvyp6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhus72g-2xrpuq.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Smores Hot Chocolate",
+    "category": "Hot Coffee",
+    "price": 420,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhv7nlk-jm6y4f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhv7nlk-n8c0lj.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
    },
    {
     "name": "Flat White",
     "category": "Hot Coffee",
-    "price": 230
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhusqcm-aaa1ag.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhusqcm-xj55dv.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Signature hot chocolate",
+    "category": "Hot Coffee",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhv9rft-k8fegu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhv9rft-9hv2kq.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Strawberry Dipped Chocolate",
+    "category": "Hot Coffee",
+    "price": 580,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhvbbev-nvmipo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhvbbev-rtbd8o.webp",
+    "hasVideo": true
    },
    {
     "name": "Iced Americano",
     "category": "Iced Coffee",
-    "price": 220
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhv1sha-gt2oxj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhv1sha-8ndyyx.webp"
    },
    {
     "name": "Iced Latte",
     "category": "Iced Coffee",
-    "price": 260
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhux9pi-5omqw9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhux9pi-kllk0b.webp"
    },
    {
     "name": "Lemon Iced Tea",
     "category": "Iced Tea",
-    "price": 180
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuzb2l-dh2n8x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuzb2l-u88wuz.webp"
    },
    {
     "name": "Peach Iced Tea",
     "category": "Iced Tea",
-    "price": 200
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuzkkm-iczxl6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuzkkm-xkb190.webp"
    },
    {
     "name": "Water",
     "category": "Beverages",
-    "price": 220
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhukfcw-vsibew.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhukfcw-65si4z.webp"
    },
    {
     "name": "Oat Milk",
@@ -150,8 +219,8 @@
     "name": "Tiramisu",
     "category": "Crème Tins",
     "price": 1100,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt23sn4-rdvcy4.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt23sn4-givlfd.webp",
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhsy9w0-keq7we.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhsy9w1-0npqdl.webp",
     "hasVideo": true,
     "diet": {
      "veg": false
@@ -160,39 +229,44 @@
    {
     "name": "Basque Cheesecake",
     "category": "Crème Tins",
-    "price": 1200
+    "price": 1200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/lqu6eshv-hkrhgy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/lqu6eshv-wsn53u.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
    },
    {
     "name": "Pistachio Tres Leches",
     "category": "Crème Tins",
     "price": 950,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt242wl-7ac2yt.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt242wl-h60pmg.webp",
-    "hasVideo": true,
-    "diet": {
-     "veg": false
-    }
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhsz9mw-ujj1we.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhsz9mw-e4wh6m.webp",
+    "hasVideo": true
    },
    {
     "name": "Hazelnut Chocolate Mousse Crunch",
     "category": "Crème Tins",
-    "price": 900
+    "price": 900,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxht3xjy-sp9ljw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxht3xjy-13j6nm.webp",
+    "hasVideo": true
    },
    {
     "name": "Cookie Tin",
     "category": "Crème Tins",
     "price": 1350,
-    "hasVideo": true,
-    "diet": {
-     "veg": false
-    }
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhtr70x-61nzko.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhtr70x-vtnjvg.webp",
+    "hasVideo": true
    },
    {
     "name": "Brookie Tin",
     "category": "Crème Tins",
     "price": 1550,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt24whf-049pwc.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mwt24whf-mo6kt4.webp",
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhtucjn-lr7e5d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhtucjn-nv5vwm.webp",
     "hasVideo": true,
     "diet": {
      "veg": false
@@ -201,57 +275,90 @@
    {
     "name": "Belgian Chocolate Chip Dry Cake",
     "category": "Crème Bakes - Dry Cakes",
-    "price": 1000
+    "price": 1000,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhty6r6-s3bbln.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhty6r6-prz7br.webp"
    },
    {
     "name": "Walnut Almond Dry Cake",
     "category": "Crème Bakes - Dry Cakes",
-    "price": 1100
+    "price": 1100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhtyze8-krgvf8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhtyze8-hg1tok.webp"
    },
    {
     "name": "Brownies - Box of 4",
     "category": "Crème Bakes - Brownies",
-    "price": 800
+    "price": 800,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhtzlfh-qqoi37.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhtzlfh-j03ug4.webp",
+    "diet": {
+     "veg": false
+    }
    },
    {
     "name": "Brownies - Box of 9",
     "category": "Crème Bakes - Brownies",
-    "price": 1500
+    "price": 1500,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhu0n4w-8hq99a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhu0n4w-1roiyy.webp"
    },
    {
     "name": "Cookie",
     "category": "Scoopable Cookies",
-    "price": 600
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhu1boh-zlwi09.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhu1boh-iyho4q.webp"
    },
    {
     "name": "Brookie",
     "category": "Scoopable Cookies",
-    "price": 650
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhu1y4l-l7bb9r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhu1y4l-hbhevv.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
    },
    {
     "name": "Molten Brownie",
     "category": "Scoopable Cookies",
-    "price": 550
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhudf67-0gbllb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhudf67-m1rbh3.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
    },
    {
     "name": "Vanilla",
     "category": "Soft Serve Ice Cream",
-    "price": 120
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhughci-rro2zv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhughci-4y4s2b.webp"
    },
    {
     "name": "Latte",
     "category": "Soft Serve Ice Cream",
-    "price": 130
+    "price": 130,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuho2t-4oqm5b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuho2t-bx6s3q.webp"
    },
    {
     "name": "Espresso",
     "category": "Soft Serve Ice Cream",
-    "price": 140
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuidg4-k7yvdu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuidg4-vf7tqh.webp"
    },
    {
     "name": "Waffle Cone Upgrade",
     "category": "Soft Serve Ice Cream - Add-ons",
-    "price": 30
+    "price": 30,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuj2rt-lmpk0d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/creme-patisserie/photos/mxhuj2rt-qtatsu.webp"
    }
   ]
  }

@@ -1,0 +1,710 @@
+{
+ "slug": "cake-desire",
+ "updated_at": "2026-12-10T22:14:59.864+00:00",
+ "data": {
+  "name": "Cake Desire",
+  "tagline": "Cakes · pastries · desserts · Gurgaon",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/brand/mxi47no7-fe5zcv.webp",
+  "currency": "INR",
+  "footerNote": "Cake Desire, Gurgaon (DLF Phase 3 and other outlets). Orders and custom cakes: +91 88000 27552. Prices include taxes as listed.",
+  "links": {
+   "instagram": "https://www.instagram.com/cakedesireofficial/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Premium Cakes",
+    "match": "Premium Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Cakes",
+    "match": "Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Cheesecakes",
+    "match": "Cheesecakes"
+   },
+   {
+    "type": "category",
+    "label": "Tea Time Cakes",
+    "match": "Tea Time Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Pastry",
+    "match": "Pastry"
+   },
+   {
+    "type": "category",
+    "label": "Mousse Cup",
+    "match": "Mousse Cup"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Snacks",
+    "match": "Snacks"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Arabian Nuts",
+    "description": "Mixed premium nuts and honeyed cream layered in sponge, inspired by Arabian sweets.",
+    "category": "Premium Cakes",
+    "price": 818,
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 818
+     },
+     {
+      "label": "1 Kg",
+      "price": 1542
+     }
+    ]
+   },
+   {
+    "name": "Belgium Chocolate Cake",
+    "description": "Intense Belgian chocolate ganache and moist sponge, pure, smooth and sophisticated chocolate luxury.",
+    "category": "Premium Cakes",
+    "price": 780,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi438c5-iihhzm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43g1z-fa1v76.webp"
+   },
+   {
+    "name": "Bounty Chocolate",
+    "description": "Coconut cream and chocolate ganache in soft sponge, tropical and luxuriously indulgent.",
+    "category": "Premium Cakes",
+    "price": 723,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi438ca-i0uooc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43gy9-kyjgia.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 723
+     },
+     {
+      "label": "1 Kg",
+      "price": 1294
+     }
+    ]
+   },
+   {
+    "name": "Choco Hazelnut",
+    "description": "Chocolate sponge with silky hazelnut cream and toasted nuts, rich and delightfully nutty.",
+    "category": "Premium Cakes",
+    "price": 723,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi438by-j4bs1d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43f0n-5aogzi.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 723
+     },
+     {
+      "label": "1 Kg",
+      "price": 1294
+     }
+    ]
+   },
+   {
+    "name": "Choco Orange",
+    "description": "Dark chocolate and zesty orange cream layered together, bright, bold and beautifully balanced.",
+    "category": "Premium Cakes",
+    "price": 723,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43iiq-epalam.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43osz-knri2u.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 723
+     },
+     {
+      "label": "1 Kg",
+      "price": 1294
+     }
+    ]
+   },
+   {
+    "name": "Choco Snicker Cake",
+    "description": "Caramel, peanuts and chocolate layered in soft sponge, inspired by the beloved candy bar.",
+    "category": "Premium Cakes",
+    "price": 723,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43iim-m4zhn2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43olo-z2vl2v.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 723
+     },
+     {
+      "label": "1 Kg",
+      "price": 1294
+     }
+    ]
+   },
+   {
+    "name": "Choco Walnut Brownie",
+    "description": "Fudgy brownie layers with crunchy walnuts and glossy chocolate ganache, wonderfully rich.",
+    "category": "Premium Cakes",
+    "price": 818,
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 818
+     },
+     {
+      "label": "1 Kg",
+      "price": 1542
+     }
+    ]
+   },
+   {
+    "name": "Chocolate Mousse",
+    "description": "Airy, velvety chocolate mousse over rich sponge, smooth, light and irresistibly chocolaty.",
+    "category": "Premium Cakes",
+    "price": 780,
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 780
+     },
+     {
+      "label": "1 Kg",
+      "price": 1390
+     }
+    ]
+   },
+   {
+    "name": "Chocolate Truffle (heart Shape)",
+    "description": "Heart-shaped dark chocolate truffle cake with silky ganache, perfect for romantic gestures.",
+    "category": "Premium Cakes",
+    "price": 723,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43q5q-avxt8e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi4417f-6uqqb9.webp"
+   },
+   {
+    "name": "Dairy Milk",
+    "description": "Creamy Dairy Milk chocolate frosting and shavings over soft sponge, nostalgic and sweet.",
+    "category": "Premium Cakes",
+    "price": 780,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43q5s-75b24x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44228-c9x4t3.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 780
+     },
+     {
+      "label": "1 Kg",
+      "price": 1390
+     }
+    ]
+   },
+   {
+    "name": "Dubais Kunafa",
+    "description": "Crisp kataifi, pistachio cream and silky chocolate in a trending Dubai-inspired indulgence.",
+    "category": "Premium Cakes",
+    "price": 818,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43q5n-35eghk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi441ja-8xzt0x.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 818
+     },
+     {
+      "label": "1 Kg",
+      "price": 1542
+     }
+    ]
+   },
+   {
+    "name": "Pineapple Cake",
+    "description": "Premium pineapple cream and glazed fruit layered in sponge, tropical and elegantly refreshing.",
+    "category": "Premium Cakes",
+    "price": 685,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi43q5o-0ewktg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi440k7-iqa5xd.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 685
+     },
+     {
+      "label": "1 Kg",
+      "price": 1199
+     }
+    ]
+   },
+   {
+    "name": "Ferrero Rocher",
+    "description": "Hazelnut chocolate cream and golden praline crunch, crowned with luxurious Ferrero Rocher pralines.",
+    "category": "Premium Cakes",
+    "price": 818,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi443rj-nv2suv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44eou-xpytng.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 818
+     },
+     {
+      "label": "1 Kg",
+      "price": 1542
+     }
+    ]
+   },
+   {
+    "name": "Fruit & Nut",
+    "description": "Soft sponge with candied fruits and crunchy nuts, a festive, richly textured classic.",
+    "category": "Premium Cakes",
+    "price": 780,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi443rl-yle3nn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44edn-2wrj6g.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 780
+     },
+     {
+      "label": "1 Kg",
+      "price": 1390
+     }
+    ]
+   },
+   {
+    "name": "Kitkat Cake",
+    "description": "Chocolate cake wrapped in crisp KitKat fingers with smooth cream, delightfully crunchy.",
+    "category": "Premium Cakes",
+    "price": 723,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi443rh-od7v0x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44e61-e2k0pb.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 723
+     },
+     {
+      "label": "1 Kg",
+      "price": 1294
+     }
+    ]
+   },
+   {
+    "name": "Milk Chocolate",
+    "description": "Silky milk chocolate cream over tender sponge, gently sweet, smooth and comforting.",
+    "category": "Premium Cakes",
+    "price": 723,
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 723
+     },
+     {
+      "label": "1 Kg",
+      "price": 1294
+     }
+    ]
+   },
+   {
+    "name": "Opera",
+    "description": "Coffee-soaked sponge layers with chocolate ganache and buttercream, refined French patisserie elegance.",
+    "category": "Premium Cakes",
+    "price": 780,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44g91-iroif4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44p9i-x0n2x6.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 780
+     },
+     {
+      "label": "1 Kg",
+      "price": 1390
+     }
+    ]
+   },
+   {
+    "name": "Tiramisu",
+    "description": "Coffee-kissed sponge with mascarpone-style cream and cocoa dusting, a classic Italian indulgence.",
+    "category": "Premium Cakes",
+    "price": 780,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44g93-e34a5d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44pi0-8nkgik.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 780
+     },
+     {
+      "label": "1 Kg",
+      "price": 1390
+     }
+    ]
+   },
+   {
+    "name": "Triple Mouse",
+    "description": "Three silky chocolate mousse layers, dark, milk and white, in one decadent cake.",
+    "category": "Premium Cakes",
+    "price": 818,
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 818
+     },
+     {
+      "label": "1 Kg",
+      "price": 1542
+     }
+    ]
+   },
+   {
+    "name": "Butterscotch Cake",
+    "description": "Golden sponge with buttery caramel cream and crunchy butterscotch praline for lasting indulgence.",
+    "category": "Cakes",
+    "price": 532,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44g95-x6jac0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44ooj-3r9alf.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 532
+     },
+     {
+      "label": "1 Kg",
+      "price": 970
+     }
+    ]
+   },
+   {
+    "name": "Choco Cactus Cake",
+    "description": "Chocolate sponge with crunchy praline pieces and silky cream, uniquely textured and indulgent.",
+    "category": "Cakes",
+    "price": 685,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44r00-k9d27u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi4538e-y2ili7.webp"
+   },
+   {
+    "name": "Choco Chip Cake",
+    "description": "Moist sponge studded with chocolate chips and frosted with rich, glossy chocolate cream.",
+    "category": "Cakes",
+    "price": 685,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44r01-rc8i7r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi452pz-lh7k51.webp"
+   },
+   {
+    "name": "Choco Mud Cake",
+    "description": "Dense, fudgy chocolate cake with glossy ganache, deeply rich and wonderfully decadent.",
+    "category": "Cakes",
+    "price": 1199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44r03-9dsc5t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi454gv-2jgrik.webp"
+   },
+   {
+    "name": "Choco Nutty Butty Cake",
+    "description": "Chocolate sponge with buttery nut crunch and creamy ganache, richly satisfying in every bite.",
+    "category": "Cakes",
+    "price": 685,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi44r05-vsf3hv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi454fz-vfa2ud.webp"
+   },
+   {
+    "name": "Choco Vanilla Cake",
+    "description": "Chocolate and vanilla sponge layers, balanced with smooth cream for a classic duet.",
+    "category": "Cakes",
+    "price": 628,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi4572e-l9i9gg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45hfw-ozgj8g.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 628
+     },
+     {
+      "label": "1 Kg",
+      "price": 1104
+     }
+    ]
+   },
+   {
+    "name": "Chocolate Truffle Cake",
+    "description": "Dark chocolate ganache enveloping moist sponge, intensely rich for devoted chocolate lovers.",
+    "category": "Cakes",
+    "price": 1199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45729-4ra2ru.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45drd-fdizvy.webp"
+   },
+   {
+    "name": "Coconut Cake",
+    "description": "Tender sponge with creamy coconut frosting and delicate flakes, tropical and lightly sweet.",
+    "category": "Cakes",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45722-6clapj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45f2x-lgv1yu.webp",
+    "sizes": [
+     {
+      "label": "500 G",
+      "price": 590
+     },
+     {
+      "label": "1 Kg",
+      "price": 1009
+     }
+    ]
+   },
+   {
+    "name": "German Black Forest Cake",
+    "description": "Deep chocolate sponge with cherries, whipped cream and bold dark chocolate shavings.",
+    "category": "Cakes",
+    "price": 685,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi4572f-hjhjem.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45ggq-l63lzw.webp"
+   },
+   {
+    "name": "Soft Truffle Cake",
+    "description": "Melt-in-mouth chocolate truffle cream over tender sponge, silky, smooth and irresistibly rich.",
+    "category": "Cakes",
+    "price": 685,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45ivw-fvvzvr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45rty-4kfg0z.webp"
+   },
+   {
+    "name": "Biscoff Cheese Cake",
+    "description": "Smooth cheesecake topped with caramelised Biscoff spread and crunchy cookie crumble.",
+    "category": "Cheesecakes",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45ivo-fb3rnq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45qda-djlmxc.webp"
+   },
+   {
+    "name": "Blueberry Cheesecake",
+    "description": "Velvety cheesecake crowned with glossy blueberry compote, tangy, creamy and beautifully balanced.",
+    "category": "Cheesecakes",
+    "price": 818,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45ivs-e50yji.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45r4u-kn6y8y.webp"
+   },
+   {
+    "name": "Choco Chip Tea Time",
+    "description": "Moist, tender loaf studded with chocolate chips, a comforting companion for chai.",
+    "category": "Tea Time Cakes",
+    "price": 286,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45iw8-hx207g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45sxr-1szvfo.webp"
+   },
+   {
+    "name": "Fruit N Nuts Tea Time Cake",
+    "description": "Soft loaf packed with sweet fruits and crunchy nuts, ideal for tea time.",
+    "category": "Tea Time Cakes",
+    "price": 286,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45tvr-934i1j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi465i9-qnxxyq.webp"
+   },
+   {
+    "name": "Marble Tea Time Cake",
+    "description": "Buttery loaf with swirled vanilla and chocolate, perfect alongside a hot cup of tea.",
+    "category": "Tea Time Cakes",
+    "price": 286,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45tvm-viqkp0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi464ad-bytda3.webp"
+   },
+   {
+    "name": "Biscoff Cheese Pastry",
+    "description": "Creamy cheesecake with caramelised Biscoff spread and crunchy cookie crumble topping.",
+    "category": "Pastry",
+    "price": 181,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45tve-toabby.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi462nv-tywruu.webp"
+   },
+   {
+    "name": "Black Forest Pastry",
+    "description": "Chocolate sponge, cream and cherries topped with chocolate shavings in a single slice.",
+    "category": "Pastry",
+    "price": 114,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi45tvi-w00tzp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi463ti-7eenag.webp"
+   },
+   {
+    "name": "Choco Mud Pastry",
+    "description": "Fudgy, dense chocolate pastry with glossy ganache, deeply rich and decadent.",
+    "category": "Pastry",
+    "price": 133,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi466kj-ihl1gu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46dsq-0yve50.webp"
+   },
+   {
+    "name": "Chocolate Truffle Pastry",
+    "description": "Dark ganache over moist sponge, intensely rich, smooth and satisfying for chocolate lovers.",
+    "category": "Pastry",
+    "price": 133,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi466kl-wa8xi5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46dhe-d7f99h.webp"
+   },
+   {
+    "name": "Ras Malai Pastry",
+    "description": "Cardamom-scented sponge with rasmalai cream and pistachio, an Indian favourite in pastry form.",
+    "category": "Pastry",
+    "price": 133,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi466kj-74mnzr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46dsh-0bzv89.webp"
+   },
+   {
+    "name": "Red Velvet Pastry",
+    "description": "Crimson sponge with tangy cream cheese frosting, a luxurious velvety slice.",
+    "category": "Pastry",
+    "price": 133,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi466ko-734k8u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46e97-hm8w0i.webp"
+   },
+   {
+    "name": "Soft Truffle Pastry",
+    "description": "Melt-in-mouth chocolate truffle cream on tender sponge, smooth, silky and indulgent.",
+    "category": "Pastry",
+    "price": 133,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46fdg-q96kh5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46oju-397y6v.webp"
+   },
+   {
+    "name": "Biscoff Bliss Cup",
+    "description": "Creamy Biscoff mousse with crunchy cookie crumble, caramelised, spiced and blissfully smooth.",
+    "category": "Mousse Cup",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46fdk-nr3tfb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46pkn-k7y449.webp"
+   },
+   {
+    "name": "Masti Mango Cup",
+    "description": "Luscious mango mousse layered with fruity pulp, creamy, refreshing and full of summer.",
+    "category": "Mousse Cup",
+    "price": 151,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46fcl-mscnl6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46h98-82oll3.webp"
+   },
+   {
+    "name": "Rich Belgium Cup",
+    "description": "Silky Belgian chocolate mousse served in a cup, airy, decadent and deeply chocolatey.",
+    "category": "Mousse Cup",
+    "price": 151,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46fdh-9c321i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46pf6-f5l73t.webp"
+   },
+   {
+    "name": "Strawberry Magic Cup",
+    "description": "Light strawberry mousse with fruity swirls, creamy, dreamy and delightfully refreshing.",
+    "category": "Mousse Cup",
+    "price": 151,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46r44-ka0by7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46yrj-ho5uay.webp"
+   },
+   {
+    "name": "Triple Layer Mouse",
+    "description": "Dark, milk and white chocolate mousse layered in a cup, velvety and indulgent.",
+    "category": "Mousse Cup",
+    "price": 151
+   },
+   {
+    "name": "Choco Fudge Brownie",
+    "description": "Ultra-fudgy chocolate brownie with a glossy, melt-in-mouth centre, pure chocolate bliss.",
+    "category": "Desserts",
+    "price": 124,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46r3u-4kc573.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46wag-30r2fg.webp"
+   },
+   {
+    "name": "Choco Lava",
+    "description": "Warm chocolate cake with a molten centre that flows richly with every spoonful.",
+    "category": "Desserts",
+    "price": 105,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46r41-saffxi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46yos-w7dqxy.webp"
+   },
+   {
+    "name": "Cream Roll",
+    "description": "Flaky golden pastry roll filled with sweet, fluffy vanilla cream, delightfully light.",
+    "category": "Desserts",
+    "price": 94,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46zx3-c0jjpg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi477km-fjdqls.webp"
+   },
+   {
+    "name": "Lollipop",
+    "description": "Playful bite-sized sweet treat on a stick, perfect for kids' parties and gifting.",
+    "category": "Desserts",
+    "price": 75,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46zwj-emklx4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi474wa-irew39.webp"
+   },
+   {
+    "name": "Walnut Brownie",
+    "description": "Fudgy chocolate brownie loaded with crunchy walnuts, dense, rich and wonderfully chewy.",
+    "category": "Desserts",
+    "price": 124,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46zx7-u601bh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi477wd-2ig16p.webp"
+   },
+   {
+    "name": "Walnut Pie",
+    "description": "Crisp pastry crust holding sweet, caramelised walnut filling, nutty, rich and comforting.",
+    "category": "Desserts",
+    "price": 124,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi46zwr-xudm86.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi474sx-pdiozn.webp"
+   },
+   {
+    "name": "Cheese Garlic Hot Dog",
+    "description": "Soft hot dog bun with garlicky melted cheese, warm, gooey and wonderfully flavourful.",
+    "category": "Snacks",
+    "price": 123,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi4794h-21l9rn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47bgt-4z174d.webp"
+   },
+   {
+    "name": "Coleslaw Sandwich",
+    "description": "Crunchy cabbage and carrot in creamy dressing between soft bread, fresh and satisfying.",
+    "category": "Snacks",
+    "price": 48,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi4794p-3l60mu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47ehw-04e639.webp"
+   },
+   {
+    "name": "Grilled Paneer Tikka Sandwich",
+    "description": "Smoky paneer tikka and veggies pressed between toasted bread, hearty, spicy and satisfying.",
+    "category": "Snacks",
+    "price": 123,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47950-2w4c7o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47fng-qz6arw.webp"
+   },
+   {
+    "name": "Mini Pizza",
+    "description": "Bite-sized pizza with tangy sauce, melted cheese and veggies, perfect for quick cravings.",
+    "category": "Snacks",
+    "price": 123,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi4794z-31n2hz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47g2v-eekba4.webp"
+   },
+   {
+    "name": "Paneer Kulcha",
+    "description": "Soft, fluffy kulcha stuffed with spiced paneer, warm, savoury and deeply satisfying.",
+    "category": "Snacks",
+    "price": 95,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47ha9-fjx85a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47lwq-nlwp28.webp"
+   },
+   {
+    "name": "Veg Cheese Burger",
+    "description": "Crisp veggie patty with melted cheese in a soft bun, hearty and delicious.",
+    "category": "Snacks",
+    "price": 105,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47hab-n0r9gr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxi47mcr-7ogn1i.webp"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2355 @@
+{
+ "slug": "tu-casa",
+ "updated_at": "2026-12-10T22:11:16.121+00:00",
+ "data": {
+  "name": "Tu Casa Kitchen & Bar",
+  "tagline": "Kitchen & bar · Rajouri Garden",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/brand/mxi42rsb-794d8t.webp",
+  "currency": "INR",
+  "footerNote": "Shivaji Place, Rajouri Garden, New Delhi. Open daily, 12 noon to midnight. Reservations and party hall: +91 97979 79729. Prices exclude GST.",
+  "links": {
+   "instagram": "https://www.instagram.com/tucasakitchenandbarbydhaba/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Sushi",
+    "match": "Sushi"
+   },
+   {
+    "type": "category",
+    "label": "Bao",
+    "match": "Bao"
+   },
+   {
+    "type": "category",
+    "label": "Dimsums",
+    "match": "Dimsums"
+   },
+   {
+    "type": "category",
+    "label": "Pasta Veg",
+    "match": "Pasta Veg"
+   },
+   {
+    "type": "category",
+    "label": "Pasta Non Veg",
+    "match": "Pasta Non Veg"
+   },
+   {
+    "type": "category",
+    "label": "Veg Pizzas And More",
+    "match": "Veg Pizzas And More"
+   },
+   {
+    "type": "category",
+    "label": "Non-veg Pizzas And More",
+    "match": "Non-veg Pizzas And More"
+   },
+   {
+    "type": "category",
+    "label": "Global Cuisines",
+    "match": "Global Cuisines"
+   },
+   {
+    "type": "category",
+    "label": "Oven-baked Garlic Bread & Bruschettas",
+    "match": "Oven-baked Garlic Bread & Bruschettas"
+   },
+   {
+    "type": "category",
+    "label": "Veg Chinese Starter",
+    "match": "Veg Chinese Starter"
+   },
+   {
+    "type": "category",
+    "label": "Non-veg Chinese Starter",
+    "match": "Non-veg Chinese Starter"
+   },
+   {
+    "type": "category",
+    "label": "Veg Tandoor Starters",
+    "match": "Veg Tandoor Starters"
+   },
+   {
+    "type": "category",
+    "label": "Non-veg Tandoor Starters",
+    "match": "Non-veg Tandoor Starters"
+   },
+   {
+    "type": "category",
+    "label": "Veg Indian Main Course",
+    "match": "Veg Indian Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Non-veg Indian Main Course",
+    "match": "Non-veg Indian Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Veg Chinese Main Course",
+    "match": "Veg Chinese Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Non-veg Chinese Main Course",
+    "match": "Non-veg Chinese Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Veg Soup",
+    "match": "Veg Soup"
+   },
+   {
+    "type": "category",
+    "label": "Non-veg Soups",
+    "match": "Non-veg Soups"
+   },
+   {
+    "type": "category",
+    "label": "Rice & Noodles",
+    "match": "Rice & Noodles"
+   },
+   {
+    "type": "category",
+    "label": "Rice",
+    "match": "Rice"
+   },
+   {
+    "type": "category",
+    "label": "Salad & Raita",
+    "match": "Salad & Raita"
+   },
+   {
+    "type": "category",
+    "label": "Breads",
+    "match": "Breads"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Non Alcoholic Beverages",
+    "match": "Non Alcoholic Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Shakes & Brew",
+    "match": "Shakes & Brew"
+   },
+   {
+    "type": "category",
+    "label": "Tu Casa Coolers",
+    "match": "Tu Casa Coolers"
+   },
+   {
+    "type": "category",
+    "label": "OPEN Item.",
+    "match": "OPEN Item."
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Veg Asparagus Tempura Avocado",
+    "description": "Crunchy tempura asparagus, creamy avocado, and sushi rice rolled into one golden, flavorful bite — crisp, smooth, and oh-so-satisfying. (8 pcs. )",
+    "category": "Sushi",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3bprl-lvdnq1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3bu63-i3olf1.webp"
+   },
+   {
+    "name": "Veg Crispy Shimeji Mushroom Sushi",
+    "description": "Delicate shimeji mushrooms, crisped to perfection, paired with seasoned rice — earthy, crunchy, and deeply delicious in every bite (8 pcs. )",
+    "category": "Sushi",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3bpt4-op7ukl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3c0ds-c9eptq.webp"
+   },
+   {
+    "name": "Veg California Sushi",
+    "description": "Fresh avocado, crisp veggies, and seasoned rice rolled to perfection — our Veg California Sushi is a bite of pure bliss. (8 pcs. )",
+    "category": "Sushi",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3bpsx-bvo79d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3c0m7-9snjg9.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Prawn Tempura Sushi",
+    "description": "Juicy prawns in light, golden tempura wrapped with sushi rice — crispy, tender, and bursting with flavor in every bite (8 pcs. )",
+    "category": "Sushi",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3bpsk-vq97bc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3bw8d-x54y0d.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Teriyaki Sushi",
+    "description": "Sweet and savory teriyaki chicken rolled with sushi rice — tender, glazed, and packed with bold flavor in every bite (8 pcs. )",
+    "category": "Sushi",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3crpo-074071.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3cxoq-a3pa67.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dragon Chicken Sushi",
+    "description": "Spicy, saucy dragon chicken meets cool sushi rice — fiery flavor wrapped in every bold, irresistible bite. (8 pcs. )",
+    "category": "Sushi",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3crps-xzfi0l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d090-8s89mq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Asparagus Tempura Bao",
+    "description": "Light, crispy asparagus tempura wrapped in a fluffy bao — fresh, crunchy, and full of delicate flavor in every bite.",
+    "category": "Bao",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3crq3-y5do2u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d0bw-npa2vc.webp"
+   },
+   {
+    "name": "Chilli Shimeji Mushroom Bao",
+    "description": "Fiery chilli shimeji mushrooms, stir-fried to perfection, nestled in a soft bao — bold, saucy, and bursting with umami.",
+    "category": "Bao",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3croo-0yrqu3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3cv5s-j3b86c.webp"
+   },
+   {
+    "name": "Crunchy Chicken Bao",
+    "description": "Juicy, crispy chicken tucked in a soft bao bun — bold, golden, and packed with flavor in every bite.",
+    "category": "Bao",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d31c-jb1alb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d66m-68kswe.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Crunchy Tofu Bao",
+    "description": "Golden crunchy tofu, fresh slaw, and tangy sauce tucked in a soft, pillowy bao — every bite is a perfect balance of crisp and cloud.",
+    "category": "Bao",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d32k-fv8eri.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d9bw-cmfj5f.webp"
+   },
+   {
+    "name": "Sweet Chilli Chicken Bao",
+    "description": "Tender chicken glazed in sweet chilli sauce, wrapped in a pillowy bao — the perfect hit of sweet, spicy, and juicy.",
+    "category": "Bao",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d31f-wrrdx7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d7b4-807bil.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Chives & Water Chesenut Dimsum",
+    "category": "Dimsums",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3d32v-hplwf2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3db6a-v7whg7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Oil Chicken Dimsum",
+    "category": "Dimsums",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dcio-1k1qqy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dfu0-9psv0o.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Dim Sum",
+    "description": "Soft, juicy chicken wrapped in delicate dimsum — simple, flavorful, and always satisfying. (5 pcs. )",
+    "category": "Dimsums",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dcif-zot2id.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ddyl-qc6upw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Veg Dim Sums",
+    "description": "Steamed to perfection, our classic veg dimsum is filled with fresh, flavorful veggies — light, juicy, and comforting in every bite. (5 pcs. )",
+    "category": "Dimsums",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dcj6-o0i1b6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dgr3-6kzfyd.webp"
+   },
+   {
+    "name": "Mushroom Truffle Oil Dim Sum",
+    "description": "Delicate mushrooms infused with aromatic truffle oil, wrapped in a soft dimsum shell — rich, earthy, and elegantly indulgent. (5 pcs. )",
+    "category": "Dimsums",
+    "price": 625
+   },
+   {
+    "name": "Prawns Hargao Water Chestnut Dimsum",
+    "category": "Dimsums",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dicv-fnc4lm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dqld-sc4sm0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Style Chicken Dim Sum",
+    "description": "Delicate dumplings filled with juicy chicken, infused with Thai herbs and spices—steamed to perfection with a burst of zesty, aromatic flavor in every bite. ” (5 pcs. )",
+    "category": "Dimsums",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3didf-ckpk4n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dtqp-ebexqh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Broccoli Cheese Lotus Stem Water Chesnut Dimsum",
+    "category": "Dimsums",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dicz-kmjyk2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dqjk-cf90v7.webp"
+   },
+   {
+    "name": "Veg Gluten Free Crystal Dimsum",
+    "category": "Dimsums",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dic2-dwmuac.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3donl-mcx4c4.webp"
+   },
+   {
+    "name": "Veg Wild Mushroom Shitake Dimsum",
+    "category": "Dimsums",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3duxd-2pmzhr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3dx16-7g6mld.webp"
+   },
+   {
+    "name": "Penne Veg Aglio Olio",
+    "description": "“Simple, garlicky, and perfectly herbed — our penne aglio olio is light, fresh, and full of Italian soul. ”",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3duxs-v8ai9o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3e1f5-oojooe.webp"
+   },
+   {
+    "name": "Penne Veg Arrabiata Pasta",
+    "description": "Spicy tomato goodness with a kick — our penne arrabiata is bold, tangy, and full of flavor. ”",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3duxw-7mi78s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3e2qf-g79d7q.webp"
+   },
+   {
+    "name": "Penne Veg Mix Sauce",
+    "description": "“A perfect blend of creamy and tangy — this penne in mix sauce brings the best of both worlds in every bite. ”",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3duyl-mgwid9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3e3bx-bu7w5c.webp"
+   },
+   {
+    "name": "Spaghetti Veg Alfredo",
+    "description": "“Silky Alfredo sauce clings to every strand — creamy, cheesy, and pure comfort on a plate.",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3e59y-y5u9yf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3edaa-g8r6a9.webp"
+   },
+   {
+    "name": "Spaghetti Veg Mix Sauce Pasta",
+    "description": "“Half creamy, half tangy — full flavor. This mix sauce spaghetti blends the best in every bite. ”",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3e599-jwv3on.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ee13-8lffsn.webp"
+   },
+   {
+    "name": "Spaghetti Veg Aglio Olio Pasta",
+    "description": "“Garlic, chili, and herbs tossed through al dente spaghetti — light, fresh, and Italian at heart. ”",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3e59f-vjyvdm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3efqh-mymg3y.webp"
+   },
+   {
+    "name": "Veg Alfredo Penne Pasta",
+    "description": "“Rich, creamy Alfredo sauce coats every penne — smooth, cheesy, and comfort in a bowl. ”",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3e5ah-l9x0tx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3eh9p-uu9o4b.webp"
+   },
+   {
+    "name": "Veg Pesto Penne Pasta",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3eilk-blvrfu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3er1y-xhmpe2.webp"
+   },
+   {
+    "name": "Veg Pesto Spaghetti Pasta",
+    "category": "Pasta Veg",
+    "price": 515,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3eim8-shvbeo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3erhn-uwkv4y.webp"
+   },
+   {
+    "name": "Non Veg Pesto Penne Pasta",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3eil4-4p1ct1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3enr4-nki4qv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non Veg Pesto Spghetti Pasta",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3eimc-rmrgs7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3eq7i-eggyco.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Penne Non Veg Alfredo Pasta",
+    "description": "“Juicy chicken in a rich, creamy Alfredo sauce — every penne bite is pure indulgence. ”",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3etek-tp1p9c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3f1dz-tk1uq1.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Penne Non Veg Arrabiata Pasta",
+    "description": "“Tender chicken meets spicy arrabiata — bold, fiery, and packed with flavor. ”",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3etfe-b1giok.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3f1bs-t7ti5y.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Penne Non Veg Mix Sauce Pasta",
+    "description": "“Grilled chicken tossed in creamy-tangy mix sauce — hearty, balanced, and delicious. ”",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3etf6-46got1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ezz8-l5mizu.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spghetti Non Veg Pasta Choice Of Sauce",
+    "description": "“Garlic, chili, and juicy chicken tossed through spaghetti — light, fiery, and full of soul. ”",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spghetti Non Veg Pasta Alfredo",
+    "description": "“Smooth Alfredo and tender chicken wrapped around every strand — rich, creamy, and satisfying. ”",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3f35q-so6li5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fbb8-yjj0a6.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spghetti Non Veg Pasta Arrabiata",
+    "description": "“Spicy tomato sauce with chicken chunks — every twirl brings bold, zesty flavor. ”",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3f35v-e3ncv0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fdi3-ecamss.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spghetti Non Veg Pasta Mix Sauce",
+    "description": "“Spaghetti coated in creamy and tangy sauce with grilled chicken — the best of both worlds. ”",
+    "category": "Pasta Non Veg",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3f361-8r3cp2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3feam-crilmj.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Marghreita Pizza",
+    "description": "“Simple, timeless, and delicious — melty mozzarella, fresh basil, and rich tomato sauce on a crisp crust. ”",
+    "category": "Veg Pizzas And More",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3f34z-iu8qs6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fb5m-a4qi37.webp"
+   },
+   {
+    "name": "Corn & Mushroom Pizza",
+    "description": "“Smoky paneer, creamy makhani sauce, and Indian spices — a fusion slice loaded with bold desi flavor. ”",
+    "category": "Veg Pizzas And More",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fgd9-f17mop.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fv5m-8gq2fr.webp"
+   },
+   {
+    "name": "Fresh Green Gardenia Pizza",
+    "description": "“A burst of farm-fresh veggies on every slice — crunchy, colorful, and full of garden goodness",
+    "category": "Veg Pizzas And More",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fgca-i8fu1l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fq4x-v09cd7.webp"
+   },
+   {
+    "name": "Spicy Paneer Makhani Pizza",
+    "description": "“Sweet corn and earthy mushrooms over gooey cheese — comforting, flavorful, and irresistibly cheesy. ”",
+    "category": "Veg Pizzas And More",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fgcc-gq2jv5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fplf-l7rq0y.webp"
+   },
+   {
+    "name": "Veg Pesto Pizza",
+    "description": "“A crisp crust, creamy mozzarella, and vibrant basil pesto come together in every bite. Topped with cherry tomatoes and fresh herbs—it’s green, cheesy perfection. ”",
+    "category": "Veg Pizzas And More",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fgdd-z5sulv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fvh2-vt79ek.webp"
+   },
+   {
+    "name": "Bbq Chicken Pizza",
+    "description": "“Smoky BBQ chicken, tangy sauce, and gooey cheese — sweet, savory, and satisfyingly saucy. ”",
+    "category": "Non-veg Pizzas And More",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fxrs-t9lfp6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3gacr-jt8g8k.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Pizza",
+    "description": "“Char-grilled chicken tikka, vibrant spices, and melted cheese — every slice is a flavor bomb.",
+    "category": "Non-veg Pizzas And More",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fxt5-wzwvyg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3glyc-f2jmqh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Chicken Pizza",
+    "description": "Smoky, juicy chicken over molten cheese and a golden crust—every bite hits with bold, fiery flavor and a hint of charred perfection.",
+    "category": "Non-veg Pizzas And More",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fxt2-w59goo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3gljp-qpfjg3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Special Butter Chicken Pizza",
+    "description": "“Rich, creamy butter chicken meets cheesy pizza — a fusion favorite with bold Indian flair. ”",
+    "category": "Non-veg Pizzas And More",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3fxsz-rtd6rc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3gegr-vyxdms.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Chicken Peri-peri Pizza",
+    "description": "“Bold peri peri chicken, melty cheese, and a spicy kick in every slice — fiery and full of flavor. ”",
+    "category": "Non-veg Pizzas And More",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3gof3-2a4sev.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3gzt4-y27aps.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cheesy Fries",
+    "category": "Global Cuisines",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3goe1-4vvyin.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3gxg3-x18ts8.webp"
+   },
+   {
+    "name": "Chicken Wings With Bbq [8 Wings]",
+    "description": "Chicken Wings With A Peri-Peri Or Bin Marinade Tried, Nice And Crispy",
+    "category": "Global Cuisines",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3goeg-1puhl0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3h06q-qf8ca3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Bruchetta",
+    "category": "Global Cuisines",
+    "price": 395
+   },
+   {
+    "name": "Peri Peri Fries",
+    "category": "Global Cuisines",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3h39y-hjfqr4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3haxe-pneynx.webp"
+   },
+   {
+    "name": "Truffle Fries",
+    "category": "Global Cuisines",
+    "price": 550
+   },
+   {
+    "name": "Classic Fries",
+    "category": "Global Cuisines",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3h3au-kk2g58.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3haly-0locyf.webp",
+    "sizes": [
+     {
+      "label": "Classic Salted",
+      "price": 350
+     },
+     {
+      "label": "Cheese",
+      "price": 450
+     },
+     {
+      "label": "Peri-peri",
+      "price": 450
+     }
+    ]
+   },
+   {
+    "name": "Exotic Grilled Veggies",
+    "description": "“A colorful medley of seasonal veggies, lightly grilled and perfectly seasoned — fresh, smoky, and full of flavor. ”",
+    "category": "Global Cuisines",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3h3b4-rk1264.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3hbtd-rp8nhc.webp"
+   },
+   {
+    "name": "Veg Loaded Nacho's",
+    "description": "“Crispy nachos stacked with cheese, jalapeños, beans, and fresh toppings — crunchy, cheesy, and fully loaded. ”",
+    "category": "Global Cuisines",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3he5q-kd5fip.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ht38-b4xp0m.webp"
+   },
+   {
+    "name": "Pita Bread With Hummus",
+    "description": "“Warm, fluffy pita served with creamy, smooth hummus — simple, fresh, and full of Middle Eastern flavor. ”",
+    "category": "Global Cuisines",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3he4u-gtdi4w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3hkcw-zk9r6t.webp"
+   },
+   {
+    "name": "Chicken Wings With Choice Of Sauce [8 Wings]",
+    "description": "“Juicy, crispy wings tossed in your choice of sauce — spicy, tangy, or smoky, just the way you like it. ”",
+    "category": "Global Cuisines",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3he4x-rd4gvx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3hpsx-ov08r9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Fish With Grilled Vegetables, Mashed Potato & Choice Of Sauce",
+    "description": "“Perfectly grilled fish served with buttery mash, sautéed veggies, and your choice of rich, flavorful sauce — a wholesome, elegant plate. ”",
+    "category": "Global Cuisines",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3he5x-agvrp9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3htxl-49nlal.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Loaded Chicken Nacho's",
+    "description": "“Nachos piled high with spicy chicken, melted cheese, and zesty toppings — a bold, meaty bite in every crunch. ”",
+    "category": "Global Cuisines",
+    "price": 475,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish N Chips",
+    "description": "Golden-fried fish, crispy chips, and tartar on the side — a timeless classic done right.",
+    "category": "Global Cuisines",
+    "price": 845,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3hvy7-wug9qx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3i6gj-8z8svy.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Avocado Bruschetta",
+    "description": "“Creamy avocado mash over crunchy toast, finished with lime, herbs, and a hint of chili—light, fresh, and full of flair. ”",
+    "category": "Oven-baked Garlic Bread & Bruschettas",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3hvy1-uh2if8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3i3z0-ug5e61.webp"
+   },
+   {
+    "name": "Cheese Garlic Bread ( 5pcs.)",
+    "description": "“Golden-baked bread loaded with garlic butter and melted cheese—gooey, crispy, and straight-up comfort. ”",
+    "category": "Oven-baked Garlic Bread & Bruschettas",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3hvxn-i3jhup.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3i2g6-57yq9h.webp"
+   },
+   {
+    "name": "Chicken Bruschetta",
+    "description": "Juicy chicken chunks on toasted bread with herbs, garlic, and a hint of spice—flavor-packed and satisfying. ”",
+    "category": "Oven-baked Garlic Bread & Bruschettas",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3i88n-pdckip.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ijqe-ssa2g1.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Garlic Bread",
+    "description": "“Toasted to perfection with buttery garlic spread—aromatic, crunchy, and irresistibly simple. ”",
+    "category": "Oven-baked Garlic Bread & Bruschettas",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3i889-xijhj2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3iqf0-7w0sv9.webp"
+   },
+   {
+    "name": "Tomato Bruchetta [4 Pieces]",
+    "description": "“Crispy toasted baguette topped with fresh tomato, basil, and a drizzle of olive oil—simple, classic, and bursting with freshness. ”",
+    "category": "Oven-baked Garlic Bread & Bruschettas",
+    "price": 395
+   },
+   {
+    "name": "Veg Bruschetta",
+    "description": "“Toasted bread topped with a medley of seasoned veggies and herbs—fresh, colorful, and full of crunch. ”",
+    "category": "Oven-baked Garlic Bread & Bruschettas",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3i88z-8rrus5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3imdc-l6sahd.webp"
+   },
+   {
+    "name": "Chilli Paneer Dry",
+    "description": "“Soft paneer tossed in a spicy, tangy chili sauce — bold, saucy, and irresistible. ”",
+    "category": "Veg Chinese Starter",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3it2g-hesf1t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3j7pl-vc8gc4.webp"
+   },
+   {
+    "name": "Beijing Chilli Cottage Cheese",
+    "category": "Veg Chinese Starter",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3it2h-hrnt4a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3j78z-w23vhf.webp"
+   },
+   {
+    "name": "Chilli Mushroom Dry",
+    "description": "“Juicy mushrooms stir-fried in chili garlic sauce — hot, tangy, and packed with umami. ”",
+    "category": "Veg Chinese Starter",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3it1x-59quac.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3izfs-qzykk1.webp"
+   },
+   {
+    "name": "Chilli Potato",
+    "description": "“Potato fingers tossed in hot garlic chili sauce — spicy, crisp, and full of street-style flavor. ”",
+    "category": "Veg Chinese Starter",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3it3a-s7dwfm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3j7ag-a9p11w.webp"
+   },
+   {
+    "name": "Corn Salt N Pepper",
+    "description": "“Crispy corn kernels stir-fried with chili, garlic, and pepper — crunchy, spicy, and addictive. ”",
+    "category": "Veg Chinese Starter",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3jank-rpfk3u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3juzw-a4w8xc.webp"
+   },
+   {
+    "name": "Crispy Honey Chilli Potato",
+    "description": "“Golden potato sticks tossed in sweet chili sauce — crispy, sticky, and full of sweet-heat magic. ”",
+    "category": "Veg Chinese Starter",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3jand-tlpkbe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3jm9h-r9nhcs.webp"
+   },
+   {
+    "name": "Crunchy Corn & Chestnuts",
+    "description": "“A mix of crispy corn and crunchy chestnuts — fiery, crunchy, and full of texture. ”",
+    "category": "Veg Chinese Starter",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3jaoe-u1f08h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3jujk-f55xg2.webp"
+   },
+   {
+    "name": "Sticky Rice",
+    "category": "Veg Chinese Starter",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3jaob-rhl2uc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3juuj-e8zr7x.webp"
+   },
+   {
+    "name": "Sweet Chilli Water Chestnut",
+    "description": "“Crunchy water chestnuts glazed in a sweet chili sauce — juicy, crisp, and full of contrast. ”",
+    "category": "Veg Chinese Starter",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3k0gy-vm41a5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ko89-2lx3vb.webp"
+   },
+   {
+    "name": "Veg Cigar Roll",
+    "description": "“Thin, crisp rolls stuffed with spiced veggies — sleek, crunchy, and full of flavor. ”",
+    "category": "Veg Chinese Starter",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3k0fu-n9knar.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3kc2u-j4ply6.webp"
+   },
+   {
+    "name": "Veg Manchurian Dry",
+    "description": "“Crispy veggie balls in a zesty garlic-soy glaze — fiery, saucy, and full of Indo-Chinese flair. ”",
+    "category": "Veg Chinese Starter",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3k0fa-owoq6v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3kby2-8nqr9g.webp"
+   },
+   {
+    "name": "Veg Salt N Pepper",
+    "description": "“Fresh veggies tossed with garlic, chili, and cracked pepper — simple, spicy, and packed with flavor. ”",
+    "category": "Veg Chinese Starter",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3k0gd-i4sn33.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3khf2-eccaoh.webp"
+   },
+   {
+    "name": "Veg.spring Rolls",
+    "description": "“Golden-fried rolls packed with crunchy veggies — classic, crisp, and always a crowd-pleaser. ”",
+    "category": "Veg Chinese Starter",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3kqr6-znzjfj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3l555-eu68ac.webp"
+   },
+   {
+    "name": "Chilli Chicken Dry",
+    "description": "A Popular Recipe From The Indian Chinese Cuisine",
+    "category": "Non-veg Chinese Starter",
+    "price": 595,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Beijing Chilli Chicken",
+    "description": "“Crispy chicken bites in a smoky, spicy Beijing-style sauce—bold, tangy, and loaded with attitude. ”",
+    "category": "Non-veg Chinese Starter",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3kqqh-1mtz2e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3kw5q-muuoa7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Lollypop",
+    "description": "“Classic Indo-Chinese starter—drumettes fried till golden, tossed in a spicy sauce, and served with swagger. ”",
+    "category": "Non-veg Chinese Starter",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3kqs5-lwojl9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3l69o-9ksjau.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Salt &pepper",
+    "description": "Chicken Morsels & Veggies Dipped In A Creamy Batter And Fried Crisp",
+    "category": "Non-veg Chinese Starter",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3l9n1-m97ny0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3lkoe-ed3k2r.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Fish",
+    "category": "Non-veg Chinese Starter",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3l9nk-tcop3n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ljmc-5k6wu9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Drums Of Heaven",
+    "description": "Chicken Lollipops Tossed In A Sweet, Spicy Sauce",
+    "category": "Non-veg Chinese Starter",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3l9ne-43lvix.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3lr7h-7jkb3w.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish Orly.",
+    "description": "Fish Fingers Dipped In Semi Thick Egg- Flour Batter. And Deep Fried Until Golden Brown And Crispy, Served With Tartar Sauce",
+    "category": "Non-veg Chinese Starter",
+    "price": 790,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3l9mj-gqij48.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ldl7-itobbw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Golden Fried Prawn",
+    "description": "A Delicious And Crispy Appetizer With A Crunchy And Flavoursome Coating",
+    "category": "Non-veg Chinese Starter",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3lyqn-3t9frb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3m6zk-poma3r.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Crispy Honey Chilli Chicken",
+    "description": "Crispy chicken tossed in a sweet-spicy glaze, with a fiery kick and a sticky finish that keeps you coming back for more. ”",
+    "category": "Non-veg Chinese Starter",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3lyr5-v9hzun.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3mih7-yxoqdb.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kung Pao Chicken",
+    "description": "“Stir-fried chicken with crunchy peanuts, dry red chilies, and a punchy soy-chili glaze—spicy, nutty, and packed with wok-hei flavor. ”",
+    "category": "Non-veg Chinese Starter",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3lys9-bm5xpy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3mmbs-hw69je.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lemon Fish.",
+    "description": "Fish Fillets Marinated In Lemon Juice, Sauteed And Drizzled With Sweet Lemon-Butter Sauce",
+    "category": "Non-veg Chinese Starter",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3lyrs-uu36lj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3meoo-hy3v1f.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Prawns Butter Garlic",
+    "description": "“Succulent prawns cooked in a rich, buttery garlic sauce—silky, aromatic, and melt-in-the-mouth. ”",
+    "category": "Non-veg Chinese Starter",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3mqkc-kk5g2r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3na5r-ugsenp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Prawns Chilli Dry",
+    "description": "“Juicy prawns stir-fried with bold spices, garlic, and chilies—crunchy on the outside, fiery on the tongue. ”",
+    "category": "Non-veg Chinese Starter",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3mqkb-nqzwfx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3n7qd-pu3p8f.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Prawn Salt N Pepper",
+    "description": "“Crisp golden prawns seasoned with cracked pepper, sea salt, and sautéed with garlic and green chilies—a perfect balance of heat and crunch. ”",
+    "category": "Non-veg Chinese Starter",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3mql2-8msy4w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3n8ay-oe90wm.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Schezwan Fish Dry.",
+    "description": "Fish Chunks In Delicious Schezwan Sauce",
+    "category": "Non-veg Chinese Starter",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3mqkq-6xck34.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3n5gc-2xhw0g.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tomato Fish",
+    "category": "Non-veg Chinese Starter",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ne07-8e8ig4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3nsq9-wot7td.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dahi Kebab",
+    "description": "Creamy hung curd infused with herbs and spices, lightly crumbed and grilled. Silky, rich, and melt-in-mouth.",
+    "category": "Veg Tandoor Starters",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ndzk-vp90ce.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3nj1l-59hz73.webp"
+   },
+   {
+    "name": "Mushroom Galouti",
+    "description": "Stuffed button mushrooms with spiced cheesy filling, grilled till oozy and smoky. A bite-sized bomb of flavor.",
+    "category": "Veg Tandoor Starters",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ne17-efnkpp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3nv97-r3t11d.webp"
+   },
+   {
+    "name": "Paneer Malai Seekh",
+    "description": "Paneer blended with cream and spices, shaped into skewers and tandoor-grilled—soft, rich, and delicately spiced.",
+    "category": "Veg Tandoor Starters",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ndzo-u6silc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3nl4d-1wgnam.webp"
+   },
+   {
+    "name": "Paneer Pudina Tikka",
+    "description": "Soft paneer cubes marinated in a minty yogurt base, grilled golden—cool mint meets hot tandoor.",
+    "category": "Veg Tandoor Starters",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3nwz1-3tfe7p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3o73w-4u94z9.webp"
+   },
+   {
+    "name": "Soya Malai Chaap",
+    "description": "Tender soya chaap bathed in a creamy malai marinade, slow-roasted to perfection. Rich, juicy, and protein-packed.",
+    "category": "Veg Tandoor Starters",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3nwys-s1vrh4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3o5pp-rvglq3.webp"
+   },
+   {
+    "name": "Tandoori Broccoli",
+    "description": "Fresh broccoli florets marinated in a spiced hung curd mix, grilled till crispy-edged and tender within. Healthy, but never boring.",
+    "category": "Veg Tandoor Starters",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3nx0q-un8hin.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3oj7j-z7mtub.webp"
+   },
+   {
+    "name": "Tandoori Mushroom",
+    "description": "Juicy mushrooms marinated in robust tandoori spices, charred over flame for a smoky, umami-packed treat.",
+    "category": "Veg Tandoor Starters",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3nwyr-5tau5m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3o27r-6wlp6u.webp"
+   },
+   {
+    "name": "Tandoori Veg Platter",
+    "description": "Paneer tikka, veg sheek kebab, paneer malai sheek , soya malai chaap, tandoori malai broccoli, tandoori mushroom, stuff capsicum",
+    "category": "Veg Tandoor Starters",
+    "price": 1095,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3opq3-vhaqgu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3p7ll-chunk7.webp"
+   },
+   {
+    "name": "Veg Seekh Kebab",
+    "description": "Minced veggies and aromatic spices shaped into skewers and grilled till crisp outside, soft inside. A true North Indian classic.",
+    "category": "Veg Tandoor Starters",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3opou-sw85gl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3p0pj-57u8a6.webp"
+   },
+   {
+    "name": "Afghani Murgh",
+    "description": "Creamy, mildly spiced chicken with a nutty marinade. Grilled tender and rich, with a regal Mughlai touch.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3opox-ejl3c4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3p167-xkqrzq.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 495
+     },
+     {
+      "label": "Full",
+      "price": 725
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Ajwaini Fish Tikka.",
+    "description": "Soft fish fillets rubbed with carom seed-infused marinade, grilled till golden. Fragrant, light, and uniquely flavorful.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3opor-6vpf81.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3owgy-hm1t51.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Lehsuni Tikka",
+    "description": "Garlic-forward and deeply aromatic, this tikka is a punchy twist on tradition with the richness of roasted garlic in every bite.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3pbl5-extt8u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3pu4b-2r08m9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Malai Tikka",
+    "description": "Boneless chicken cubes marinated in cream, cheese, and mild spices. Silky soft, rich, and melt-in-the-mouth.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3pbk8-87crcm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3pkbr-yzpj5x.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Seekh Kebab",
+    "description": "Minced chicken spiced and skewered—smoky, juicy, and full of North Indian flair.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3pbke-sc88cl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3plfm-794kw6.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka",
+    "description": "The classic – fiery red, bold spices, grilled to smoky perfection. A must-have for spice lovers.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3pbkb-vlo5o0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3pjrk-1h3od7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish Amritsari",
+    "description": "Batter-fried fish in Punjabi-style spices—crispy outside, flaky inside, and perfect with a squeeze of lemon.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3px1n-ldftpe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3q5hs-2yvyea.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kalmi Kebab [4 Pieces]",
+    "description": "Chicken drumsticks soaked in yogurt-based marinade, grilled on the bone for extra juiciness and bold flavor.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3px1g-5idj4b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3q4zl-q86fgd.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peri Peri Chicken Tikka",
+    "description": "A spicy global fusion—juicy tikkas tossed in tangy, fiery peri-peri sauce and grilled for that perfect char.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3px2s-762h6r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3q9cm-nib2fp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Reshmi Kabab",
+    "description": "A creamy, silk-textured kebab—marinated with yogurt, cream, and cashews for a royal melt-in-the-mouth feel.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3px31-8ikrlz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3qhqv-qr3133.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Platter ( Non-veg)",
+    "description": "Chicken tikka, chicken malai tikka, rashmi kabab, chicken seekh kebab, tangri kebab, kalmi kebab,afgani chicken",
+    "category": "Non-veg Tandoor Starters",
+    "price": 1290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3qn45-dmbxd3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3r518-cyudyg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Chicken",
+    "description": "The undisputed king of the grill—whole chicken marinated in robust spices and slow-roasted in the tandoor till perfectly charred and juicy.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3qn4z-q3805p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3re9u-wdhaap.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 495
+     },
+     {
+      "label": "Full",
+      "price": 725
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Prawns [5 Pieces]",
+    "description": "Plump prawns marinated in a zesty spice blend and grilled over open flame—smoky, juicy, and full of coastal charm.",
+    "category": "Non-veg Tandoor Starters",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3qn4l-gc0m0m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3r7tg-hgqy3t.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dal Makhani",
+    "description": "In house special",
+    "category": "Veg Indian Main Course",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3qn3n-wljnkq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3qyn8-qdyhjx.webp"
+   },
+   {
+    "name": "Dal Tadka",
+    "description": "Yellow lentils tempered with ghee, garlic, and red chillies – a soul-soothing bowl of comfort.",
+    "category": "Veg Indian Main Course",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3rj3z-rf8p53.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3rrzv-rtn7ss.webp"
+   },
+   {
+    "name": "Hing Aloo",
+    "description": "Baby potatoes cooked with asafoetida and spices – simple, fragrant, and deeply satisfying.",
+    "category": "Veg Indian Main Course",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3rj4l-ivropk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3s4cm-6w9dix.webp"
+   },
+   {
+    "name": "Kadai Paneer",
+    "description": "Cottage cheese tossed with crunchy bell peppers, onions, and a bold, rustic blend of hand-crushed spices. A true dhaba-style favorite.",
+    "category": "Veg Indian Main Course",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3rj4v-g9gtbd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ry3y-55nf4e.webp"
+   },
+   {
+    "name": "Malai Kofta",
+    "description": "Soft paneer-potato dumplings nestled in a creamy, mildly spiced cashew-tomato gravy. A dish that speaks royalty in every bite.",
+    "category": "Veg Indian Main Course",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3rj59-kl20fm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3s3gv-3faug8.webp"
+   },
+   {
+    "name": "Matar Mushroom",
+    "description": "A homestyle curry of green peas and mushrooms simmered in a rich onion-tomato gravy. Earthy and hearty.",
+    "category": "Veg Indian Main Course",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3s7ow-4j2a4r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3sqqy-wuumao.webp"
+   },
+   {
+    "name": "Mushroom Masala",
+    "description": "Juicy button mushrooms cooked in a robust onion-tomato masala with a hint of cream and warming spices. Earthy, flavorful, and perfect with naan or rice – a hearty classic with every bite.",
+    "category": "Veg Indian Main Course",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3s7no-hyd4o2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3sbvs-5caysg.webp"
+   },
+   {
+    "name": "Palak Corn",
+    "description": "Sweet corn kernels enveloped in a velvety spinach curry – mild, creamy, and nutrient-rich.",
+    "category": "Veg Indian Main Course",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3s7p0-3d9ay9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3sriv-jal0ow.webp"
+   },
+   {
+    "name": "Palak Kofta",
+    "description": "Spinach-infused koftas dunked in a creamy spinach gravy – wholesome and rich in every spoonful.",
+    "category": "Veg Indian Main Course",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3s7oz-bvbplu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3spr5-j3c19l.webp"
+   },
+   {
+    "name": "Palak Paneer",
+    "description": "A beloved classic – soft paneer cubes in a silky spinach purée, tempered with garlic and spices.",
+    "category": "Veg Indian Main Course",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3sudt-3y2z02.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3sysc-j514jk.webp"
+   },
+   {
+    "name": "Paneer Butter Masala",
+    "category": "Veg Indian Main Course",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3suf8-rgg3v0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3t91i-e8px0t.webp"
+   },
+   {
+    "name": "Paneer Khurchan",
+    "description": "Shredded paneer simmered in a tangy tomato-onion masala with capsicum – rich, textured, and full of depth.",
+    "category": "Veg Indian Main Course",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3sue5-kt9g0z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3t0mr-2tn8xj.webp"
+   },
+   {
+    "name": "Paneer Lababdar",
+    "description": "A royal indulgence! Succulent paneer cubes simmered in a luscious tomato-cashew gravy, finished with cream and aromatic spices. Rich, slightly sweet, and utterly satisfying — a dish that truly lives up to its name Lababdar, meaning ‘utterly delicious’.",
+    "category": "Veg Indian Main Course",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3sufb-mwm54l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3t9lt-latx9c.webp"
+   },
+   {
+    "name": "Paneer Makhani",
+    "description": "In house special",
+    "category": "Veg Indian Main Course",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3te4i-clmjqa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3tr9p-cktdxo.webp"
+   },
+   {
+    "name": "Veg Jalfrezi",
+    "description": "A colorful medley of vegetables stir-fried with bold spices – vibrant, saucy, and packed with flavor",
+    "category": "Veg Indian Main Course",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3te5m-s7f6kx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3u06z-8qz0ue.webp"
+   },
+   {
+    "name": "Butter Chicken Boneless Half",
+    "description": "In house special",
+    "category": "Non-veg Indian Main Course",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3te3s-8qmbm0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3tfob-1xbh7f.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Handi Mutton",
+    "description": "Raditional mutton curry slow-cooked in a clay pot (handi) with onions, tomatoes, and ground spices – hearty and soul-satisfying.",
+    "category": "Non-veg Indian Main Course",
+    "price": 790,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3te5q-o7zq73.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3txv8-w1x9rv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Balti Meat",
+    "description": "A bold mutton dish cooked in a “balti” (steel wok) with a thick masala and regional spices – punchy, rustic, and full of character.",
+    "category": "Non-veg Indian Main Course",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3u2os-6gqcp0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3u7g2-b6jt9m.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bhuna Meat",
+    "description": "A dry-style, slow-cooked mutton dish with deeply caramelized onions and spices – intense flavor in every forkful.",
+    "category": "Non-veg Indian Main Course",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3u2q5-5elphm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3udfs-g78xpt.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Chicken",
+    "description": "In house special",
+    "category": "Non-veg Indian Main Course",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3u2p1-sdnuz9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3u97u-ffomd8.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 775
+     },
+     {
+      "label": "Full",
+      "price": 1290
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Chicken Boneless Full",
+    "description": "In house special",
+    "category": "Non-veg Indian Main Course",
+    "price": 1290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3u2op-li2gmc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3u7l5-zwu2kc.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Khurchan",
+    "description": "Shredded chicken sautéed in a tangy, spiced tomato masala with peppers – bold, juicy, and full of texture.",
+    "category": "Non-veg Indian Main Course",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3uf2r-bism6k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3up3j-cph7kq.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 775
+     },
+     {
+      "label": "Full",
+      "price": 1290
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Rara",
+    "category": "Non-veg Indian Main Course",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3uf44-6q9y8u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3v0tg-vbn4st.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Masala",
+    "description": "Flame-grilled chicken tikka pieces dunked into a creamy, rich tomato-based gravy – smoky, creamy, and crowd-pleasing.",
+    "category": "Non-veg Indian Main Course",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3uf2y-7inwbi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3urd3-olfky8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish Curry",
+    "description": "(A Sea Food Lovers Favorite Dish Cooked In A Curry Made With Onions)",
+    "category": "Non-veg Indian Main Course",
+    "price": 890,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3uf3w-xqfxxv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3uwfz-z73qp7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kadai Chicken",
+    "description": "A spicy, smoky chicken curry tossed with onions, capsicum, and crushed spices in a thick, rustic gravy. Cooked in a traditional wok (kadhai) for that signature depth.",
+    "category": "Non-veg Indian Main Course",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3v3pi-3cp6j9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3vtde-rwl0tp.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 775
+     },
+     {
+      "label": "Full",
+      "price": 1150
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Murgh Rarra",
+    "description": "A rich, double-layered curry with chicken pieces and minced chicken together – intensely flavorful and a true Punjabi delicacy.",
+    "category": "Non-veg Indian Main Course",
+    "price": 790,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3v3pp-jzf9wr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3vvw8-evdb0f.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Rogan Josh",
+    "description": "A Kashmiri classic – slow-cooked mutton in a deep red, aromatic curry with saffron, spices, and yogurt. Fragrant, bold, and regal.",
+    "category": "Non-veg Indian Main Course",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3v3o7-fp66ws.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3vc4q-wxtz1u.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Saag Meat",
+    "description": "Tender mutton simmered in a spinach-based curry, flavored with garlic and whole spices – earthy, rich, and comforting.",
+    "category": "Non-veg Indian Main Course",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3v3py-xxi4o1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3vzrt-m42sv5.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Assorted Vegetable In Hot Garlic Sauce",
+    "description": "“A medley of crunchy veggies tossed in a fiery garlic sauce—bold, aromatic, and full of wok-tossed flavor. ”",
+    "category": "Veg Chinese Main Course",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3w34w-u4pmqo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3wp4f-7ovt9f.webp"
+   },
+   {
+    "name": "Chilli Paneer In Gravy",
+    "description": "“Soft paneer cubes tossed in a spicy chilli-garlic sauce—comforting, bold, and perfect with fried rice or noodles. ”",
+    "category": "Veg Chinese Main Course",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3w34s-gseobl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3wkdh-boi79b.webp"
+   },
+   {
+    "name": "Tofu Green Thai Curry",
+    "description": "“Fragrant green curry with fresh vegetables and Thai basil in a creamy coconut base—light, spicy, and comforting. ”",
+    "category": "Veg Chinese Main Course",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3w356-in1a93.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3wrfk-jk0n9i.webp"
+   },
+   {
+    "name": "Tofu Red Thai Curry",
+    "description": "“Creamy coconut curry simmered with veggies and Thai herbs—rich, spicy, and soul-warming. ”",
+    "category": "Veg Chinese Main Course",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3w357-qxcdsm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3wqic-uxboj6.webp"
+   },
+   {
+    "name": "Veg Green Thai Curry",
+    "description": "“Fragrant green curry with fresh vegetables and Thai basil in a creamy coconut base—light, spicy, and comforting. ”",
+    "category": "Veg Chinese Main Course",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3wuw9-mt5h1z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xhjt-hl9vzf.webp"
+   },
+   {
+    "name": "Veg Manchurian Gravy",
+    "description": "“Crispy veggie balls simmered in a rich Indo-Chinese gravy—spicy, tangy, and full of umami. ”",
+    "category": "Veg Chinese Main Course",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3wuw1-yi8q7s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xfuj-06qmxy.webp"
+   },
+   {
+    "name": "Veg Red Thai Curry",
+    "description": "“Creamy coconut curry simmered with veggies and Thai herbs—rich, spicy, and soul-warming. ”",
+    "category": "Veg Chinese Main Course",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3wuwe-s9z7jr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xjqf-05g7li.webp"
+   },
+   {
+    "name": "Chicken Green Thai Curry",
+    "description": "Creamy, herby, and mildly spiced – this curry is a soothing blend of Thai basil, green chillies, and coconut milk.",
+    "category": "Non-veg Chinese Main Course",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3wuwc-okk47r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xk1x-23fhlp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken In Choice Of Sauce",
+    "description": "Chicken Chunks In Sauce",
+    "category": "Non-veg Chinese Main Course",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xnb9-w4n5rj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xrgb-548o01.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Red Thai Curry",
+    "description": "A rich coconut-based curry with bold red chillies, lemongrass, and kaffir lime – deep, fragrant, and slightly fiery.",
+    "category": "Non-veg Chinese Main Course",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xnce-ku1rh2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xw5m-gwqynv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Chicken Gravy",
+    "description": "A cult favorite! Tender chicken tossed in a spicy soy-chilli sauce with onions and peppers, finished in a thick, saucy gravy. Perfectly balanced with heat, tang, and that signature desi-Chinese flair.",
+    "category": "Non-veg Chinese Main Course",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xnba-k15poo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xq63-938v2n.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fish In Choice Of Sauce",
+    "description": "Fish Chunks In Choice Of sauce",
+    "category": "Non-veg Chinese Main Course",
+    "price": 790,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Prawan In Choice Of Sauce",
+    "description": "Prawn Chunks In Sauce)",
+    "category": "Non-veg Chinese Main Course",
+    "price": 1125,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cream Of Tomato",
+    "description": "A velvety smooth tomato soup, mildly spiced and finished with a swirl of cream – nostalgic and comforting.",
+    "category": "Veg Soup",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xxvp-izjk6w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3y868-fjk4ii.webp"
+   },
+   {
+    "name": "Burent Garlic Soup Mz",
+    "description": "A bold, aromatic soup with the smoky depth of roasted garlic – soul-warming and full of flavor.",
+    "category": "Veg Soup",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xxwc-mbsfeb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3y8re-3a2d0m.webp"
+   },
+   {
+    "name": "Clear Soup",
+    "description": "Light and healthy with a clear broth and seasonal vegetables – simplicity at its best.",
+    "category": "Veg Soup",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3xxv4-t286ze.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3y387-69ocm8.webp"
+   },
+   {
+    "name": "Veg Hot & Sour Soup.",
+    "description": "Packed with punchy garlic, chilli, and fresh vegetables – warming, zesty, and full of heat.",
+    "category": "Veg Soup",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ybc9-u4h595.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3yt0z-s2cbar.webp"
+   },
+   {
+    "name": "Manchow Soup",
+    "description": "A spicy Indo-Chinese favorite loaded with crunchy veggies, bold flavors, and topped with crispy noodles for that perfect crunch.",
+    "category": "Veg Soup",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ybci-c4rd8v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ytlj-cs8u8n.webp"
+   },
+   {
+    "name": "Veg Oriental Clear Broth Soup.",
+    "description": "A delicate broth with subtle Asian spices, bok choy, and julienned veggies – light, elegant, and flavorful.",
+    "category": "Veg Soup",
+    "price": 250
+   },
+   {
+    "name": "Sweet Corn Soup",
+    "description": "A timeless classic – thick, creamy, and gently sweet with corn kernels and diced veggies.",
+    "category": "Veg Soup",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ybb0-m55lqm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3ynik-9h2usa.webp"
+   },
+   {
+    "name": "Talumein Soup",
+    "description": "A hearty noodle soup with a soy-infused broth and lots of veggies – warm, filling, and satisfying.",
+    "category": "Veg Soup",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3yvs6-aywf57.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3zcjt-007rtr.webp"
+   },
+   {
+    "name": "Chicken Clear Soup",
+    "description": "A light, delicate broth with chicken and seasonal veggies – clean, calming, and classic.",
+    "category": "Non-veg Soups",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3yvrg-c7aw1f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3zdia-tu5h4f.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Hot & Sour Soup",
+    "description": "Loaded with garlic, chilli, and juicy chicken – a zesty, spicy broth that warms you to the core.",
+    "category": "Non-veg Soups",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3yvs7-gekn1m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3zbyg-n2yu5l.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Manchow Soup",
+    "description": "A fiery favorite with shredded chicken, fresh veggies, and crunchy fried noodles – bold, spicy, and full of texture.",
+    "category": "Non-veg Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Sweet Corn Soup",
+    "description": "A smooth, mildly sweet soup with tender chicken shreds and corn – soothing, nostalgic, and loved by all.",
+    "category": "Non-veg Soups",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3zg18-e5lvyp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3zkm8-yfttv5.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Talumein Soup",
+    "description": "A hearty noodle broth with chicken, vegetables, and a dash of soy – warm, filling, and soulful.",
+    "category": "Non-veg Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lemon Coriander Soup",
+    "description": "Fresh coriander and lemon juice blended into a light chicken broth – refreshing, tangy, and full of immunity-boosting flavor.",
+    "category": "Non-veg Soups",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3zg23-knlud7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3zskv-glr0te.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non Veg Burnt Garlic Soup",
+    "description": "Deep, smoky notes of roasted garlic meet tender chicken in this bold, aromatic broth.",
+    "category": "Non-veg Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Oriental Clear Broth Soup",
+    "description": "An elegant broth with Asian herbs, vegetables, and shredded chicken – subtle, flavorful, and nourishing.",
+    "category": "Non-veg Soups",
+    "price": 275,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Chilli Garlic Noodles",
+    "description": "Loaded with spicy garlic, tossed veggies, and just the right heat. A fiery treat for the spice lover.",
+    "category": "Rice & Noodles",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi3zujc-dhk1b4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi4007j-bwmsj8.webp"
+   },
+   {
+    "name": "Non Veg Pad Thai Noodles",
+    "description": "Thai-style flat noodles tossed with chicken, crushed peanuts, and a perfect sweet-sour umami glaze.",
+    "category": "Rice & Noodles",
+    "price": 525,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg American Chopsuey",
+    "description": "Crispy noodles drenched in a spicy-sour chicken gravy—rich, crunchy, and loaded with flavor.",
+    "category": "Rice & Noodles",
+    "price": 525,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Chilli Garlic Noodles",
+    "description": "Garlicky, spicy noodles stir-fried with chicken chunks and veggies—a bold bite with every forkful.",
+    "category": "Rice & Noodles",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Fried Rice",
+    "description": "Fluffy rice with tender chicken, scrambled egg, and a rich blend of sauces. Hearty and flavorful in every spoonful.",
+    "category": "Rice & Noodles",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Hakka Noodles",
+    "description": "Soft noodles tossed with juicy chicken strips, veggies, and a savory garlic-soy kick. A street-food classic, done right.",
+    "category": "Rice & Noodles",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg American Chopsuey",
+    "description": "Crispy fried noodles served with a tangy vegetable gravy—crunchy, saucy, and soul-satisfying.",
+    "category": "Rice & Noodles",
+    "price": 495
+   },
+   {
+    "name": "Veg Fried Rice",
+    "description": "Fragrant rice stir-fried with garden-fresh veggies, soy sauce, and a dash of spice. Light, wholesome, and fulfilling.",
+    "category": "Rice & Noodles",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi401te-sno9jk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi403r3-irr0sg.webp"
+   },
+   {
+    "name": "Veg Hakka Noodles",
+    "description": "A classic blend of noodles, fresh vegetables, and bold Indo-Chinese flavors tossed in a sizzling wok. Comfort in every bite.",
+    "category": "Rice & Noodles",
+    "price": 445
+   },
+   {
+    "name": "Veg Pad Thai Noodles",
+    "description": "A sweet, tangy, and nutty noodle dish straight from Thai street stalls—loaded with crunchy veggies and aromatic Thai sauce.",
+    "category": "Rice & Noodles",
+    "price": 495
+   },
+   {
+    "name": "Jeera Rice",
+    "description": "Long grain rice tempered with roasted cumin seeds and ghee – the perfect companion to rich curries.",
+    "category": "Rice",
+    "price": 450
+   },
+   {
+    "name": "Murgh Biryani",
+    "description": "Juicy chicken marinated in spices, nestled between fluffy rice and sealed with flavor – a classic crowd-pleaser.",
+    "category": "Rice",
+    "price": 695,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Biryani",
+    "description": "A royal delicacy! Slow-cooked basmati rice layered with tender, spiced mutton and aromatic saffron – rich, bold, and deeply satisfying.",
+    "category": "Rice",
+    "price": 725,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peas Pualo",
+    "description": "A classic North Indian favorite – fragrant basmati rice with green peas, cumin, and ghee – subtly sweet and aromatic.",
+    "category": "Rice",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi4054q-7mdkmm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi408v8-7rzazd.webp"
+   },
+   {
+    "name": "Steam Rice",
+    "description": "Steamed to fluffy perfection – clean, versatile, and the ultimate comfort food base.",
+    "category": "Rice",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi4054s-losmbh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi4096n-fyl7z0.webp"
+   },
+   {
+    "name": "Veg Biryani",
+    "description": "A wholesome blend of seasonal vegetables, fragrant rice, and delicate spices – vibrant, aromatic, and soul-soothing.",
+    "category": "Rice",
+    "price": 550
+   },
+   {
+    "name": "Veg Pulao",
+    "description": "Light, mildly spiced rice cooked with colorful veggies and whole spices – simple, comforting, and full of flavor.",
+    "category": "Rice",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40arg-lk6ppe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40e6y-jrhv5k.webp"
+   },
+   {
+    "name": "Boondi Raita",
+    "description": "Crispy, spiced gram flour pearls soaked in chilled yogurt, finished with a dash of roasted cumin and coriander – a classic favorite with every Indian meal.",
+    "category": "Salad & Raita",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40arx-iq4uzz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40jyu-dpbkfl.webp"
+   },
+   {
+    "name": "Garden Green Salad",
+    "description": "A fresh mix of cucumbers, tomatoes, onions, and greens – simple, crunchy, and refreshing.",
+    "category": "Salad & Raita",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40asi-2w1bkc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40jqg-drg0e0.webp"
+   },
+   {
+    "name": "Mix Veg Raita",
+    "description": "A medley of finely chopped cucumber, tomato, and onion in seasoned yogurt – cool, crunchy, and perfectly balanced.",
+    "category": "Salad & Raita",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40mif-tvy7tr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40tco-mlqfoh.webp"
+   },
+   {
+    "name": "Non Veg Classic Caesar",
+    "description": "The iconic Caesar with tender grilled chicken, parmesan, and garlic croutons – rich, filling, and timeless.",
+    "category": "Salad & Raita",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40mis-4gslax.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40uaa-xpo1im.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peanut Masala",
+    "description": "Spiced peanuts tossed with fresh herbs, onions, and lime – the ultimate chatpata snack.",
+    "category": "Salad & Raita",
+    "price": 295
+   },
+   {
+    "name": "Pine Apple Raita",
+    "description": "Sweet pineapple chunks folded into creamy yogurt, lightly spiced – a tropical twist that pairs beautifully with rich biryanis and spicy mains.",
+    "category": "Salad & Raita",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40mj1-552phu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40rji-wwrgr9.webp"
+   },
+   {
+    "name": "Roasted Papad Basket [4 Pieces]",
+    "description": "Crisp and light, roasted to perfection – the classic start to any Indian meal.",
+    "category": "Salad & Raita",
+    "price": 125
+   },
+   {
+    "name": "Smoked Chicken Salad",
+    "description": "Smoked chicken strips with greens, cherry tomatoes, and a zesty dressing – light, bold",
+    "category": "Salad & Raita",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40wg7-uk8o45.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi4147k-oqmf9u.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Classic Caesar",
+    "description": "Crisp lettuce tossed in creamy Caesar dressing with crunchy croutons and parmesan – classic and satisfying.",
+    "category": "Salad & Raita",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40wgb-bibjv9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi415sx-icg4kb.webp"
+   },
+   {
+    "name": "Ajwain Partha",
+    "category": "Breads",
+    "price": 135,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi40wfs-7op9ss.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi411rn-sfva3g.webp"
+   },
+   {
+    "name": "Butter Naan",
+    "description": "Rich and glossy, slathered with butter – soft, melt-in-your-mouth goodness.",
+    "category": "Breads",
+    "price": 170,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi417ij-ohdmyh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41fak-y418oe.webp"
+   },
+   {
+    "name": "Butter Roti",
+    "description": "Tandoori roti brushed generously with butter – simple, comforting, and indulgent.",
+    "category": "Breads",
+    "price": 70,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi417im-975x0m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41fco-vsojbf.webp"
+   },
+   {
+    "name": "Garlic Naan",
+    "description": "Naan infused with fresh garlic and herbs – aromatic, bold, and a crowd favorite.",
+    "category": "Breads",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi417ik-2rfkhm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41fts-nn7scv.webp"
+   },
+   {
+    "name": "Garlic Paratha",
+    "description": "Soft paratha laced with garlic and coriander – aromatic and full of flavor.",
+    "category": "Breads",
+    "price": 135,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi417in-y11qpm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41fm4-27vwuc.webp"
+   },
+   {
+    "name": "Green Chilli Partha",
+    "description": "Bold and fiery, stuffed with either fresh green chillies or smoky red chilli masala – for those who like their bread with a kick.",
+    "category": "Breads",
+    "price": 135,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41k2l-znqjih.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41roz-tpl3pg.webp"
+   },
+   {
+    "name": "Khasta Roti",
+    "category": "Breads",
+    "price": 125
+   },
+   {
+    "name": "Lachcha Paratha",
+    "description": "Multi-layered whole wheat paratha, crispy and flaky – perfect for those who love texture in every bite.",
+    "category": "Breads",
+    "price": 135,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41k2n-rq0s4k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41pm4-siycy0.webp"
+   },
+   {
+    "name": "Mirchi Paratha",
+    "description": "Bold and fiery, stuffed with either fresh green chillies or smoky red chilli masala – for those who like their bread with a kick.",
+    "category": "Breads",
+    "price": 135,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41k2o-3yurdy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41r44-erz01x.webp"
+   },
+   {
+    "name": "Missi Roti",
+    "description": "A spiced gram flour flatbread with a rustic bite – earthy, flavorful, and traditional.",
+    "category": "Breads",
+    "price": 85,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41ug4-fmyfzq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi423ed-4e8ow8.webp"
+   },
+   {
+    "name": "Onion Kulcha",
+    "category": "Breads",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41ug3-ns1zn4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi423i1-i4id2u.webp"
+   },
+   {
+    "name": "Paneer Paratha",
+    "category": "Breads",
+    "price": 135,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41ug5-bjy1l3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi423xr-fqk769.webp"
+   },
+   {
+    "name": "Plain Naan",
+    "description": "Soft, fluffy naan baked to perfection – the ideal base for gravies.",
+    "category": "Breads",
+    "price": 125,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi41ug2-o80q8p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi421yy-dk0bac.webp"
+   },
+   {
+    "name": "Pudina Paratha",
+    "description": "Flaky paratha layered with mint leaves and spices – refreshing and light with a hint of zing.",
+    "category": "Breads",
+    "price": 135,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi427jo-mgdtmp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42ddv-mld9fn.webp"
+   },
+   {
+    "name": "Red Chilli Partha",
+    "description": "Bold and fiery, stuffed with either fresh green chillies or smoky red chilli masala – for those who like their bread with a kick.",
+    "category": "Breads",
+    "price": 135
+   },
+   {
+    "name": "Sahnewal Ki Roti",
+    "category": "Breads",
+    "price": 145,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi427jq-cr0f9a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42cil-xy57sn.webp"
+   },
+   {
+    "name": "Stuffed Naan",
+    "category": "Breads",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi427jr-p3rseo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42bh9-xzr2io.webp"
+   },
+   {
+    "name": "Stuffed Paratha",
+    "description": "Soft leavened bread stuffed with spiced potato or paneer – hearty, rich, and satisfying with every bite.",
+    "category": "Breads",
+    "price": 135,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42g0j-6g1ihk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42k2z-lkj6cx.webp"
+   },
+   {
+    "name": "Tandoori Roti",
+    "description": "Whole wheat flatbread baked in a clay oven – crisp outside, soft inside, and a true classic.",
+    "category": "Breads",
+    "price": 60,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42g0p-8yluaz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42lf5-ub444m.webp"
+   },
+   {
+    "name": "Brownie",
+    "description": "Warm, fudgy chocolate brownie served with a scoop of vanilla ice cream. Drizzled with chocolate sauce for that perfect hot-and-cold indulgence.",
+    "category": "Desserts",
+    "price": 325
+   },
+   {
+    "name": "Choice Of Ice Cream",
+    "category": "Desserts",
+    "price": 195
+   },
+   {
+    "name": "Choice Of Kulfi",
+    "category": "Desserts",
+    "price": 150
+   },
+   {
+    "name": "Gulab Jamun [2 Pieces]",
+    "description": "Golden, deep-fried khoya dumplings soaked in fragrant rose-cardamom sugar syrup. Soft, syrupy, and simply irresistible.",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Kesar Pista Kulfi Faluda",
+    "category": "Desserts",
+    "price": 250
+   },
+   {
+    "name": "Mango Kulfi",
+    "category": "Desserts",
+    "price": 150
+   },
+   {
+    "name": "Paan Kulfi",
+    "category": "Desserts",
+    "price": 150
+   },
+   {
+    "name": "Phirni",
+    "description": "A rich and creamy North Indian rice pudding, slow-cooked with milk and subtly flavored with cardamom, served chilled in traditional clay bowls and garnished with slivers of almonds and pistachios.",
+    "category": "Desserts",
+    "price": 195
+   },
+   {
+    "name": "Rasmalai",
+    "description": "Soft, spongy cottage cheese discs soaked in thickened saffron milk, lightly sweetened and garnished with pistachios and almonds. A melt-in-your-mouth Bengali classic.",
+    "category": "Desserts",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42nza-x4aaji.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tu-casa/photos/mxi42qjg-a045ap.webp"
+   },
+   {
+    "name": "Seviyan",
+    "category": "Desserts",
+    "price": 240
+   },
+   {
+    "name": "Diet Coke",
+    "description": "Glass.",
+    "category": "Non Alcoholic Beverages",
+    "price": 150
+   },
+   {
+    "name": "Fanta Can",
+    "category": "Non Alcoholic Beverages",
+    "price": 125
+   },
+   {
+    "name": "Fanta Can[tc]",
+    "category": "Non Alcoholic Beverages",
+    "price": 250
+   },
+   {
+    "name": "Gingerale",
+    "description": "Glass.",
+    "category": "Non Alcoholic Beverages",
+    "price": 150
+   },
+   {
+    "name": "Limca Can",
+    "category": "Non Alcoholic Beverages",
+    "price": 125
+   },
+   {
+    "name": "Red Bull",
+    "description": "Glass.",
+    "category": "Non Alcoholic Beverages",
+    "price": 250
+   },
+   {
+    "name": "Sprit Can [tc]",
+    "category": "Non Alcoholic Beverages",
+    "price": 250
+   },
+   {
+    "name": "Thumsup Can",
+    "category": "Non Alcoholic Beverages",
+    "price": 125
+   },
+   {
+    "name": "Thumsup Can [tc]",
+    "category": "Non Alcoholic Beverages",
+    "price": 250
+   },
+   {
+    "name": "Tonic Water",
+    "description": "Glass.",
+    "category": "Non Alcoholic Beverages",
+    "price": 150
+   },
+   {
+    "name": "Tubig Water [tc]",
+    "category": "Non Alcoholic Beverages",
+    "price": 150
+   },
+   {
+    "name": "Zero Coke",
+    "category": "Non Alcoholic Beverages",
+    "price": 150
+   },
+   {
+    "name": "Fruit Punch Shake",
+    "category": "Shakes & Brew",
+    "price": 325
+   },
+   {
+    "name": "Lemon Grass Coconut Mojito",
+    "category": "Tu Casa Coolers",
+    "price": 250
+   },
+   {
+    "name": "Lichi Lemon Grass",
+    "category": "Tu Casa Coolers",
+    "price": 250
+   },
+   {
+    "name": "Tango Punch",
+    "category": "Tu Casa Coolers",
+    "price": 250
+   },
+   {
+    "name": "Virgin Daiquiri Mocktail",
+    "category": "Tu Casa Coolers",
+    "price": 250
+   },
+   {
+    "name": "Virgin Sangria",
+    "category": "Tu Casa Coolers",
+    "price": 250
+   },
+   {
+    "name": "Tray Charge",
+    "category": "OPEN Item.",
+    "price": 20
+   }
+  ]
+ }
+}

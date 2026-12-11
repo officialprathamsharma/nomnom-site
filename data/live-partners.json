@@ -5,8 +5,13 @@
   "line": "Specialty coffee · Janakpuri"
  },
  {
+  "slug": "creme-patisserie",
+  "name": "Crème Patisserie",
+  "line": "Artisanal Patisserie | Ludhiana"
+ },
+ {
   "slug": "hamoni-cafe-by-the-greens",
-  "name": "Hamoni : Cafe by the greens",
+  "name": "Hamoni",
   "line": "In the midst of chaos, find your calm"
  },
  {
@@ -40,9 +45,19 @@
   "line": "Smoothies · Acai Bowls · Extra"
  },
  {
+  "slug": "afeto",
+  "name": "Afeto",
+  "line": "All-day café · Basaidarapur"
+ },
+ {
   "slug": "beholden",
   "name": "Beholden",
   "line": "Simple Ingredients | Honest Flavours | Pure Veg"
+ },
+ {
+  "slug": "daybreak-pantry",
+  "name": "Daybreak Pantry",
+  "line": "Where days begin better · Chandigarh Tri-City"
  },
  {
   "slug": "o-frenchy",
@@ -50,19 +65,39 @@
   "line": "French tacos · Croissant ice cream sandwiches · Coffee · Galleria Market"
  },
  {
-  "slug": "creme-patisserie",
-  "name": "Creme Patisserie",
-  "line": "Artisanal Patisserie | Ludhiana"
- },
- {
   "slug": "harrys-cake",
   "name": "Harry's Cake & Bake",
   "line": "Cakes · brownies · cookies · gift hampers"
  },
  {
+  "slug": "food-overloaded",
+  "name": "Food Overloaded",
+  "line": "Café & dining · Paschim Vihar"
+ },
+ {
+  "slug": "la-leurre",
+  "name": "La Leurre",
+  "line": "Artisanal bakery · Gurugram"
+ },
+ {
   "slug": "the-sugar-affair",
   "name": "The Sugar Affair",
   "line": "Fresh, Soft and Made to order treats"
+ },
+ {
+  "slug": "mazi",
+  "name": "Mazi",
+  "line": "Rooftop café · Rajouri Garden"
+ },
+ {
+  "slug": "tu-casa",
+  "name": "Tu Casa Kitchen & Bar",
+  "line": "Kitchen & bar · Rajouri Garden"
+ },
+ {
+  "slug": "cake-desire",
+  "name": "Cake Desire",
+  "line": "Cakes · pastries · desserts · Gurgaon"
  },
  {
   "slug": "lobby-co",
