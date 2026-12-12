@@ -47,7 +47,7 @@
  {
   "slug": "afeto",
   "name": "Afeto",
-  "line": "All-day café · Basaidarapur"
+  "line": "All-day café"
  },
  {
   "slug": "beholden",
@@ -85,6 +85,16 @@
   "line": "Fresh, Soft and Made to order treats"
  },
  {
+  "slug": "laidback-cafe",
+  "name": "Laidback Café",
+  "line": "By Shalom · N Block, GK 1"
+ },
+ {
+  "slug": "cake-desire",
+  "name": "Cake Desire",
+  "line": "Cakes · pastries · desserts · Gurgaon"
+ },
+ {
   "slug": "mazi",
   "name": "Mazi",
   "line": "Rooftop café · Rajouri Garden"
@@ -95,9 +105,14 @@
   "line": "Kitchen & bar · Rajouri Garden"
  },
  {
-  "slug": "cake-desire",
-  "name": "Cake Desire",
-  "line": "Cakes · pastries · desserts · Gurgaon"
+  "slug": "avancos",
+  "name": "avancos",
+  "line": "Espresso Based Beverages · Espresso Based Hot Beverages · Espresso Based Beverages · Espresso Based Cold Beverages · Summer Specials · Smoothies"
+ },
+ {
+  "slug": "burgin",
+  "name": "Burgin",
+  "line": "Crafted Gourmet Burgers"
  },
  {
   "slug": "lobby-co",

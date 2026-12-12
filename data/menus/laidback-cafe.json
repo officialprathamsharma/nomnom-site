@@ -1,0 +1,2337 @@
+{
+ "slug": "laidback-cafe",
+ "updated_at": "2026-12-11T23:31:47.416+00:00",
+ "data": {
+  "name": "Laidback Café",
+  "tagline": "By Shalom · N Block, GK 1",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/brand/mxjlpfja-fxb31s.png",
+  "currency": "INR",
+  "footerNote": "N Block Market, Greater Kailash 1, New Delhi. One menu, two moods: Laidback Café and In The Punjab. Govt. taxes extra. Alcohol is served only to guests of legal drinking age.",
+  "links": {
+   "instagram": "https://www.instagram.com/laidback.cafe/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Soups & Salads",
+    "match": "Soups & Salads"
+   },
+   {
+    "type": "category",
+    "label": "Lite Bites & Rolls",
+    "match": "Lite Bites & Rolls"
+   },
+   {
+    "type": "category",
+    "label": "Mexican",
+    "match": "Mexican"
+   },
+   {
+    "type": "category",
+    "label": "Dimsum",
+    "match": "Dimsum"
+   },
+   {
+    "type": "category",
+    "label": "Appetizers",
+    "match": "Appetizers"
+   },
+   {
+    "type": "category",
+    "label": "Burgers",
+    "match": "Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Pizza",
+    "match": "Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Grills",
+    "match": "Grills"
+   },
+   {
+    "type": "category",
+    "label": "Asian Mains",
+    "match": "Asian Mains"
+   },
+   {
+    "type": "category",
+    "label": "Platters",
+    "match": "Platters"
+   },
+   {
+    "type": "category",
+    "label": "Vegetarian Kebabs",
+    "match": "Vegetarian Kebabs"
+   },
+   {
+    "type": "category",
+    "label": "Non-Vegetarian Kebabs",
+    "match": "Non-Vegetarian Kebabs"
+   },
+   {
+    "type": "category",
+    "label": "Indian Mains – Vegetarian",
+    "match": "Indian Mains – Vegetarian"
+   },
+   {
+    "type": "category",
+    "label": "Indian Mains – Non-Vegetarian",
+    "match": "Indian Mains – Non-Vegetarian"
+   },
+   {
+    "type": "category",
+    "label": "Biryani",
+    "match": "Biryani"
+   },
+   {
+    "type": "category",
+    "label": "Breads & Accompaniments",
+    "match": "Breads & Accompaniments"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Shakes",
+    "match": "Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails",
+    "match": "Mocktails"
+   },
+   {
+    "type": "category",
+    "label": "Crafted House Specials",
+    "match": "Crafted House Specials"
+   },
+   {
+    "type": "category",
+    "label": "Speciality Coffee by Cohoma",
+    "match": "Speciality Coffee by Cohoma"
+   },
+   {
+    "type": "category",
+    "label": "Iced Teas",
+    "match": "Iced Teas"
+   },
+   {
+    "type": "category",
+    "label": "Artisanal Hot Teas",
+    "match": "Artisanal Hot Teas"
+   },
+   {
+    "type": "category",
+    "label": "Soft Beverages",
+    "match": "Soft Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Signature Cocktails",
+    "match": "Signature Cocktails"
+   },
+   {
+    "type": "category",
+    "label": "Classic Cocktails",
+    "match": "Classic Cocktails"
+   },
+   {
+    "type": "category",
+    "label": "Wines",
+    "match": "Wines"
+   },
+   {
+    "type": "category",
+    "label": "Beers",
+    "match": "Beers"
+   },
+   {
+    "type": "category",
+    "label": "Vodka, Gin & Tequila (30 ml)",
+    "match": "Vodka, Gin & Tequila (30 ml)"
+   },
+   {
+    "type": "category",
+    "label": "Whisky & Bourbon (30 ml)",
+    "match": "Whisky & Bourbon (30 ml)"
+   },
+   {
+    "type": "category",
+    "label": "Single Malts (30 ml)",
+    "match": "Single Malts (30 ml)"
+   },
+   {
+    "type": "category",
+    "label": "Rum & Cognac (30 ml)",
+    "match": "Rum & Cognac (30 ml)"
+   },
+   {
+    "type": "category",
+    "label": "Liqueurs & Shots (30 ml)",
+    "match": "Liqueurs & Shots (30 ml)"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Hot and Sour Soup (Veg)",
+    "description": "Classic hot and sour broth with crunchy vegetables.",
+    "category": "Soups & Salads",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpgzp-unefmr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpijo-zc14sr.webp"
+   },
+   {
+    "name": "Hot and Sour Soup (Chicken)",
+    "description": "Classic hot and sour broth with shredded chicken.",
+    "category": "Soups & Salads",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpgzm-fooigt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpitx-iq2put.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tomato and Basil Soup",
+    "description": "Slow-cooked tomato soup with fresh basil.",
+    "category": "Soups & Salads",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpgyf-tstce6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpi0s-n1cgcy.webp"
+   },
+   {
+    "name": "Garlic Chicken Soup",
+    "description": "Clear chicken soup with roasted garlic.",
+    "category": "Soups & Salads",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpgza-43ojka.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpijb-yp7h43.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Burrata Salad",
+    "description": "Assorted greens with green, black and Californian red grapes, honey balsamic glaze and a whole burrata.",
+    "category": "Soups & Salads",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpits-bv1h5z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpjzo-2fe2lz.webp"
+   },
+   {
+    "name": "Grilled Chicken Salad",
+    "description": "Spinach, parsley and basil in olive oil and lemon dressing, with grilled chicken, roasted almonds and corn.",
+    "category": "Soups & Salads",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpjef-gnrraw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpkei-had0wy.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Trio Hummus & Tabouleh",
+    "description": "Classic, muhammara and pesto hummus layered together, with tabouleh, olives and feta.",
+    "category": "Soups & Salads",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpjny-6g35d8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpkkn-2i1pzw.webp"
+   },
+   {
+    "name": "Masala Peanuts",
+    "description": "Peanuts tossed with onion, tomato, chilli and lemon.",
+    "category": "Lite Bites & Rolls",
+    "price": 345
+   },
+   {
+    "name": "Garlic Bread",
+    "description": "Toasted garlic butter bread.",
+    "category": "Lite Bites & Rolls",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpjp3-ppu2am.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpkzf-de61j7.webp"
+   },
+   {
+    "name": "French Fries",
+    "description": "Crisp salted fries.",
+    "category": "Lite Bites & Rolls",
+    "price": 395
+   },
+   {
+    "name": "Peri-Peri Fries",
+    "description": "Fries dusted with peri-peri spice.",
+    "category": "Lite Bites & Rolls",
+    "price": 425
+   },
+   {
+    "name": "Hummus & Pita",
+    "description": "Creamy hummus with warm pita.",
+    "category": "Lite Bites & Rolls",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpktd-jw5gur.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpllm-1v90mq.webp"
+   },
+   {
+    "name": "Falafel Roll",
+    "description": "Falafel, salad and tahini rolled in a wrap.",
+    "category": "Lite Bites & Rolls",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpl9g-dvic0o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpm2d-mx1kqp.webp"
+   },
+   {
+    "name": "Paneer Tikka Roll",
+    "description": "Tandoori paneer tikka, onions and mint chutney in a roll.",
+    "category": "Lite Bites & Rolls",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlplfe-1pquoj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpm8c-ssxt7c.webp"
+   },
+   {
+    "name": "Chicken Tikka Roll",
+    "description": "Tandoori chicken tikka, onions and mint chutney in a roll.",
+    "category": "Lite Bites & Rolls",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpltu-3pxs1a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpmn4-n2cx40.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Shawarma Roll",
+    "description": "Arabic-spiced shredded chicken with garlic sauce in a roll.",
+    "category": "Lite Bites & Rolls",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpmfy-wmmnls.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpn8g-z1hfv2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Seekh Roll",
+    "description": "Chicken seekh kebab with onions and chutney in a roll.",
+    "category": "Lite Bites & Rolls",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpmvn-vf5g5d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpnok-y7dofg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Seekh Roll",
+    "description": "Mutton seekh kebab with onions and chutney in a roll.",
+    "category": "Lite Bites & Rolls",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpncq-jhmzb7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpo6c-pyks6a.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Nachos with Salsa / Guacamole",
+    "description": "In-house nachos with salsa or guacamole.",
+    "category": "Mexican",
+    "price": 395,
+    "sizes": [
+     {
+      "label": "Salsa",
+      "price": 395
+     },
+     {
+      "label": "Guacamole",
+      "price": 495
+     }
+    ]
+   },
+   {
+    "name": "Veg Tacos",
+    "description": "Soft shell tacos with spiced paneer, crisp iceberg, tomato salsa, sour cream and guacamole.",
+    "category": "Mexican",
+    "price": 545
+   },
+   {
+    "name": "Chicken Tacos",
+    "description": "Soft shell tacos with spiced chicken, crisp iceberg, tomato salsa, sour cream and guacamole.",
+    "category": "Mexican",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Loaded Nachos",
+    "description": "In-house nachos loaded with refried beans, pico de gallo, cheese and iceberg, topped with salsa, sour cream and guacamole.",
+    "category": "Mexican",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpni0-yhqlpn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpofa-24yd75.webp"
+   },
+   {
+    "name": "Veg Quesadilla",
+    "description": "Tortilla stuffed with spiced vegetables, refried beans and melted cheese, grilled and served with guacamole and sour cream.",
+    "category": "Mexican",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpo31-3l4eyd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpp8x-htusbr.webp"
+   },
+   {
+    "name": "Chicken Quesadilla",
+    "description": "Tortilla stuffed with spiced chicken, refried beans and melted cheese, grilled and served with guacamole and sour cream.",
+    "category": "Mexican",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpoki-yga7k0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlppta-9fq2wx.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Burrito Bowl (Cottage Cheese)",
+    "description": "Mexican rice, refried beans, sautéed vegetables, pico de gallo, lettuce, salsa, sour cream and guacamole, topped with a grilled cottage cheese steak.",
+    "category": "Mexican",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpozc-gn4zce.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlppw3-ij33qr.webp"
+   },
+   {
+    "name": "Burrito Bowl (Chicken)",
+    "description": "Mexican rice, refried beans, sautéed vegetables, pico de gallo, lettuce, salsa, sour cream and guacamole, topped with grilled chicken.",
+    "category": "Mexican",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpp9r-6jjf7h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpqq4-ft923n.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Edamame, Truffle Oil and Cheese Dimsum",
+    "description": "Steamed dimsum filled with edamame, cheese and a touch of truffle oil.",
+    "category": "Dimsum",
+    "price": 545
+   },
+   {
+    "name": "Mushroom and Cheese Gyoza",
+    "description": "Pan-fried gyoza with mushroom and cheese.",
+    "category": "Dimsum",
+    "price": 545
+   },
+   {
+    "name": "Thai Vegetables Dimsum",
+    "description": "Steamed dimsum with Thai-spiced vegetables.",
+    "category": "Dimsum",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpq22-mxf5yx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpqve-shixxf.webp"
+   },
+   {
+    "name": "Mushroom and Bok Choy Dimsum",
+    "description": "Steamed dimsum with mushroom and bok choy.",
+    "category": "Dimsum",
+    "price": 545
+   },
+   {
+    "name": "Chicken & Chilli Oil Dimsum",
+    "description": "Chicken dimsum in fragrant chilli oil.",
+    "category": "Dimsum",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Gyoza",
+    "description": "Pan-fried chicken gyoza.",
+    "category": "Dimsum",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpqmx-yvhyjb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlprpc-h6oi0v.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Basil Chicken Dimsum",
+    "description": "Steamed dimsum with chicken and Thai basil.",
+    "category": "Dimsum",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpqqv-5bc34o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlprlq-n6m9s9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Honey Chilli Potatoes",
+    "description": "Crisp potato fingers tossed in honey chilli sauce with sesame.",
+    "category": "Appetizers",
+    "price": 545
+   },
+   {
+    "name": "Golden Fried Cheese Balls with Neapolitan Sauce",
+    "description": "Crisp golden cheese balls on a tomato Neapolitan sauce.",
+    "category": "Appetizers",
+    "price": 575,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlprl1-vh9du0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpsja-byxh0e.webp"
+   },
+   {
+    "name": "Chilli Mushroom",
+    "description": "Wok-tossed mushrooms in Indo-Chinese chilli sauce.",
+    "category": "Appetizers",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlprru-tw97hz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpsrl-qvbo53.webp"
+   },
+   {
+    "name": "Chilli Paneer",
+    "description": "Wok-tossed paneer in Indo-Chinese chilli sauce.",
+    "category": "Appetizers",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpsim-kkr18s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlptnr-43g5eq.webp"
+   },
+   {
+    "name": "Chilli Chicken",
+    "description": "Wok-tossed chicken in Indo-Chinese chilli sauce.",
+    "category": "Appetizers",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpsjl-chat9j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlptlz-pljtdg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spring Rolls Thai Style",
+    "description": "Crisp Thai spring rolls with sweet chilli sauce.",
+    "category": "Appetizers",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpte0-cad9nx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpubm-s5js5x.webp"
+   },
+   {
+    "name": "Falafel",
+    "description": "Deep-fried chickpea fritters with cacik, salad and fresh pita.",
+    "category": "Appetizers",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpto9-z0g4ec.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpuxf-5qiqxp.webp"
+   },
+   {
+    "name": "Chicken Shish Taouk",
+    "description": "Char-grilled chicken skewers in traditional Lebanese spices, with hummus and fresh pita.",
+    "category": "Appetizers",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpugs-jopx5u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpvau-ckkn4d.webp",
+    "sizes": [
+     {
+      "label": "Single skewer",
+      "price": 595
+     },
+     {
+      "label": "Double skewer",
+      "price": 995
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Shawarma",
+    "description": "Arabic-spiced shredded chicken, grilled and served with tahini, salad and fresh pita.",
+    "category": "Appetizers",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpuhh-oan8ew.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpvbd-3ai3wg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Prawns",
+    "description": "Prawns marinated in Arabic spices, pan-seared in lemon garlic butter.",
+    "category": "Appetizers",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpv69-77r44u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpw05-q52o87.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Supreme Burger",
+    "description": "Herbed cottage cheese patty with red apple coleslaw, mushroom cheese sauce, gherkins, caramelised onions, tomato and cucumber.",
+    "category": "Burgers",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpvrs-w18vw7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpwl6-vq7304.webp"
+   },
+   {
+    "name": "Peri-Peri Spiced Grilled Chicken Burger",
+    "description": "Peri-peri grilled chicken breast with gherkins and cheddar.",
+    "category": "Burgers",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Crispy Fried Chicken Burger",
+    "description": "Crisp outside, juicy within: fried chicken stacked and sauced.",
+    "category": "Burgers",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpw4r-n281k9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpwym-zydydi.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Paneer Makhani Burger",
+    "description": "Soft paneer in rich, creamy makhani sauce, in a pillowy bun.",
+    "category": "Burgers",
+    "price": 545
+   },
+   {
+    "name": "Butter Chicken Burger",
+    "description": "Slow-cooked butter chicken layered into a soft bun.",
+    "category": "Burgers",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Margherita with Basil & Mozzarella",
+    "description": "Tomato, fresh basil and mozzarella.",
+    "category": "Pizza",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpw5w-guo1b5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpx54-wecg2w.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Spring Vegetables Pizza",
+    "description": "Seasonal vegetables on tomato and mozzarella.",
+    "category": "Pizza",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpww1-0qp5fw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpy65-rii3f6.webp"
+   },
+   {
+    "name": "Olive, Basil, Onion & Mozzarella Pizza",
+    "description": "Black olives, basil, onion and mozzarella.",
+    "category": "Pizza",
+    "price": 875
+   },
+   {
+    "name": "Paneer Tikka Pizza",
+    "description": "Tandoori paneer tikka, onions and peppers.",
+    "category": "Pizza",
+    "price": 875
+   },
+   {
+    "name": "Burrata Pizza",
+    "description": "Tomato, cherry tomatoes and a whole creamy burrata.",
+    "category": "Pizza",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpxfx-h4gpxr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpyeo-axtzyi.webp"
+   },
+   {
+    "name": "Grilled Chicken, Pepperoni & Sausage Pizza",
+    "description": "Grilled chicken, chicken pepperoni and chicken sausage.",
+    "category": "Pizza",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpxzd-l6ke6e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpyxq-cupv8m.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Pizza",
+    "description": "Tandoori chicken tikka, onions and peppers.",
+    "category": "Pizza",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpy4r-sfv5h8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpz9w-e07g9t.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken Pizza",
+    "description": "Herbed grilled chicken on tomato and mozzarella.",
+    "category": "Pizza",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spaghetti Aglio e Olio",
+    "description": "Spaghetti with garlic, chilli flakes and olive oil.",
+    "category": "Pasta",
+    "price": 795
+   },
+   {
+    "name": "Penne Arrabbiata",
+    "description": "Penne in a spicy tomato sauce.",
+    "category": "Pasta",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpz1x-ecymg0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq02q-ahmj4w.webp"
+   },
+   {
+    "name": "Spaghetti Alfredo",
+    "description": "Spaghetti in a creamy cheese sauce.",
+    "category": "Pasta",
+    "price": 845
+   },
+   {
+    "name": "Penne in Pink Sauce",
+    "description": "Penne in a creamy tomato sauce.",
+    "category": "Pasta",
+    "price": 845,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpza3-1uk6p1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq0qn-5y31c7.webp"
+   },
+   {
+    "name": "Penne Alfredo with Mushrooms",
+    "description": "Penne tossed in classic cheese sauce with mushrooms.",
+    "category": "Pasta",
+    "price": 845,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlpzub-c6w7am.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq1d2-ar6hsl.webp"
+   },
+   {
+    "name": "Grilled Chicken with Sautéed Vegetables",
+    "description": "Choose your sauce (red wine, tangy mustard, mushroom & thyme, or white wine mustard) and a side (herbed rice, mashed potato or potato wedges).",
+    "category": "Grills",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq074-pexhxe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq1nd-e8gl8g.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Fish Sole (2 pcs)",
+    "description": "Choose lemon mustard or lemon butter sauce, with garlic bread, mashed potato or potato wedges.",
+    "category": "Grills",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq0yq-76nvg7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq1xc-s3jqja.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pan Grilled Crumbled Cottage Cheese Steak",
+    "description": "Herbed crumbled cottage cheese steak with tomato bell pepper sauce, herb rice and sautéed vegetables.",
+    "category": "Grills",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq1m5-x41ku0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq2kd-riqu80.webp"
+   },
+   {
+    "name": "Vegetables with Hot Basil Sauce",
+    "description": "Served with jasmine fried rice, pan-fried noodles or hakka noodles.",
+    "category": "Asian Mains",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq284-5yy4bp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq31x-fmlwi0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chicken with Hot Basil Sauce",
+    "description": "Served with jasmine fried rice, pan-fried noodles or hakka noodles.",
+    "category": "Asian Mains",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq2je-jd13gj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq3ea-1r5x1f.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pan Fried Noodles with Black Bean Sauce (Veg)",
+    "description": "Or choose hakka noodles or jasmine fried rice.",
+    "category": "Asian Mains",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq2sb-axiiat.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq3rb-my8oi5.webp"
+   },
+   {
+    "name": "Pan Fried Noodles with Black Bean Sauce (Chicken)",
+    "description": "Or choose hakka noodles or jasmine fried rice.",
+    "category": "Asian Mains",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq3f0-535td4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq4ex-5n7j1g.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Red Curry with Vegetables",
+    "description": "Served with jasmine rice.",
+    "category": "Asian Mains",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq3wb-nmc221.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq50b-ip69sm.webp"
+   },
+   {
+    "name": "Thai Red Curry with Chicken",
+    "description": "Served with jasmine rice.",
+    "category": "Asian Mains",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq49f-blgh58.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq5d6-2h55ig.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Green Curry with Vegetables",
+    "description": "Served with jasmine rice.",
+    "category": "Asian Mains",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq4ld-nlw46b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq5js-6futu9.webp"
+   },
+   {
+    "name": "Thai Green Curry with Chicken",
+    "description": "Served with jasmine rice.",
+    "category": "Asian Mains",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq5au-kq5rpy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq6ce-bfckqq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kung Pao Vegetables",
+    "description": "Served with jasmine fried rice, pan-fried noodles or hakka noodles.",
+    "category": "Asian Mains",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq5vr-ej9rzu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq6wn-ljo5hj.webp"
+   },
+   {
+    "name": "Kung Pao Chicken",
+    "description": "Served with jasmine fried rice, pan-fried noodles or hakka noodles.",
+    "category": "Asian Mains",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq6ak-e1swdy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq7dg-vdvlp0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hakka / Chilli Garlic Noodles (Veg)",
+    "description": "Wok-tossed noodles, plain hakka or chilli garlic.",
+    "category": "Asian Mains",
+    "price": 445
+   },
+   {
+    "name": "Hakka / Chilli Garlic Noodles (Chicken)",
+    "description": "Wok-tossed noodles with chicken, plain hakka or chilli garlic.",
+    "category": "Asian Mains",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fried Rice (Veg)",
+    "description": "Wok-fried rice with vegetables.",
+    "category": "Asian Mains",
+    "price": 445
+   },
+   {
+    "name": "Fried Rice (Chicken)",
+    "description": "Wok-fried rice with chicken.",
+    "category": "Asian Mains",
+    "price": 545,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cold Mezze Platter",
+    "description": "Hummus, baba ghanoush, cacik, tabbouleh and mukhalil with fresh pita.",
+    "category": "Platters",
+    "price": 795
+   },
+   {
+    "name": "Shalom Veg Mezze Platter",
+    "description": "Hummus, baba ghanoush, cacik, tabbouleh, mukhalil, falafel, corn & mushroom tarts, cheese sambosik, spinach fatayer, sundried tomato feta dip, mint labneh, wine-soaked apricots and prunes, olives, pita and lavash.",
+    "category": "Platters",
+    "price": 1395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq6fh-lny8op.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq7e4-rpaf2w.webp",
+    "sizes": [
+     {
+      "label": "Serves 2",
+      "price": 1395
+     },
+     {
+      "label": "Serves 4",
+      "price": 1995
+     }
+    ]
+   },
+   {
+    "name": "Shalom Non-Veg Mezze Platter",
+    "description": "Hummus, baba ghanoush, cacik, tabbouleh, mukhalil, chicken shawarma, meat fatayer, za'atar chicken, minced meat & mushroom cheese tarts, sundried tomato feta dip, mint labneh, olives, wine-soaked prunes and apricots, pita and lavash.",
+    "category": "Platters",
+    "price": 1695,
+    "sizes": [
+     {
+      "label": "Serves 2",
+      "price": 1695
+     },
+     {
+      "label": "Serves 4",
+      "price": 2495
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Kebab Platter (serves 3-4)",
+    "description": "Tandoori paneer tikka, mushroom galauti, beetroot kebab and tandoori broccoli.",
+    "category": "Platters",
+    "price": 1395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq7bb-2mmg4d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq898-jqlxl9.webp"
+   },
+   {
+    "name": "Tandoori Non-Veg Kebab Platter (serves 3-4)",
+    "description": "Tandoori chicken tikka, tilwala chicken tikka, ajwaini fish tikka and mutton seekh kebab.",
+    "category": "Platters",
+    "price": 1995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq7qe-8gp2e4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq8q3-9a3pio.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Palak Patta Chaat",
+    "description": "Crisp fried spinach leaves with yoghurt, chutneys and chaat masala.",
+    "category": "Vegetarian Kebabs",
+    "price": 445
+   },
+   {
+    "name": "Dahi ke Kebab",
+    "description": "Seasoned hung curd kebabs with mint chutney.",
+    "category": "Vegetarian Kebabs",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq882-uy761w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq91b-v3r2th.webp"
+   },
+   {
+    "name": "Beetroot Kebab",
+    "description": "Mildly spiced beetroot kebab stuffed with cheese, delicately fried.",
+    "category": "Vegetarian Kebabs",
+    "price": 675,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq8gn-o7dpnz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq9at-qda3dr.webp"
+   },
+   {
+    "name": "Mushroom Galauti",
+    "description": "Charcoal-smoked mushroom galauti kebabs with sheermal, sweet murabba and mint chutney.",
+    "category": "Vegetarian Kebabs",
+    "price": 695
+   },
+   {
+    "name": "Tandoori Paneer Tikka",
+    "description": "Cottage cheese in a classic tikka marinade, barbecued.",
+    "category": "Vegetarian Kebabs",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq966-upqt38.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqa3w-m3o8yd.webp"
+   },
+   {
+    "name": "Mirch Malai Paneer Tikka",
+    "description": "Creamy cottage cheese marinated with green chilli, cashew and cheese, finished in the tandoor.",
+    "category": "Vegetarian Kebabs",
+    "price": 725,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq9kf-g9zpzn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqajq-y0v4eo.webp"
+   },
+   {
+    "name": "Tandoori Broccoli",
+    "description": "Broccoli in a creamy marinade, finished in the tandoor.",
+    "category": "Vegetarian Kebabs",
+    "price": 695
+   },
+   {
+    "name": "Tandoori Pineapple",
+    "description": "Pineapple chunks in a special In The Punjab masala, finished in the tandoor.",
+    "category": "Vegetarian Kebabs",
+    "price": 695
+   },
+   {
+    "name": "Ajwaini Fish Tikka",
+    "description": "Sole marinated with ajwain and mild Indian spices.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlq9xk-wxevo4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqaxx-yc1rtf.webp",
+    "sizes": [
+     {
+      "label": "3 pcs",
+      "price": 595
+     },
+     {
+      "label": "6 pcs",
+      "price": 995
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Murgh Malai Tikka",
+    "description": "Chicken in a classic cashew and cream marinade.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 875,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tilwala Murgh Tikka",
+    "description": "Chicken mildly flavoured with green chilli and toasted sesame.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqa3x-1d6co3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqaxu-3kpk5q.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Chicken Tikka",
+    "description": "Chicken in a classic red marinade.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 875,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqayt-pzjahi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqc39-uzfcox.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Seekh Kebab",
+    "description": "Minced chicken kebabs with garlic, onion, coriander and spices.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 825,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqbrm-0i4v7o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqcnr-peh5cx.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Seekh Kebab",
+    "description": "Mutton seekh kebab with garlic, onion, coriander and spices.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqbt1-cuxcju.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqcza-5amqwi.webp",
+    "sizes": [
+     {
+      "label": "2 pcs",
+      "price": 595
+     },
+     {
+      "label": "4 pcs",
+      "price": 1095
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Galauti Kebab",
+    "description": "Minced mutton kebab with aromatic spices, sheermal, sweet murabba and mint chutney.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqbti-vnesrh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqd9v-5h5i76.webp",
+    "sizes": [
+     {
+      "label": "3 pcs",
+      "price": 595
+     },
+     {
+      "label": "6 pcs",
+      "price": 1095
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Chicken",
+    "description": "The age-old Punjabi classic.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 575,
+    "sizes": [
+     {
+      "label": "4 pcs",
+      "price": 575
+     },
+     {
+      "label": "8 pcs",
+      "price": 995
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Jalandhari Mutton Tikka",
+    "description": "Mutton tikka cooked in the tandoor and finished on the tawa, taka-tak style.",
+    "category": "Non-Vegetarian Kebabs",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqcwn-2hlzmh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqdri-11z82v.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dal Makhani",
+    "description": "Kamaal makhani: black lentils slow-cooked with butter and cream.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 775
+   },
+   {
+    "name": "Paneer Lababdar",
+    "description": "Cottage cheese in onion tomato gravy with a hint of kasoori methi.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 775
+   },
+   {
+    "name": "Kadhai Paneer",
+    "description": "Paneer batons with capsicum in a thick onion and tomato masala.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 775
+   },
+   {
+    "name": "Paneer Makhani",
+    "description": "Paneer tikka in a creamy tomato butter gravy.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 775
+   },
+   {
+    "name": "Shahi Kofta",
+    "description": "Potato and paneer dumplings in a mildly sweet, spicy tomato gravy with raisins.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 775
+   },
+   {
+    "name": "Methi Malai Kofta",
+    "description": "Potato and paneer dumplings in a creamy cashew gravy with kasoori methi.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqdib-ramkn7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqed6-j03to6.webp"
+   },
+   {
+    "name": "Mixed Vegetables",
+    "description": "Seasonal vegetables in onion tomato masala.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 645
+   },
+   {
+    "name": "Yellow Dal Tadka",
+    "description": "Yellow lentils with an extra tadka.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 645
+   },
+   {
+    "name": "Amritsari Chole",
+    "description": "Chickpeas cooked Amritsari style.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 645
+   },
+   {
+    "name": "Jeera Aloo",
+    "description": "Potatoes with freshly ground cumin, onion and tomato.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 645
+   },
+   {
+    "name": "Lahsuni Corn Palak",
+    "description": "Creamy spinach with sweet corn and a garlic tadka. Not available June to September.",
+    "category": "Indian Mains – Vegetarian",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqdt7-pzt4jx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqem3-2ld91w.webp"
+   },
+   {
+    "name": "Butter Chicken",
+    "description": "Tandoori chicken, boneless or on the bone, in a creamy tomato butter gravy.",
+    "category": "Indian Mains – Non-Vegetarian",
+    "price": 945,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqe4o-hnxu5d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqez8-ptzgo4.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Lababdar",
+    "description": "Boneless chicken in onion tomato gravy with a hint of kasoori methi.",
+    "category": "Indian Mains – Non-Vegetarian",
+    "price": 945,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kadhai Chicken",
+    "description": "Boneless chicken with capsicum in a thick onion and tomato masala.",
+    "category": "Indian Mains – Non-Vegetarian",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dhaba Style Chicken Curry",
+    "description": "Spicy chicken curry, boneless or on the bone, with ground spices, onion and tomato.",
+    "category": "Indian Mains – Non-Vegetarian",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Palak Chicken",
+    "description": "Chicken tikka in creamy spinach with a garlic tadka. Not available June to September.",
+    "category": "Indian Mains – Non-Vegetarian",
+    "price": 895,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rogan Josh",
+    "description": "Traditional slow-cooked mutton curry.",
+    "category": "Indian Mains – Non-Vegetarian",
+    "price": 1095,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rara Mutton",
+    "description": "Mutton pieces cooked in aromatic spices with minced mutton.",
+    "category": "Indian Mains – Non-Vegetarian",
+    "price": 1095,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqelo-5biwhm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqfhz-m07h4w.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kesari Sabz Biryani",
+    "description": "Vegetables in a mild curry layered with saffron rice, with mint raita and salad.",
+    "category": "Biryani",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqf7c-9jzi2j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqg0m-ebg58c.webp"
+   },
+   {
+    "name": "Kesari Chicken Biryani",
+    "description": "Chicken in a mild curry layered with saffron rice, with mint raita and salad.",
+    "category": "Biryani",
+    "price": 845,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqfh7-let465.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqgbw-cj8t9i.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Dum Biryani",
+    "description": "Slow-cooked long-grain rice and tender mutton with whole spices, with mint raita and salad.",
+    "category": "Biryani",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqfuj-8pa4qw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqh2e-kpepvy.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori / Roomali Roti",
+    "category": "Breads & Accompaniments",
+    "price": 125
+   },
+   {
+    "name": "Butter Roti",
+    "category": "Breads & Accompaniments",
+    "price": 140
+   },
+   {
+    "name": "Pudina / Lachcha Parantha",
+    "category": "Breads & Accompaniments",
+    "price": 165
+   },
+   {
+    "name": "Plain Naan",
+    "category": "Breads & Accompaniments",
+    "price": 145
+   },
+   {
+    "name": "Butter Naan",
+    "category": "Breads & Accompaniments",
+    "price": 165,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqgbx-3nafa8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqha7-ebncjk.webp"
+   },
+   {
+    "name": "Chur Chur Naan / Parantha",
+    "category": "Breads & Accompaniments",
+    "price": 185
+   },
+   {
+    "name": "Hari Mirch Wala Naan / Parantha",
+    "category": "Breads & Accompaniments",
+    "price": 165
+   },
+   {
+    "name": "Garlic Naan",
+    "category": "Breads & Accompaniments",
+    "price": 175
+   },
+   {
+    "name": "Lal Mirch Wala Naan",
+    "category": "Breads & Accompaniments",
+    "price": 165
+   },
+   {
+    "name": "Stuffed Kulcha",
+    "category": "Breads & Accompaniments",
+    "price": 185
+   },
+   {
+    "name": "Cheese & Garlic Naan",
+    "category": "Breads & Accompaniments",
+    "price": 275
+   },
+   {
+    "name": "Plain Papad / Green Salad",
+    "category": "Breads & Accompaniments",
+    "price": 195
+   },
+   {
+    "name": "Masala Papad",
+    "category": "Breads & Accompaniments",
+    "price": 245
+   },
+   {
+    "name": "Boondi / Mixed Raita",
+    "category": "Breads & Accompaniments",
+    "price": 295
+   },
+   {
+    "name": "Steamed Rice",
+    "category": "Breads & Accompaniments",
+    "price": 295
+   },
+   {
+    "name": "Gulab Jamun (2 pcs)",
+    "description": "Warm gulab jamun.",
+    "category": "Desserts",
+    "price": 395
+   },
+   {
+    "name": "Gulkand Ice Cream (double scoop)",
+    "description": "Rose petal gulkand ice cream.",
+    "category": "Desserts",
+    "price": 395
+   },
+   {
+    "name": "Chocolate Decadence",
+    "description": "Rich chocolate dessert.",
+    "category": "Desserts",
+    "price": 395
+   },
+   {
+    "name": "Queen's Fudge Cake",
+    "description": "Dense chocolate fudge cake.",
+    "category": "Desserts",
+    "price": 395
+   },
+   {
+    "name": "Biscoff Cheesecake",
+    "description": "Creamy cheesecake with Biscoff.",
+    "category": "Desserts",
+    "price": 395
+   },
+   {
+    "name": "Tiramisu",
+    "description": "Coffee-soaked layers with mascarpone.",
+    "category": "Desserts",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqgwo-jlz5m1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqhq9-gt675p.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cookies & Cream Shake",
+    "category": "Shakes",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqh6w-hc2xs3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqhzu-fc6pxa.webp"
+   },
+   {
+    "name": "Belgian Chocolate Shake",
+    "category": "Shakes",
+    "price": 345
+   },
+   {
+    "name": "Peanut Butter & Chocolate Shake",
+    "category": "Shakes",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqhwt-1ih0ck.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqir3-df0npf.webp"
+   },
+   {
+    "name": "Nutella Shake",
+    "category": "Shakes",
+    "price": 345
+   },
+   {
+    "name": "Mixed Berries Shake",
+    "category": "Shakes",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqi50-r9koxt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqiza-htzj46.webp"
+   },
+   {
+    "name": "Kaala Khatta",
+    "description": "Your favourite kaala khatta, made fizzy.",
+    "category": "Mocktails",
+    "price": 275
+   },
+   {
+    "name": "Masala Coke",
+    "description": "Not-so-regular masala coke with a desi kick.",
+    "category": "Mocktails",
+    "price": 275
+   },
+   {
+    "name": "Tadka Lemonade",
+    "description": "Khatta-meetha nimbu paani.",
+    "category": "Mocktails",
+    "price": 275
+   },
+   {
+    "name": "Masala Chhas",
+    "description": "Masala chhaas with a tadka twist.",
+    "category": "Mocktails",
+    "price": 275
+   },
+   {
+    "name": "Sweet Lassi",
+    "description": "The perfect end to your meal.",
+    "category": "Mocktails",
+    "price": 275
+   },
+   {
+    "name": "Guava Blast",
+    "description": "Guava juice, lemon and a fiery touch of green chilli.",
+    "category": "Mocktails",
+    "price": 295
+   },
+   {
+    "name": "Valencia Spritz",
+    "description": "Valencia orange and fresh mint muddled, topped with ginger ale.",
+    "category": "Mocktails",
+    "price": 325
+   },
+   {
+    "name": "Berry Bramble",
+    "description": "Mixed berries, gently muddled and lightly sparkling.",
+    "category": "Mocktails",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqii8-wsky98.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqjbi-tfau4m.webp"
+   },
+   {
+    "name": "Spiced Pineapple",
+    "description": "Pineapple juice, jalapeño, lime and mint.",
+    "category": "Mocktails",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqisk-f0kcen.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqjnh-rmx0cb.webp"
+   },
+   {
+    "name": "Espresso Sunrise",
+    "description": "Orange juice crowned with a double shot of espresso.",
+    "category": "Crafted House Specials",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqjjw-xdwp1a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqkcq-5dbeeo.webp"
+   },
+   {
+    "name": "Cranberry Brew",
+    "description": "Cranberry juice and bold espresso with a crisp, fruity finish.",
+    "category": "Crafted House Specials",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqjt5-y40ggv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqkm5-18hyp3.webp"
+   },
+   {
+    "name": "Coffee & Tonic",
+    "description": "Crisp tonic topped with a freshly pulled espresso.",
+    "category": "Crafted House Specials",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqkhs-rya7d5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqla5-hmi3uv.webp"
+   },
+   {
+    "name": "Coconut Cloud Coffee",
+    "description": "Coconut water under a fluffy hazelnut espresso cloud.",
+    "category": "Crafted House Specials",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqkp3-1mcg19.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqlht-zzfeo3.webp"
+   },
+   {
+    "name": "Blueberry Espresso Tonic",
+    "description": "Blueberries, fizzy tonic and bold espresso.",
+    "category": "Crafted House Specials",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlql5w-s9y8sr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqlxy-krmuq6.webp"
+   },
+   {
+    "name": "Espresso",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 195
+   },
+   {
+    "name": "Doppio",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 225
+   },
+   {
+    "name": "Cortado",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 225
+   },
+   {
+    "name": "Macchiato",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 225
+   },
+   {
+    "name": "Americano",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 225
+   },
+   {
+    "name": "Latte",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 245
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqlge-jncw52.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqmaq-whioac.webp"
+   },
+   {
+    "name": "Mocha",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 275
+   },
+   {
+    "name": "Hot Chocolate",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 275
+   },
+   {
+    "name": "Iced Americano",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 225
+   },
+   {
+    "name": "Iced Latte",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 245
+   },
+   {
+    "name": "Iced Mocha",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 275
+   },
+   {
+    "name": "Cold Coffee",
+    "category": "Speciality Coffee by Cohoma",
+    "price": 275
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "category": "Iced Teas",
+    "price": 245
+   },
+   {
+    "name": "Peach Iced Tea",
+    "category": "Iced Teas",
+    "price": 245
+   },
+   {
+    "name": "Basil + Elderflower Iced Tea",
+    "category": "Iced Teas",
+    "price": 275
+   },
+   {
+    "name": "Mixed Berries Iced Tea",
+    "category": "Iced Teas",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqm3m-wyzxfg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqmxv-ctbz5d.webp"
+   },
+   {
+    "name": "Thai Iced Tea",
+    "description": "Sweet Thai tea with condensed milk, bursting boba and plenty of ice.",
+    "category": "Iced Teas",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqmbv-y0lo6y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqn98-mo7iiz.webp"
+   },
+   {
+    "name": "Berry Apple Green Tea",
+    "category": "Artisanal Hot Teas",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqmr9-y5moju.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqnnw-syelgq.webp"
+   },
+   {
+    "name": "Blue Tea",
+    "category": "Artisanal Hot Teas",
+    "price": 275
+   },
+   {
+    "name": "Spearmint White Tea",
+    "category": "Artisanal Hot Teas",
+    "price": 275
+   },
+   {
+    "name": "Ayurvedic White Tea",
+    "category": "Artisanal Hot Teas",
+    "price": 275
+   },
+   {
+    "name": "Earl Grey with Lavender & Ginseng",
+    "category": "Artisanal Hot Teas",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqn4o-0nrhqx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqo2d-dsxwdn.webp"
+   },
+   {
+    "name": "Coke / Diet Coke / Sprite",
+    "category": "Soft Beverages",
+    "price": 180
+   },
+   {
+    "name": "Fruit Juice (canned)",
+    "category": "Soft Beverages",
+    "price": 195
+   },
+   {
+    "name": "Fresh Lime Soda / Water",
+    "category": "Soft Beverages",
+    "price": 225
+   },
+   {
+    "name": "Perrier Sparkling Water",
+    "category": "Soft Beverages",
+    "price": 275
+   },
+   {
+    "name": "Red Bull",
+    "category": "Soft Beverages",
+    "price": 275
+   },
+   {
+    "name": "Spicy Samba",
+    "description": "Tequila, pineapple and jalapeño with a Tajín salt rim: tropical sweetness and a gentle, lingering heat.",
+    "category": "Signature Cocktails",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqns5-eg2gw2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqoqw-p3cvpu.webp",
+    "sizes": [
+     {
+      "label": "Jose Cuervo Especial Silver",
+      "price": 795
+     },
+     {
+      "label": "Don Julio Blanco",
+      "price": 1495
+     }
+    ]
+   },
+   {
+    "name": "Gin Elderflower",
+    "description": "Gin, white wine, elderflower, lime and a hint of earl grey tea.",
+    "category": "Signature Cocktails",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqo2p-i873sv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqowk-dpv6l0.webp"
+   },
+   {
+    "name": "Morning Dew",
+    "description": "Lemongrass-infused gin, lavender and coconut water, balanced with citrus.",
+    "category": "Signature Cocktails",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqoh1-8cm220.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqpa1-gnalqk.webp",
+    "sizes": [
+     {
+      "label": "House gin",
+      "price": 695
+     },
+     {
+      "label": "Hendrick's",
+      "price": 1295
+     }
+    ]
+   },
+   {
+    "name": "No. 56",
+    "description": "Espresso and vodka with Jägermeister, cinnamon and citrus.",
+    "category": "Signature Cocktails",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqoy8-f0sgpb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqpsm-ux2xnq.webp"
+   },
+   {
+    "name": "Eastern Breeze",
+    "description": "Vodka, lychee, kaffir lime and triple sec.",
+    "category": "Signature Cocktails",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqpko-zlnkzz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqqf5-gbdp6q.webp",
+    "sizes": [
+     {
+      "label": "House vodka",
+      "price": 745
+     },
+     {
+      "label": "Grey Goose",
+      "price": 895
+     }
+    ]
+   },
+   {
+    "name": "Crimson Sour",
+    "description": "A New York sour with Johnnie Walker Blonde, pineapple, cinnamon, bitters and a Cabernet Shiraz float.",
+    "category": "Signature Cocktails",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqpur-12jb1x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqr27-398otx.webp"
+   },
+   {
+    "name": "Blonde & Bloom",
+    "description": "Johnnie Walker Blonde, ginger ale and fresh mint in a light highball.",
+    "category": "Signature Cocktails",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqq4t-d0nax6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqrd6-iv762t.webp"
+   },
+   {
+    "name": "Siesta",
+    "description": "Reposado tequila with chilled watermelon and garden mint.",
+    "category": "Signature Cocktails",
+    "price": 795,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqqmd-j91cw1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqrfe-hiegnh.webp",
+    "sizes": [
+     {
+      "label": "Jose Cuervo Especial Reposado",
+      "price": 795
+     },
+     {
+      "label": "Don Julio Reposado",
+      "price": 1495
+     }
+    ]
+   },
+   {
+    "name": "Pornstar Tequini",
+    "description": "Passionfruit, vanilla and citrus around crisp agave.",
+    "category": "Signature Cocktails",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqrb0-bz8iax.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqs9o-j2ig91.webp",
+    "sizes": [
+     {
+      "label": "Jose Cuervo Especial Silver",
+      "price": 895
+     },
+     {
+      "label": "Don Julio Blanco",
+      "price": 1645
+     }
+    ]
+   },
+   {
+    "name": "Silver Lining",
+    "description": "Bacardi Carta Blanca, white tea, elderflower and citrus.",
+    "category": "Signature Cocktails",
+    "price": 695,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqrwm-t1ytkp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqsvk-hioqen.webp"
+   },
+   {
+    "name": "Limoncello Spritz",
+    "description": "Limoncello, sparkling wine and a splash of soda.",
+    "category": "Signature Cocktails",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqs6j-xufbpw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqszf-8ndu5o.webp"
+   },
+   {
+    "name": "Shalom Sangria",
+    "description": "A house recipe kept for over two decades: wine and fresh fruit. Pick white or red.",
+    "category": "Signature Cocktails",
+    "price": 895,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqs97-wuk2ls.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/laidback-cafe/image/mxjlqte9-c4ql9u.webp"
+   },
+   {
+    "name": "Passion Punch",
+    "description": "Premium vodka, orange liqueur, passion fruit, orange and cranberry.",
+    "category": "Signature Cocktails",
+    "price": 895
+   },
+   {
+    "name": "Laidbackwaters",
+    "description": "White rum, vodka, tequila and blue curaçao, topped with lemonade and finished with Old Monk.",
+    "category": "Signature Cocktails",
+    "price": 895
+   },
+   {
+    "name": "Original Shalom Mojito",
+    "category": "Classic Cocktails",
+    "price": 695
+   },
+   {
+    "name": "Martini",
+    "description": "Kiwi, lychee or cucumber.",
+    "category": "Classic Cocktails",
+    "price": 695
+   },
+   {
+    "name": "Margarita",
+    "description": "Classic, strawberry or peach.",
+    "category": "Classic Cocktails",
+    "price": 895
+   },
+   {
+    "name": "Daiquiri",
+    "description": "Original or strawberry.",
+    "category": "Classic Cocktails",
+    "price": 695
+   },
+   {
+    "name": "Paloma",
+    "description": "Tequila, grapefruit and lime, topped with soda.",
+    "category": "Classic Cocktails",
+    "price": 895
+   },
+   {
+    "name": "Picante",
+    "description": "Tequila with jalapeño, green chilli and coriander, Tajín rim.",
+    "category": "Classic Cocktails",
+    "price": 895
+   },
+   {
+    "name": "Cosmopolitan",
+    "description": "Vodka, Cointreau and cranberry.",
+    "category": "Classic Cocktails",
+    "price": 695
+   },
+   {
+    "name": "Caipiroska",
+    "description": "Vodka, lime, mint and brown sugar over crushed ice.",
+    "category": "Classic Cocktails",
+    "price": 695
+   },
+   {
+    "name": "Sex on the Beach",
+    "description": "Vodka, peach schnapps, pineapple and cranberry.",
+    "category": "Classic Cocktails",
+    "price": 695
+   },
+   {
+    "name": "Classic Long Island Iced Tea",
+    "description": "Vodka, gin, rum, triple sec and tequila, topped with cola.",
+    "category": "Classic Cocktails",
+    "price": 845
+   },
+   {
+    "name": "Mimosa",
+    "description": "Sparkling wine with orange juice.",
+    "category": "Classic Cocktails",
+    "price": 895
+   },
+   {
+    "name": "Bellini",
+    "description": "Peach schnapps topped with sparkling wine.",
+    "category": "Classic Cocktails",
+    "price": 895
+   },
+   {
+    "name": "Whisky Sour",
+    "description": "Johnnie Walker Blonde and fresh citrus.",
+    "category": "Classic Cocktails",
+    "price": 845
+   },
+   {
+    "name": "Old Fashioned",
+    "description": "Jack Daniel's Old No. 7, demerara, Angostura and an orange twist.",
+    "category": "Classic Cocktails",
+    "price": 845
+   },
+   {
+    "name": "Noi Sparkling",
+    "category": "Wines",
+    "price": 695,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 695
+     },
+     {
+      "label": "Bottle",
+      "price": 3475
+     }
+    ]
+   },
+   {
+    "name": "Fratelli Chenin Blanc (India)",
+    "description": "Citrus and tropical fruit; light, with green apple and pear.",
+    "category": "Wines",
+    "price": 695,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 695
+     },
+     {
+      "label": "Bottle",
+      "price": 3475
+     }
+    ]
+   },
+   {
+    "name": "Fratelli Cabernet Franc Shiraz (India)",
+    "description": "Black pepper, blackberry and plum with smooth tannins.",
+    "category": "Wines",
+    "price": 695,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 695
+     },
+     {
+      "label": "Bottle",
+      "price": 3475
+     }
+    ]
+   },
+   {
+    "name": "Jacob's Creek Chardonnay",
+    "description": "Australian white: citrus, melon, a creamy texture and a touch of oak.",
+    "category": "Wines",
+    "price": 895,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 895
+     },
+     {
+      "label": "Bottle",
+      "price": 4475
+     }
+    ]
+   },
+   {
+    "name": "Jacob's Creek Cabernet Shiraz",
+    "description": "Australian red: spicy Shiraz fruit with dark berry Cabernet structure.",
+    "category": "Wines",
+    "price": 895,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 895
+     },
+     {
+      "label": "Bottle",
+      "price": 4475
+     }
+    ]
+   },
+   {
+    "name": "Budweiser (330 ml)",
+    "category": "Beers",
+    "price": 495
+   },
+   {
+    "name": "Budweiser Draught (pint)",
+    "category": "Beers",
+    "price": 495
+   },
+   {
+    "name": "Carlsberg Smooth (330 ml)",
+    "category": "Beers",
+    "price": 545
+   },
+   {
+    "name": "Hoegaarden (330 ml)",
+    "category": "Beers",
+    "price": 595
+   },
+   {
+    "name": "Hoegaarden Draught (pint)",
+    "category": "Beers",
+    "price": 595
+   },
+   {
+    "name": "Corona (330 ml)",
+    "category": "Beers",
+    "price": 595
+   },
+   {
+    "name": "Grey Goose",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 575
+   },
+   {
+    "name": "Belvedere",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 595
+   },
+   {
+    "name": "Absolut",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 475
+   },
+   {
+    "name": "Ketel One",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 445
+   },
+   {
+    "name": "Smirnoff",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 375
+   },
+   {
+    "name": "Hendrick's Gin",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 695
+   },
+   {
+    "name": "Roku Gin",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 695
+   },
+   {
+    "name": "Beefeater Pink Gin",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Jaisalmer Gin",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 545
+   },
+   {
+    "name": "Bombay Sapphire",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Greater Than Gin",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 395
+   },
+   {
+    "name": "Tanqueray London Dry Gin",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Don Julio Blanco",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 895
+   },
+   {
+    "name": "Don Julio Reposado",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 995
+   },
+   {
+    "name": "Patrón Silver",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 845
+   },
+   {
+    "name": "Patrón Reposado",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 895
+   },
+   {
+    "name": "1800 Blanco",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 895
+   },
+   {
+    "name": "1800 Reposado",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 945
+   },
+   {
+    "name": "Jose Cuervo Especial Silver",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 575
+   },
+   {
+    "name": "Jose Cuervo Especial Reposado",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 575
+   },
+   {
+    "name": "Camino Silver",
+    "category": "Vodka, Gin & Tequila (30 ml)",
+    "price": 575
+   },
+   {
+    "name": "Johnnie Walker Red Label",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 395
+   },
+   {
+    "name": "Johnnie Walker Blonde",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Johnnie Walker Black Label",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 575
+   },
+   {
+    "name": "Johnnie Walker Double Black",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 645
+   },
+   {
+    "name": "Johnnie Walker Gold Label Reserve",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 795
+   },
+   {
+    "name": "Johnnie Walker 18 Year Old",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 1095
+   },
+   {
+    "name": "Chivas Regal 12 Year Old",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 545
+   },
+   {
+    "name": "Chivas Regal 18 Year Old",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 1095
+   },
+   {
+    "name": "Jim Beam",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 445
+   },
+   {
+    "name": "Jim Beam Black",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 525
+   },
+   {
+    "name": "Teacher's Highland Cream",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 425
+   },
+   {
+    "name": "Bushmills Original",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 475
+   },
+   {
+    "name": "Jack Daniel's Old No. 7",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 525
+   },
+   {
+    "name": "Toki Suntory",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 645
+   },
+   {
+    "name": "Woodford Reserve",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 795
+   },
+   {
+    "name": "Monkey Shoulder",
+    "category": "Whisky & Bourbon (30 ml)",
+    "price": 695
+   },
+   {
+    "name": "Glenfiddich 12 Year Old",
+    "category": "Single Malts (30 ml)",
+    "price": 795
+   },
+   {
+    "name": "Glenfiddich 15 Year Old",
+    "category": "Single Malts (30 ml)",
+    "price": 895
+   },
+   {
+    "name": "Glenlivet 12 Year Old",
+    "category": "Single Malts (30 ml)",
+    "price": 695
+   },
+   {
+    "name": "Glenlivet 15 Year Old",
+    "category": "Single Malts (30 ml)",
+    "price": 895
+   },
+   {
+    "name": "Laphroaig 10 Year Old",
+    "category": "Single Malts (30 ml)",
+    "price": 895
+   },
+   {
+    "name": "Aberfeldy 12 Year Old",
+    "category": "Single Malts (30 ml)",
+    "price": 645
+   },
+   {
+    "name": "The Macallan 12 Year Old",
+    "category": "Single Malts (30 ml)",
+    "price": 1095
+   },
+   {
+    "name": "Lagavulin 16 Year Old",
+    "category": "Single Malts (30 ml)",
+    "price": 995
+   },
+   {
+    "name": "Indri Indian Single Malt",
+    "category": "Single Malts (30 ml)",
+    "price": 595
+   },
+   {
+    "name": "Morpheus XO",
+    "category": "Rum & Cognac (30 ml)",
+    "price": 375
+   },
+   {
+    "name": "Old Monk",
+    "category": "Rum & Cognac (30 ml)",
+    "price": 375
+   },
+   {
+    "name": "Bacardi Carta Blanca",
+    "category": "Rum & Cognac (30 ml)",
+    "price": 375
+   },
+   {
+    "name": "Jägermeister",
+    "category": "Liqueurs & Shots (30 ml)",
+    "price": 595
+   },
+   {
+    "name": "Malibu",
+    "category": "Liqueurs & Shots (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Baileys Original",
+    "category": "Liqueurs & Shots (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Campari",
+    "category": "Liqueurs & Shots (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Aperol",
+    "category": "Liqueurs & Shots (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Mikiamo Limoncello",
+    "category": "Liqueurs & Shots (30 ml)",
+    "price": 695
+   },
+   {
+    "name": "Kahlúa",
+    "category": "Liqueurs & Shots (30 ml)",
+    "price": 495
+   },
+   {
+    "name": "Jägerbomb",
+    "category": "Liqueurs & Shots (30 ml)",
+    "price": 695
+   }
+  ]
+ }
+}

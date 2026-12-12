@@ -1,0 +1,188 @@
+{
+ "slug": "avancos",
+ "updated_at": "2026-12-12T10:25:18.401+00:00",
+ "data": {
+  "name": "avancos",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/brand/mxk8untc-qas898.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/avancoscoffeeco/",
+   "google": "https://maps.app.goo.gl/otqUwXDEG6Nf8Pro9"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Espresso Based Beverages · Espresso Based Hot Beverages",
+    "match": "Espresso Based Beverages · Espresso Based Hot Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "match": "Espresso Based Beverages · Espresso Based Cold Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Summer Specials · Smoothies",
+    "match": "Summer Specials · Smoothies"
+   },
+   {
+    "type": "category",
+    "label": "Summer Specials · Refreshers/Coolers",
+    "match": "Summer Specials · Refreshers/Coolers"
+   },
+   {
+    "type": "category",
+    "label": "Summer Specials · Shakes & Frappes",
+    "match": "Summer Specials · Shakes & Frappes"
+   },
+   {
+    "type": "category",
+    "label": "Matcha Magic · Matcha Movers",
+    "match": "Matcha Magic · Matcha Movers"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Cappuccino",
+    "description": "Craft espresso made from specialty grade single origin beans and milk foam.",
+    "category": "Espresso Based Beverages · Espresso Based Hot Beverages",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sax0-kowina.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sax0-0kl1ga.webp"
+   },
+   {
+    "name": "Long Black Coffee",
+    "description": "Craft espresso swirled with hot water. Our espresso is extracted from highest quality freshly roasted specialty grade single origin beans.",
+    "category": "Espresso Based Beverages · Espresso Based Hot Beverages",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sauh-f6nm8b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sauh-wrj71j.webp"
+   },
+   {
+    "name": "Avanços Classic Cold Coffee - Regular",
+    "description": "A rich and creamy blend of espresso extracted from our selection of highest quality single origin beans, ice cream and milk. The perfect coffee treat.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sbly-fix7yy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sbly-qhdfd4.webp"
+   },
+   {
+    "name": "Avanços Coffee Classic Cold Coffee Oat Milk",
+    "description": "A rich and creamy blend of espresso extracted from our selection of highest quality single origin beans, ice cream and milk. The perfect coffee treat.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sbme-y1ki8a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sbme-8g9k5p.webp"
+   },
+   {
+    "name": "Avanços Iced Coffee Latte - Regular",
+    "description": "Espresso poured over cold microfoamed milk and ice.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sf4s-794uos.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sf4s-tgbwnc.webp"
+   },
+   {
+    "name": "Avanços Iced Coffee Latte",
+    "description": "Espresso poured over cold microfoamed oat milk and ice.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sfk4-l1zpqp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sfk4-filjam.webp"
+   },
+   {
+    "name": "Avanços Belgian Chocolate Frappe",
+    "description": "A chilled blend of rich chocolate ice cream, milk and ice.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sfze-x23in4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sfze-mdi78r.webp"
+   },
+   {
+    "name": "Avanços Iced Pour Over",
+    "description": "Manual slow brewing over ice.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sggk-wu1q7j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sggk-uronq8.webp"
+   },
+   {
+    "name": "Iced Americano",
+    "description": "Espresso on top of chilled water and ice.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8snh4-tjs4du.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8snh4-xis5y9.webp"
+   },
+   {
+    "name": "Iced Espresso Lemonade",
+    "description": "The ultimate refreshing beverage. Lemonade with water & ice. Iced espresso shot on top.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8snj9-ygoskh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8snj9-6t6qdc.webp"
+   },
+   {
+    "name": "Spanish Iced Latte",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sns7-kspojc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sns7-9d0yri.webp"
+   },
+   {
+    "name": "Summer Berries Smoothie",
+    "description": "The berries meet frozen yogurt and chilled milk in this creamy refreshing smoothie. Crafted with love & care.",
+    "category": "Summer Specials · Smoothies",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sqke-2mcbb9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sqke-bsryj9.webp"
+   },
+   {
+    "name": "Avanços Belgian Chocolate Frappe",
+    "description": "A chilled blend of rich chocolate ice cream, milk and ice.",
+    "category": "Summer Specials · Smoothies",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8su0g-78ehuk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8su0g-n85tur.webp"
+   },
+   {
+    "name": "Iced Espresso Guava",
+    "description": "Chilled espresso with ice & rich guava juice.",
+    "category": "Summer Specials · Smoothies",
+    "price": 320
+   },
+   {
+    "name": "Iced Espresso Lemonade",
+    "description": "The ultimate refreshing beverage. Lemonade with water & ice. Iced espresso shot on top.",
+    "category": "Summer Specials · Refreshers/Coolers",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8suhp-hrlxxx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8suhp-sf9z3r.webp"
+   },
+   {
+    "name": "Iced Espresso Guava Refresher",
+    "description": "Slightly spiced up guava refresher & iced espresso shot on top.",
+    "category": "Summer Specials · Refreshers/Coolers",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8suht-74vkaj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8suht-5lfodp.webp"
+   },
+   {
+    "name": "Avanços Belgian Chocolate Frappe",
+    "description": "A chilled blend of rich chocolate ice cream, milk and ice.",
+    "category": "Summer Specials · Shakes & Frappes",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8svz4-zfk7h9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8svz4-55ynug.webp"
+   },
+   {
+    "name": "Ice Matcha Latte",
+    "description": "(Veg preparation) Finest matcha from selection, whisked to perfection with iced and creamy milk.",
+    "category": "Matcha Magic · Matcha Movers",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sy0y-b7fke9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sy0y-bkjsd6.webp"
+   }
+  ]
+ }
+}

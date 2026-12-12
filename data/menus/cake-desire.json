@@ -1,6 +1,6 @@
 {
  "slug": "cake-desire",
- "updated_at": "2026-12-10T22:14:59.864+00:00",
+ "updated_at": "2026-12-12T08:04:12.878+00:00",
  "data": {
   "name": "Cake Desire",
   "tagline": "Cakes · pastries · desserts · Gurgaon",
@@ -364,6 +364,14 @@
       "price": 1542
      }
     ]
+   },
+   {
+    "name": "Chocolate Strawberry cake",
+    "category": "Premium Cakes",
+    "price": 1100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxk4emqt-v37pwg.jpg",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cake-desire/photos/mxk4emqt-as3glz.jpg",
+    "hasVideo": true
    },
    {
     "name": "Butterscotch Cake",

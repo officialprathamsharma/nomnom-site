@@ -1,0 +1,545 @@
+{
+ "slug": "burgin",
+ "updated_at": "2026-12-12T14:12:22.601+00:00",
+ "data": {
+  "name": "Burgin",
+  "tagline": "Crafted Gourmet Burgers",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/brand/mxkhhk94-zmo3s9.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/burginburgers/",
+   "google": "https://maps.app.goo.gl/WRja7rcHPnJcJovS8"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Tenders",
+    "match": "Tenders"
+   },
+   {
+    "type": "category",
+    "label": "Fries",
+    "match": "Fries"
+   },
+   {
+    "type": "category",
+    "label": "Around The World Combos",
+    "match": "Around The World Combos"
+   },
+   {
+    "type": "category",
+    "label": "Party Packs",
+    "match": "Party Packs"
+   },
+   {
+    "type": "category",
+    "label": "Jr Burger Combos",
+    "match": "Jr Burger Combos"
+   },
+   {
+    "type": "category",
+    "label": "Special Meal Combos · Combo For 1",
+    "match": "Special Meal Combos · Combo For 1"
+   },
+   {
+    "type": "category",
+    "label": "Special Meal Combos · Combo For 2",
+    "match": "Special Meal Combos · Combo For 2"
+   },
+   {
+    "type": "category",
+    "label": "Burgers",
+    "match": "Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Sides",
+    "match": "Sides"
+   },
+   {
+    "type": "category",
+    "label": "Drinks (Beverages)",
+    "match": "Drinks (Beverages)"
+   },
+   {
+    "type": "category",
+    "label": "Dips",
+    "match": "Dips"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Burg In Spiced Tenders",
+    "description": "Our signature chicken tenders finished with the bold Burgin spice blend.",
+    "category": "Tenders",
+    "price": 351,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1fo-44nrfc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1fo-me69at.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chettinad Pepper Fry Tenders",
+    "description": "Tossed in a bold Chettinad pepper-coconut glaze with mustard, curry leaves, and ginger.",
+    "category": "Tenders",
+    "price": 389,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1s1-qxec1l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1s1-99r3j5.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fermented Fire Tenders",
+    "description": "House-fermented hot sauce meets a rugged spice blend for a slow-building heat.",
+    "category": "Tenders",
+    "price": 369,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe209-xig2mw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe209-9j5e8y.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Orange Blaze Tenders",
+    "description": "Glazed in a sweet and fiery orange sauce with roasted sesame and spring onions.",
+    "category": "Tenders",
+    "price": 379,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1t5-qqneds.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1t5-qq1jhv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Burgin Spiced Freedom Fries",
+    "description": "Crispy fries tossed in our signature Burgin spice blend and finished with parsley.",
+    "category": "Fries",
+    "price": 289,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1y9-q0p555.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1y9-w8wtwx.webp"
+   },
+   {
+    "name": "Chicken Loaded Madness Freedom Fries",
+    "description": "Seasoned fries loaded with chicken popcorn, jalapeños, garlic aioli, crispy chili mayo, and parsley.",
+    "category": "Fries",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe29l-6mazft.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe29l-fx4ayv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Loaded Madness Freedom Fries",
+    "description": "Seasoned fries topped with jalapeños, garlic aioli, crispy chili mayo, and parsley.",
+    "category": "Fries",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2bf-uwn635.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2bf-77xdnv.webp"
+   },
+   {
+    "name": "Masala No. 1947 Freedom Fries",
+    "description": "Golden fries coated in a bold Indian spice blend with the perfect balance of heat and tang.",
+    "category": "Fries",
+    "price": 279,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2g9-d9epzc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2g9-0wvq0a.webp"
+   },
+   {
+    "name": "Salted Freedom Fries",
+    "description": "Golden fries seasoned with sea salt and parsley for a perfectly crisp, timeless bite.",
+    "category": "Fries",
+    "price": 239,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2eo-1v3huv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2eo-vp7wbs.webp"
+   },
+   {
+    "name": "Truffle Parmesan Freedom Fries",
+    "description": "Golden fries finished with truffle oil, shaved parmesan, and parsley for rich indulgence.",
+    "category": "Fries",
+    "price": 339,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2ps-o7454h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2ps-59nj4t.webp"
+   },
+   {
+    "name": "El Tri - Mexico",
+    "description": "Spice, crunch, and flair - Jack Smash served with salted fries and your choice of drink (330 ML).",
+    "category": "Around The World Combos",
+    "price": 869,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdyfu-kwhwdw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdyfu-ra2o3m.webp"
+   },
+   {
+    "name": "Les Bleus - France",
+    "description": "A touch of French finesse - Truffle Shuffle with crispy salted fries and a refreshing drink (330 ML).",
+    "category": "Around The World Combos",
+    "price": 939,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdye0-67zg1e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdye0-jims53.webp"
+   },
+   {
+    "name": "The Stars And Stripes - USA",
+    "description": "Big flavours, big energy - Chick Magnet teamed with salted fries and a drink (330 ML).",
+    "category": "Around The World Combos",
+    "price": 929,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdz7m-a04n7u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdz7m-60m1pa.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "La Albiceleste - Argentina",
+    "description": "A champion’s feast - Grilled Pesto Pollo paired with crispy salted fries and a refreshing drink (330 ML).",
+    "category": "Around The World Combos",
+    "price": 929,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdz7z-cajjx8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdz7z-tjvynh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Taegeuk Warriors - South Korea",
+    "description": "Bold Korean flavours on the attack - Korean Crunch with salted fries and a drink (330 ML).",
+    "category": "Around The World Combos",
+    "price": 937,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdze9-4q5007.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdze9-1hck8o.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Burger Party Bash",
+    "description": "4 Aloo Minati, Fries, 5 Onion Rings & 5 Mozzarella Sticks - everything you need for a packed table. Great value, generous portions, and the perfect spread to share with your crew.",
+    "category": "Party Packs",
+    "price": 2099,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdymq-hoh5qu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdymq-79g9c5.webp"
+   },
+   {
+    "name": "Non Veg Burger Party Bash",
+    "description": "4 Chick Magnets, Fries, and 12 Tenders - this one’s built for a full table. A loaded feast with generous portions, bold flavours, and everything you need for a delicious get-together.",
+    "category": "Party Packs",
+    "price": 2799,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdyfu-2vbfvg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdyfu-lsa9h2.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Best Of Both Worlds",
+    "description": "Enjoy our best-selling Jr Chick magnet & Jr Aloominati Burger combo, featuring a delicious, freshly prepared burger paired with tasty sides and a refreshing beverage. The perfect combo to satisfy your cravings!",
+    "category": "Jr Burger Combos",
+    "price": 498,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzcc-svymzy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzcc-eje25c.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Choose Your Own Combo",
+    "description": "Create your own burger combo by choosing your favourite burger and pairing it with delicious sides and a refreshing beverage for a perfect meal.",
+    "category": "Jr Burger Combos",
+    "price": 458,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzu0-hwiayn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzu0-twk0k3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "All Mine Combo - Veg",
+    "description": "Aloo Minati with 5 crunchy Onion Rings - simple, satisfying, and better value in one go. A delicious solo feast packed with bold flavours and the perfect crunch.",
+    "category": "Special Meal Combos · Combo For 1",
+    "price": 519,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzuu-kgvnyo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzuu-yb5ksx.webp"
+   },
+   {
+    "name": "All Mine Combo - Non Veg",
+    "description": "Solo cravings, sorted. Chick Magnet+Crispy Popcorn-more value for money in one combo. A flavour-packed combination made to satisfy your hunger in every bite.",
+    "category": "Special Meal Combos · Combo For 1",
+    "price": 719,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzwr-rokh1j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzwr-75jeuu.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dynamic Duo Combo - Veg",
+    "description": "Two Aloo Minati+a generous side of 10 Onion Rings. Easy on the wallet, big on flavor - a deliciously satisfying feast made for two.",
+    "category": "Special Meal Combos · Combo For 2",
+    "price": 1049,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzyw-6htmyd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhdzyw-y647a6.webp"
+   },
+   {
+    "name": "Dynamic Duo Combo - Non Veg",
+    "description": "Double the Chick Magnet, loaded with 6 Tenders - built for sharing (or not). More food, better value, and a hearty combination of bold flavours and irresistible crunch.",
+    "category": "Special Meal Combos · Combo For 2",
+    "price": 1299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0ge-o0on85.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0ge-ghy4tq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Aloominati",
+    "description": "Taste of India: A spiced aloo tikki infused with kachori masala, roasted tomato chili jam, mint chutney onions, and crisp garden lettuce.",
+    "category": "Burgers",
+    "price": 369,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0hy-7ikrpp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0hy-5x4dt8.webp"
+   },
+   {
+    "name": "Angry Bird",
+    "description": "Taste of India: Tender pulled confit chicken tikka layered with roasted chili jam, hari chutney glazed onions, smoked mint yogurt, and crisp garden lettuce.",
+    "category": "Burgers",
+    "price": 489,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0i3-k226kj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0i3-p99320.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chick Magnet",
+    "description": "Taste of America: Golden buttermilk fried chicken layered with fiery fermented hot sauce, our signature Burgin spice blend, tangy pickled onions, creamy garlic aioli, and crisp garden lettuce.",
+    "category": "Burgers",
+    "price": 469,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0hl-9b5etl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0hl-g5fwyq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Pesto Pollo",
+    "description": "Taste of Argentina: Herb-grilled pesto chicken finished with vibrant chimichurri, creamy herbed yogurt, and fresh garden lettuce.",
+    "category": "Burgers",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0xs-3blk6g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0xs-ykm8sr.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Jack Smash",
+    "description": "Taste of Mexico: Smoky pulled jackfruit tossed with chipotle bell peppers, pickled jalapeños, Burgin spice blend, crispy lotus stem, and fresh lettuce.",
+    "category": "Burgers",
+    "price": 389,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0xg-pxrhdh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0xg-e8469e.webp"
+   },
+   {
+    "name": "Korean Crunch",
+    "description": "Caution: Nut Allergy - Contains Nut, Taste of Korea: Crispy buttermilk fried chicken tossed in citrus-infused gochujang with crispy chili mayo, vibrant kimchi slaw, spring onions, toasted sesame, and fresh lettuce.",
+    "category": "Burgers",
+    "price": 459,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0y2-tqtohr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0y2-3yak8m.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lamborghini",
+    "description": "Taste of Lebanon: Mediterranean smashed lamb topped with smoked cheddar, Pommery-glazed caramelized onions, sumac onions, za'atar tahina labneh, and crisp lettuce.",
+    "category": "Burgers",
+    "price": 589,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0ym-k95eoz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe0ym-zceh76.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Le Tikka",
+    "description": "Taste of India: Succulent pulled confit malai tikka paired with smoked mint yogurt, hari chutney glazed onions, and crisp garden lettuce.",
+    "category": "Burgers",
+    "price": 489,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1da-jzt3qr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1da-y5eo5y.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Paparazzi",
+    "description": "Taste of India: Crispy panko-fried paneer bhurji melt layered with OT masala mayo, charred chilli jam, pickled onions, and crisp garden lettuce.",
+    "category": "Burgers",
+    "price": 439,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1en-s9bgzf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1en-mby6a8.webp"
+   },
+   {
+    "name": "Truffle Shuffle",
+    "description": "Taste of France: A crispy truffle-infused mushroom patty layered with truffle aioli, pesto rosso, shaved parmesan, and fresh garden lettuce.",
+    "category": "Burgers",
+    "price": 469,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1fk-ab2y8u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe1fk-ygn3ph.webp"
+   },
+   {
+    "name": "Fish Popcorn",
+    "description": "Light, crispy fish bites seasoned with our signature house spice blend.",
+    "category": "Sides",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2r7-i8auc9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2r7-mmqn4r.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Zesty Spiced Onion Rings",
+    "description": "Thick-cut onion rings dusted with a vibrant citrus spice blend for a bold, crunchy bite",
+    "category": "Sides",
+    "price": 269,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2vs-b30asa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2vs-sa5i4g.webp"
+   },
+   {
+    "name": "Chicken Popcorn",
+    "description": "Bite-sized chicken coated in our signature house spice blend for the perfect crunchy snack.",
+    "category": "Sides",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2v5-8isx33.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe2v5-sfot80.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilled Brew Iced Coffee",
+    "description": "Smooth cold brew blended with rich caramel and vanilla for a perfectly balanced sip.",
+    "category": "Drinks (Beverages)",
+    "price": 269,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3ad-0gbsyy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3ad-5rl4m2.webp"
+   },
+   {
+    "name": "Cocoa Shake",
+    "description": "Seven chocolates blended with creamy milk for the ultimate chocolate indulgence.",
+    "category": "Drinks (Beverages)",
+    "price": 289,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3c3-gpulm3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3c3-tsaiwq.webp"
+   },
+   {
+    "name": "The Pink Fix",
+    "description": "A luscious blend of strawberries, white chocolate, and vanilla in every creamy sip.",
+    "category": "Drinks (Beverages)",
+    "price": 289,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3kl-kfyikw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3kl-vxkud1.webp"
+   },
+   {
+    "name": "Coke (330 Ml)",
+    "description": "Classic, bold, and refreshing the original taste you know and love.",
+    "category": "Drinks (Beverages)",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3j0-3x0agq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3j0-i5dqq1.webp"
+   },
+   {
+    "name": "Coke Zero (330 Ml)",
+    "description": "All the Coca-Cola flavor, zero sugar. Guilt-free refreshment at its best.",
+    "category": "Drinks (Beverages)",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3rl-qu07eb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3rl-4owgl3.webp"
+   },
+   {
+    "name": "Diet Coke (300 Ml)",
+    "description": "Light, crisp, and sugar-free perfect for a lighter cola experience.",
+    "category": "Drinks (Beverages)",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3wc-j7ghqp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3wc-k1rn24.webp"
+   },
+   {
+    "name": "Fanta (330 Ml)",
+    "description": "Bright and bubbly orange-flavored soda bursting with fruity goodness.",
+    "category": "Drinks (Beverages)",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3wv-bx5r6h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe3wv-8sw7e4.webp"
+   },
+   {
+    "name": "Sprite (330 Ml)",
+    "description": "Clean, lemon-lime refreshment with a crisp, cool finish.",
+    "category": "Drinks (Beverages)",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe40f-16mizf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe40f-f451uw.webp"
+   },
+   {
+    "name": "Thums Up (330 Ml)",
+    "description": "The thunder of taste! Bold, fizzy, and refreshingly powerful",
+    "category": "Drinks (Beverages)",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe46o-zhzxes.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe46o-tp5woi.webp"
+   },
+   {
+    "name": "Crispy Chili Mayo",
+    "description": "Creamy mayo layered with crispy chili for the perfect balance of heat and crunch.",
+    "category": "Dips",
+    "price": 69,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4bd-ecxv31.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4bd-wdr8a8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Honey Mustard",
+    "description": "Sweet honey meets zesty mustard for a perfectly balanced and irresistible dip.",
+    "category": "Dips",
+    "price": 59,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4gi-bv4u4b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4gi-61r4m6.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hot Honey Ranch",
+    "description": "Creamy ranch blended with sweet hot honey for a bold sweet-and-spicy finish.",
+    "category": "Dips",
+    "price": 79,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4hb-3diehw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4hb-hu1ynv.webp"
+   },
+   {
+    "name": "Roast Garlic Aioli",
+    "description": "Silky aioli infused with slow-roasted garlic for rich, savoury depth.",
+    "category": "Dips",
+    "price": 69,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4mc-vc3bhe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4mc-7ahuev.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Truffle Mayo",
+    "description": "Creamy house mayo infused with aromatic truffle for an indulgent, earthy finish.",
+    "category": "Dips",
+    "price": 89,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4p6-7p9eup.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/burgin/photos/mxkhe4p6-ba0mjx.webp"
+   }
+  ]
+ }
+}
