@@ -65,9 +65,19 @@
   "line": "French tacos · Croissant ice cream sandwiches · Coffee · Galleria Market"
  },
  {
+  "slug": "avancos",
+  "name": "avancos",
+  "line": "Espresso Based Beverages · Espresso Based Hot Beverages · Espresso Based Beverages · Espresso Based Cold Beverages · Manual Brews"
+ },
+ {
   "slug": "harrys-cake",
   "name": "Harry's Cake & Bake",
   "line": "Cakes · brownies · cookies · gift hampers"
+ },
+ {
+  "slug": "burgin",
+  "name": "Burgin",
+  "line": "Crafted Gourmet Burgers"
  },
  {
   "slug": "food-overloaded",
@@ -103,16 +113,6 @@
   "slug": "tu-casa",
   "name": "Tu Casa Kitchen & Bar",
   "line": "Kitchen & bar · Rajouri Garden"
- },
- {
-  "slug": "avancos",
-  "name": "avancos",
-  "line": "Espresso Based Beverages · Espresso Based Hot Beverages · Espresso Based Beverages · Espresso Based Cold Beverages · Summer Specials · Smoothies"
- },
- {
-  "slug": "burgin",
-  "name": "Burgin",
-  "line": "Crafted Gourmet Burgers"
  },
  {
   "slug": "lobby-co",

@@ -1,6 +1,6 @@
 {
  "slug": "avancos",
- "updated_at": "2026-12-12T10:25:18.401+00:00",
+ "updated_at": "2026-12-13T08:23:22.732+00:00",
  "data": {
   "name": "avancos",
   "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/brand/mxk8untc-qas898.webp",
@@ -19,6 +19,11 @@
     "type": "category",
     "label": "Espresso Based Beverages · Espresso Based Cold Beverages",
     "match": "Espresso Based Beverages · Espresso Based Cold Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Manual Brews",
+    "match": "Manual Brews"
    },
    {
     "type": "category",
@@ -48,7 +53,8 @@
     "category": "Espresso Based Beverages · Espresso Based Hot Beverages",
     "price": 225,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sax0-kowina.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sax0-0kl1ga.webp"
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sax0-0kl1ga.webp",
+    "hasVideo": true
    },
    {
     "name": "Long Black Coffee",
@@ -104,7 +110,8 @@
     "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
     "price": 255,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sggk-wu1q7j.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sggk-uronq8.webp"
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sggk-uronq8.webp",
+    "hasVideo": true
    },
    {
     "name": "Iced Americano",
@@ -128,6 +135,33 @@
     "price": 260,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sns7-kspojc.webp",
     "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxk8sns7-9d0yri.webp"
+   },
+   {
+    "name": "Iced Mocha",
+    "description": "Espresso and rich chocolate over cold milk and ice.",
+    "category": "Espresso Based Beverages · Espresso Based Cold Beverages",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxlktucn-yi6e73.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxlktucn-v86zdx.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cold Brew",
+    "description": "Coffee slow-steeped in cold water, served over ice. Smooth, dense and full-bodied.",
+    "category": "Manual Brews",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxlktq1k-65kaap.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxlktq1k-2d6yez.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pour Over",
+    "description": "Specialty single-origin coffee, brewed by hand through our ceramic dripper.",
+    "category": "Manual Brews",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxlkts4a-gwd5t4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/avancos/photos/mxlkts4a-kg3imb.webp",
+    "hasVideo": true
    },
    {
     "name": "Summer Berries Smoothie",
