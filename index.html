@@ -29,7 +29,7 @@
         "@type": "Organization",
         "@id": "https://heynomnom.in/#org",
         "name": "NomNom",
-        "alternateName": ["Hey NomNom", "NomNom video menu"],
+        "alternateName": ["Hey NomNom", "heynomnom", "Nom Nom", "NomNom video menu"],
         "url": "https://heynomnom.in/",
         "logo": "https://heynomnom.in/assets/nomnom-512.png",
         "email": "contact@heynomnom.in",
@@ -37,14 +37,14 @@
         "slogan": "Make them see it. Make them crave it.",
         "areaServed": { "@type": "Country", "name": "India" },
         "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "contact@heynomnom.in", "areaServed": "IN", "availableLanguage": ["en", "hi"] },
-        "sameAs": ["https://www.instagram.com/heynomnom/", "https://www.linkedin.com/company/heynomnom/"]
+        "sameAs": ["https://www.instagram.com/heyynomnom/", "https://www.linkedin.com/company/heynomnom/"]
       },
       {
         "@type": "WebSite",
         "@id": "https://heynomnom.in/#site",
         "url": "https://heynomnom.in/",
         "name": "NomNom",
-        "alternateName": "Hey NomNom",
+        "alternateName": ["Hey NomNom", "heynomnom", "Nom Nom"],
         "publisher": { "@id": "https://heynomnom.in/#org" },
         "inLanguage": "en-IN"
       },
@@ -90,9 +90,15 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
   <link rel="apple-touch-icon" href="assets/nomnom-512.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500..800&family=Inter:wght@400..600&display=swap" rel="stylesheet">
+  <!-- Fonts are served from this site (assets/fonts), not Google Fonts: no extra connection blocks the first paint. -->
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(/assets/fonts/inter-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(/assets/fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Inter Tight'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(/assets/fonts/inter-tight-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Inter Tight'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(/assets/fonts/inter-tight-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  </style>
   <link rel="stylesheet" href="/assets/site.css">
   <script src="/assets/site.js" defer></script>
   <!-- site:analytics -->
@@ -145,6 +151,7 @@
     .btn-dark:hover { background: #fff; box-shadow: 0 12px 30px rgba(255, 255, 255, .12); }
     .btn-heat { background: var(--heat); color: #fff; box-shadow: 0 10px 28px rgba(255, 90, 20, .3); }
     .btn-heat:hover { box-shadow: 0 16px 36px rgba(255, 90, 20, .4); }
+    .btn-ghost { background: var(--bg-2, #141416); color: var(--ink, #f5f5f7); border: 1px solid rgba(255, 255, 255, .12); }
     .link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font: 600 17px var(--sans); color: var(--orange-ink); text-decoration: none; }
     .night .link { color: #ff8a3d; }
     .link svg { width: 16px; height: 16px; transition: transform .3s var(--ease); }
@@ -188,7 +195,7 @@
     .reveal { height: 240vh; position: relative; }
     .reveal .pin { position: sticky; top: 0; height: 100vh; display: grid; align-items: center; }
     .reveal p.big { max-width: 21ch; font: 700 clamp(36px, 5.6vw, 78px)/1.06 var(--display); letter-spacing: -.04em; }
-    .reveal .w { color: rgba(245, 245, 247, .14); transition: color .2s linear; }
+    .reveal .w { color: rgba(245, 245, 247, .52); transition: color .2s linear; }
     .reveal .w.on { color: var(--on-night); }
     .reveal .w.hot.on { background: var(--heat); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .reveal .eyebrow { display: block; margin-bottom: 26px; }
@@ -225,7 +232,7 @@
     .live-sheet { position: absolute; left: 0; right: 0; top: 6%; height: 57.8%; z-index: 2; overflow: hidden; background: #1d1813; }
     .live-sheet video { width: 100%; height: 100%; object-fit: cover; }
     .steps { list-style: none; }
-    .step { min-height: 88vh; display: flex; flex-direction: column; justify-content: center; gap: 14px; opacity: .25; transition: opacity .5s var(--ease); }
+    .step { min-height: 88vh; display: flex; flex-direction: column; justify-content: center; gap: 14px; opacity: .8; transition: opacity .5s var(--ease); }
     .step:first-child { min-height: 70vh; }
     .step.on { opacity: 1; }
     .step .n { font: 700 15px var(--display); color: var(--orange-ink); }
@@ -634,7 +641,7 @@
           <label class="full">I’d like to<select name="interest"><option value="demo" selected>See a demo</option><option value="pilot">Start a free 30-day pilot</option><option value="question">Ask a question</option></select></label>
           <label class="full">Anything we should know? <textarea name="message" placeholder="Number of tables, what you serve, the menu you use today…"></textarea></label>
           <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-          <div class="actions"><button class="btn btn-heat" type="submit">Send</button><small>We only use these details to reply to you about NomNom.</small></div>
+          <div class="actions"><button class="btn btn-heat" type="submit">Send</button><a class="btn btn-ghost" href="#" data-wa hidden data-track="whatsapp_click" data-track-label="form">Or WhatsApp us</a><small>We only use these details to reply to you about NomNom.</small></div>
           <p class="status" role="status" hidden></p>
         </form>
   <!-- /site:demoform -->

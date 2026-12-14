@@ -21,6 +21,11 @@ const ANON = process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXV
 // Internal and test menus never get a public page.
 const SKIP = new Set(['demo', 'nomnom-test-cafe', 'zz-onboard-test', 'frootys']);
 const MIN_DISHES = 5;
+// Where each partner is (data/places.json): shown in the page title and heading, so searches like "<name> menu <city>" match.
+const PLACES = JSON.parse(readFileSync(join(ROOT, 'data', 'places.json'), 'utf8'));
+const placeOf = (slug) => clean(PLACES[slug]?.place);
+// A name override from places.json wins over the menu's own name, for names that read badly in search results.
+const named = (r) => { const n = clean(PLACES[r.slug]?.name); if (n && r.data) r.data.name = n; return r; };
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const clean = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
@@ -104,6 +109,7 @@ const foot = `
 function restaurantPage(r, offline = false) {
   const d = r.data;
   const name = clean(d.name);
+  const place = placeOf(r.slug);
   const url = `${SITE}/restaurants/${r.slug}/`;
   const menuLink = `${MENU}?r=${encodeURIComponent(r.slug)}`;
   const secs = sectionsOf(d);
@@ -118,7 +124,7 @@ function restaurantPage(r, offline = false) {
   const insta = httpsOnly(d.links?.instagram);
   const maps = httpsOnly(d.links?.google);
   const top = dishes.slice(0, 4).map((x) => clean(x.name)).join(', ');
-  const description = `${name} menu with prices: ${dishes.length} items${secs.length ? ` across ${secs.slice(0, 3).map((s) => s.label).join(', ')}` : ''}. ${top ? `Popular: ${top}.` : ''} ${offline ? `The menu as last published on NomNom.` : `See every dish on ${name}'s NomNom video menu.`}`.slice(0, 300);
+  const description = `${name}${place ? `, ${place},` : ''} menu with prices: ${dishes.length} items${secs.length ? ` across ${secs.slice(0, 3).map((s) => s.label).join(', ')}` : ''}. ${top ? `Popular: ${top}.` : ''} ${offline ? `The menu as last published on NomNom.` : `See every dish on ${name}'s NomNom video menu.`}`.slice(0, 300);
   const jsonld = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -128,6 +134,7 @@ function restaurantPage(r, offline = false) {
         name,
         url,
         ...(tagline ? { description: tagline } : {}),
+        ...(place ? { address: { '@type': 'PostalAddress', addressLocality: place, addressCountry: 'IN' } } : {}),
         ...(httpsOnly(d.logo) ? { logo: d.logo, image: cover || d.logo } : cover ? { image: cover } : {}),
         servesCuisine: [...new Set((d.sections || []).filter((s) => s.type === 'category').slice(0, 6).map((s) => clean(s.label).split(' · ')[0]))],
         ...(priced.length ? { priceRange: `${rupee(Math.min(...priced))}–${rupee(Math.max(...priced))}` } : {}),
@@ -178,19 +185,19 @@ function restaurantPage(r, offline = false) {
             <span class="price">${x.sizes?.length > 1 ? 'from ' : ''}${esc(rupee(x.price))}</span>
           </li>`;
   };
-  return `${head({ title: `${name} Menu & Prices · NomNom`, description, url, image: cover, jsonld })}
+  return `${head({ title: `${name} Menu & Prices${place ? `, ${place}` : ''} · NomNom`, description, url, image: cover, jsonld })}
   <main id="main"><div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">NomNom</a> / <a href="/restaurants/">Restaurants</a> / ${esc(name)}</nav>
     <section class="r-hero">
       ${httpsOnly(d.logo) ? `<img class="r-logo" src="${esc(d.logo)}" alt="${esc(name)} logo" width="88" height="88">` : `<span class="r-logo mono" aria-hidden="true">${esc(name[0] || '?')}</span>`}
       <div>
-        <p class="eyebrow">${offline ? 'Restaurant menu' : 'Partner restaurant'}</p>
+        <p class="eyebrow">${offline ? 'Restaurant menu' : 'Partner restaurant'}${place ? ` · ${esc(place)}` : ''}</p>
         <h1>${esc(name)} menu</h1>
         ${tagline ? `<p class="lede">${esc(tagline)}</p>` : ''}${offline ? `
         <p class="offline">${esc(name)}’s menu isn’t live on NomNom right now. This is the menu as last published on ${esc(longDate(r.updated_at))}; dishes and prices may have changed since.</p>` : ''}
         <p class="meta">${dishes.length} items · ${secs.length} sections${videos.length ? ` · ${videos.length} dish videos` : ''}${priced.length ? ` · ${esc(rupee(Math.min(...priced)))}–${esc(rupee(Math.max(...priced)))}` : ''}</p>
         <div class="ctas">
-          ${offline ? '' : `<a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener">Open the video menu</a>`}
+          ${offline ? '' : `<a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="hero">Open the video menu</a>`}
           ${insta ? `<a class="btn btn-dark" href="${esc(insta)}" target="_blank" rel="noopener">Instagram</a>` : ''}
           ${maps ? `<a class="btn btn-ghost" href="${esc(maps)}" target="_blank" rel="noopener">Google Maps</a>` : ''}
         </div>
@@ -200,13 +207,14 @@ function restaurantPage(r, offline = false) {
     <section class="loved" aria-labelledby="loved-title">
       <h2 id="loved-title">${videos.length ? 'See them in motion' : 'Highlights'}</h2>
       <div class="rail">${loved.map((x, i) => `
-        ${offline ? '<div class="tile">' : `<a class="tile" href="${esc(menuLink)}" target="_blank" rel="noopener">`}
+        ${offline ? '<div class="tile">' : `<a class="tile" href="${esc(menuLink)}" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">`}
           ${httpsOnly(x.thumb || x.image) ? `<img src="${esc(x.thumb || x.image)}" alt="${esc(clean(x.name))}" ${i < 2 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : '<span class="ph"></span>'}
           ${!offline && hasVideo(x) ? '<span class="play" aria-hidden="true">▶</span>' : ''}
           <span class="cap"><b>${esc(clean(x.name))}</b>${Number(x.price) > 0 ? `<small>${esc(rupee(x.price))}</small>` : ''}</span>
         </${offline ? 'div' : 'a'}>`).join('')}
       </div>
     </section>` : ''}
+    <p class="owner-note">Run a café or restaurant? This menu is made with NomNom. <a href="/demo/#book" data-track="cta_owner_note">Get a video menu like this →</a></p>
     <nav class="toc" aria-label="Menu sections">${secs.map((s, i) => `<a href="#s${i}">${esc(s.label)}</a>`).join('')}</nav>
     <div class="menu">${secs.map((s, i) => `
       <section class="sec" id="s${i}" aria-labelledby="h${i}">
@@ -223,8 +231,21 @@ function restaurantPage(r, offline = false) {
     </section>` : `<section class="cta">
       <h2>Order the way ${esc(name)}’s guests do</h2>
       <p>Scan the QR at ${esc(name)} or open the live menu to see every dish as a short video, filter veg and non-veg, and order.</p>
-      <div class="ctas"><a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener">Open ${esc(name)}’s video menu</a><a class="btn btn-dark" href="/demo/#book" data-track="cta_book_demo">Get NomNom for your restaurant</a></div>
+      <div class="ctas"><a class="btn btn-heat" href="${esc(menuLink)}" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="bottom">Open ${esc(name)}’s video menu</a><a class="btn btn-dark" href="/demo/#book" data-track="cta_book_demo">Get NomNom for your restaurant</a></div>
     </section>`}
+    <section class="owner" aria-labelledby="owner-title">
+      <p class="eyebrow">For restaurant and café owners</p>
+      <h2 id="owner-title">Get a menu like ${esc(name)}’s</h2>
+      <p>Guests scan the table QR and see every dish as a short video, with veg filters, search and table ordering. ₹999 a month including GST, with a free 30-day pilot.</p>
+      <div class="ctas"><a class="btn btn-heat" href="/demo/#book" data-track="cta_pilot" data-track-label="restaurant_page">Start a free pilot</a><a class="btn btn-ghost" href="#" data-wa hidden data-track="whatsapp_click" data-track-label="restaurant_page">WhatsApp us</a></div>
+      <ul class="owner-links">
+        <li><a href="/video-menu/">Video menu for restaurants</a></li>
+        <li><a href="/qr-code-menu/">QR code menu</a></li>
+        <li><a href="/digital-menu-for-cafes/">Digital menu for cafés</a></li>
+        <li><a href="/qr-table-ordering/">QR table ordering</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+      </ul>
+    </section>
   </div></main>${foot}`;
 }
 
@@ -336,6 +357,7 @@ const rows = await fetchMenus();
 // "Cafe Delhi Heights") so the restaurant keeps its page.
 for (const r of rows) if (r.data && !clean(r.data.name)) r.data.name = r.slug.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
 const list = rows
+  .map(named)
   .filter((r) => !SKIP.has(r.slug) && clean(r.data?.name) && sectionsOf(r.data).flatMap((s) => s.dishes).length >= MIN_DISHES)
   .sort((a, b) => {
     const v = (r) => (r.data.dishes || []).filter((x) => httpsOnly(x.video)).length;
@@ -356,7 +378,7 @@ const kept = [];
 for (const f of readdirSync(saved).filter((f) => f.endsWith('.json')).sort()) {
   const slug = f.slice(0, -5);
   if (list.some((r) => r.slug === slug) || SKIP.has(slug)) continue;
-  if (await unavailable(slug)) kept.push(JSON.parse(readFileSync(join(saved, f), 'utf8')));
+  if (await unavailable(slug)) kept.push(named(JSON.parse(readFileSync(join(saved, f), 'utf8'))));
   else rmSync(join(saved, f));
 }
 

@@ -21,9 +21,15 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
   <link rel="apple-touch-icon" href="/assets/nomnom-512.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500..800&family=Inter:wght@400..600&display=swap" rel="stylesheet">
+  <!-- Fonts are served from this site (assets/fonts), not Google Fonts: no extra connection blocks the first paint. -->
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(/assets/fonts/inter-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(/assets/fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Inter Tight'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(/assets/fonts/inter-tight-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Inter Tight'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(/assets/fonts/inter-tight-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  </style>
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="/assets/restaurants.css">
   <script src="/assets/site.js" defer></script>
@@ -55,7 +61,7 @@
         
         <p class="meta">201 items · 27 sections · ₹56–₹2,136</p>
         <div class="ctas">
-          <a class="btn btn-heat" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">Open the video menu</a>
+          <a class="btn btn-heat" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="hero">Open the video menu</a>
           
           
         </div>
@@ -65,48 +71,49 @@
     <section class="loved" aria-labelledby="loved-title">
       <h2 id="loved-title">Highlights</h2>
       <div class="rail">
-        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">
+        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">
           <img src="https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j46-udn7qr.webp" alt="Black Bean Chicken With Jasmine Rice" fetchpriority="high" decoding="async">
           
           <span class="cap"><b>Black Bean Chicken With Jasmine Rice</b><small>₹965</small></span>
         </a>
-        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">
+        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">
           <img src="https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5jdc-zvwgb3.webp" alt="Fish Pamphlet With Jasmine Rice" fetchpriority="high" decoding="async">
           
           <span class="cap"><b>Fish Pamphlet With Jasmine Rice</b><small>₹1,185</small></span>
         </a>
-        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">
+        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">
           <img src="https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j5a-8af2jb.webp" alt="Hot Garlic Prawns With Jasmine Rice" loading="lazy" decoding="async">
           
           <span class="cap"><b>Hot Garlic Prawns With Jasmine Rice</b><small>₹1,195</small></span>
         </a>
-        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">
+        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">
           <img src="https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5j34-naomx8.webp" alt="Banana Kiwi Smoothie Bowl" loading="lazy" decoding="async">
           
           <span class="cap"><b>Banana Kiwi Smoothie Bowl</b><small>₹695</small></span>
         </a>
-        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">
+        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">
           <img src="https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k55-kk04xj.webp" alt="Khao Suey Veg Soup" loading="lazy" decoding="async">
           
           <span class="cap"><b>Khao Suey Veg Soup</b><small>₹895</small></span>
         </a>
-        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">
+        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">
           <img src="https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k6e-4xfw31.webp" alt="Asian Hot Veg Soup [1 Bowl]" loading="lazy" decoding="async">
           
           <span class="cap"><b>Asian Hot Veg Soup [1 Bowl]</b><small>₹865</small></span>
         </a>
-        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">
+        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">
           <img src="https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k2y-i0nmgx.webp" alt="Mushroom And Truffle Soup" loading="lazy" decoding="async">
           
           <span class="cap"><b>Mushroom And Truffle Soup</b><small>₹475</small></span>
         </a>
-        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">
+        <a class="tile" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="dish">
           <img src="https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lobby-co/photos/mx0c5k6i-ypvihi.webp" alt="Asian Hot Chicken Soup [1 Bowl]" loading="lazy" decoding="async">
           
           <span class="cap"><b>Asian Hot Chicken Soup [1 Bowl]</b><small>₹915</small></span>
         </a>
       </div>
     </section>
+    <p class="owner-note">Run a café or restaurant? This menu is made with NomNom. <a href="/demo/#book" data-track="cta_owner_note">Get a video menu like this →</a></p>
     <nav class="toc" aria-label="Menu sections"><a href="#s0">Pizza And Pasta · Veg Pizza</a><a href="#s1">Combos</a><a href="#s2">Meal</a><a href="#s3">Bowls</a><a href="#s4">Soups And Salads · Veg Soups</a><a href="#s5">Soups And Salads · Non Veg Soups</a><a href="#s6">Soups And Salads · Salads</a><a href="#s7">Starters · Veg Starters</a><a href="#s8">Starters · Non Veg Starters</a><a href="#s9">Main Course</a><a href="#s10">Bread</a><a href="#s11">Rice</a><a href="#s12">Fried Rice And Noodles · Fried Rice</a><a href="#s13">Fried Rice And Noodles · Veg Noodles</a><a href="#s14">Fried Rice And Noodles · Non Veg Noodles</a><a href="#s15">Pizza And Pasta · Non Veg Pizza</a><a href="#s16">Pizza And Pasta · Veg Pasta</a><a href="#s17">Pizza And Pasta · Non Veg Pasta</a><a href="#s18">Burgers And Sandwiches · Burgers</a><a href="#s19">Burgers And Sandwiches · Veg Sandwiches</a><a href="#s20">Burgers And Sandwiches · Non Veg Sandwiches</a><a href="#s21">Snacks</a><a href="#s22">Dimsums</a><a href="#s23">Boa</a><a href="#s24">Sushi</a><a href="#s25">Desserts</a><a href="#s26">Special Combos</a></nav>
     <div class="menu">
       <section class="sec" id="s0" aria-labelledby="h0">
@@ -2058,7 +2065,20 @@
     <section class="cta">
       <h2>Order the way Lobby and Co Elgin’s guests do</h2>
       <p>Scan the QR at Lobby and Co Elgin or open the live menu to see every dish as a short video, filter veg and non-veg, and order.</p>
-      <div class="ctas"><a class="btn btn-heat" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener">Open Lobby and Co Elgin’s video menu</a><a class="btn btn-dark" href="/demo/#book" data-track="cta_book_demo">Get NomNom for your restaurant</a></div>
+      <div class="ctas"><a class="btn btn-heat" href="https://menu.heynomnom.in/?r=lobby-co" target="_blank" rel="noopener" data-track="cta_open_menu" data-track-label="bottom">Open Lobby and Co Elgin’s video menu</a><a class="btn btn-dark" href="/demo/#book" data-track="cta_book_demo">Get NomNom for your restaurant</a></div>
+    </section>
+    <section class="owner" aria-labelledby="owner-title">
+      <p class="eyebrow">For restaurant and café owners</p>
+      <h2 id="owner-title">Get a menu like Lobby and Co Elgin’s</h2>
+      <p>Guests scan the table QR and see every dish as a short video, with veg filters, search and table ordering. ₹999 a month including GST, with a free 30-day pilot.</p>
+      <div class="ctas"><a class="btn btn-heat" href="/demo/#book" data-track="cta_pilot" data-track-label="restaurant_page">Start a free pilot</a><a class="btn btn-ghost" href="#" data-wa hidden data-track="whatsapp_click" data-track-label="restaurant_page">WhatsApp us</a></div>
+      <ul class="owner-links">
+        <li><a href="/video-menu/">Video menu for restaurants</a></li>
+        <li><a href="/qr-code-menu/">QR code menu</a></li>
+        <li><a href="/digital-menu-for-cafes/">Digital menu for cafés</a></li>
+        <li><a href="/qr-table-ordering/">QR table ordering</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+      </ul>
     </section>
   </div></main>
   <footer class="site-foot">

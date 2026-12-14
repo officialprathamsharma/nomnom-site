@@ -16,7 +16,7 @@ export const ORG = {
   '@type': 'Organization',
   '@id': ORG_ID,
   name: 'NomNom',
-  alternateName: ['Hey NomNom', 'NomNom video menu'],
+  alternateName: ['Hey NomNom', 'heynomnom', 'Nom Nom', 'NomNom video menu'],
   url: `${SITE}/`,
   logo: `${SITE}/assets/nomnom-512.png`,
   email: EMAIL,
@@ -25,7 +25,7 @@ export const ORG = {
   areaServed: { '@type': 'Country', name: 'India' },
   contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: EMAIL, areaServed: 'IN', availableLanguage: ['en', 'hi'] },
   // Official profiles.
-  sameAs: ['https://www.instagram.com/heynomnom/', 'https://www.linkedin.com/company/heynomnom/'],
+  sameAs: ['https://www.instagram.com/heyynomnom/', 'https://www.linkedin.com/company/heynomnom/'],
 };
 
 // Header links (desktop shows these; the mobile menu shows MENU_LINKS).
@@ -135,9 +135,15 @@ ${canonical ? `  <link rel="canonical" href="${esc(url)}">\n` : ''}  <meta name=
 ${jsonld ? `  <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>\n` : ''}  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
   <link rel="apple-touch-icon" href="/assets/nomnom-512.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500..800&family=Inter:wght@400..600&display=swap" rel="stylesheet">
+  <!-- Fonts are served from this site (assets/fonts), not Google Fonts: no extra connection blocks the first paint. -->
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(/assets/fonts/inter-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(/assets/fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Inter Tight'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(/assets/fonts/inter-tight-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Inter Tight'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(/assets/fonts/inter-tight-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  </style>
 ${css.map((c) => `  <link rel="stylesheet" href="${c}">`).join('\n')}
   <script src="/assets/site.js" defer></script>${ANALYTICS ? `\n  ${ANALYTICS}` : ''}
 </head>`;
@@ -202,7 +208,7 @@ export function demoForm({ id = 'book', heading = 'Book a demo', intro = 'Tell u
           <label class="full">I’d like to<select name="interest"><option value="demo"${interest === 'demo' ? ' selected' : ''}>See a demo</option><option value="pilot"${interest === 'pilot' ? ' selected' : ''}>Start a free 30-day pilot</option><option value="question">Ask a question</option></select></label>
           <label class="full">Anything we should know? <textarea name="message" placeholder="Number of tables, what you serve, the menu you use today…"></textarea></label>
           <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-          <div class="actions"><button class="btn btn-heat" type="submit">Send</button><small>We only use these details to reply to you about NomNom.</small></div>
+          <div class="actions"><button class="btn btn-heat" type="submit">Send</button><a class="btn btn-ghost" href="#" data-wa hidden data-track="whatsapp_click" data-track-label="form">Or WhatsApp us</a><small>We only use these details to reply to you about NomNom.</small></div>
           <p class="status" role="status" hidden></p>
         </form>`;
 }
