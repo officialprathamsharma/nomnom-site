@@ -1,35 +1,103 @@
 {
   "_about": "Where each partner is, shown in its restaurant page title and heading. Taken from the city in the admin panel, or from the restaurant's own tagline or Google Maps link. Leave a restaurant out rather than guess. 'name' overrides the menu's display name on its page (for names that read badly in search results).",
-  "accai-it-upp": { "place": "Galleria Market, Gurgaon" },
-  "afeto": { "place": "Basaidarapur, New Delhi" },
-  "ahaara": { "place": "Delhi" },
-  "annette-patisserie": { "place": "Delhi" },
-  "arabico": { "place": "Janakpuri, Delhi" },
-  "avancos": { "place": "Gurgaon" },
-  "beholden": { "place": "Manali" },
-  "beyond-bakes": { "place": "Indirapuram, Ghaziabad" },
-  "burgin": { "place": "DLF Phase 4, Gurgaon" },
-  "cafe-delhi-heights": { "place": "DLF Phase 4, Gurgaon" },
-  "cake-desire": { "place": "Gurgaon" },
-  "creme-patisserie": { "place": "Ludhiana" },
-  "daybreak-pantry": { "place": "Chandigarh" },
-  "drips-coffee-house": { "place": "Delhi" },
-  "fired-up": { "place": "Gurgaon" },
-  "food-overloaded": { "place": "Paschim Vihar, Delhi" },
-  "giore-bakehouse": { "place": "Delhi" },
-  "hamoni-cafe-by-the-greens": { "place": "Gurgaon", "name": "Hamoni Cafe by the Greens" },
-  "house-of-masa": { "place": "Raipur" },
-  "khuraak": { "place": "Gurgaon" },
-  "la-leurre": { "place": "Gurugram" },
-  "laidback-cafe": { "place": "Greater Kailash 1, New Delhi" },
-  "le-sucrier": { "place": "Delhi" },
-  "mat-co-mo": { "place": "Gurgaon" },
-  "mazi": { "place": "Rajouri Garden, Delhi" },
-  "monicas": { "place": "Chandigarh" },
-  "o-frenchy": { "place": "Galleria Market, Gurgaon" },
-  "sugar-spice": { "place": "Gurgaon" },
-  "the-sugar-affair": { "place": "Delhi" },
-  "threeoseven-bakehouse": { "place": "Jaipur" },
-  "tu-casa": { "place": "Rajouri Garden, Delhi" },
-  "waffle-de-paris": { "place": "Gurgaon" }
+  "accai-it-upp": {
+    "place": "Galleria Market, Gurgaon"
+  },
+  "afeto": {
+    "place": "Basaidarapur, New Delhi"
+  },
+  "ahaara": {
+    "place": "Delhi"
+  },
+  "annette-patisserie": {
+    "place": "Delhi"
+  },
+  "arabico": {
+    "place": "Janakpuri, Delhi"
+  },
+  "avancos": {
+    "place": "Gurgaon"
+  },
+  "beholden": {
+    "place": "Manali"
+  },
+  "beyond-bakes": {
+    "place": "Indirapuram, Ghaziabad"
+  },
+  "burgin": {
+    "place": "DLF Phase 4, Gurgaon"
+  },
+  "cafe-delhi-heights": {
+    "place": "DLF Phase 4, Gurgaon"
+  },
+  "cake-desire": {
+    "place": "Gurgaon"
+  },
+  "creme-patisserie": {
+    "place": "Ludhiana"
+  },
+  "daybreak-pantry": {
+    "place": "Chandigarh"
+  },
+  "drips-coffee-house": {
+    "place": "Delhi"
+  },
+  "fired-up": {
+    "place": "Gurgaon"
+  },
+  "food-overloaded": {
+    "place": "Paschim Vihar, Delhi"
+  },
+  "giore-bakehouse": {
+    "place": "Delhi"
+  },
+  "hamoni-cafe-by-the-greens": {
+    "place": "Gurgaon",
+    "name": "Hamoni Cafe by the Greens"
+  },
+  "house-of-masa": {
+    "place": "Raipur"
+  },
+  "khuraak": {
+    "place": "Gurgaon"
+  },
+  "la-leurre": {
+    "place": "Gurugram"
+  },
+  "laidback-cafe": {
+    "place": "Greater Kailash 1, New Delhi"
+  },
+  "le-sucrier": {
+    "place": "Delhi"
+  },
+  "lobby-co": {
+    "place": "Ludhiana"
+  },
+  "mat-co-mo": {
+    "place": "Gurgaon"
+  },
+  "mazi": {
+    "place": "Rajouri Garden, Delhi"
+  },
+  "monicas": {
+    "place": "Chandigarh"
+  },
+  "o-frenchy": {
+    "place": "Galleria Market, Gurgaon"
+  },
+  "sugar-spice": {
+    "place": "Gurgaon"
+  },
+  "the-sugar-affair": {
+    "place": "Delhi"
+  },
+  "threeoseven-bakehouse": {
+    "place": "Jaipur"
+  },
+  "tu-casa": {
+    "place": "Rajouri Garden, Delhi"
+  },
+  "waffle-de-paris": {
+    "place": "Gurgaon"
+  }
 }
