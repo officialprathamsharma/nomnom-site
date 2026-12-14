@@ -1,6 +1,6 @@
 {
  "slug": "ahaara",
- "updated_at": "2026-12-11T07:51:25.518+00:00",
+ "updated_at": "2026-12-14T11:46:04.842+00:00",
  "data": {
   "name": "Ahaara",
   "tagline": "Baking for Body, Mind and Soul",
@@ -66,7 +66,7 @@
     "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/ahaara/photos/mxio9vb7-q5vruk.jpg",
     "sizes": [
      {
-      "label": "500",
+      "label": "500g",
       "price": 900
      },
      {
