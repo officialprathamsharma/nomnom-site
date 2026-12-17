@@ -1,0 +1,1097 @@
+{
+ "slug": "kokoy-gurugram",
+ "updated_at": "2026-12-16T21:08:20.443+00:00",
+ "data": {
+  "name": "Kokoy",
+  "tagline": "Coffee · Pizzeria · Dessert · Sector 23, Gurugram",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/brand/mxqm9m0n-wno03a.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/kokoy.india/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Manual Brew",
+    "match": "Manual Brew"
+   },
+   {
+    "type": "category",
+    "label": "Hot Black Coffee",
+    "match": "Hot Black Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Hot Milk Coffee",
+    "match": "Hot Milk Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Hot Chocolate",
+    "match": "Hot Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Iced & Cold Coffee",
+    "match": "Iced & Cold Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Matcha Bar",
+    "match": "Matcha Bar"
+   },
+   {
+    "type": "category",
+    "label": "Shakes & Frappes",
+    "match": "Shakes & Frappes"
+   },
+   {
+    "type": "category",
+    "label": "Smoothie",
+    "match": "Smoothie"
+   },
+   {
+    "type": "category",
+    "label": "Refreshers",
+    "match": "Refreshers"
+   },
+   {
+    "type": "category",
+    "label": "Cold Pressed Juices",
+    "match": "Cold Pressed Juices"
+   },
+   {
+    "type": "category",
+    "label": "Viennoiserie",
+    "match": "Viennoiserie"
+   },
+   {
+    "type": "category",
+    "label": "Breakfast Burritos",
+    "match": "Breakfast Burritos"
+   },
+   {
+    "type": "category",
+    "label": "Overnight Oats Bowl",
+    "match": "Overnight Oats Bowl"
+   },
+   {
+    "type": "category",
+    "label": "Salad",
+    "match": "Salad"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches",
+    "match": "Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Croissant Sandwiches",
+    "match": "Croissant Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Burgers",
+    "match": "Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Breads",
+    "match": "Breads"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "French Press",
+    "description": "Steeped at 92°C and gently pressed for a rich, full-bodied cup.",
+    "category": "Manual Brew",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9oqj-4l0jpw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9psv-prm8zs.webp"
+   },
+   {
+    "name": "Aeropress",
+    "description": "Brewed at 89°C for a clean, smooth, balanced cup. Hot or iced.",
+    "category": "Manual Brew",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9odb-zeikkl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9peo-bl0d0u.webp"
+   },
+   {
+    "name": "Chemex",
+    "description": "Slow brewed at 92°C through a paper filter for a clean, bright cup.",
+    "category": "Manual Brew",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9o9b-u2vkh5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9p12-0iaf59.webp"
+   },
+   {
+    "name": "Siphon",
+    "description": "Brewed at 92°C by siphon for a clean, aromatic cup.",
+    "category": "Manual Brew",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9plr-mj45fp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9qe8-4boepc.webp"
+   },
+   {
+    "name": "Paragon Pour Over",
+    "description": "Brewed at 89°C with the Paragon method for a clean, balanced, aromatic cup.",
+    "category": "Manual Brew",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9qxp-t69gw8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9rrb-47ym6k.webp"
+   },
+   {
+    "name": "Pour Over",
+    "description": "Reshly ground coffee brewed slowly with 89°C water to bring out its delicate aroma, balanced flavour, and smooth finish.",
+    "category": "Manual Brew",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9ret-gobkva.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9s7c-rtjko1.webp"
+   },
+   {
+    "name": "Vietnamese Coffee, Traditional",
+    "description": "Coarse-ground coffee, drip-brewed through a traditional phin filter for 3 minutes.",
+    "category": "Manual Brew",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9rtz-3xz6kv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9smd-q409qk.webp"
+   },
+   {
+    "name": "Espresso",
+    "description": "A concentrated shot of our medium or dark roast.",
+    "category": "Hot Black Coffee",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9sig-wu9q6z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9tbi-0aksjr.webp"
+   },
+   {
+    "name": "Americano",
+    "description": "Espresso and hot water, with your choice of roast.",
+    "category": "Hot Black Coffee",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9tn0-rstqwg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9uf6-i7208w.webp"
+   },
+   {
+    "name": "Doppio",
+    "description": "A double shot of espresso.",
+    "category": "Hot Black Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9u03-79phs7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9usy-t5qnx0.webp"
+   },
+   {
+    "name": "Cortado",
+    "description": "Espresso with equal parts milk and foam.",
+    "category": "Hot Milk Coffee",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9uh1-zmjb7o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9va2-2mpoi9.webp"
+   },
+   {
+    "name": "Macchiato",
+    "description": "Espresso with a small amount of milk foam.",
+    "category": "Hot Milk Coffee",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9v7w-q57ahi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9w1r-u43m21.webp"
+   },
+   {
+    "name": "Cappuccino",
+    "description": "Espresso with thickly textured, foamy milk.",
+    "category": "Hot Milk Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9why-2qgx0i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9xbg-r3xcy5.webp"
+   },
+   {
+    "name": "Latte",
+    "description": "Espresso with textured milk and a medium foam.",
+    "category": "Hot Milk Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9x9p-qbtt4h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9y30-y19awv.webp"
+   },
+   {
+    "name": "Flat White",
+    "description": "The Australian favourite: strong espresso with thinly textured milk.",
+    "category": "Hot Milk Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9x18-8801bm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9xv1-emzge9.webp"
+   },
+   {
+    "name": "Mocha",
+    "description": "Espresso, chocolate and textured milk.",
+    "category": "Hot Milk Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9xsp-8hvxro.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9yn3-z3l0r4.webp"
+   },
+   {
+    "name": "Winter Spice Latte",
+    "description": "Espresso and steamed milk with our house spice syrup of cinnamon, clove and brown sugar.",
+    "category": "Hot Milk Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9zd1-kxs2t4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma0ft-4j6rgp.webp"
+   },
+   {
+    "name": "Winter Honey Cinnamon Latte",
+    "description": "Espresso and milk with our homemade spice syrup.",
+    "category": "Hot Milk Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9zr8-1fmu50.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma0lq-s3b2i1.webp"
+   },
+   {
+    "name": "Golden Turmeric Latte",
+    "description": "Espresso and steamed milk with turmeric, ginger, cinnamon and a touch of honey.",
+    "category": "Hot Milk Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqm9zyk-imril9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma0uy-gc0gbl.webp"
+   },
+   {
+    "name": "White Chocolate Almond Latte",
+    "description": "Espresso and steamed milk with white chocolate ganache, almond syrup and almond flakes.",
+    "category": "Hot Milk Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma0m4-g8y4ej.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma1fq-wmc061.webp"
+   },
+   {
+    "name": "Spanish Latte",
+    "description": "Espresso and steamed milk, sweetened with condensed milk.",
+    "category": "Hot Milk Coffee",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma2kf-5yxsuw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma3dn-nu4qmg.webp"
+   },
+   {
+    "name": "Spanish Cinnamon Latte",
+    "description": "Espresso, steamed milk and cinnamon, sweetened with condensed milk.",
+    "category": "Hot Milk Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma2s1-g606m2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma3mp-yf8mmu.webp"
+   },
+   {
+    "name": "Snickers Coffee",
+    "description": "Espresso and steamed milk with peanut butter, toffee sauce and a Snickers bar.",
+    "category": "Hot Milk Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma3gu-n46ayv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma4at-dsq5g3.webp"
+   },
+   {
+    "name": "Sea Salt Mocha",
+    "description": "Espresso, dark chocolate and steamed milk with a touch of cream and a pinch of sea salt.",
+    "category": "Hot Milk Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma3ig-dudhq4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma4d1-fxobpd.webp"
+   },
+   {
+    "name": "Kunafa Pistachio Latte",
+    "description": "Espresso, textured milk and kunafa pistachio, with a medium foam.",
+    "category": "Hot Milk Coffee",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma555-35m3n3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma5zn-4fpogt.webp"
+   },
+   {
+    "name": "Classic Hot Chocolate",
+    "description": "Our house hot chocolate, made with African cacao.",
+    "category": "Hot Chocolate",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma5fv-vtzoa9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma6b2-yfqy31.webp"
+   },
+   {
+    "name": "Decadent Hot Chocolate",
+    "description": "Dark chocolate couverture melted into steamed milk for a rich, bold cup.",
+    "category": "Hot Chocolate",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma5yp-pavo0m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma6sh-nfkcpd.webp"
+   },
+   {
+    "name": "Raspberry Hot Chocolate",
+    "description": "Dark chocolate and steamed milk with tangy raspberry purée.",
+    "category": "Hot Chocolate",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma6ax-vlq3cu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma74j-d0sj0f.webp"
+   },
+   {
+    "name": "Signature Hot Chocolate",
+    "description": "Our house thick hot chocolate, made with African cacao.",
+    "category": "Hot Chocolate",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma80h-z96yp4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma8x9-c8dnac.webp"
+   },
+   {
+    "name": "Spicy White Hot Chocolate",
+    "description": "Rich, velvety hot chocolate infused with warming winter spices, delivering a smooth chocolatey finish with a gentle spicy kick.",
+    "category": "Hot Chocolate",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma8g2-tedeyq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma9hw-udt5oz.webp"
+   },
+   {
+    "name": "Chilli Orange Hot Chocolate",
+    "description": "Decadent hot chocolate blended with zesty orange and a subtle chilli warmth, creating a bold balance of citrus, chocolate and spice.",
+    "category": "Hot Chocolate",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma8qp-ofarpo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma9n4-e10q3k.webp"
+   },
+   {
+    "name": "Lotus Biscoff Hot Chocolate",
+    "description": "Creamy, indulgent hot chocolate blended with rich Biscoff spread and finished with a Lotus Biscoff cookie on the side.",
+    "category": "Hot Chocolate",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma8wz-6fao4n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqma9ru-4d7dfi.webp"
+   },
+   {
+    "name": "Iced Latte",
+    "description": "Freshly brewed espresso, chilled milk and ice.",
+    "category": "Iced & Cold Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmabe8-94hhjo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmac62-gnnflf.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Cappuccino",
+    "description": "Espresso and chilled milk, shaken over ice and topped with foam.",
+    "category": "Iced & Cold Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmabjr-gau48k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaccj-odxcwp.webp"
+   },
+   {
+    "name": "Iced Mocha",
+    "description": "Espresso, chocolate, chilled milk and ice.",
+    "category": "Iced & Cold Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmacnd-va6gys.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmadg5-gzxqyo.webp"
+   },
+   {
+    "name": "Cheese Whip Cappuccino",
+    "description": "Espresso and chilled milk, topped with mascarpone cheese foam. Our most special drink.",
+    "category": "Iced & Cold Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaeo1-rv09sv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmafv8-f7vqrz.webp"
+   },
+   {
+    "name": "Classic Cold Coffee",
+    "description": "Dark roast espresso blended with milk and plenty of vanilla ice cream.",
+    "category": "Iced & Cold Coffee",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaerf-5g10ia.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmafl6-i74lss.webp"
+   },
+   {
+    "name": "Signature Cold Coffee",
+    "description": "Espresso blended with milk and ice.",
+    "category": "Iced & Cold Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaelq-vkll5h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmafg5-hxqy2f.webp"
+   },
+   {
+    "name": "Iced Americano",
+    "description": "Espresso and cold water over ice.",
+    "category": "Iced & Cold Coffee",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmafsl-7hxi7h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmagkn-xut9wm.webp"
+   },
+   {
+    "name": "Cold Brew, 28 Hrs",
+    "description": "Our medium roast, cold brewed and slow steeped for 28 hours.",
+    "category": "Iced & Cold Coffee",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmagly-nd9mp8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmahf2-dis4mj.webp"
+   },
+   {
+    "name": "Cold Brew Baarbara Whiskey Barrel",
+    "description": "Our whiskey barrel-aged cold brew, steeped for 48 hours.",
+    "category": "Iced & Cold Coffee",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmahsm-qtfaat.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmailh-68tra1.webp"
+   },
+   {
+    "name": "Iced Vietnamese Coffee, Traditional",
+    "description": "Drip coffee and condensed milk over ice.",
+    "category": "Iced & Cold Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaht4-h663vh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmailu-cunzpu.webp"
+   },
+   {
+    "name": "Vietnamese Coffee, Regular",
+    "description": "Espresso and milk, sweetened with condensed milk.",
+    "category": "Iced & Cold Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmajk4-71uk2u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmakco-7cvi0m.webp"
+   },
+   {
+    "name": "Cran Cran Coffee",
+    "description": "Espresso with cranberry juice and tonic water.",
+    "category": "Iced & Cold Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmajec-fewtwi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmak7s-5ncfl2.webp"
+   },
+   {
+    "name": "Americano Orange",
+    "description": "Cold brew with orange juice.",
+    "category": "Iced & Cold Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmakpl-swlf0m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmalhl-r7exvh.webp"
+   },
+   {
+    "name": "Rab Tonic",
+    "description": "Espresso over passion fruit and raspberry, lemon, tonic water and lemonade.",
+    "category": "Iced & Cold Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmakba-3uz7hm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmal42-b2u8ng.webp"
+   },
+   {
+    "name": "Coffee Tonic",
+    "description": "Filtered espresso over tonic water.",
+    "category": "Iced & Cold Coffee",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmamjj-nyntrp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmanc2-z7tuxs.webp"
+   },
+   {
+    "name": "Matcha & Mango",
+    "description": "Layers of mango purée, milk and matcha. Tropical and vibrant in every sip.",
+    "category": "Matcha Bar",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmamnh-ludfin.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmanh9-o4heeh.webp"
+   },
+   {
+    "name": "Matcha Tonic",
+    "description": "Tonic water over ice, topped with matcha whisked into our creamy cheese foam.",
+    "category": "Matcha Bar",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmandy-3pgn5t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaoe7-7cxnqv.webp"
+   },
+   {
+    "name": "Coconut Matcha Cloud",
+    "description": "Coconut water over ice, topped with creamy matcha cheese foam.",
+    "category": "Matcha Bar",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmanhe-ppivd0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmao9w-gsciy6.webp"
+   },
+   {
+    "name": "Matcha Frappe",
+    "description": "Matcha, milk and vanilla ice cream blended into a thick shake.",
+    "category": "Matcha Bar",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmap65-euyy9n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmapz1-quevuh.webp"
+   },
+   {
+    "name": "Strawberry Matcha Frappe",
+    "description": "Frozen strawberries and matcha blended with milk and vanilla ice cream.",
+    "category": "Matcha Bar",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmap7o-l7kpr9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaq0b-2hy11e.webp"
+   },
+   {
+    "name": "Strawberry Milkshake",
+    "description": "Strawberry purée blended with vanilla ice cream and milk.",
+    "category": "Shakes & Frappes",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaq3d-4wvvup.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmar3a-ryqd2m.webp"
+   },
+   {
+    "name": "Rich Belgian Chocolate Milkshake",
+    "description": "Dark chocolate blended with vanilla ice cream and milk.",
+    "category": "Shakes & Frappes",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaq6r-0b6aef.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmar06-exk6ft.webp"
+   },
+   {
+    "name": "Mocha Frappe",
+    "description": "Dark roast espresso and Belgian chocolate blended with milk and ice.",
+    "category": "Shakes & Frappes",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmarxr-yy8f8l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaspz-2ojkzf.webp"
+   },
+   {
+    "name": "Hazelnut Crunch Frappe",
+    "description": "Dark roast espresso, hazelnut and cookie crumbs blended with milk.",
+    "category": "Shakes & Frappes",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmascn-qs80s0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmat4v-az0md3.webp"
+   },
+   {
+    "name": "Brownie Crumble Milkshake",
+    "description": "House brownie blended with chocolate, milk and ice cream.",
+    "category": "Shakes & Frappes",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmat7w-5b42zr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmau3q-0hny6f.webp"
+   },
+   {
+    "name": "Mixed Berry Shake",
+    "description": "Mixed berries, milk and vanilla ice cream.",
+    "category": "Shakes & Frappes",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmat3j-kgktaq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmau20-wsukjs.webp"
+   },
+   {
+    "name": "Lotus Biscoff Shake",
+    "description": "Lotus Biscoff biscuits and spread, blended with milk and vanilla ice cream.",
+    "category": "Shakes & Frappes",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaupo-rcr1lo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmavp2-vv0and.webp"
+   },
+   {
+    "name": "Avocado Shake",
+    "description": "Avocado blended with vanilla ice cream and milk.",
+    "category": "Shakes & Frappes",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmav1h-glhvqw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmavza-rv1lnz.webp"
+   },
+   {
+    "name": "Dark Chocolate & Banana Smoothie",
+    "description": "Callebaut dark chocolate, ripe banana, yoghurt and honey.",
+    "category": "Smoothie",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaw40-7fwzou.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaxal-xxbz2a.webp"
+   },
+   {
+    "name": "Mixed Berry Smoothie",
+    "description": "Mixed berries, ice, honey and yoghurt.",
+    "category": "Smoothie",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmavy5-il0jwx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmawvn-hqrxqs.webp"
+   },
+   {
+    "name": "Fresh Lime Soda",
+    "description": "Lime and soda: sweet, salted or mixed.",
+    "category": "Refreshers",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmay4d-b3dxpg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmayz8-1jh36y.webp"
+   },
+   {
+    "name": "Virgin Mojito",
+    "description": "Muddled mint, fresh lime and soda over ice.",
+    "category": "Refreshers",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmayev-gzq8fo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmaz8m-m3foay.webp"
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "description": "Iced tea with fresh lemon and mint, over ice.",
+    "category": "Refreshers",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmayru-s0n0we.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmazno-fyjdtv.webp"
+   },
+   {
+    "name": "Peach Iced Tea",
+    "description": "Iced tea with sweet peach, fresh lemon and mint, served chilled.",
+    "category": "Refreshers",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmazmq-3590cl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb0lr-eftkxn.webp"
+   },
+   {
+    "name": "Hibiscus Iced Tea",
+    "description": "Lemon iced tea with hibiscus, fresh lemon and mint, over ice.",
+    "category": "Refreshers",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb1i2-lmasgl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb2eo-44bzw8.webp"
+   },
+   {
+    "name": "Pineapple City",
+    "description": "Pineapple juice and passion fruit purée over ice.",
+    "category": "Refreshers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb170-yyty0g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb22g-tu8nee.webp"
+   },
+   {
+    "name": "Passion Fruit Mojito",
+    "description": "Mint, lime and passion fruit purée topped with soda.",
+    "category": "Refreshers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb1az-uweyo4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb29q-8lo00n.webp"
+   },
+   {
+    "name": "Naranja Cooler",
+    "description": "Blood orange, orange juice and mango with lime and mint, topped with a scoop of vanilla ice cream.",
+    "category": "Refreshers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb2ud-j85jum.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb3qk-r42vbm.webp"
+   },
+   {
+    "name": "Purple Zing",
+    "description": "Kala khatta with lime, mint, a hint of black salt and fizzy soda.",
+    "category": "Refreshers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb3wl-ve606q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb4te-oli8jc.webp"
+   },
+   {
+    "name": "Mango Bite",
+    "description": "Mango, cranberry juice and lime with fresh mint. Fruity and tangy.",
+    "category": "Refreshers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb3ql-o9qwys.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb4lv-n9kszv.webp"
+   },
+   {
+    "name": "The Hibisco Cooler",
+    "description": "Hibiscus, fresh ginger and lime with tonic water and a splash of orange juice.",
+    "category": "Refreshers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb4ah-j31j7f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb57z-7o7gam.webp"
+   },
+   {
+    "name": "Ginger Cooler",
+    "description": "A crisp, refreshing blend of muddled ginger, fresh mint and apple juice, with a touch of sweetness.",
+    "category": "Refreshers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb5jk-44o1gf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb6gf-ojox8m.webp"
+   },
+   {
+    "name": "Zesty Jalapeno",
+    "description": "Pineapple, passion fruit and cranberry with lime, mint, soda and a kick of jalapeño.",
+    "category": "Refreshers",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb6js-5qyf3j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb7i7-xqfpcy.webp"
+   },
+   {
+    "name": "Watermelon Juice",
+    "description": "Cold-pressed watermelon.",
+    "category": "Cold Pressed Juices",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb6zj-4961ak.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb7tu-lwcfr2.webp"
+   },
+   {
+    "name": "Orange Juice",
+    "description": "Cold-pressed orange.",
+    "category": "Cold Pressed Juices",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb6zk-1r599a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb82w-edfy9r.webp"
+   },
+   {
+    "name": "Butter Croissant",
+    "description": "Simple yet sublime: made with premium butter and baked fresh daily, this flaky, aromatic classic melts in your mouth.",
+    "category": "Viennoiserie",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmabvj-4khi5h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmacqy-cwywpf.webp"
+   },
+   {
+    "name": "Almond Croissant",
+    "description": "A double-baked croissant filled with almond paste cream.",
+    "category": "Viennoiserie",
+    "price": 295
+   },
+   {
+    "name": "Avo High Protein Burrito",
+    "description": "Fluffy scrambled eggs, creamy smashed avocado, fajita vegetables and our tomato salsa, rolled tight in a warm tortilla.",
+    "category": "Breakfast Burritos",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb8ib-k8tcxr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb9ca-ypmmjf.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "California Chicken Breakfast Burrito",
+    "description": "Smoky peri peri chicken, fajita vegetables and fluffy scrambled eggs in a warm tortilla with melted cheddar, tomato salsa and cool sour cream.",
+    "category": "Breakfast Burritos",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbapg-lqyb6u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbbli-nbznaj.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Choco Banana Indulgence Oats Bowl",
+    "description": "Overnight oats soaked in milk with chocolate syrup, sweet banana, crisp red apple and a drizzle of honey.",
+    "category": "Overnight Oats Bowl",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmb9wq-mxkxtl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbarm-bmvilu.webp"
+   },
+   {
+    "name": "Nutty Date Bliss Oats Bowl",
+    "description": "Overnight oats soaked in milk with almonds, cashews, soft dates, red grapes and kiwi, sweetened with honey and maple syrup.",
+    "category": "Overnight Oats Bowl",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmba5s-5n2m7m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbb0l-ufglc8.webp"
+   },
+   {
+    "name": "Blueberry Burst Oats Bowl",
+    "description": "Overnight oats soaked in milk, topped with fresh blueberries, blueberry compote, red grapes and kiwi, with a drizzle of honey.",
+    "category": "Overnight Oats Bowl",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbbvo-65deaq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbcpn-0ogdpd.webp"
+   },
+   {
+    "name": "Mexican Corn Salad",
+    "description": "Sweet steamed corn tossed in lime and a zesty tomato salsa dressing, topped with crunchy nacho bits.",
+    "category": "Salad",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbcov-qz7br7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbdhf-b4zx39.webp"
+   },
+   {
+    "name": "Veg Protein Salad",
+    "description": "Quinoa, chickpeas, sprouts and cottage cheese with lettuce, bell peppers, tomatoes and pomegranate in a honey lemon dressing.",
+    "category": "Salad",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbcwy-o1s2ht.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbdrv-0oeseg.webp"
+   },
+   {
+    "name": "Classic Caesar Cardini Salad",
+    "description": "Three crisp lettuces in Caesar dressing with parmesan, croutons, olives, capers and tomatoes.",
+    "category": "Salad",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbdro-yymzoc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbels-6up6zl.webp"
+   },
+   {
+    "name": "Quinoa Salad",
+    "description": "Quinoa with avocado, cucumber, bell peppers, onion, tomatoes and pomegranate in a honey lemon vinaigrette.",
+    "category": "Salad",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbeg8-m0dyri.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbfa7-wi1p5c.webp"
+   },
+   {
+    "name": "Chicken Protein Salad",
+    "description": "Grilled chicken, quinoa, chickpeas and sprouts with lettuce, bell peppers, tomatoes and pomegranate in a honey lemon dressing.",
+    "category": "Salad",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbfbo-v23z0e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbg7x-071dp4.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoky BBQ Chicken Salad",
+    "description": "Grilled chicken in smoky BBQ sauce over crisp lettuce with bell peppers, cucumber, onion, tomatoes and ranch dressing.",
+    "category": "Salad",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbg0k-oj4h50.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbgtv-0z1xby.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Paneer Tex-mex Crunch Sandwich",
+    "description": "Grilled cottage cheese with bell peppers, zucchini and mushrooms, coleslaw, lettuce and peri peri mayo in toasted bread. Served with fries.",
+    "category": "Sandwiches",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbggc-1tm5gq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbhaa-7kswq1.webp"
+   },
+   {
+    "name": "Farmer's Market Melt Sandwich",
+    "description": "Grilled bell peppers, zucchini and mushrooms with melted cheese, coleslaw, lettuce and peri peri mayo in toasted bread. Served with fries.",
+    "category": "Sandwiches",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbhbq-nj4tck.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbi6e-pu9y8d.webp"
+   },
+   {
+    "name": "Wild Mushroom Cheese Sandwich",
+    "description": "Button and shiitake mushrooms with cream and truffle oil, melted cheese, lettuce and gherkins in toasted bread. Served with fries.",
+    "category": "Sandwiches",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbi5g-9o020l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbiz8-bvdjf6.webp"
+   },
+   {
+    "name": "South African Piri Piri Chicken Sandwich",
+    "description": "Spicy piri piri chicken with melted cheese, coleslaw, lettuce and gherkins in toasted bread. Served with fries and peri peri mayo.",
+    "category": "Sandwiches",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbiot-wtbwvo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbjiy-6z0mp9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Cheese Melt Jalapeño Sandwich",
+    "description": "Grilled chicken, jalapeños and melted cheese with coleslaw, lettuce and gherkins in toasted bread. Served with fries and peri peri mayo.",
+    "category": "Sandwiches",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbj8z-y2v6vc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbk5t-ve86ir.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pesto & Feta Croissant Sandwich",
+    "description": "A buttery croissant with house pesto, lettuce, cucumber, tomato and feta. Served with Potato Wedges and garlic mayo.",
+    "category": "Croissant Sandwiches",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbls7-8aw03p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbmwd-bm6nr4.webp"
+   },
+   {
+    "name": "Mediterranean Croissant Sandwich",
+    "description": "Grilled green and yellow zucchini and aubergine on hummus with lettuce, cucumber, tomato and tzatziki in a buttery croissant. Served with Potato Wedges.",
+    "category": "Croissant Sandwiches",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmblm1-s67vbn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbmh0-13o5m5.webp"
+   },
+   {
+    "name": "Beetroot Pastrami Croissant Sandwich",
+    "description": "Spiced beetroot \"pastrami\" with lettuce, cucumber and tomato on a mayo and cream cheese spread, in a buttery croissant. Served with Potato Wedges.",
+    "category": "Croissant Sandwiches",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbm1e-irk14f.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbmwt-im87mm.webp"
+   },
+   {
+    "name": "Pesto Chicken Croissant Sandwich",
+    "description": "Sliced grilled chicken with basil pesto, feta, cucumber, tomato and crunchy lettuce in a buttery croissant.",
+    "category": "Croissant Sandwiches",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbmcz-9l759h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbn9u-sivcgp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Chicken & Ham Croissant Sandwich",
+    "description": "Sliced smoked chicken and ham with mustard-chilli mayonnaise, crisp cucumber, tomato and lettuce in a buttery croissant.",
+    "category": "Croissant Sandwiches",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbon0-4p6sap.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbpj7-eatxuf.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Farm House Veggie Burger",
+    "description": "A veggie patty with cheese, lettuce, tomato, cucumber, zucchini, red pepper and coleslaw, with mustard and peri peri mayo in a soft bun. Served with fries.",
+    "category": "Burgers",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmboko-3lfwni.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbph0-lcu0mh.webp"
+   },
+   {
+    "name": "Woodland Mushroom & Cheese Burger",
+    "description": "Sautéed mushrooms and melted cheese with lettuce, tomato, cucumber, coleslaw and mustard mayo in a soft bun. Served with fries.",
+    "category": "Burgers",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbop4-sofd2o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbpo4-spi617.webp"
+   },
+   {
+    "name": "Masala Aloo Press Burger",
+    "description": "A double spiced potato patty with cheese, lettuce, tomato, cucumber, zucchini, red pepper and coleslaw, pressed in a bun. Served with fries.",
+    "category": "Burgers",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbp4f-meprvk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbpzu-x9n19v.webp"
+   },
+   {
+    "name": "Grilled Cottage Cheese Burger",
+    "description": "Grilled cottage cheese with a cheese slice, lettuce, tomato, cucumber, coleslaw and mustard mayo in a toasted bun. Served with fries.",
+    "category": "Burgers",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbrff-saebr8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbs9b-o9c8a3.webp"
+   },
+   {
+    "name": "Smash Chicken Burger",
+    "description": "A smashed chicken patty with a fried egg, caramelised onion, lettuce, tomato, cucumber, coleslaw and peri peri mayo in a soft bun. Served with fries.",
+    "category": "Burgers",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbrpt-xuxkc9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbslj-ylr6aq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Chicken Burger",
+    "description": "Grilled chicken with a fried egg, cheese, lettuce, tomato, cucumber, coleslaw and peri peri mayo in a soft toasted bun. Served with fries.",
+    "category": "Burgers",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbrkn-42q0ar.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbsfi-3xh5rg.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fudgy Chocolate Brownie",
+    "description": "A rich, gooey dark chocolate and walnut brownie, baked fresh and served warm.",
+    "category": "Desserts",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbryq-okvotw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbstr-nwtsu6.webp"
+   },
+   {
+    "name": "Apple Pie",
+    "description": "Cinnamon-spiced green apples with cashews and raisins, baked in a buttery, flaky crust.",
+    "category": "Desserts",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbus7-a6eh0k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbvoa-ghi9si.webp"
+   },
+   {
+    "name": "Chocolate Truffle Pastry",
+    "description": "Layers of chocolate sponge and silky truffle ganache.",
+    "category": "Desserts",
+    "price": 345
+   },
+   {
+    "name": "Almond Milk Chocolate",
+    "description": "Chocolate sponge layered with creamy milk chocolate ganache and finished with crunchy almonds.",
+    "category": "Desserts",
+    "price": 345
+   },
+   {
+    "name": "Blueberry Cheesecake",
+    "description": "A smooth cream cheese cheesecake with a zesty blueberry swirl, on a crumbly graham cracker base.",
+    "category": "Desserts",
+    "price": 375
+   },
+   {
+    "name": "Lotus Biscoff Cheesecake",
+    "description": "A creamy cheesecake swirled with caramelised Lotus Biscoff spread and topped with a Biscoff cookie.",
+    "category": "Desserts",
+    "price": 375
+   },
+   {
+    "name": "Nutella Cheesecake",
+    "description": "A creamy cheesecake swirled with Nutella and finished with hazelnuts.",
+    "category": "Desserts",
+    "price": 375
+   },
+   {
+    "name": "Tres Leches Cake",
+    "description": "Light sponge soaked in three milks, finished with cream.",
+    "category": "Desserts",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbuom-pbuxji.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbvgl-pcyck0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tiramisu",
+    "description": "A classic Italian dessert of espresso-soaked ladyfingers layered with rich mascarpone cream, finished with a dusting of cocoa. No alcohol.",
+    "category": "Desserts",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbusj-tijguy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbvoy-2uktpn.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Burger Bun",
+    "description": "A soft, fluffy burger bun.",
+    "category": "Breads",
+    "price": 55,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbuh7-1bpzom.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbva1-ubxju6.webp"
+   },
+   {
+    "name": "Pao",
+    "description": "A traditional Indian bread roll, soft inside with a light crust.",
+    "category": "Breads",
+    "price": 115,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbx9c-eadf11.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmby1j-wal6kt.webp"
+   },
+   {
+    "name": "Focaccia",
+    "description": "Italian bread with olive oil and herbs.",
+    "category": "Breads",
+    "price": 165,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbxdt-o6fu03.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbym0-w3xgq7.webp"
+   },
+   {
+    "name": "Garlic Loaf",
+    "description": "Bread infused with garlic butter and herbs.",
+    "category": "Breads",
+    "price": 165,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbxd9-o64atn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmby5n-i6tzby.webp"
+   },
+   {
+    "name": "Sour Dough Bread",
+    "description": "Tangy, naturally fermented bread with a chewy texture.",
+    "category": "Breads",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbxdh-45o1yf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/kokoy-gurugram/image/mxqmbycn-metwlz.webp"
+   }
+  ]
+ }
+}

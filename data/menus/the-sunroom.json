@@ -1,0 +1,1459 @@
+{
+ "slug": "the-sunroom",
+ "updated_at": "2026-12-16T21:06:51.661+00:00",
+ "data": {
+  "name": "The Sunroom",
+  "tagline": "All-day café · Bijwasan, Kapashera",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/brand/mxqm7f92-izb6p0.jpg",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/thesunroomindia/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Soft Drinks",
+    "match": "Soft Drinks"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails",
+    "match": "Mocktails"
+   },
+   {
+    "type": "category",
+    "label": "Premium Shakes",
+    "match": "Premium Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Hot Coffees",
+    "match": "Hot Coffees"
+   },
+   {
+    "type": "category",
+    "label": "Regular Shakes",
+    "match": "Regular Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Cold Coffees",
+    "match": "Cold Coffees"
+   },
+   {
+    "type": "category",
+    "label": "Iced Coffee",
+    "match": "Iced Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Tea",
+    "match": "Tea"
+   },
+   {
+    "type": "category",
+    "label": "Virgin Mojitos",
+    "match": "Virgin Mojitos"
+   },
+   {
+    "type": "category",
+    "label": "Iced Teas",
+    "match": "Iced Teas"
+   },
+   {
+    "type": "category",
+    "label": "Protein Smoothies & Shakes",
+    "match": "Protein Smoothies & Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Pancakes",
+    "match": "Pancakes"
+   },
+   {
+    "type": "category",
+    "label": "Waffles",
+    "match": "Waffles"
+   },
+   {
+    "type": "category",
+    "label": "Bowls",
+    "match": "Bowls"
+   },
+   {
+    "type": "category",
+    "label": "European Small Plates",
+    "match": "European Small Plates"
+   },
+   {
+    "type": "category",
+    "label": "Soups",
+    "match": "Soups"
+   },
+   {
+    "type": "category",
+    "label": "Indian Appetisers",
+    "match": "Indian Appetisers"
+   },
+   {
+    "type": "category",
+    "label": "Salads",
+    "match": "Salads"
+   },
+   {
+    "type": "category",
+    "label": "Pizzas",
+    "match": "Pizzas"
+   },
+   {
+    "type": "category",
+    "label": "Burgers",
+    "match": "Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches",
+    "match": "Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Large Plates & Grills",
+    "match": "Large Plates & Grills"
+   },
+   {
+    "type": "category",
+    "label": "Indian Main Course",
+    "match": "Indian Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Tandoor Breads",
+    "match": "Tandoor Breads"
+   },
+   {
+    "type": "category",
+    "label": "Biryani & Rice",
+    "match": "Biryani & Rice"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Coke Zero",
+    "description": "Approx [250 ML]",
+    "category": "Soft Drinks",
+    "price": 175
+   },
+   {
+    "name": "Diet Coke",
+    "description": "Approx [250 ML]",
+    "category": "Soft Drinks",
+    "price": 175
+   },
+   {
+    "name": "Gingerale",
+    "category": "Soft Drinks",
+    "price": 195
+   },
+   {
+    "name": "Packed Juice",
+    "category": "Soft Drinks",
+    "price": 155
+   },
+   {
+    "name": "Red Bull",
+    "description": "Approx [250 ML]",
+    "category": "Soft Drinks",
+    "price": 200
+   },
+   {
+    "name": "Angoor N Bliss",
+    "description": "Indian spicesmint, grape, lime fizz.",
+    "category": "Mocktails",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8qb4-o9l78z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8r62-vpo2tl.webp"
+   },
+   {
+    "name": "Fruit Of Eden",
+    "description": "Apple , basil, lime, fizz.",
+    "category": "Mocktails",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8qih-ha39l4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8rct-yztg2o.webp"
+   },
+   {
+    "name": "Fusion",
+    "description": "[Non alcoholic] Orange, apple, mint syrup, lemon, fizz.",
+    "category": "Mocktails",
+    "price": 290
+   },
+   {
+    "name": "Liliac",
+    "description": "[Non alcoholic] Berries, apple, lime, Salt.",
+    "category": "Mocktails",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8skm-d111sf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8tgj-2oup36.webp"
+   },
+   {
+    "name": "Mood Booster",
+    "description": "[Non alcoholic] Coffee, orange, lime, mint, fizz.",
+    "category": "Mocktails",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8sgn-5b8oqq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8tbu-7qkm64.webp"
+   },
+   {
+    "name": "My Vacation Is Due",
+    "description": "[Non alcoholic] Pineapple, Coriander, honey, Lemonade.",
+    "category": "Mocktails",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8tgj-xbrgd7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8ug5-exfixq.webp"
+   },
+   {
+    "name": "Pinna Colada",
+    "description": "Pineapple, coconut, cream.",
+    "category": "Mocktails",
+    "price": 250
+   },
+   {
+    "name": "Give Me A Break",
+    "description": "KitKat, mix berry, mango bar.",
+    "category": "Premium Shakes",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8u3p-uizqkp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8v68-svwdyr.webp"
+   },
+   {
+    "name": "Hazelnut Fairy",
+    "description": "Brownie, Nutella, Waffer, chocolate.",
+    "category": "Premium Shakes",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8vvz-9n1dsv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8x8q-psl2rr.webp"
+   },
+   {
+    "name": "Nice One",
+    "description": "Mix Berry, Marshmallow, Choco chips, Sprinkles.",
+    "category": "Premium Shakes",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8vpj-olmfcm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8wtq-mdfpei.webp"
+   },
+   {
+    "name": "Nutty Proffessor",
+    "description": "Strawberry, Mixed Dried nuts, Sprinkles.",
+    "category": "Premium Shakes",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8wm0-ic8aay.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8xo1-7euc5v.webp"
+   },
+   {
+    "name": "Affogato",
+    "description": "[Serves 1]",
+    "category": "Hot Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8wz2-puke71.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8xut-330788.webp"
+   },
+   {
+    "name": "Americano",
+    "description": "[Serves 1]",
+    "category": "Hot Coffees",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8z42-fmgg99.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8zy9-jbnfpz.webp"
+   },
+   {
+    "name": "Caffe Latte",
+    "description": "[Serve 1]",
+    "category": "Hot Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8z5z-r5rd4h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8zz6-sy4lf3.webp"
+   },
+   {
+    "name": "Caffe Mocha",
+    "description": "[Serves 1]",
+    "category": "Hot Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8zum-tbk7d3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm90su-bmwfc5.webp"
+   },
+   {
+    "name": "Cappucino",
+    "description": "[Serves 1]",
+    "category": "Hot Coffees",
+    "price": 270
+   },
+   {
+    "name": "Cinnamon Cappucino",
+    "category": "Hot Coffees",
+    "price": 285
+   },
+   {
+    "name": "Espresso",
+    "description": "[Serves 1]",
+    "category": "Hot Coffees",
+    "price": 160,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm904f-k7qkl1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm91da-yzwkhv.webp"
+   },
+   {
+    "name": "Hazelnut Cappucino",
+    "category": "Hot Coffees",
+    "price": 285
+   },
+   {
+    "name": "Turmerice Latte",
+    "description": "[Serves 1]",
+    "category": "Hot Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm92d6-84f7zx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9392-ff146e.webp"
+   },
+   {
+    "name": "Vanilla Cappucino",
+    "category": "Hot Coffees",
+    "price": 285
+   },
+   {
+    "name": "Bubblegum N Banana",
+    "category": "Regular Shakes",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm91w8-hrt4su.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm92om-jgph2d.webp"
+   },
+   {
+    "name": "Chocolate",
+    "category": "Regular Shakes",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm92gn-d15lv0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm938x-qwoc2h.webp"
+   },
+   {
+    "name": "Kitkat",
+    "category": "Regular Shakes",
+    "price": 335,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm934y-msxatx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm93z0-bkintm.webp"
+   },
+   {
+    "name": "Oreo",
+    "category": "Regular Shakes",
+    "price": 335
+   },
+   {
+    "name": "Strawberry",
+    "category": "Regular Shakes",
+    "price": 335
+   },
+   {
+    "name": "Vanilla",
+    "category": "Regular Shakes",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm955j-z9l06c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm95yy-olm9p3.webp"
+   },
+   {
+    "name": "Classic Cold Coffee",
+    "description": "[Serves 1]",
+    "category": "Cold Coffees",
+    "price": 270
+   },
+   {
+    "name": "Hazelnut Cold Coffee",
+    "description": "[Serves 1]",
+    "category": "Cold Coffees",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm959f-tqi4a5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9647-9agvbm.webp"
+   },
+   {
+    "name": "Mocha Cold Coffee",
+    "description": "[Serves 1]",
+    "category": "Cold Coffees",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm954o-2no4xe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm95xu-gcrlzw.webp"
+   },
+   {
+    "name": "Iced Americano",
+    "description": "[Serves 1]",
+    "category": "Iced Coffee",
+    "price": 160,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm95nm-jmq1ot.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm96h0-9v92xn.webp"
+   },
+   {
+    "name": "Iced Cappuciono",
+    "description": "[Serves 1]",
+    "category": "Iced Coffee",
+    "price": 260
+   },
+   {
+    "name": "Iced Latte",
+    "description": "[Serves 1]",
+    "category": "Iced Coffee",
+    "price": 260
+   },
+   {
+    "name": "Assam Tea",
+    "description": "[Serves 1]",
+    "category": "Tea",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9816-v6inb5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm993s-6k5fa0.webp"
+   },
+   {
+    "name": "Green Tea",
+    "description": "[Serves 1]",
+    "category": "Tea",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm98il-4uap7h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm99ks-q0sm0d.webp"
+   },
+   {
+    "name": "Kashmiri Kahwa",
+    "description": "[Serves 1]",
+    "category": "Tea",
+    "price": 150
+   },
+   {
+    "name": "Masala Tea",
+    "description": "[Serves 1]",
+    "category": "Tea",
+    "price": 115,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm983o-cgxzh3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm98zc-id9imo.webp"
+   },
+   {
+    "name": "Classic Mojito",
+    "category": "Virgin Mojitos",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm989t-wy5pvt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm993w-bwskan.webp"
+   },
+   {
+    "name": "Green Apple Mojito",
+    "category": "Virgin Mojitos",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9b8b-4qz54j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9ch4-njf8mz.webp"
+   },
+   {
+    "name": "Kiwi Mojito",
+    "category": "Virgin Mojitos",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9b9f-1vvvk9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9ccu-5ntrx2.webp"
+   },
+   {
+    "name": "Mango Mojito",
+    "category": "Virgin Mojitos",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9b6p-bferiw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9c3t-8p2o88.webp"
+   },
+   {
+    "name": "Orange Mojito",
+    "category": "Virgin Mojitos",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9bc1-xtsi7s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9ccv-x1g2rg.webp"
+   },
+   {
+    "name": "Red Apple Mojito",
+    "category": "Virgin Mojitos",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9ehn-hvfq1r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9fjh-j6t4dx.webp"
+   },
+   {
+    "name": "Strawberry Mojito",
+    "category": "Virgin Mojitos",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9e7y-hwde7i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9f3b-sarpb7.webp"
+   },
+   {
+    "name": "Bubble Gum Ice Tea",
+    "description": "[Serves 1]",
+    "category": "Iced Teas",
+    "price": 235
+   },
+   {
+    "name": "Classic Ice Tea",
+    "description": "[Serves 1]",
+    "category": "Iced Teas",
+    "price": 215,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9e6t-accbey.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9ez8-4k044q.webp"
+   },
+   {
+    "name": "Peach Ice Tea",
+    "description": "[Serves 1]",
+    "category": "Iced Teas",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9egm-fxej5a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9fc5-30iz7n.webp"
+   },
+   {
+    "name": "Strawberry Ice Tea",
+    "description": "[Serves 1]",
+    "category": "Iced Teas",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9h0q-kpgae8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9hu3-e4boo9.webp"
+   },
+   {
+    "name": "Watermelon Ice Tea",
+    "description": "[Serves 1]",
+    "category": "Iced Teas",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9h9g-8qtt28.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm9i9w-hqm8z5.webp"
+   },
+   {
+    "name": "Avocado Vanilla Smoothie",
+    "description": "Creamy avocado blended with subtle vanilla elegance.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Berry Coconut Keto Smoothie",
+    "description": "Chocolate base balanced with fresh berry sweetness.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Berry Greek Yogurt Smoothie",
+    "description": "Mixed berries, Greek yogurt, honey, milk, ice.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Chocolate Banana Protein Smoothie",
+    "description": "Banana, chocolate syrup/cocoa, milk, protein powder, ice.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Coffee Protein Keto Smoothie",
+    "description": "Bold coffee fusion with a smooth protein-rich finish.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Keto Chocolate Peanut Butter Protein Shake",
+    "description": "Rich chocolate shake with smooth peanut butter indulgence.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Oats & Peanuts Butter Smoothie",
+    "description": "Oats, peanut butter, banana, milk, honey, protein powder.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Tropical Protein Smoothie",
+    "description": "Mango, pineapple, banana, protein powder, coconut.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Vanilla Almond Green Smoothie",
+    "description": "Light green blend with vanilla notes and almond creaminess.",
+    "category": "Protein Smoothies & Shakes",
+    "price": 299
+   },
+   {
+    "name": "Banana Maple Pancake",
+    "category": "Pancakes",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7hyl-5t0049.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7iya-1utioh.webp"
+   },
+   {
+    "name": "Berry Coulis Whipped Cream Pancake",
+    "category": "Pancakes",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7hjp-0ivn5a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7iru-mnogvr.webp"
+   },
+   {
+    "name": "Choco Chip Cream Pancake",
+    "category": "Pancakes",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7hm8-38q528.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7ikn-42elxm.webp"
+   },
+   {
+    "name": "Classic Maple Syrup Butter Pancake",
+    "category": "Pancakes",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7hr8-btssuk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7ipp-3lrcd4.webp"
+   },
+   {
+    "name": "Nuts Berries Wild Honey Pancake",
+    "category": "Pancakes",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7kkq-dxiesq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7lmg-eodrg8.webp"
+   },
+   {
+    "name": "Berries And Cream Waffles",
+    "category": "Waffles",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7kur-h55m3v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7lzb-0m4wkq.webp"
+   },
+   {
+    "name": "Classic Peanut Butter Waffles",
+    "category": "Waffles",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7krz-hgaztr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7m1f-wrn4yn.webp"
+   },
+   {
+    "name": "Double Chocolate Waffles",
+    "category": "Waffles",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7kus-wq2xqd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7m04-30eyn6.webp"
+   },
+   {
+    "name": "Nutella Cream Nuts Waffles",
+    "category": "Waffles",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7nsh-qjq6hy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7oqc-l2bwsh.webp"
+   },
+   {
+    "name": "White Chocolate And Banana Toffee Waffles",
+    "category": "Waffles",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7o5n-qeg7ca.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7p5k-a14y57.webp"
+   },
+   {
+    "name": "Maxican Bowl Chicken",
+    "category": "Bowls",
+    "price": 445,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mexican Bowl",
+    "description": "Mexican rice, grilled cottage cheese or tofu, crisp chickpeas.",
+    "category": "Bowls",
+    "price": 415
+   },
+   {
+    "name": "Non Veg Burrito Bowl",
+    "description": "Healthy combination of saute, paneer, quinoa, corns. Topped with sour cream and Salsa served in a bowl.",
+    "category": "Bowls",
+    "price": 525,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Burrito Bowl",
+    "description": "Healthy combination of saute, paneer, quinoa, corns. Topped with sour cream and Salsa served in a bowl.",
+    "category": "Bowls",
+    "price": 380
+   },
+   {
+    "name": "Barbeque Mushrooms",
+    "description": "BBQ glaze, button mushroom caps, house salad.",
+    "category": "European Small Plates",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7p0a-fqkm5s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7q5x-7oszdr.webp"
+   },
+   {
+    "name": "Cheese Chilli Toast",
+    "description": "Ciabatta bread, jalapenos & tri bell peppers, melting cheese.",
+    "category": "European Small Plates",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7nxg-33urpo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7p10-e0950s.webp"
+   },
+   {
+    "name": "Chicken Wings",
+    "description": "Choice of seasoning [Barbeque | Jamaican jerk seasoning | peri peri].",
+    "category": "European Small Plates",
+    "price": 480,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7qze-6g4dcr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7sco-fswj9j.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Nachos",
+    "description": "Served with salsa and sour cream.",
+    "category": "European Small Plates",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7rur-lpun6v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7sxd-1qvnul.webp"
+   },
+   {
+    "name": "Crunchy Fried Chicken",
+    "description": "Extra hot & spicy, overnight marinated chicken thigh, deep fried with flour coating.",
+    "category": "European Small Plates",
+    "price": 535,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7r9m-28b4oc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7s8i-enufqe.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fully Loaded Nachos",
+    "description": "Served with salsa, Mozzarella, sour cream and beans.",
+    "category": "European Small Plates",
+    "price": 395
+   },
+   {
+    "name": "Mediterranean",
+    "description": "Hummus, falafel & Pita.",
+    "category": "European Small Plates",
+    "price": 360
+   },
+   {
+    "name": "Mexican Burrito Wrap Veg",
+    "description": "Soft flour tortillas filled with Vegetables paneer. Mexican rice served with sour cream and salsa.",
+    "category": "European Small Plates",
+    "price": 380
+   },
+   {
+    "name": "Onion & Cheese Rings",
+    "description": "Melting Mozzarella, cajun dust, garlic dip.",
+    "category": "European Small Plates",
+    "price": 360
+   },
+   {
+    "name": "Tomato Basil Bruschetta",
+    "description": "Served on French baguette with olive oil and balsamic glaze.",
+    "category": "European Small Plates",
+    "price": 325
+   },
+   {
+    "name": "Taco",
+    "description": "Soft shell, shredded cheese, lettuce, peri peri cottage cheese.",
+    "category": "European Small Plates",
+    "price": 360
+   },
+   {
+    "name": "Minestrone Soup",
+    "description": "Veggies, pasta, tomato broth & Parmesan.",
+    "category": "Soups",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7siq-trjewb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7tk6-747nus.webp"
+   },
+   {
+    "name": "Tomato Shorba",
+    "description": "Fresh Indian tomato, coriander roots, Indian spices.",
+    "category": "Soups",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7urq-xyngkw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7w6j-eebh8o.webp"
+   },
+   {
+    "name": "Wild Mushroom Soup",
+    "description": "Truffle scent, various mushrooms.",
+    "category": "Soups",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7uc2-xyn5wx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7veh-7olg2o.webp"
+   },
+   {
+    "name": "Achari Paneer Tikka",
+    "description": "Cottage cheese cubes are Marinated with thick curd and sizzling pickle spices.",
+    "category": "Indian Appetisers",
+    "price": 490
+   },
+   {
+    "name": "Blistering Champignon Tikka",
+    "description": "Charcoal scented fresh button mushroom caps stuffed with cheese & spinach mix.",
+    "category": "Indian Appetisers",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7ut0-74jwbd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7vqf-f00t9q.webp"
+   },
+   {
+    "name": "Dahi Papad Ke Kebab",
+    "description": "Our signature kebab, creamy yogurt tikki coated with crushed papad & deep fried, served with beet chutney.",
+    "category": "Indian Appetisers",
+    "price": 480,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7vym-b19rxy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7wya-5piiru.webp"
+   },
+   {
+    "name": "Harissa Chicken Tikka",
+    "description": "Vinegar chili & pepper marinated thigh boneless chicken cuts cooked in charcoal tandoor, served with garlic toum & mint tzatziki.",
+    "category": "Indian Appetisers",
+    "price": 580,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7y0a-tsht0y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7z15-i4mcmt.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Seekh",
+    "description": "Keema of mutton boneless with fat, mixed with a blend of spices, red chili & cooked on a skewer in cylindrical shape, served with pudina chutney.",
+    "category": "Indian Appetisers",
+    "price": 655,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7xuv-rd3uzg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7z0f-bthi44.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Non-veg Tandoori Platter",
+    "description": "Juicy assortment of tandoor chicken tikka, fish, & kebabs, marinated with bold spices & grilled to perfection.",
+    "category": "Indian Appetisers",
+    "price": 995,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Chicken",
+    "description": "Chilli yogurt marinated chicken leg with bone and half breast, cooked in charcoal tandoor, served with mint chutney.",
+    "category": "Indian Appetisers",
+    "price": 655,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7ylu-fuqwy5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7zsb-82ixm0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Veg Platter",
+    "description": "Smoky tandoor-grilled paneer, mushrooms, & seasonal veggies marinated in rich Indian spices.",
+    "category": "Indian Appetisers",
+    "price": 795
+   },
+   {
+    "name": "Three Way Paneer Tikka",
+    "description": "Explosion of flavours - Malai paneer, pesto paneer & classic paneer tikka all in one plate.",
+    "category": "Indian Appetisers",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm7z6d-bveybg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm806q-mn79ff.webp"
+   },
+   {
+    "name": "Beets Beetroot",
+    "description": "Tartare, oven roasted beetroots, goat's cheese mousse & arugula dressed in apple cider vinaigrette, walnuts sliver",
+    "category": "Salads",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8169-6rf1wx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm827r-wamwsv.webp"
+   },
+   {
+    "name": "Green Salad",
+    "description": "Cucumber, tomato, onion, carrot, lettuce and lemon dressing.",
+    "category": "Salads",
+    "price": 275
+   },
+   {
+    "name": "Chicken Caesar Salad",
+    "description": "Romaine lettuce & iceberg tossed with thin garlic croutons in parmesan dressed with veggies.",
+    "category": "Salads",
+    "price": 510,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Caesar Salad",
+    "description": "Romaine lettuce & iceberg tossed with thin garlic croutons in parmesan dressed with veggies.",
+    "category": "Salads",
+    "price": 455
+   },
+   {
+    "name": "Roasted Chicken Salad in Pesto",
+    "description": "Tender roasted chicken, crisp greens and cherry tomatoes tossed in basil pesto.",
+    "category": "Salads",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqmf7xp-gsilkx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqmf8v3-n8e3op.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "American Style Pizza [Medium]",
+    "description": "Corn, onion, jalapeno [Medium].",
+    "category": "Pizzas",
+    "price": 510
+   },
+   {
+    "name": "Bbq Chicken Pizza",
+    "description": "Barbeque marinade chicken, burnt onion, roasted garlic.",
+    "category": "Pizzas",
+    "price": 655,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Salami [Medium]",
+    "description": "Jalapeno, Mozzarella [Medium].",
+    "category": "Pizzas",
+    "price": 720,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Sausage [Medium]",
+    "description": "Chillies, roasted garlic, caramelized onion [Medium].",
+    "category": "Pizzas",
+    "price": 720,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Pizza [Medium]",
+    "description": "Tikka marinade, capsicum, onion, green chilli, corriander cress [Medium].",
+    "category": "Pizzas",
+    "price": 655,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Farm House Pizza",
+    "description": "Loaded pizza topped with fresh vegetables, cheese and rich tomato sauce.",
+    "category": "Pizzas",
+    "price": 600
+   },
+   {
+    "name": "Fungi Pizza [Medium]",
+    "description": "Slow cooked mushroom, shitake, balsamic & truffle oil [Medium].",
+    "category": "Pizzas",
+    "price": 600
+   },
+   {
+    "name": "Margherita Pizza [Medium]",
+    "description": "Cherry tomatoes, basil, Mozzarella [Medium].",
+    "category": "Pizzas",
+    "price": 480
+   },
+   {
+    "name": "Paprika Chicken Pizza",
+    "description": "Paprika marinade, capsicum, roasted garlic.",
+    "category": "Pizzas",
+    "price": 655,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peri Peri Cottage Cheese Pizza [Medium]",
+    "description": "Peri peri marinated cottage cheese, bell peppers, onion rings, herbs [Medium].",
+    "category": "Pizzas",
+    "price": 600
+   },
+   {
+    "name": "Veggies Pizza [Medium]",
+    "description": "Broccoli & beans, pesto, leaves, candied walnuts [Medium].",
+    "category": "Pizzas",
+    "price": 575
+   },
+   {
+    "name": "Champignon Burger",
+    "description": "Slow cooked mushrooms, truffle oil, arugula leaves and balsamic.",
+    "category": "Burgers",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm81cc-omll34.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm82dd-8uv7wh.webp"
+   },
+   {
+    "name": "Crispy Fried Chicken Burger",
+    "description": "KFC style chicken thigh, iceberg lettuce, sriracha mayo, soft buns.",
+    "category": "Burgers",
+    "price": 535,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mexican Delight Burger",
+    "description": "Kidney bean patty, jalapeno ketchup, guacamole, chipotle.",
+    "category": "Burgers",
+    "price": 480
+   },
+   {
+    "name": "Smashed Chicken Burger",
+    "description": "Minced chicken, Cheddar cheese, double patty, iceberg, buttered buns.",
+    "category": "Burgers",
+    "price": 535,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smashed Lamb Burger",
+    "description": "Minced lamb, Cheddar cheese, double patty, iceberg, buttered buns.",
+    "category": "Burgers",
+    "price": 655,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Chicken Pasta",
+    "description": "Flat long pasta in butter chicken sauce.",
+    "category": "Pasta",
+    "price": 665,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mac & Cheese Pasta",
+    "description": "Baked Macaroni and cheese.",
+    "category": "Pasta",
+    "price": 600
+   },
+   {
+    "name": "Chicken Aglio Olio Pasta",
+    "description": "Spaghetti pasta, basil, vegies, garlic, olive oil.",
+    "category": "Pasta",
+    "price": 770,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm81yp-ziqwn7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm82xb-4gn33n.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Arrabbiata Pasta",
+    "description": "Penne pasta in spicy tomato sauce, garlic bread.",
+    "category": "Pasta",
+    "price": 770,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm823j-pa98d2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm83f7-usnje3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Creamy Mushroom Pasta",
+    "description": "Penne in mushroom cream sauce, garlic bread.",
+    "category": "Pasta",
+    "price": 770,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pesto Fettuccine Pasta",
+    "description": "Pasta in pesto creamy sauce with vegetables.",
+    "category": "Pasta",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8442-1ht4h0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm854r-ykjavx.webp"
+   },
+   {
+    "name": "Veg Aglio Olio Pasta",
+    "description": "Spaghetti pasta, basil, vegies, garlic, olive oil.",
+    "category": "Pasta",
+    "price": 600
+   },
+   {
+    "name": "Veg Arrabbiata Pasta",
+    "description": "Penne pasta in spicy tomato sauce, garlic bread.",
+    "category": "Pasta",
+    "price": 600,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm84q5-e1bltl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm861v-l8rl4h.webp"
+   },
+   {
+    "name": "Veg Creamy Mushroom Pasta",
+    "description": "Penne in mushroom cream sauce, garlic bread.",
+    "category": "Pasta",
+    "price": 600
+   },
+   {
+    "name": "Chicken Sandwich",
+    "description": "Shredded chicken, saut? pepper and onion, mayo, chipotle sauce & sliced bread.",
+    "category": "Sandwiches",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm84r9-9878ap.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm85ou-8puk0e.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Mushroom Sandwich",
+    "description": "Focaccia, mushroom, cheddar, house salad.",
+    "category": "Sandwiches",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm85g2-4wumlz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm86gg-lkbkif.webp"
+   },
+   {
+    "name": "Open Shish Tonk Sandwich",
+    "description": "Cottage cheese, Hummus, pickles veg.",
+    "category": "Sandwiches",
+    "price": 335
+   },
+   {
+    "name": "Pulled Chicken Sandwich",
+    "description": "Roasted chicken , peppers, spicy mayo.",
+    "category": "Sandwiches",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm87d3-83hbjn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm88nf-rrl5wz.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spinach & Corn Sandwich",
+    "description": "Creamy spinach, charred corn, smoked paprika and olive mix, sliced bread & grilled.",
+    "category": "Sandwiches",
+    "price": 355,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm88ih-xi9lw4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm89np-kily38.webp"
+   },
+   {
+    "name": "PMT Sandwich",
+    "description": "Pesto, mozzarella and tomato on toasted bread.",
+    "category": "Sandwiches",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqmf4ks-pf0ql8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqmf5kf-abpnk0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Grilled Chicken",
+    "description": "Mash potatoes, saut? vegetables, truffle rosemary.",
+    "category": "Large Plates & Grills",
+    "price": 655,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Grilled Vegetable Platter",
+    "description": "Vegies with calabrese sauce, garlic croute.",
+    "category": "Large Plates & Grills",
+    "price": 535
+   },
+   {
+    "name": "Harissa Cottage Cheese Steak",
+    "description": "Saffron couscous, vegetables.",
+    "category": "Large Plates & Grills",
+    "price": 580
+   },
+   {
+    "name": "Aloo Gobi Adraki",
+    "description": "A classic potato and cauliflower dish cooked with a blend of aromatic spices.",
+    "category": "Indian Main Course",
+    "price": 525
+   },
+   {
+    "name": "Anjeer Malai Kofta",
+    "description": "Stuffed anjeer kofta served with rich cashew nut grav.",
+    "category": "Indian Main Course",
+    "price": 595
+   },
+   {
+    "name": "Chicken Ghotala",
+    "description": "Chicken keema, spicy tomato gravy, chicken seekh fried egg [NV].",
+    "category": "Indian Main Course",
+    "price": 700,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm88ag-caszb9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm895i-4p9fge.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dal Makhani",
+    "description": "All-time favourite, a tribute to Kundan Lal Gujral. Urad dal slow cooked overnight and finished with tomatoes and makhan.",
+    "category": "Indian Main Course",
+    "price": 580,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm88h1-j5o7hm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm89ep-elmffi.webp"
+   },
+   {
+    "name": "Dal Tadka",
+    "description": "Indian lentil dish made with husked & split pigeon pea lentils, pressure cooked & finished with a tadka.",
+    "category": "Indian Main Course",
+    "price": 535,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8ap2-h30df3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8bru-vqz4vh.webp"
+   },
+   {
+    "name": "Gosht Keema",
+    "description": "Mince mutton cooked with dried spice onion and tomato [NV].",
+    "category": "Indian Main Course",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8b9e-of1w4z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8c9i-gx7q4g.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Gosht Rogan Josh",
+    "description": "Originally from Kashmir, this mutton curry if flavored with aromatic spices & madewith a blend of local red chilies [NV].",
+    "category": "Indian Main Course",
+    "price": 775,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8brq-fkakse.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8cy2-bs1983.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kadhai Murgh Tikka",
+    "description": "A delicious & flavourful dish made with chicken cooked in a karahi with crushed whole spices & peppers.",
+    "category": "Indian Main Course",
+    "price": 655,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8brl-4ggtrr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8ctc-vm63ht.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kadhai Paneer",
+    "description": "A delicious & flavourful dish made with paneer cooked in a karahi with crushed whole spices & peppers.",
+    "category": "Indian Main Course",
+    "price": 655
+   },
+   {
+    "name": "Makai Palak",
+    "description": "A creamy version of spinach and corn with Indian spices.",
+    "category": "Indian Main Course",
+    "price": 525
+   },
+   {
+    "name": "Masala Soya Chaap",
+    "description": "Soya chaap cooked with homemade spices and Indian traditional flavours.",
+    "category": "Indian Main Course",
+    "price": 545
+   },
+   {
+    "name": "Murgh Kolhapuri",
+    "description": "Spicy chicken preparation, the most famous dish from the interiors of Maharashtra [NV].",
+    "category": "Indian Main Course",
+    "price": 655,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8dtu-g9ahpy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8eu6-jp1yks.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Palak Paneer Mille Feuille",
+    "description": "Blanched & pureed palak paste, with a tadka of chili & spices, reconstructed paneer with cheese.",
+    "category": "Indian Main Course",
+    "price": 620
+   },
+   {
+    "name": "Paneer Dhaniya Adraki",
+    "description": "Ginger, chilli and coriander are saute, cooked with onion, tomato gravy.",
+    "category": "Indian Main Course",
+    "price": 560
+   },
+   {
+    "name": "Paneer Lababdar",
+    "description": "Cottage cheese cubes and three types of bell peppers cooked in a mouthwatering gravy.",
+    "category": "Indian Main Course",
+    "price": 600
+   },
+   {
+    "name": "Paneer Pinwheel Makhani",
+    "description": "Paneer shavings rolled with cheese & nuts cooked in a smooth gravy of butter, tomatoes & cashew nuts, finished with cream.",
+    "category": "Indian Main Course",
+    "price": 655,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8e5k-4om2uj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8f68-kowns5.webp"
+   },
+   {
+    "name": "Pindi Chana Masala",
+    "description": "A hearty and spicy chickpea curry in a tomato-based sauce, seasoned with a blend of spices.",
+    "category": "Indian Main Course",
+    "price": 545
+   },
+   {
+    "name": "Pulled Butter Chicken",
+    "description": "Tandoori chicken cooked in a smooth gravy of butter, tomatoes & cashewnuts finished with a scent of kasturi methi [NV].",
+    "category": "Indian Main Course",
+    "price": 655,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8ekg-is46u2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8fkc-tlzhuu.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rainbow Egg Curry",
+    "description": "Rainbow colored eggs served in spicy onion tomato gravy [NV].",
+    "category": "Indian Main Course",
+    "price": 490,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Subz Miloni",
+    "description": "Melange of seasonal exotic veggies in desi flavours.",
+    "category": "Indian Main Course",
+    "price": 525
+   },
+   {
+    "name": "Butter Naan",
+    "category": "Tandoor Breads",
+    "price": 105,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8euk-gt315d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8g3q-pwfqlo.webp"
+   },
+   {
+    "name": "Butter Roti",
+    "category": "Tandoor Breads",
+    "price": 60,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8gw4-9wdgox.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8hqh-j1vaa2.webp"
+   },
+   {
+    "name": "Cheese Kulcha",
+    "category": "Tandoor Breads",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8hgf-gyaz7y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8iht-wuklgp.webp"
+   },
+   {
+    "name": "Chicken Keema Kulcha",
+    "category": "Tandoor Breads",
+    "price": 170,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8hxj-ia1j2c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8j0u-k6aboq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Garlic Naan",
+    "category": "Tandoor Breads",
+    "price": 105,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8ibg-d6572n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8jaw-g45b6n.webp"
+   },
+   {
+    "name": "Mirchi Paratha",
+    "category": "Tandoor Breads",
+    "price": 85,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8jih-49w2cl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8kiv-4lreg6.webp"
+   },
+   {
+    "name": "Mutton Keema Kulcha",
+    "category": "Tandoor Breads",
+    "price": 215,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8kmq-zpm5f3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8lgc-4bycv6.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Naan",
+    "category": "Tandoor Breads",
+    "price": 95,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8lut-j4tfiq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8n5b-4o88pe.webp"
+   },
+   {
+    "name": "Paner Kulcha",
+    "category": "Tandoor Breads",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8lup-4wvbl7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8neo-ocyrg9.webp"
+   },
+   {
+    "name": "Roti",
+    "category": "Tandoor Breads",
+    "price": 50,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8nb1-b1hhby.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8oby-dkxr2i.webp"
+   },
+   {
+    "name": "Chicken Biryani",
+    "description": "Biryani served with Salad & Raital.",
+    "category": "Biryani & Rice",
+    "price": 535,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8nbz-6r35fv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8o6w-agqz95.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Jeera Rice",
+    "category": "Biryani & Rice",
+    "price": 295
+   },
+   {
+    "name": "Mutton Biryani",
+    "description": "Biryani served with Salad & Raital.",
+    "category": "Biryani & Rice",
+    "price": 720,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8p73-c1jjv0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8qmz-3dl4hj.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Plain Rice",
+    "description": "Biryani served with Salad & Raital.",
+    "category": "Biryani & Rice",
+    "price": 280,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8ph2-buf9nj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/the-sunroom/image/mxqm8qd5-ngr8yh.webp"
+   },
+   {
+    "name": "Vegetable Biryani",
+    "category": "Biryani & Rice",
+    "price": 375
+   },
+   {
+    "name": "Brownie With Ice Cream",
+    "description": "Topped with Hershey’s chocolate syrup.",
+    "category": "Desserts",
+    "price": 325
+   }
+  ]
+ }
+}

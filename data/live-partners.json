@@ -10,6 +10,11 @@
   "line": "Artisanal Patisserie | Ludhiana"
  },
  {
+  "slug": "hamoni-tour",
+  "name": "Hamoni",
+  "line": "In the midst of chaos, find your calm"
+ },
+ {
   "slug": "hamoni-cafe-by-the-greens",
   "name": "Hamoni Cafe by the Greens",
   "line": "In the midst of chaos, find your calm"
@@ -85,14 +90,29 @@
   "line": "Artisanal bakery · Gurugram"
  },
  {
+  "slug": "nubo",
+  "name": "Nubo",
+  "line": "Smoothies, matcha & coffee · Galleria, Gurugram"
+ },
+ {
   "slug": "laidback-cafe",
   "name": "Laidback Café",
   "line": "By Shalom · N Block, GK 1"
  },
  {
+  "slug": "the-sunroom",
+  "name": "The Sunroom",
+  "line": "All-day café · Bijwasan, Kapashera"
+ },
+ {
   "slug": "cake-desire",
   "name": "Cake Desire",
   "line": "Cakes · pastries · desserts · Gurgaon"
+ },
+ {
+  "slug": "kokoy-gurugram",
+  "name": "Kokoy",
+  "line": "Coffee · Pizzeria · Dessert · Sector 23, Gurugram"
  },
  {
   "slug": "mazi",

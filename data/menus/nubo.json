@@ -1,0 +1,686 @@
+{
+ "slug": "nubo",
+ "updated_at": "2026-12-16T21:03:45.021+00:00",
+ "data": {
+  "name": "Nubo",
+  "tagline": "Smoothies, matcha & coffee · Galleria, Gurugram",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/brand/mxqm5wq5-ffrvw3.jpg",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/eatnubo/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Smoothies",
+    "match": "Smoothies"
+   },
+   {
+    "type": "category",
+    "label": "Matcha Bar",
+    "match": "Matcha Bar"
+   },
+   {
+    "type": "category",
+    "label": "Coffees",
+    "match": "Coffees"
+   },
+   {
+    "type": "category",
+    "label": "Refreshers",
+    "match": "Refreshers"
+   },
+   {
+    "type": "category",
+    "label": "Chocolate Bar",
+    "match": "Chocolate Bar"
+   },
+   {
+    "type": "category",
+    "label": "Bottled Beverages",
+    "match": "Bottled Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Salads",
+    "match": "Salads"
+   },
+   {
+    "type": "category",
+    "label": "Parfaits",
+    "match": "Parfaits"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Add Ons",
+    "match": "Add Ons"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Collagen Crush",
+    "description": "Mango, Mulberry, Coconut Water, Collagen, Tahini, Mint, Pink Salt, Lemon Juice. Contains sesame.",
+    "category": "Smoothies",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm5z7i-tzl42y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm60i3-ih0d2p.webp"
+   },
+   {
+    "name": "Nubo Blush",
+    "description": "A creamy, berry-forward blend of mixed berries and banana with almond milk and calming ashwagandha - Vegan",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm5zw5-xhgvx9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm60rj-g3cg90.webp"
+   },
+   {
+    "name": "Tropical Sunset",
+    "description": "A tropical blend of ripe mango and fresh mint with earthy beetroot powder, rounded out with soothing mulethi- Vegan",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm5zah-322why.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm60en-ainl92.webp"
+   },
+   {
+    "name": "Purple Swirl",
+    "description": "A tangy swirl of mulberry and raspberry blended with creamy Greek yogurt and a touch of beetroot powder.",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm5zkm-a2mn6p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm60zo-18vpjj.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Brain Gain",
+    "description": "Rich cacao and almond butter blended with almond milk, banana, and focus-boosting lion's mane coffee - Vegan",
+    "category": "Smoothies",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm62hi-lsjpat.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm63g7-o6mpna.webp"
+   },
+   {
+    "name": "Mulberry Midnight",
+    "description": "Rich cacao and sweet mulberry blended with almond milk and tribulus terrestris for a deep, indulgent sip - Vegan",
+    "category": "Smoothies",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm62vg-m84av8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm63t7-24rx9p.webp"
+   },
+   {
+    "name": "Blue My Mind",
+    "description": "Crisp apple meets warm star anise in a creamy almond milk base, colored naturally with vibrant blue spirulina - Vegan",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm62nr-r0tucu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm63hz-mzyyrm.webp"
+   },
+   {
+    "name": "Fruit Loop'd",
+    "description": "A fruity, nutrient-packed blend of mixed fruits, spinach, and creamy Greek yogurt, boosted with adaptogenic ashwagandha.",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6303-n512sh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm63t0-1uc17s.webp"
+   },
+   {
+    "name": "Leaf It To Us",
+    "description": "Leafy kale, sweet pineapple, and creamy avocado blended with almond butter, almond milk, and shatavri for a nourishing green sip - Vegan",
+    "category": "Smoothies",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm65m6-e4kbkp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm66sr-cjoo8y.webp"
+   },
+   {
+    "name": "Banana Bliss",
+    "description": "Sweet, creamy banana up front, naturally sweetened by the dates. The matcha adds an earthy, slightly grassy note, and a touch of sea salt rounds it",
+    "category": "Matcha Bar",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm68gg-7q42so.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm698q-xqep8o.webp"
+   },
+   {
+    "name": "Berry Bomb",
+    "description": "Vibrant matcha layered with strawberry compote, oat milk, and our signature pink cold foam.",
+    "category": "Matcha Bar",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm68kk-abjutc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm69l2-h23x12.webp"
+   },
+   {
+    "name": "Pistachio Matcha Iced Latte",
+    "category": "Matcha Bar",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm681h-iw5daa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm68uz-o0pc04.webp"
+   },
+   {
+    "name": "Mango Glow",
+    "description": "Earthy matcha poured over sweet mango compote and oat milk, served chilled.",
+    "category": "Matcha Bar",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm68gr-5eq4xx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6998-xt41j7.webp"
+   },
+   {
+    "name": "Vanilla Vanilla",
+    "description": "Ceremonial matcha blended with oat milk and vanilla, finished with a silky vanilla cold foam.",
+    "category": "Matcha Bar",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6aqp-dyveno.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6bht-6nrq49.webp"
+   },
+   {
+    "name": "Coco Cloud",
+    "description": "Smooth matcha mixed with coconut milk, lightly sweetened and served over ice.",
+    "category": "Matcha Bar",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6b81-c5krbq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6bzq-w9fdt8.webp"
+   },
+   {
+    "name": "Say Cheese",
+    "description": "Smooth matcha with oat milk, topped with a rich, velvety cheese foam.",
+    "category": "Matcha Bar",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6ayy-tlo5nn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6bs1-ajb4ba.webp"
+   },
+   {
+    "name": "Hot Matcha Latte",
+    "description": "A creamy, earthy blend of premium Japanese matcha served hot.",
+    "category": "Matcha Bar",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6bjt-b6s0q4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6cex-s6okby.webp"
+   },
+   {
+    "name": "Iced Matcha Latte",
+    "description": "Premium Japanese matcha shaken with oat milk and served over ice for a refreshing chill.",
+    "category": "Matcha Bar",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6duz-2dem5s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6en4-btxruw.webp"
+   },
+   {
+    "name": "Hot Cinnamon Latte",
+    "category": "Coffees",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6due-c08vwg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6em1-jit6jz.webp"
+   },
+   {
+    "name": "Hot Mocha",
+    "category": "Coffees",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6dug-9qr9aq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6emc-o9sg0f.webp"
+   },
+   {
+    "name": "Hot Salted Date Latte",
+    "category": "Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6e7v-qn3x4p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6f2q-00hmgc.webp"
+   },
+   {
+    "name": "Hot Vanilla Latte",
+    "category": "Coffees",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6h8y-eqt8dh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6i15-u5wr5c.webp"
+   },
+   {
+    "name": "Iced Coconut Banana Latte",
+    "category": "Coffees",
+    "price": 360
+   },
+   {
+    "name": "Iced Latte",
+    "description": "Smooth espresso blended with cold milk over ice.",
+    "category": "Coffees",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6hfk-33iq7y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6i8f-b8hulm.webp"
+   },
+   {
+    "name": "Iced Salted Date Latte",
+    "category": "Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6hgk-ja56vm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6i98-dv9cyp.webp"
+   },
+   {
+    "name": "Iced Salted Honey Latte",
+    "category": "Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6htk-hr79qv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6imy-rhnfw4.webp"
+   },
+   {
+    "name": "Iced Ube Latte",
+    "category": "Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6kro-y4po9x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6lmc-w5e6qk.webp"
+   },
+   {
+    "name": "Iced Vanilla Latte",
+    "category": "Coffees",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6kee-1d099g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6l9k-sd6706.webp"
+   },
+   {
+    "name": "Iced Pistachio Latte",
+    "category": "Coffees",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6l0m-0kzqmy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6lyo-cwt9ig.webp"
+   },
+   {
+    "name": "Ube Coconut Latte",
+    "category": "Coffees",
+    "price": 485,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6l1y-ujxylg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6m7e-r31a1l.webp"
+   },
+   {
+    "name": "Iced Spanish Latte",
+    "description": "Espresso layered with sweet condensed milk and cold milk, served over ice.",
+    "category": "Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6ntb-5i6ydx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6p0g-nsvr4k.webp"
+   },
+   {
+    "name": "Hot Cappuccino",
+    "description": "Espresso balanced with steamed milk and airy foam.",
+    "category": "Coffees",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6nfw-h9dht0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6ojr-j1tq9q.webp"
+   },
+   {
+    "name": "Iced Americano",
+    "description": "Bold espresso topped with cold water and ice for a crisp, refreshing sip.",
+    "category": "Coffees",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6np6-r7vyph.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6ohs-rbj7w6.webp"
+   },
+   {
+    "name": "Mocha",
+    "description": "Chocolatey espresso blended with steamed milk for a deeply indulgent cup.",
+    "category": "Coffees",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6oa9-99dsit.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6p32-0zfbjr.webp"
+   },
+   {
+    "name": "Salted Honey Latte (hot)",
+    "description": "Espresso with steamed milk, sweet honey, and a touch of sea salt — sweet, salty, and perfectly balanced.",
+    "category": "Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6pyc-d9uwlw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6qq4-u5zvkv.webp"
+   },
+   {
+    "name": "Iced Sunrise Latte",
+    "description": "A layered iced latte with a colorful, fruity twist.",
+    "category": "Coffees",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6qv4-rqdg7u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6rp7-1r2abd.webp"
+   },
+   {
+    "name": "Hot Latte",
+    "description": "Smooth espresso blended with steamed milk.",
+    "category": "Coffees",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6q6p-94jgvh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6qyx-l0f9lc.webp"
+   },
+   {
+    "name": "Hot Americano",
+    "description": "Bold espresso diluted with hot water for a clean, classic cup.",
+    "category": "Coffees",
+    "price": 200
+   },
+   {
+    "name": "Cortado",
+    "description": "Bold espresso cut with a touch of velvety steamed milk.",
+    "category": "Coffees",
+    "price": 220
+   },
+   {
+    "name": "Flat White",
+    "description": "Smooth, creamy espresso with steamed milk for a full-bodied cup.",
+    "category": "Coffees",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6qy6-ov6xnq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6rrh-27fmb0.webp"
+   },
+   {
+    "name": "Hot Spanish Latte",
+    "description": "Espresso layered with sweet condensed milk and steamed milk.",
+    "category": "Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6rur-7j673b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6smz-4hmgvw.webp"
+   },
+   {
+    "name": "Espresso",
+    "description": "A rich, intense single shot of espresso.",
+    "category": "Coffees",
+    "price": 200
+   },
+   {
+    "name": "Nubo Special Shaken Cold Coffee",
+    "description": "Double espresso shaken with jaggery and milk, finished with our signature pink cold foam.",
+    "category": "Coffees",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6t1i-ct5ru0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6tui-ne33gf.webp"
+   },
+   {
+    "name": "Blue Pea Iced Tea",
+    "description": "A naturally vibrant iced tea made with butterfly pea flower, floral and refreshing.",
+    "category": "Refreshers",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6tnt-s4mt8g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6ug1-ijj9uo.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Hibiscus Iced Tea",
+    "description": "A tart and refreshing iced tea steeped with hibiscus.",
+    "category": "Refreshers",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6tx3-1kglqh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6uq6-woseir.webp"
+   },
+   {
+    "name": "Iced Chocolate",
+    "description": "Rich chocolate blended with cold milk and served over ice.",
+    "category": "Chocolate Bar",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6uaz-m3qlk4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6v63-vnthe4.webp"
+   },
+   {
+    "name": "Pistachio Hot Chocolate",
+    "category": "Chocolate Bar",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6w4g-z3fvmh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6xgz-fao5bu.webp"
+   },
+   {
+    "name": "Hot Chocolate",
+    "description": "Rich, velvety hot chocolate made with 70% Callebaut dark chocolate.",
+    "category": "Chocolate Bar",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6wde-nk2d89.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6x6a-xj75vx.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Kultur’d Apple & Cinnamon Kombucha",
+    "category": "Bottled Beverages",
+    "price": 214.29,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm71wp-cegcwo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm72uw-6raqu7.webp"
+   },
+   {
+    "name": "Kultur’d Lychee Lemonade Kombucha",
+    "description": "A naturally fermented kombucha with sweet lychee and tangy lemonade.",
+    "category": "Bottled Beverages",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm72g8-421rxc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm73eg-1nmcl3.webp"
+   },
+   {
+    "name": "Kultur’d Mango Coconut Kombucha",
+    "description": "A naturally fermented kombucha with tropical mango and coconut.",
+    "category": "Bottled Beverages",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm728k-0pvh3x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm731x-yk52a6.webp"
+   },
+   {
+    "name": "Odd Fellows Kefir Mulberry Sangria",
+    "description": "A probiotic-rich kefir soda with fruity mulberry sangria flavor.",
+    "category": "Bottled Beverages",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm72h5-j18r2u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm73e1-klutwk.webp"
+   },
+   {
+    "name": "Odd Fellows Ginger Beer Spicy",
+    "description": "A fiery, bold ginger beer with a zingy kick.",
+    "category": "Bottled Beverages",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm74xz-6lg74p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm75r4-pwzwmc.webp"
+   },
+   {
+    "name": "Odd Fellows Kombucha Fig & Honey",
+    "description": "A floral, naturally fermented kombucha with sweet fig and honey notes.",
+    "category": "Bottled Beverages",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm74xo-1cpkxe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm75q1-qvffpj.webp"
+   },
+   {
+    "name": "Kultur’d Coffee Orange Kombucha",
+    "description": "A naturally fermented kombucha blending bold coffee with bright orange.",
+    "category": "Bottled Beverages",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm75a5-j38y3p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7627-yb25hh.webp"
+   },
+   {
+    "name": "Natural Spring Water",
+    "description": "Pure, refreshing natural spring water.",
+    "category": "Bottled Beverages",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm75gh-2cj45l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm768q-y39jnc.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kultured Elder Flower Muskmelon Kombucha",
+    "description": "A naturally fermented kombucha with delicate elderflower and sweet muskmelon.",
+    "category": "Bottled Beverages",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm77sr-28l3kt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm78km-qx5kql.webp"
+   },
+   {
+    "name": "Perrier Sparkling Water",
+    "description": "Classic French sparkling mineral water with fine, natural bubbles.",
+    "category": "Bottled Beverages",
+    "price": 185,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm787i-jqb5e2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7953-hhvxsn.webp"
+   },
+   {
+    "name": "Responsible Whatr 250ml",
+    "description": "Clean, great-tasting water in a convenient 250ml bottle.",
+    "category": "Bottled Beverages",
+    "price": 60,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm783g-9gx20t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm78za-nazqli.webp"
+   },
+   {
+    "name": "Atmosphere Orange Fizz",
+    "description": "A bright, fizzy orange refresher.",
+    "category": "Bottled Beverages",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm783q-9rt5jl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm78zw-f2cp5g.webp"
+   },
+   {
+    "name": "Atmosphere Rasberry Lemonade",
+    "description": "A tangy-sweet raspberry lemonade.",
+    "category": "Bottled Beverages",
+    "price": 200
+   },
+   {
+    "name": "Classic Cola",
+    "description": "A timeless, classic cola with a crisp, refreshing fizz.",
+    "category": "Bottled Beverages",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7acf-yqm40g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7b50-q4d6v4.webp"
+   },
+   {
+    "name": "Eprise Cucumber Elderflower",
+    "description": "A cool, refreshing blend of cucumber and elderflower.",
+    "category": "Bottled Beverages",
+    "price": 171.43,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7aox-v2iak3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7bhk-mpfar5.webp"
+   },
+   {
+    "name": "Eprise",
+    "description": "A naturally sweet, juicy peach beverage.",
+    "category": "Bottled Beverages",
+    "price": 171.43,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7as0-vuz4px.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7bkg-n9wq68.webp"
+   },
+   {
+    "name": "Italian Salad",
+    "description": "Basil pesto, shaved parmesan, caponata, roasted peppers, pomodoro, toum, fresh spring mix and microgreens.",
+    "category": "Salads",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqmb7u0-13gf7o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqmb8ue-qlt5dw.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mango Stack",
+    "description": "Layers of homemade mango compote, honey granola, creamy Greek yogurt, and fresh chia pudding.",
+    "category": "Parfaits",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm65ce-ql4s1w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6669-39e8dp.webp"
+   },
+   {
+    "name": "Chocolate Stack",
+    "description": "Layers of melted Callebaut chocolate, crunchy Nubo chocolate granola, creamy Greek yogurt, and fresh chia pudding.",
+    "category": "Parfaits",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm65el-ypt940.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm66c0-u7ttdz.webp"
+   },
+   {
+    "name": "Berry Stack",
+    "description": "Layers of homemade strawberry compote, honey granola, creamy Greek yogurt, and fresh chia pudding.",
+    "category": "Parfaits",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm65q0-jxeise.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm66pa-sis7o7.webp"
+   },
+   {
+    "name": "Double Chocolate Chip Cookie",
+    "category": "Desserts",
+    "price": 190
+   },
+   {
+    "name": "Nubo Brownie",
+    "description": "A rich, fudgy vegan brownie - no baking required.",
+    "category": "Desserts",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6wxd-mlaaj1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6xxs-nkzp4b.webp"
+   },
+   {
+    "name": "Dark Chocolate Olive Oil Cake (100g)",
+    "description": "A moist vegan dark chocolate cake made with olive oil and no refined flour.",
+    "category": "Desserts",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6wv0-7szw1c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6xwa-2hko3l.webp"
+   },
+   {
+    "name": "Chocolate Chip Cookie",
+    "description": "A classic cookie loaded with melty chocolate chips.",
+    "category": "Desserts",
+    "price": 190,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6z27-xo6v8g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6zy0-y6pvud.webp"
+   },
+   {
+    "name": "Chocolate Mousse",
+    "description": "Light, airy chocolate mousse made with rich, velvety chocolate.",
+    "category": "Desserts",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6zbx-wlc7l3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm7041-ts0psm.webp"
+   },
+   {
+    "name": "Chocolate Tart",
+    "description": "A crisp tart shell filled with silky, rich chocolate ganache.",
+    "category": "Desserts",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6zvj-h1kdzg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm70po-tcrfsp.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "London Strawberries",
+    "description": "Vegan.",
+    "category": "Desserts",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm6zoj-p65i3x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm70hu-pb90nb.webp"
+   },
+   {
+    "name": "Extra Protein",
+    "description": "Add extra protein to fuel up and stay fuller longer.",
+    "category": "Add Ons",
+    "price": 100
+   },
+   {
+    "name": "Extra Toppings",
+    "description": "Customize your order with extra toppings, made your way.",
+    "category": "Add Ons",
+    "price": 50
+   },
+   {
+    "name": "Extra Dips & Spreads",
+    "description": "Add an extra dip or spread to complete your order.",
+    "category": "Add Ons",
+    "price": 50
+   },
+   {
+    "name": "Extra Grains",
+    "description": "Add extra hearty grains for a more filling bowl, wrap, or salad.",
+    "category": "Add Ons",
+    "price": 50
+   },
+   {
+    "name": "Almond Milk",
+    "description": "Light, nutty almond milk — a great dairy-free option.",
+    "category": "Add Ons",
+    "price": 60
+   },
+   {
+    "name": "Oat Milk",
+    "description": "Smooth, plant-based oat milk — a great dairy-free option.",
+    "category": "Add Ons",
+    "price": 60
+   }
+  ]
+ }
+}
