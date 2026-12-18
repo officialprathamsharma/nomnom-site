@@ -1,0 +1,785 @@
+{
+ "slug": "soul-saga",
+ "updated_at": "2026-12-17T22:10:48.465+00:00",
+ "data": {
+  "name": "Soul Saga",
+  "tagline": "Cafe & Bistro · Palam Vihar, Gurugram",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/brand/mxs45bye-buwwlh.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/soulsagacafe/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Classic Coffee",
+    "match": "Classic Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Signature Coffees",
+    "match": "Signature Coffees"
+   },
+   {
+    "type": "category",
+    "label": "Frappes",
+    "match": "Frappes"
+   },
+   {
+    "type": "category",
+    "label": "Signature Iced Americano",
+    "match": "Signature Iced Americano"
+   },
+   {
+    "type": "category",
+    "label": "Coolers",
+    "match": "Coolers"
+   },
+   {
+    "type": "category",
+    "label": "Smoothies",
+    "match": "Smoothies"
+   },
+   {
+    "type": "category",
+    "label": "Milk Shakes",
+    "match": "Milk Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Iced Matcha",
+    "match": "Iced Matcha"
+   },
+   {
+    "type": "category",
+    "label": "All Day Brekkie",
+    "match": "All Day Brekkie"
+   },
+   {
+    "type": "category",
+    "label": "Chaat",
+    "match": "Chaat"
+   },
+   {
+    "type": "category",
+    "label": "Smoothie Bowls",
+    "match": "Smoothie Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Salad Bowls",
+    "match": "Salad Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Burrito Bowls",
+    "match": "Burrito Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Hand Pulled Pizzetta",
+    "match": "Hand Pulled Pizzetta"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches & Wraps",
+    "match": "Sandwiches & Wraps"
+   },
+   {
+    "type": "category",
+    "label": "Add-ons",
+    "match": "Add-ons"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Espresso",
+    "description": "Single or double.",
+    "category": "Classic Coffee",
+    "price": 165,
+    "sizes": [
+     {
+      "label": "Single",
+      "price": 165
+     },
+     {
+      "label": "Double",
+      "price": 185
+     }
+    ]
+   },
+   {
+    "name": "Americano",
+    "category": "Classic Coffee",
+    "price": 215
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Classic Coffee",
+    "price": 225
+   },
+   {
+    "name": "Latte",
+    "category": "Classic Coffee",
+    "price": 225
+   },
+   {
+    "name": "Flat White",
+    "category": "Classic Coffee",
+    "price": 225
+   },
+   {
+    "name": "Caramel Latte",
+    "category": "Signature Coffees",
+    "price": 285
+   },
+   {
+    "name": "Hazelnut Cappuccino",
+    "category": "Signature Coffees",
+    "price": 285
+   },
+   {
+    "name": "Irish Cream Latte",
+    "category": "Signature Coffees",
+    "price": 285
+   },
+   {
+    "name": "Cafe Mocha",
+    "category": "Signature Coffees",
+    "price": 285
+   },
+   {
+    "name": "Matcha Latte",
+    "category": "Signature Coffees",
+    "price": 285
+   },
+   {
+    "name": "Classic Cold Coffee",
+    "category": "Frappes",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41wvt-6a68kx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41xze-3zrama.webp"
+   },
+   {
+    "name": "Signature Cold Coffee",
+    "category": "Frappes",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41wo2-ozc38i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41xfh-q6un9w.webp"
+   },
+   {
+    "name": "Caramel Frappe",
+    "category": "Frappes",
+    "price": 315
+   },
+   {
+    "name": "Hazelnut Frappe",
+    "category": "Frappes",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41wyi-s7j9ef.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41xqe-mirbpc.webp"
+   },
+   {
+    "name": "Irish Cream Frappe",
+    "category": "Frappes",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41wud-4k53td.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41xkt-rmgka2.webp"
+   },
+   {
+    "name": "Affogato",
+    "category": "Frappes",
+    "price": 315
+   },
+   {
+    "name": "Iced Americano",
+    "category": "Signature Iced Americano",
+    "price": 225
+   },
+   {
+    "name": "Vietnamese Iced",
+    "category": "Signature Iced Americano",
+    "price": 265
+   },
+   {
+    "name": "Berry Americano",
+    "category": "Signature Iced Americano",
+    "price": 255
+   },
+   {
+    "name": "Mango Americano",
+    "category": "Signature Iced Americano",
+    "price": 255
+   },
+   {
+    "name": "Orange Americano",
+    "category": "Signature Iced Americano",
+    "price": 255
+   },
+   {
+    "name": "Blue Kaleido Americano",
+    "category": "Signature Iced Americano",
+    "price": 255
+   },
+   {
+    "name": "Peach Iced Tea",
+    "category": "Coolers",
+    "price": 265
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "category": "Coolers",
+    "price": 265
+   },
+   {
+    "name": "Mint Mojito",
+    "category": "Coolers",
+    "price": 265
+   },
+   {
+    "name": "Strawberry Mint Mojito",
+    "category": "Coolers",
+    "price": 265,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41zb8-adsnwd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs4205q-cxnon0.webp"
+   },
+   {
+    "name": "Masala Lemonade",
+    "category": "Coolers",
+    "price": 265,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41zeg-k1msfk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs420kb-dwoghw.webp"
+   },
+   {
+    "name": "Chilli Guava Spritz",
+    "category": "Coolers",
+    "price": 265,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41zq3-u6qh6p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs420kz-wutfkm.webp"
+   },
+   {
+    "name": "Kala Khatta Burst",
+    "category": "Coolers",
+    "price": 265
+   },
+   {
+    "name": "Aam Panna",
+    "category": "Coolers",
+    "price": 265,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs41zqk-u33el3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs420qo-9cy4ul.webp"
+   },
+   {
+    "name": "Blue Lagoon Berry Spritz",
+    "category": "Coolers",
+    "price": 265
+   },
+   {
+    "name": "Green Goddess",
+    "category": "Smoothies",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs422eb-9kl3fq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs423aj-k6is8f.webp"
+   },
+   {
+    "name": "Banana, Peanut Butter & Chocolate",
+    "category": "Smoothies",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs422qd-vwt94t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs423su-jvcujf.webp"
+   },
+   {
+    "name": "Tropical Sunshine",
+    "category": "Smoothies",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs422ly-e0prog.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs423e7-4oat9m.webp"
+   },
+   {
+    "name": "Very Berry",
+    "category": "Smoothies",
+    "price": 325
+   },
+   {
+    "name": "Cookie Crumble",
+    "category": "Milk Shakes",
+    "price": 295
+   },
+   {
+    "name": "Caramel Toffee",
+    "category": "Milk Shakes",
+    "price": 295
+   },
+   {
+    "name": "Belgian Chocolate",
+    "category": "Milk Shakes",
+    "price": 295
+   },
+   {
+    "name": "Hazelnut",
+    "category": "Milk Shakes",
+    "price": 295
+   },
+   {
+    "name": "Strawberry",
+    "category": "Milk Shakes",
+    "price": 295
+   },
+   {
+    "name": "Blue Hawaii",
+    "category": "Milk Shakes",
+    "price": 295
+   },
+   {
+    "name": "Iced Matcha",
+    "category": "Iced Matcha",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs422p5-odzy9w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs423g3-0eiq9f.webp"
+   },
+   {
+    "name": "Iced Mango",
+    "category": "Iced Matcha",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs425he-9yinnt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs426ab-7k9u0j.webp"
+   },
+   {
+    "name": "Iced Coconut",
+    "category": "Iced Matcha",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs425by-8573p5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs4262r-ctlcxq.webp"
+   },
+   {
+    "name": "Iced Berry",
+    "category": "Iced Matcha",
+    "price": 315
+   },
+   {
+    "name": "Peanut Butter Banana Toast",
+    "description": "Toasted sourdough, caramelised banana, peanut butter and a hint of sea salt.",
+    "category": "All Day Brekkie",
+    "price": 285,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs425hu-o6w6mm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs426cy-t00ud6.webp"
+   },
+   {
+    "name": "Rise and Stack (Classic Pancakes)",
+    "description": "Classic pancakes with vanilla ice cream and your choice of maple syrup, Nutella or berry compote.",
+    "category": "All Day Brekkie",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs425w0-ohanch.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs4271d-q9217d.webp"
+   },
+   {
+    "name": "Eggs Your Way",
+    "description": "Scrambled, boiled, poached, omelette or fried, served with sourdough toast.",
+    "category": "All Day Brekkie",
+    "price": 285,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Soul Breakfast Plate",
+    "description": "Eggs, sausages, beans, garlic mushrooms, grilled tomatoes, hash brown and toast.",
+    "category": "All Day Brekkie",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs428iz-l3mzrr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs429kc-s8zfot.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Shakshuka",
+    "description": "Eggs in a spiced tomato-pepper sauce, topped with crumbled feta.",
+    "category": "All Day Brekkie",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs428cc-crbybx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42956-6ofvu0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Masala Paneer Bhurji with Brioche",
+    "description": "Soft scrambled paneer tossed in aromatic Indian spices, served with butter-toasted pao and fresh herbs.",
+    "category": "All Day Brekkie",
+    "price": 285,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs428pk-sn6h4m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs429lq-o2ldnx.webp"
+   },
+   {
+    "name": "Soul Saga Benedict",
+    "description": "Poached eggs on brioche with sautéed spinach and truffle hollandaise.",
+    "category": "All Day Brekkie",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs429yk-4ad8ll.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42awz-r7e5mm.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "The Elevated Avo Toast",
+    "description": "Sourdough toast topped with smashed avocado, chilli oil, confit tomatoes and toasted pumpkin seeds.",
+    "category": "All Day Brekkie",
+    "price": 285,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42bez-cr38uh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42cc5-u8bjkp.webp"
+   },
+   {
+    "name": "Palak Patta Chaat",
+    "description": "Crispy spinach leaves with creamy dahi, tangy chutneys and chaat masala.",
+    "category": "Chaat",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs44epj-4kucgj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs44fu1-97c3ld.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Dahi Papdi Chaat",
+    "description": "Crispy papdi, creamy dahi and sweet, tangy chutneys.",
+    "category": "Chaat",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs44jv6-uau3fu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs44kqg-gnoyio.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Green Smoothie Bowl",
+    "description": "A refreshing blend of greens and fruits, topped with crunchy seeds and mixed nuts.",
+    "category": "Smoothie Bowls",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42brv-f20guz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42d1r-xn3mb3.webp"
+   },
+   {
+    "name": "Banana, Peanut Butter & Chocolate Smoothie Bowl",
+    "description": "Creamy banana smoothie swirled with peanut butter and chocolate, finished with roasted nuts and seed crunch.",
+    "category": "Smoothie Bowls",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42bqz-qmg5mg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42cki-i4foj8.webp"
+   },
+   {
+    "name": "Tropical Smoothie Bowl",
+    "description": "A bright tropical fruit blend topped with toasted coconut, seeds and assorted nuts.",
+    "category": "Smoothie Bowls",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42eko-bnn9ov.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42fgz-heut41.webp"
+   },
+   {
+    "name": "Berry Smoothie Bowl",
+    "description": "A vibrant mix of berries crowned with chia seeds, granola and crunchy nuts.",
+    "category": "Smoothie Bowls",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42ei2-6cot4y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42fcm-ulc0qi.webp"
+   },
+   {
+    "name": "Chickpea & Roasted Beet Salad",
+    "description": "Citrus dressing, crumbled feta, candied walnuts, mandarin and mint.",
+    "category": "Salad Bowls",
+    "price": 395
+   },
+   {
+    "name": "Burrata & Pesto Salad",
+    "description": "Creamy burrata, basil pesto, confit cherry tomatoes and aged balsamic. Ask for the chicken version.",
+    "category": "Salad Bowls",
+    "price": 395
+   },
+   {
+    "name": "Caesar Salad",
+    "description": "Crisp romaine in classic Caesar dressing with croutons and parmesan, with the option of chicken.",
+    "category": "Salad Bowls",
+    "price": 395
+   },
+   {
+    "name": "Crunchy & Colourful",
+    "description": "A crunchy cucumber and carrot salad in a light dressing.",
+    "category": "Salad Bowls",
+    "price": 395
+   },
+   {
+    "name": "Beets, Burrata & Fruit Cocktail",
+    "description": "Earthy beetroot, creamy burrata and fresh fruit.",
+    "category": "Salad Bowls",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs43ymx-2xqqz6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs43zs7-gg6pei.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "All Things Yumm Burrito Bowl",
+    "description": "Spiced protein, cilantro rice, black beans, fresh salsa, avocado and a creamy lime finish.",
+    "category": "Burrito Bowls",
+    "price": 455
+   },
+   {
+    "name": "Peri-Peri Chicken Burrito Bowl",
+    "description": "Smoky grilled chicken, zesty rice, fresh veggies and creamy toppings.",
+    "category": "Burrito Bowls",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42eup-d1mqx4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42g2x-9avrub.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spaghetti Aglio e Olio",
+    "description": "Spaghetti in olive oil with garlic and chilli flakes, fresh herbs and a little parmesan.",
+    "category": "Pasta",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42f3n-g5wi6w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42g2h-2y4z8w.webp"
+   },
+   {
+    "name": "Penne Arrabbiata",
+    "description": "Penne in a slow-simmered tomato sauce with fresh basil.",
+    "category": "Pasta",
+    "price": 465,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42i09-m7epgd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42iw6-mxjdfs.webp"
+   },
+   {
+    "name": "Pink Sauce Penne",
+    "description": "Penne in a creamy pink sauce, tangy tomato balanced with cream.",
+    "category": "Pasta",
+    "price": 475
+   },
+   {
+    "name": "Basil Pesto Penne",
+    "description": "Penne in fresh basil pesto with a sprinkle of parmesan.",
+    "category": "Pasta",
+    "price": 495
+   },
+   {
+    "name": "Truffle Alfredo Fettuccine",
+    "description": "Silky fettuccine in a rich truffle-infused Alfredo sauce.",
+    "category": "Pasta",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42i2s-ffolg0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42j05-fm2o7k.webp"
+   },
+   {
+    "name": "MYOP (Make Your Own Pasta)",
+    "description": "Choose your shape, choose your sauce.",
+    "category": "Pasta",
+    "price": 495
+   },
+   {
+    "name": "Margherita",
+    "description": "Marinara, mozzarella and basil with a drizzle of extra virgin olive oil.",
+    "category": "Hand Pulled Pizzetta",
+    "price": 165
+   },
+   {
+    "name": "Farm Fresh",
+    "description": "A melange of grilled vegetables and mozzarella.",
+    "category": "Hand Pulled Pizzetta",
+    "price": 165
+   },
+   {
+    "name": "Burrata and Basil",
+    "description": "Tangy tomato sauce with creamy burrata, drizzled with basil oil.",
+    "category": "Hand Pulled Pizzetta",
+    "price": 195
+   },
+   {
+    "name": "BBQ Chicken",
+    "description": "Smoky BBQ chicken, onions, mozzarella and a hint of chilli.",
+    "category": "Hand Pulled Pizzetta",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42hnz-ogz1ax.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42it7-8jkcrv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pepperoni with Hot Honey",
+    "description": "Chicken pepperoni over molten cheese with a drizzle of hot honey.",
+    "category": "Hand Pulled Pizzetta",
+    "price": 195,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pesto Chicken",
+    "description": "Juicy chicken and fragrant pesto under melty cheese.",
+    "category": "Hand Pulled Pizzetta",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42hwv-104szz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42iuc-vaxad7.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Croissant Ice Cream Sandwich",
+    "description": "Flaky, buttery croissant filled with creamy ice cream and chocolate.",
+    "category": "Desserts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs443d2-nkzrbn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs444m8-5mw2zc.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Berries & Cream Toast",
+    "description": "Fresh berry compote and cream on toasted brioche.",
+    "category": "Desserts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs448i1-523dy3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs449e4-sekmwq.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Sriracha Paneer Sourdough",
+    "description": "Grilled paneer, sriracha mayo, caramelised onions and lettuce.",
+    "category": "Sandwiches & Wraps",
+    "price": 325,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42kkj-eptqf0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42llm-gzi00g.webp"
+   },
+   {
+    "name": "Smoked Chicken Sourdough",
+    "description": "Smoked chicken, rocket leaves and garlic mayo.",
+    "category": "Sandwiches & Wraps",
+    "price": 425,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Shroom Melt Croissant",
+    "description": "Sautéed button and shiitake mushrooms, melted cheese and truffle mayo.",
+    "category": "Sandwiches & Wraps",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42krs-wfx27y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42lof-3q8sev.webp"
+   },
+   {
+    "name": "Chipotle Chicken Croissant",
+    "description": "Pulled chicken, shredded lettuce, chipotle mayo and jalapeños.",
+    "category": "Sandwiches & Wraps",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42krr-15axbq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42loa-gt93yf.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Falafel Pita Pockets",
+    "description": "Crispy falafel in soft pita with fresh veggies and creamy tahini.",
+    "category": "Sandwiches & Wraps",
+    "price": 375
+   },
+   {
+    "name": "Za'atar Chicken Pita Pockets",
+    "description": "Za'atar-marinated chicken in warm pita with fresh veggies and hummus.",
+    "category": "Sandwiches & Wraps",
+    "price": 455,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42l01-5v600x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42m3a-ubarjb.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Khameeri Roti Paneer Wrap",
+    "description": "Spiced paneer, fresh vegetables and tangy sauces in a soft khameeri roti.",
+    "category": "Sandwiches & Wraps",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42nt5-t78cod.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42oq8-03eskq.webp"
+   },
+   {
+    "name": "Garlic Grilled Chicken Khameeri Roti Wrap",
+    "description": "Garlic-marinated grilled chicken in khameeri roti with fresh crunch and creamy sauce.",
+    "category": "Sandwiches & Wraps",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42oan-ovzqs1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42pg9-4wm4sw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tex Mex Burrito Wrap",
+    "description": "Spiced beans, rice, grilled fillings and zesty sauces.",
+    "category": "Sandwiches & Wraps",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42nzg-p26scp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/soul-saga/image/mxs42ow3-wgbohg.webp"
+   },
+   {
+    "name": "Chicken Spicy Burrito Wrap",
+    "description": "Fiery chicken, spiced rice, beans and sauces in a warm tortilla.",
+    "category": "Sandwiches & Wraps",
+    "price": 495,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Switch to Oat or Almond Milk",
+    "category": "Add-ons",
+    "price": 70
+   },
+   {
+    "name": "Add Vanilla Ice Cream",
+    "category": "Add-ons",
+    "price": 70
+   },
+   {
+    "name": "Sautéed Vegetables",
+    "category": "Add-ons",
+    "price": 50
+   },
+   {
+    "name": "Grilled Chicken (80 g)",
+    "category": "Add-ons",
+    "price": 80,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Sausage (2 pcs)",
+    "category": "Add-ons",
+    "price": 60,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hash Browns (2 pcs)",
+    "category": "Add-ons",
+    "price": 50
+   },
+   {
+    "name": "Fries",
+    "category": "Add-ons",
+    "price": 195
+   }
+  ]
+ }
+}

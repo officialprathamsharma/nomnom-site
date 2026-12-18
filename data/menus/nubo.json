@@ -1,10 +1,10 @@
 {
  "slug": "nubo",
- "updated_at": "2026-12-16T21:03:45.021+00:00",
+ "updated_at": "2026-12-17T08:01:18.101+00:00",
  "data": {
   "name": "Nubo",
   "tagline": "Smoothies, matcha & coffee · Galleria, Gurugram",
-  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/brand/mxqm5wq5-ffrvw3.jpg",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/brand/mxr98y86-9kkozi.webp",
   "currency": "INR",
   "links": {
    "instagram": "https://www.instagram.com/eatnubo/"
@@ -489,10 +489,7 @@
     "category": "Bottled Beverages",
     "price": 100,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm75gh-2cj45l.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm768q-y39jnc.webp",
-    "diet": {
-     "veg": false
-    }
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/nubo/image/mxqm768q-y39jnc.webp"
    },
    {
     "name": "Kultured Elder Flower Muskmelon Kombucha",

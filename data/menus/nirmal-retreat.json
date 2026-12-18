@@ -1,0 +1,762 @@
+{
+ "slug": "nirmal-retreat",
+ "updated_at": "2026-12-17T22:10:27.158+00:00",
+ "data": {
+  "name": "Nirmal Retreat",
+  "tagline": "Hotel · Narkanda, Himachal Pradesh",
+  "currency": "INR",
+  "links": {},
+  "sections": [
+   {
+    "type": "category",
+    "label": "Tea, Coffee & Drinks",
+    "match": "Tea, Coffee & Drinks"
+   },
+   {
+    "type": "category",
+    "label": "Breakfast",
+    "match": "Breakfast"
+   },
+   {
+    "type": "category",
+    "label": "Eggs",
+    "match": "Eggs"
+   },
+   {
+    "type": "category",
+    "label": "Veg Snacks",
+    "match": "Veg Snacks"
+   },
+   {
+    "type": "category",
+    "label": "Non-Veg Snacks",
+    "match": "Non-Veg Snacks"
+   },
+   {
+    "type": "category",
+    "label": "Soups",
+    "match": "Soups"
+   },
+   {
+    "type": "category",
+    "label": "Himachali Specialities",
+    "match": "Himachali Specialities"
+   },
+   {
+    "type": "category",
+    "label": "Veg Main Course",
+    "match": "Veg Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Non-Veg Main Course",
+    "match": "Non-Veg Main Course"
+   },
+   {
+    "type": "category",
+    "label": "Breads",
+    "match": "Breads"
+   },
+   {
+    "type": "category",
+    "label": "Rice & Biryani",
+    "match": "Rice & Biryani"
+   },
+   {
+    "type": "category",
+    "label": "Raita & Salad",
+    "match": "Raita & Salad"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Tea",
+    "description": "150 ml · milk and sugar",
+    "category": "Tea, Coffee & Drinks",
+    "price": 60
+   },
+   {
+    "name": "Masala Tea",
+    "description": "150 ml · milk and sugar",
+    "category": "Tea, Coffee & Drinks",
+    "price": 70
+   },
+   {
+    "name": "Coffee",
+    "description": "150 ml · milk and sugar",
+    "category": "Tea, Coffee & Drinks",
+    "price": 90
+   },
+   {
+    "name": "Hot Milk",
+    "description": "200 ml",
+    "category": "Tea, Coffee & Drinks",
+    "price": 70
+   },
+   {
+    "name": "Fresh Lime Water",
+    "description": "200 ml · sweetened",
+    "category": "Tea, Coffee & Drinks",
+    "price": 60
+   },
+   {
+    "name": "Fresh Lime Soda",
+    "description": "250 ml · sweetened",
+    "category": "Tea, Coffee & Drinks",
+    "price": 80
+   },
+   {
+    "name": "Packaged Juice",
+    "description": "200 ml · brand dependent",
+    "category": "Tea, Coffee & Drinks",
+    "price": 100
+   },
+   {
+    "name": "Aloo Parantha",
+    "description": "1 piece · curd and pickle",
+    "category": "Breakfast",
+    "price": 160
+   },
+   {
+    "name": "Gobhi Parantha",
+    "description": "1 piece · curd and pickle",
+    "category": "Breakfast",
+    "price": 160
+   },
+   {
+    "name": "Paneer Parantha",
+    "description": "1 piece · curd and pickle",
+    "category": "Breakfast",
+    "price": 190
+   },
+   {
+    "name": "Poori Bhaji",
+    "description": "2 pooris with potato curry",
+    "category": "Breakfast",
+    "price": 230
+   },
+   {
+    "name": "Chole Bhature",
+    "description": "1 bhatura with chole",
+    "category": "Breakfast",
+    "price": 250
+   },
+   {
+    "name": "Idli with Sambar",
+    "description": "2 idlis with sambar",
+    "category": "Breakfast",
+    "price": 150
+   },
+   {
+    "name": "Vegetable Poha",
+    "description": "1 bowl",
+    "category": "Breakfast",
+    "price": 140
+   },
+   {
+    "name": "Cornflakes with Milk",
+    "description": "1 bowl",
+    "category": "Breakfast",
+    "price": 160
+   },
+   {
+    "name": "Toast with Butter & Jam",
+    "description": "2 slices",
+    "category": "Breakfast",
+    "price": 140
+   },
+   {
+    "name": "Seasonal Fruit Plate",
+    "description": "Seasonal selection",
+    "category": "Breakfast",
+    "price": 180
+   },
+   {
+    "name": "Boiled Eggs",
+    "description": "2 pieces",
+    "category": "Eggs",
+    "price": 80,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Plain Omelette",
+    "description": "2 eggs",
+    "category": "Eggs",
+    "price": 140,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Masala Omelette",
+    "description": "2 eggs with vegetables",
+    "category": "Eggs",
+    "price": 160,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg Half Fry",
+    "description": "2 eggs",
+    "category": "Eggs",
+    "price": 160,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Scrambled Eggs",
+    "description": "2 eggs · light butter",
+    "category": "Eggs",
+    "price": 170,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg Bhurji",
+    "description": "2 eggs with onion and tomato",
+    "category": "Eggs",
+    "price": 190,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "English Breakfast",
+    "description": "Toast, butter, jam, 2 eggs, tea or coffee",
+    "category": "Eggs",
+    "price": 390,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "French Fries",
+    "description": "1 portion",
+    "category": "Veg Snacks",
+    "price": 180
+   },
+   {
+    "name": "Bread Pakora",
+    "description": "2 pieces",
+    "category": "Veg Snacks",
+    "price": 150
+   },
+   {
+    "name": "Paneer Pakora",
+    "description": "1 portion",
+    "category": "Veg Snacks",
+    "price": 240
+   },
+   {
+    "name": "Roasted Papad",
+    "description": "2 pieces",
+    "category": "Veg Snacks",
+    "price": 50
+   },
+   {
+    "name": "Masala Papad",
+    "description": "1 piece",
+    "category": "Veg Snacks",
+    "price": 90
+   },
+   {
+    "name": "Peanut Masala",
+    "description": "1 bowl",
+    "category": "Veg Snacks",
+    "price": 100
+   },
+   {
+    "name": "Plain Maggi",
+    "description": "1 bowl",
+    "category": "Veg Snacks",
+    "price": 110
+   },
+   {
+    "name": "Vegetable Maggi",
+    "description": "1 bowl",
+    "category": "Veg Snacks",
+    "price": 140
+   },
+   {
+    "name": "Veg Spring Roll",
+    "description": "2 pieces",
+    "category": "Veg Snacks",
+    "price": 260
+   },
+   {
+    "name": "Crispy Corn",
+    "description": "1 portion",
+    "category": "Veg Snacks",
+    "price": 240
+   },
+   {
+    "name": "Hara Bhara Kebab",
+    "description": "4 pieces",
+    "category": "Veg Snacks",
+    "price": 250
+   },
+   {
+    "name": "Veg Sandwich",
+    "description": "2 triangles",
+    "category": "Veg Snacks",
+    "price": 170
+   },
+   {
+    "name": "Grilled Veg Sandwich",
+    "description": "2 triangles",
+    "category": "Veg Snacks",
+    "price": 200
+   },
+   {
+    "name": "Cheese Sandwich",
+    "description": "2 triangles",
+    "category": "Veg Snacks",
+    "price": 220
+   },
+   {
+    "name": "Chicken Lollipop",
+    "description": "4 pieces",
+    "category": "Non-Veg Snacks",
+    "price": 420,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fried Chicken",
+    "description": "1 portion",
+    "category": "Non-Veg Snacks",
+    "price": 480,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken 65",
+    "description": "1 portion",
+    "category": "Non-Veg Snacks",
+    "price": 390,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Manchurian",
+    "description": "1 portion",
+    "category": "Non-Veg Snacks",
+    "price": 390,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Kathi Roll",
+    "description": "1 roll",
+    "category": "Non-Veg Snacks",
+    "price": 350,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg Kathi Roll",
+    "description": "1 roll",
+    "category": "Non-Veg Snacks",
+    "price": 250,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Tomato Soup",
+    "description": "200 ml bowl",
+    "category": "Soups",
+    "price": 160
+   },
+   {
+    "name": "Veg Manchow Soup",
+    "description": "200 ml bowl",
+    "category": "Soups",
+    "price": 160
+   },
+   {
+    "name": "Veg Hot & Sour Soup",
+    "description": "200 ml bowl",
+    "category": "Soups",
+    "price": 160
+   },
+   {
+    "name": "Chicken Manchow Soup",
+    "description": "200 ml bowl",
+    "category": "Soups",
+    "price": 200,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Hot & Sour Soup",
+    "description": "200 ml bowl",
+    "category": "Soups",
+    "price": 200,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Himachali Siddu",
+    "description": "2 steamed wheat dumplings · ghee and chutney",
+    "category": "Himachali Specialities",
+    "price": 220
+   },
+   {
+    "name": "Chana Madra",
+    "description": "Chickpeas in traditional yoghurt-based gravy · 1 bowl",
+    "category": "Himachali Specialities",
+    "price": 320
+   },
+   {
+    "name": "Pahadi Rajma",
+    "description": "Himachali-style kidney bean curry · 1 bowl",
+    "category": "Himachali Specialities",
+    "price": 290
+   },
+   {
+    "name": "Sepu Vadi",
+    "description": "Lentil dumplings in spinach-based gravy · 1 bowl",
+    "category": "Himachali Specialities",
+    "price": 330
+   },
+   {
+    "name": "Himachali Khatta",
+    "description": "Traditional tangy preparation · 1 bowl",
+    "category": "Himachali Specialities",
+    "price": 220
+   },
+   {
+    "name": "Himachali Dham Thali",
+    "description": "Madra, mah dal, rajma, khatta, rice and boondi raita. Our chef's local recommendation, subject to the kitchen's schedule.",
+    "category": "Himachali Specialities",
+    "price": 480
+   },
+   {
+    "name": "Pahadi Maggi",
+    "description": "Mountain-style spices and vegetables · 1 bowl",
+    "category": "Himachali Specialities",
+    "price": 160
+   },
+   {
+    "name": "Dal Tadka",
+    "description": "Yellow lentils tempered with cumin, garlic and spices · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 260
+   },
+   {
+    "name": "Dal Makhani",
+    "description": "Slow-cooked black lentils finished with butter and cream · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 320
+   },
+   {
+    "name": "Rajma Masala",
+    "description": "Red kidney beans in a North Indian gravy · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 260
+   },
+   {
+    "name": "Chana Masala",
+    "description": "Chickpeas simmered in onion-tomato masala · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 260
+   },
+   {
+    "name": "Mix Vegetable",
+    "description": "Seasonal vegetables in a mildly spiced gravy · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 280
+   },
+   {
+    "name": "Aloo Gobhi",
+    "description": "Potato and cauliflower tossed with Indian spices · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 250
+   },
+   {
+    "name": "Kadhai Paneer",
+    "description": "Paneer with capsicum, onion and freshly ground spices · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 360
+   },
+   {
+    "name": "Shahi Paneer",
+    "description": "Paneer in a rich, mildly sweet cashew gravy · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 370
+   },
+   {
+    "name": "Paneer Butter Masala",
+    "description": "Paneer in a tomato-butter gravy · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 360
+   },
+   {
+    "name": "Palak Paneer",
+    "description": "Paneer simmered in spinach gravy · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 330
+   },
+   {
+    "name": "Malai Kofta",
+    "description": "Soft dumplings in a creamy cashew gravy · 1 bowl",
+    "category": "Veg Main Course",
+    "price": 370
+   },
+   {
+    "name": "Chicken Curry",
+    "description": "Traditional homestyle chicken curry. Half or full portion.",
+    "category": "Non-Veg Main Course",
+    "price": 380,
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 380
+     },
+     {
+      "label": "Full",
+      "price": 680
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Chicken",
+    "description": "Tandoor-style chicken in a creamy tomato gravy. Half or full portion.",
+    "category": "Non-Veg Main Course",
+    "price": 420,
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 420
+     },
+     {
+      "label": "Full",
+      "price": 760
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kadhai Chicken",
+    "description": "Chicken tossed with capsicum and crushed spices. Half or full portion.",
+    "category": "Non-Veg Main Course",
+    "price": 400,
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 400
+     },
+     {
+      "label": "Full",
+      "price": 720
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Do Pyaza",
+    "description": "Chicken cooked with onion and aromatic spices. Half or full portion.",
+    "category": "Non-Veg Main Course",
+    "price": 400,
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 400
+     },
+     {
+      "label": "Full",
+      "price": 720
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Handi",
+    "description": "Slow-finished chicken in a rich handi gravy. Half or full portion.",
+    "category": "Non-Veg Main Course",
+    "price": 420,
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 420
+     },
+     {
+      "label": "Full",
+      "price": 760
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg Curry",
+    "description": "Boiled eggs in onion-tomato gravy · 1 bowl",
+    "category": "Non-Veg Main Course",
+    "price": 280,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Curry",
+    "description": "Traditional mutton curry · 1 serving",
+    "category": "Non-Veg Main Course",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Rogan Josh",
+    "description": "Aromatic Kashmiri-style mutton curry · 1 serving",
+    "category": "Non-Veg Main Course",
+    "price": 790,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Roti",
+    "description": "1 piece",
+    "category": "Breads",
+    "price": 40
+   },
+   {
+    "name": "Butter Roti",
+    "description": "1 piece",
+    "category": "Breads",
+    "price": 50
+   },
+   {
+    "name": "Plain Naan",
+    "description": "1 piece",
+    "category": "Breads",
+    "price": 90
+   },
+   {
+    "name": "Butter Naan",
+    "description": "1 piece",
+    "category": "Breads",
+    "price": 100
+   },
+   {
+    "name": "Garlic Naan",
+    "description": "1 piece",
+    "category": "Breads",
+    "price": 110
+   },
+   {
+    "name": "Lachha Paratha",
+    "description": "1 piece",
+    "category": "Breads",
+    "price": 100
+   },
+   {
+    "name": "Steamed Rice",
+    "description": "1 bowl",
+    "category": "Rice & Biryani",
+    "price": 180
+   },
+   {
+    "name": "Jeera Rice",
+    "description": "1 bowl",
+    "category": "Rice & Biryani",
+    "price": 210
+   },
+   {
+    "name": "Veg Pulao",
+    "description": "1 portion",
+    "category": "Rice & Biryani",
+    "price": 250
+   },
+   {
+    "name": "Veg Biryani",
+    "description": "1 portion",
+    "category": "Rice & Biryani",
+    "price": 320
+   },
+   {
+    "name": "Chicken Biryani",
+    "description": "1 portion",
+    "category": "Rice & Biryani",
+    "price": 420,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mutton Biryani",
+    "description": "1 portion",
+    "category": "Rice & Biryani",
+    "price": 550,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Green Salad",
+    "description": "1 plate",
+    "category": "Raita & Salad",
+    "price": 150
+   },
+   {
+    "name": "Cucumber Raita",
+    "description": "1 bowl",
+    "category": "Raita & Salad",
+    "price": 130
+   },
+   {
+    "name": "Boondi Raita",
+    "description": "1 bowl",
+    "category": "Raita & Salad",
+    "price": 130
+   },
+   {
+    "name": "Gulab Jamun",
+    "description": "2 pieces",
+    "category": "Desserts",
+    "price": 140
+   },
+   {
+    "name": "Fruit Custard",
+    "description": "1 bowl",
+    "category": "Desserts",
+    "price": 160
+   },
+   {
+    "name": "Ice Cream",
+    "description": "2 scoops · 160 to 190 depending on flavour",
+    "category": "Desserts",
+    "price": 160
+   }
+  ]
+ }
+}

@@ -60,14 +60,14 @@
   "line": "Simple Ingredients | Honest Flavours | Pure Veg"
  },
  {
-  "slug": "daybreak-pantry",
-  "name": "Daybreak Pantry",
-  "line": "Where days begin better · Chandigarh Tri-City"
- },
- {
   "slug": "o-frenchy",
   "name": "O Frenchy",
   "line": "French tacos · Croissant ice cream sandwiches · Coffee · Galleria Market"
+ },
+ {
+  "slug": "soul-saga",
+  "name": "Soul Saga",
+  "line": "Cafe & Bistro · Palam Vihar, Gurugram"
  },
  {
   "slug": "avancos",
@@ -128,5 +128,10 @@
   "slug": "lobby-co",
   "name": "Lobby and Co Elgin",
   "line": "Pizza And Pasta · Veg Pizza · Combos · Meal"
+ },
+ {
+  "slug": "nirmal-retreat",
+  "name": "Nirmal Retreat",
+  "line": "Hotel · Narkanda, Himachal Pradesh"
  }
 ]
