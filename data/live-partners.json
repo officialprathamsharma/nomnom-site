@@ -75,9 +75,19 @@
   "line": "Espresso Based Beverages · Espresso Based Hot Beverages · Espresso Based Beverages · Espresso Based Cold Beverages · Manual Brews"
  },
  {
+  "slug": "lyfberry",
+  "name": "Lyfberry",
+  "line": "Açaí bowls & coffee · Khan Market · Saket · Galleria, Gurugram"
+ },
+ {
   "slug": "burgin",
   "name": "Burgin",
   "line": "Crafted Gourmet Burgers"
+ },
+ {
+  "slug": "crumora",
+  "name": "Crumora",
+  "line": "Cookie tin bar · Tagore Garden, New Delhi"
  },
  {
   "slug": "food-overloaded",
@@ -88,6 +98,11 @@
   "slug": "nubo",
   "name": "Nubo",
   "line": "Smoothies, matcha & coffee · Galleria, Gurugram"
+ },
+ {
+  "slug": "slice-culture",
+  "name": "Slice Culture",
+  "line": "New York-style pizzeria · M3M 65th Avenue, Gurugram"
  },
  {
   "slug": "laidback-cafe",

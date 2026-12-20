@@ -1,0 +1,215 @@
+{
+ "slug": "lyfberry",
+ "updated_at": "2026-12-19T22:41:04.535+00:00",
+ "data": {
+  "name": "Lyfberry",
+  "tagline": "Açaí bowls & coffee · Khan Market · Saket · Galleria, Gurugram",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/brand/mxv0197s-koxxld.jpg",
+  "currency": "INR",
+  "links": {
+   "instagram": "lyfberry.in"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Matcha Series",
+    "match": "Matcha Series"
+   },
+   {
+    "type": "category",
+    "label": "Specialty Cold Brews",
+    "match": "Specialty Cold Brews"
+   },
+   {
+    "type": "category",
+    "label": "Water",
+    "match": "Water"
+   },
+   {
+    "type": "category",
+    "label": "Signature Bowls",
+    "match": "Signature Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Build Your Own",
+    "match": "Build Your Own"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Mango Matcha Latte (Iced)",
+    "description": "Ceremonial grade matcha with ripe mango puree and milk.",
+    "category": "Matcha Series",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01pts-3epoba.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01qnq-x81v73.webp"
+   },
+   {
+    "name": "Matcha Latte",
+    "description": "Ceremonial grade matcha with milk.",
+    "category": "Matcha Series",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01pz3-wp4frg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01quj-5k90vd.webp"
+   },
+   {
+    "name": "Usucha Matcha (Iced)",
+    "description": "Ceremonial grade matcha mixed in with sparkling water.",
+    "category": "Matcha Series",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01r4y-gpxeny.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01rzm-ezxv9t.webp"
+   },
+   {
+    "name": "Coconut Cloud Espresso",
+    "description": "Tender coconut water floated on top with espresso foam. Served cold.",
+    "category": "Specialty Cold Brews",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01r1i-tle9k8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01rv9-t001nu.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Espresso Sunshine",
+    "description": "Espresso on top of cold-pressed orange juice. Served cold.",
+    "category": "Specialty Cold Brews",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01sng-eb01by.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01tiv-kyvdel.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Malted Mocha",
+    "description": "Espresso, malt chocolate mixed with milk. Served cold.",
+    "category": "Specialty Cold Brews",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01sjm-ovlk2v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01tfa-nx4ap9.webp"
+   },
+   {
+    "name": "Mont Blanc",
+    "description": "Iced Americano with cheese foam and orange zest. Served cold.",
+    "category": "Specialty Cold Brews",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01tfn-3i00ot.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01uaq-n2ssw0.webp"
+   },
+   {
+    "name": "Sweet Ube Latte",
+    "description": "Ube with milk, condensed milk and cream. Served cold.",
+    "category": "Specialty Cold Brews",
+    "price": 340,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01toh-1g41h2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01uj7-3g7qz2.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Himalayan Spring Water",
+    "description": "Pure and refreshing natural spring water sourced from the pristine Himalayan region, offering a crisp taste and smooth mineral-rich hydration.",
+    "category": "Water",
+    "price": 40,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01ves-z6mqmv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01wd0-vbf1f5.webp"
+   },
+   {
+    "name": "Fit Lyf Acai Bowl (Plant Protein)",
+    "description": "(No Added Sugar) Acai, Vanilla Plant Protein, Granola, Peanut Butter and Strawberry.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01c8u-tmufih.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01f6z-r3grsy.webp"
+   },
+   {
+    "name": "Hazy Lyf Acai Bowl",
+    "description": "Acai, Choco Hazelnut Spread, Granola, Hazelnuts, Chocolate chips, Strawberry, Banana.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01cav-ss2baw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01fp7-8v2g3z.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Lyf Berry Tree Bowl",
+    "description": "Lyfberry Acaí, strawberry & raspberry purée, pistachio sauce, almond flakes, strawberries and coconut garnish.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01cgk-lfkboq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01fqf-umhpxv.webp"
+   },
+   {
+    "name": "Lyf Winter Snow Bowl",
+    "description": "Lyfberry Acaí, sunflower seeds, milk powder, strawberry & raspberry purée, strawberries and coconut garnish.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01cgh-3owhwz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01fo4-bbw8jx.webp"
+   },
+   {
+    "name": "Mango Lyf Acai Bowl",
+    "description": "(No Added Sugar) Acai bowl layered with crunchy granola, mango blend, fresh strawberries, juicy mango chunks, and pumpkin seeds.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01hwb-c2s8lg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01jeq-2rkuod.webp"
+   },
+   {
+    "name": "Sun Lyf Acai Bowl",
+    "description": "(No Added Sugar) Refreshing acai bowl with crunchy granola, house kiwi blend, almonds, kiwi, and fresh strawberries.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01ih5-a97h3r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01ktj-o55gjf.webp"
+   },
+   {
+    "name": "High Lyf Acai Bowl",
+    "description": "Nutritious acai bowl topped with chia pudding, crunchy granola, blueberries, strawberries, and chocolate chips.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01i2i-gywzup.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01k2o-enutaz.webp"
+   },
+   {
+    "name": "Pure Lyf Acai Bowl",
+    "description": "(No Added Sugar) Classic acai bowl layered with crunchy granola, banana, strawberries, blueberries, and passion fruit.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01if7-yo02sh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01l1e-59o4sh.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tropical Lyf Acai Bowl",
+    "description": "(No Added Sugar) Tropical acai bowl with almond butter, crunchy almonds, coconut flakes, blueberries, and fresh strawberries.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01mbt-qcu19n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01njw-zxkpil.webp"
+   },
+   {
+    "name": "Fit Lyf Acai Bowl (Whey Protein)",
+    "description": "(No Added Sugar) Protein-packed acai bowl with whey protein, crunchy granola, peanut butter, and fresh strawberries.",
+    "category": "Signature Bowls",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01mlg-bzau76.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01nyj-sp18el.webp"
+   },
+   {
+    "name": "Build Your Own Acai Bowl",
+    "description": "Açaí topped with your pick of fruits, crunch, grains, powders and sauces.",
+    "category": "Build Your Own",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01n4d-9gq5o2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01ovl-m96sct.webp"
+   },
+   {
+    "name": "Build Your Own Acai Smoothie",
+    "description": "Açaí blended with your pick of fruits, crunch, grains, powders and sauces.",
+    "category": "Build Your Own",
+    "price": 449,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01n4k-o0fdnx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/lyfberry/image/mxv01ovp-mws9wb.webp"
+   }
+  ]
+ }
+}

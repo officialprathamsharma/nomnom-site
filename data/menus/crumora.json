@@ -1,0 +1,341 @@
+{
+ "slug": "crumora",
+ "updated_at": "2026-12-19T22:40:33.285+00:00",
+ "data": {
+  "name": "Crumora",
+  "tagline": "Cookie tin bar · Tagore Garden, New Delhi",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/brand/mxv0127e-3mkhow.jpg",
+  "currency": "INR",
+  "links": {
+   "instagram": "crumora_patisserie"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Hot Coffee",
+    "match": "Hot Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Iced Coffee",
+    "match": "Iced Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Frappuccino",
+    "match": "Frappuccino"
+   },
+   {
+    "type": "category",
+    "label": "Hot Chocolate",
+    "match": "Hot Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Cookie Tins",
+    "match": "Cookie Tins"
+   },
+   {
+    "type": "category",
+    "label": "Cake Tins",
+    "match": "Cake Tins"
+   },
+   {
+    "type": "category",
+    "label": "New York Cookies",
+    "match": "New York Cookies"
+   },
+   {
+    "type": "category",
+    "label": "Special Desserts",
+    "match": "Special Desserts"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Espresso",
+    "category": "Hot Coffee",
+    "price": 99
+   },
+   {
+    "name": "Double Espresso",
+    "category": "Hot Coffee",
+    "price": 189
+   },
+   {
+    "name": "Americano",
+    "category": "Hot Coffee",
+    "price": 135
+   },
+   {
+    "name": "Latte",
+    "category": "Hot Coffee",
+    "price": 215
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Hot Coffee",
+    "price": 199
+   },
+   {
+    "name": "Mocha",
+    "category": "Hot Coffee",
+    "price": 235
+   },
+   {
+    "name": "Iced Latte",
+    "category": "Iced Coffee",
+    "price": 215
+   },
+   {
+    "name": "Iced Cappuccino",
+    "category": "Iced Coffee",
+    "price": 205
+   },
+   {
+    "name": "Iced Americano",
+    "category": "Iced Coffee",
+    "price": 199
+   },
+   {
+    "name": "Classic Frappe",
+    "category": "Frappuccino",
+    "price": 209
+   },
+   {
+    "name": "Hazelnut Frappe",
+    "category": "Frappuccino",
+    "price": 235
+   },
+   {
+    "name": "Tiramisu Frappe",
+    "category": "Frappuccino",
+    "price": 235
+   },
+   {
+    "name": "Irish Frappe",
+    "category": "Frappuccino",
+    "price": 225
+   },
+   {
+    "name": "Signature Hot Chocolate",
+    "category": "Hot Chocolate",
+    "price": 309
+   },
+   {
+    "name": "Creamy Iced Matcha",
+    "category": "Matcha",
+    "price": 265
+   },
+   {
+    "name": "Mango Iced Matcha",
+    "category": "Matcha",
+    "price": 265
+   },
+   {
+    "name": "Strawberry Matcha Frappe",
+    "category": "Matcha",
+    "price": 245
+   },
+   {
+    "name": "Kinder Bueno Cookie Tin",
+    "description": "Classic chocolate chip cookie dough, stuffed with Nutella and Kinder Bueno.",
+    "category": "Cookie Tins",
+    "price": 899,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv03313-ernc28.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv033yu-lwhbru.webp",
+    "sizes": [
+     {
+      "label": "500g",
+      "price": 899
+     },
+     {
+      "label": "750g",
+      "price": 1349
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Kinder Crunch Cookie Tin",
+    "description": "Chocolate dough with a crunchy top layer, stuffed with Nutella and Kinder Bueno.",
+    "category": "Cookie Tins",
+    "price": 999,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv02z5s-tod0js.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv0301z-06om0v.webp",
+    "sizes": [
+     {
+      "label": "500g",
+      "price": 999
+     },
+     {
+      "label": "750g",
+      "price": 1549
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Half Brunette Cookie Tin",
+    "description": "Half classic and half chocolate dough, stuffed with Nutella and Kinder Bueno.",
+    "category": "Cookie Tins",
+    "price": 949,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv02tai-33tfr3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv02uqd-fxpul0.webp",
+    "sizes": [
+     {
+      "label": "500g",
+      "price": 949
+     },
+     {
+      "label": "750g",
+      "price": 1449
+     }
+    ]
+   },
+   {
+    "name": "Medovik Cake Tin",
+    "description": "Honey cake layered with a delicate cream.",
+    "category": "Cake Tins",
+    "price": 1099,
+    "sizes": [
+     {
+      "label": "450g",
+      "price": 1099
+     },
+     {
+      "label": "750g",
+      "price": 1799
+     }
+    ]
+   },
+   {
+    "name": "Tiramisu Cake Tin",
+    "description": "Coffee-soaked layers with mascarpone.",
+    "category": "Cake Tins",
+    "price": 1099,
+    "sizes": [
+     {
+      "label": "450g",
+      "price": 1099
+     },
+     {
+      "label": "750g",
+      "price": 1799
+     }
+    ]
+   },
+   {
+    "name": "Mud Cake Tin",
+    "description": "Rich, dense chocolate cake with a cloud cream and layers of strawberries.",
+    "category": "Cake Tins",
+    "price": 1249,
+    "sizes": [
+     {
+      "label": "500g",
+      "price": 1249
+     },
+     {
+      "label": "800g",
+      "price": 1949
+     }
+    ]
+   },
+   {
+    "name": "Mud Cake Slice",
+    "description": "A slice of the Mud Cake.",
+    "category": "Cake Tins",
+    "price": 479
+   },
+   {
+    "name": "Manhattan Chunk",
+    "category": "New York Cookies",
+    "price": 269
+   },
+   {
+    "name": "Caramel Crunch",
+    "category": "New York Cookies",
+    "price": 289
+   },
+   {
+    "name": "Nutty Nutella",
+    "category": "New York Cookies",
+    "price": 249
+   },
+   {
+    "name": "Triple Chocolate Chunk",
+    "category": "New York Cookies",
+    "price": 269
+   },
+   {
+    "name": "Biscoff Bliss",
+    "category": "New York Cookies",
+    "price": 249
+   },
+   {
+    "name": "Oreo Velvet Chunk",
+    "category": "New York Cookies",
+    "price": 279
+   },
+   {
+    "name": "Kinder Melt",
+    "category": "New York Cookies",
+    "price": 279
+   },
+   {
+    "name": "Add Ice Cream",
+    "description": "A scoop of ice cream with any cookie.",
+    "category": "New York Cookies",
+    "price": 79
+   },
+   {
+    "name": "Box of 5 Cookies",
+    "description": "Choose any 5 New York cookies.",
+    "category": "New York Cookies",
+    "price": 1350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv039ps-jmf7n8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv03ahp-g4g2ct.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Scoopable Cookie Pan",
+    "description": "Gooey, molten centre and crisp edges.",
+    "category": "Special Desserts",
+    "price": 699,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv036k1-rf9p64.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/image/mxv037rj-9922fb.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mini Cookies",
+    "description": "Bite-sized cookies served with dips.",
+    "category": "Special Desserts",
+    "price": 699
+   },
+   {
+    "name": "Brownies",
+    "category": "Special Desserts",
+    "price": 249,
+    "sizes": [
+     {
+      "label": "Single piece",
+      "price": 249
+     },
+     {
+      "label": "Box of 4",
+      "price": 775
+     },
+     {
+      "label": "Box of 9",
+      "price": 1675
+     }
+    ]
+   }
+  ]
+ }
+}

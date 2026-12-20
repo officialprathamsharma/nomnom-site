@@ -1,0 +1,166 @@
+{
+ "slug": "slice-culture",
+ "updated_at": "2026-12-19T22:40:54.364+00:00",
+ "data": {
+  "name": "Slice Culture",
+  "tagline": "New York-style pizzeria · M3M 65th Avenue, Gurugram",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/brand/mxv015n6-hwc4q3.jpg",
+  "currency": "INR",
+  "links": {
+   "instagram": "sliceculture.gurugram"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Pizza",
+    "match": "Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Dips",
+    "match": "Dips"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Classic Cheese",
+    "description": "Basil, mozzarella cheese, extra virgin olive oil. New York-style, by the slice or as a whole 18\" pie (8 slices).",
+    "category": "Pizza",
+    "price": 235,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03j5t-28756i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03jxx-d1t2hm.webp",
+    "sizes": [
+     {
+      "label": "Slice",
+      "price": 235
+     },
+     {
+      "label": "Whole pie 18\"",
+      "price": 1390
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Vodka Sauce",
+    "description": "House vodka sauce, mozzarella, buffalo mozzarella, basil, parmesan, extra virgin olive oil. New York-style, by the slice or as a whole 18\" pie (8 slices).",
+    "category": "Pizza",
+    "price": 285,
+    "sizes": [
+     {
+      "label": "Slice",
+      "price": 285
+     },
+     {
+      "label": "Whole pie 18\"",
+      "price": 1700
+     }
+    ]
+   },
+   {
+    "name": "Truffle Mushroom",
+    "description": "Mushroom sauce, truffle paste, mozzarella, buffalo mozzarella, truffle oil, parmesan, chives. New York-style, by the slice or as a whole 18\" pie (8 slices).",
+    "category": "Pizza",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03mdi-x02yx5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03na1-9p1gli.webp",
+    "sizes": [
+     {
+      "label": "Slice",
+      "price": 310
+     },
+     {
+      "label": "Whole pie 18\"",
+      "price": 2090
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Burrata / Stracciatella",
+    "description": "Tomato sauce, mozzarella cheese, burrata or stracciatella, basil, extra virgin olive oil. New York-style, by the slice or as a whole 18\" pie (8 slices).",
+    "category": "Pizza",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03pvo-8nninz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03qs2-yabfpn.webp",
+    "sizes": [
+     {
+      "label": "Slice",
+      "price": 310
+     },
+     {
+      "label": "Whole pie 18\"",
+      "price": 2090
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Smoked Chicken and Jalapeño",
+    "description": "Mozzarella, smoked chicken, jalapeños, parmesan, extra virgin olive oil. New York-style, by the slice or as a whole 18\" pie (8 slices).",
+    "category": "Pizza",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03emc-5gzpkx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03ff3-c030a5.webp",
+    "sizes": [
+     {
+      "label": "Slice",
+      "price": 310
+     },
+     {
+      "label": "Whole pie 18\"",
+      "price": 2090
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pepperoni (Pork / Chicken)",
+    "description": "Mozzarella cheese, pepperoni cups, parmesan. Hot honey optional. New York-style, by the slice or as a whole 18\" pie (8 slices).",
+    "category": "Pizza",
+    "price": 329,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03cso-kqclsv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/slice-culture/image/mxv03drt-negt1r.webp",
+    "sizes": [
+     {
+      "label": "Slice",
+      "price": 329
+     },
+     {
+      "label": "Whole pie 18\"",
+      "price": 2190
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Creamy Garlic Dip",
+    "description": "Creamy garlic, parmesan, herbs.",
+    "category": "Dips",
+    "price": 79
+   },
+   {
+    "name": "House Ranch",
+    "description": "Classic ranch, herbs.",
+    "category": "Dips",
+    "price": 79
+   },
+   {
+    "name": "Hot Honey with Garlic",
+    "description": "Sweet hot honey, roasted garlic.",
+    "category": "Dips",
+    "price": 69
+   },
+   {
+    "name": "Hot Sauce",
+    "description": "Roasted bell pepper, mildly spiced sauce.",
+    "category": "Dips",
+    "price": 89
+   }
+  ]
+ }
+}
