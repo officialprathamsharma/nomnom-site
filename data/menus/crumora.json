@@ -1,13 +1,15 @@
 {
  "slug": "crumora",
- "updated_at": "2026-12-19T22:40:33.285+00:00",
+ "updated_at": "2026-12-20T07:59:09.27+00:00",
  "data": {
   "name": "Crumora",
-  "tagline": "Cookie tin bar · Tagore Garden, New Delhi",
+  "tagline": "Cookie Tins : Cake Tins : NYC Cookies : Brownies and more",
   "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/crumora/brand/mxv0127e-3mkhow.jpg",
   "currency": "INR",
+  "footerNote": "Delivering Pan India",
   "links": {
-   "instagram": "crumora_patisserie"
+   "instagram": "https://www.instagram.com/crumora_patisserie/",
+   "google": "https://maps.app.goo.gl/T1FCjGuc1iktMhRp6"
   },
   "sections": [
    {
