@@ -1,0 +1,302 @@
+{
+ "slug": "fifth-sip",
+ "updated_at": "2026-12-24T11:09:21.671+00:00",
+ "data": {
+  "name": "Fifth Sip Coffee Co. & Roasters",
+  "tagline": "Rooftop café · Paragon Waterfront, Ludhiana",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/brand/my1atwo4-cgp2dc.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/fifthsipcoffee.india/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Craft Iced",
+    "match": "Craft Iced"
+   },
+   {
+    "type": "category",
+    "label": "Signature Coffee",
+    "match": "Signature Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Classic Coffee",
+    "match": "Classic Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Winter Warmers",
+    "match": "Winter Warmers"
+   },
+   {
+    "type": "category",
+    "label": "Breakfast & Toasts",
+    "match": "Breakfast & Toasts"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches & Bagels",
+    "match": "Sandwiches & Bagels"
+   },
+   {
+    "type": "category",
+    "label": "Pasta & Mains",
+    "match": "Pasta & Mains"
+   },
+   {
+    "type": "category",
+    "label": "Salads & Sides",
+    "match": "Salads & Sides"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Banana Pancake Latte",
+    "category": "Craft Iced",
+    "price": 400,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1atyyp-gci1o3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au0eh-rjihq9.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Dirty Cherry Coke",
+    "description": "Cherry cola over ice with a shot of espresso.",
+    "category": "Craft Iced",
+    "price": null
+   },
+   {
+    "name": "Crème Brûlée Iced Latte",
+    "description": "Espresso and chilled milk.",
+    "category": "Craft Iced",
+    "price": null
+   },
+   {
+    "name": "Vietnamese Iced Coffee",
+    "category": "Craft Iced",
+    "price": null
+   },
+   {
+    "name": "Iced Cascara Berry",
+    "category": "Craft Iced",
+    "price": null
+   },
+   {
+    "name": "Hot Honey Mocha",
+    "description": "250 ml.",
+    "category": "Signature Coffee",
+    "price": 450
+   },
+   {
+    "name": "Brown Butter Latte",
+    "description": "250 ml.",
+    "category": "Signature Coffee",
+    "price": 400
+   },
+   {
+    "name": "Zaffran Latte",
+    "description": "Coffee with saffron and pistachio.",
+    "category": "Signature Coffee",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1atyy1-uv8g2p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au0eg-ve0lsg.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mocha",
+    "description": "220 ml. Espresso, chocolate and steamed milk.",
+    "category": "Classic Coffee",
+    "price": 370
+   },
+   {
+    "name": "Iced Americano",
+    "description": "270 ml.",
+    "category": "Classic Coffee",
+    "price": 320
+   },
+   {
+    "name": "Strawberry Matcha",
+    "description": "Strawberry, milk, ice and matcha.",
+    "category": "Matcha",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1atyyr-nwyu7p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au0ef-ew5u6f.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mango Matcha",
+    "category": "Matcha",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1atyyn-2f3ku2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au0eg-2196w0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Hot Chocolate",
+    "description": "Made with 100% real chocolate, no powders or premixes.",
+    "category": "Winter Warmers",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au1wk-tqlusm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au36u-9p72z0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Virgin Mulled Wine",
+    "description": "Pomegranate, cinnamon and rosemary. Alcohol free.",
+    "category": "Winter Warmers",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au2u7-0zztdw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au4sy-kuxwee.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Classic Eggs Benedict",
+    "category": "Breakfast & Toasts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au2tf-13b5te.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au4sy-dm0clz.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fifth Sip Avocado Toast",
+    "category": "Breakfast & Toasts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au39s-2miqnp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au5q1-9qjhij.webp"
+   },
+   {
+    "name": "Harissa Chicken & Chimichurri Open Toast",
+    "category": "Breakfast & Toasts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au4t9-gcpmvi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au6s2-sha7o8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Brioche French Toast",
+    "category": "Breakfast & Toasts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au6ec-mswvra.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au8l1-76dqv3.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tiramisu French Toast",
+    "description": "Caramelised brioche, coffee crème anglaise and mascarpone chantilly. Breakfast Club, 8 to 11 AM.",
+    "category": "Breakfast & Toasts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au6eo-it2x3l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au8l1-1bj8sw.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Cottage Cheese Sando",
+    "category": "Sandwiches & Bagels",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au79q-an1qra.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1aua3w-d48nzh.webp"
+   },
+   {
+    "name": "Multigrain Avocado Bagel",
+    "category": "Sandwiches & Bagels",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1au8mp-zzuuso.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1auakh-kz3b8d.webp"
+   },
+   {
+    "name": "Mushroom & Egg Sandwich",
+    "category": "Sandwiches & Bagels",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1auais-kjfit3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1auby2-cd36sq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Caprese",
+    "category": "Sandwiches & Bagels",
+    "price": null
+   },
+   {
+    "name": "Pesto Fettuccine",
+    "description": "Pesto, sundried tomatoes, olives, parmesan and crushed walnuts.",
+    "category": "Pasta & Mains",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1auaiq-e3w6is.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1auby2-hj2uys.webp"
+   },
+   {
+    "name": "Pan Seared Chicken",
+    "description": "Mashed potatoes, seasonal vegetables, pesto oil and lemon butter caper sauce.",
+    "category": "Pasta & Mains",
+    "price": null,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Paprika Cottage Cheese",
+    "description": "Marinara, lime cilantro rice, seasonal vegetables and pineapple salsa.",
+    "category": "Pasta & Mains",
+    "price": null
+   },
+   {
+    "name": "Chicken Caesar Salad",
+    "category": "Salads & Sides",
+    "price": null,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Parmesan Truffle Fries",
+    "category": "Salads & Sides",
+    "price": null
+   },
+   {
+    "name": "Basque Cheesecake",
+    "category": "Desserts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1auc0o-538rmz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1aueni-9q5l05.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Molten Cookie",
+    "category": "Desserts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1auc0r-5k6k21.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/fifth-sip/image/my1audmb-7kkco7.webp",
+    "diet": {
+     "veg": false
+    }
+   }
+  ]
+ }
+}

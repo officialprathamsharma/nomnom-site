@@ -1,0 +1,804 @@
+{
+ "slug": "basant-ludhiana",
+ "updated_at": "2026-12-24T08:58:10.307+00:00",
+ "data": {
+  "name": "Basant Ice Cream & Restaurant",
+  "tagline": "The Real Taste, since 1952",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/brand/my1arg7g-6syt92.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/thebasant1952/"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Shakes",
+    "match": "Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Drinks",
+    "match": "Drinks"
+   },
+   {
+    "type": "category",
+    "label": "Ice Creams",
+    "match": "Ice Creams"
+   },
+   {
+    "type": "category",
+    "label": "Kulfi Bars",
+    "match": "Kulfi Bars"
+   },
+   {
+    "type": "category",
+    "label": "Dollies & Cones",
+    "match": "Dollies & Cones"
+   },
+   {
+    "type": "category",
+    "label": "Ice Cream Bricks (1 litre)",
+    "match": "Ice Cream Bricks (1 litre)"
+   },
+   {
+    "type": "category",
+    "label": "Soups",
+    "match": "Soups"
+   },
+   {
+    "type": "category",
+    "label": "South Indian",
+    "match": "South Indian"
+   },
+   {
+    "type": "category",
+    "label": "Chinese",
+    "match": "Chinese"
+   },
+   {
+    "type": "category",
+    "label": "Fried Rice",
+    "match": "Fried Rice"
+   },
+   {
+    "type": "category",
+    "label": "Noodles",
+    "match": "Noodles"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Burgers",
+    "match": "Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches",
+    "match": "Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Snacks",
+    "match": "Snacks"
+   },
+   {
+    "type": "category",
+    "label": "Rolls",
+    "match": "Rolls"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Vanilla Shake",
+    "category": "Shakes",
+    "price": 130,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atafr-6olkuj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ateih-vlnrp4.webp"
+   },
+   {
+    "name": "Strawberry Shake",
+    "category": "Shakes",
+    "price": 130,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b095v-7j6kwq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0ckv-b906g8.webp"
+   },
+   {
+    "name": "Mango Shake",
+    "category": "Shakes",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0962-m735rt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0k6a-4fq4bp.webp"
+   },
+   {
+    "name": "Butter Scotch Shake",
+    "category": "Shakes",
+    "price": 140
+   },
+   {
+    "name": "Banana Shake",
+    "category": "Shakes",
+    "price": 130
+   },
+   {
+    "name": "Chocolate Shake",
+    "category": "Shakes",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atglp-2e9nvu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1athu5-lj0d78.webp"
+   },
+   {
+    "name": "Kesar Elaichi Shake",
+    "category": "Shakes",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1athw0-6s37wy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atjk4-csx6m3.webp"
+   },
+   {
+    "name": "Cold Coffee with Ice Cream Shake",
+    "category": "Shakes",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0960-oce8k2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0n34-42hype.webp"
+   },
+   {
+    "name": "Dry Fruit Ice Cream Shake",
+    "category": "Shakes",
+    "price": 160,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b095w-68zko2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0f4m-oh49vf.webp"
+   },
+   {
+    "name": "Oreo Ice Cream Shake",
+    "category": "Shakes",
+    "price": 155,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atmw3-hxtlgy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ato67-k85ruw.webp"
+   },
+   {
+    "name": "Cold Beverage",
+    "category": "Drinks",
+    "price": 20,
+    "sizes": [
+     {
+      "label": "300 ml",
+      "price": 20
+     },
+     {
+      "label": "700 ml",
+      "price": 40
+     }
+    ]
+   },
+   {
+    "name": "Hot Coffee",
+    "category": "Drinks",
+    "price": 40
+   },
+   {
+    "name": "Special Lassi (1 glass)",
+    "category": "Drinks",
+    "price": 50
+   },
+   {
+    "name": "Tea",
+    "category": "Drinks",
+    "price": 20
+   },
+   {
+    "name": "Dry Fruit Ice Cream",
+    "category": "Ice Creams",
+    "price": 155,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arn3r-o4q2d8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arook-x7et52.webp"
+   },
+   {
+    "name": "Fruit Ice Cream (100 ml)",
+    "category": "Ice Creams",
+    "price": 70
+   },
+   {
+    "name": "Special Fruit Cream",
+    "category": "Ice Creams",
+    "price": 70,
+    "sizes": [
+     {
+      "label": "Regular",
+      "price": 70
+     },
+     {
+      "label": "1 kg",
+      "price": 650
+     }
+    ]
+   },
+   {
+    "name": "Special Milk Badam Bottle",
+    "category": "Ice Creams",
+    "price": 75,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ark84-b8sz2h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arl1x-v61cgd.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Milk Badam (1 glass)",
+    "category": "Ice Creams",
+    "price": 70,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arlpa-bvhgs9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arnnp-fk9xxx.webp"
+   },
+   {
+    "name": "Matka Kulfi with Rabri",
+    "category": "Ice Creams",
+    "price": 120
+   },
+   {
+    "name": "Lachha Rabri (1 glass)",
+    "category": "Ice Creams",
+    "price": 140
+   },
+   {
+    "name": "Premium Flavour Ice Cream",
+    "category": "Ice Creams",
+    "price": 80
+   },
+   {
+    "name": "Plain Flavour Ice Cream",
+    "category": "Ice Creams",
+    "price": 60
+   },
+   {
+    "name": "Rasmalai (2 pieces)",
+    "category": "Ice Creams",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arnph-v7egut.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arpw7-n16m18.webp"
+   },
+   {
+    "name": "Kesar Kulfi",
+    "category": "Ice Creams",
+    "price": 100
+   },
+   {
+    "name": "Milk Badam (300 ml)",
+    "category": "Ice Creams",
+    "price": 110
+   },
+   {
+    "name": "Stick Kulfi",
+    "category": "Ice Creams",
+    "price": 30,
+    "sizes": [
+     {
+      "label": "Regular",
+      "price": 30
+     },
+     {
+      "label": "Large",
+      "price": 50
+     }
+    ]
+   },
+   {
+    "name": "Cup Ice Cream",
+    "category": "Ice Creams",
+    "price": 35
+   },
+   {
+    "name": "Matka Kulfi",
+    "category": "Ice Creams",
+    "price": 100
+   },
+   {
+    "name": "Pista Kulfi",
+    "category": "Kulfi Bars",
+    "price": 30,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1armj8-er48s8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arnox-el9017.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Rajbhog Kulfi",
+    "category": "Kulfi Bars",
+    "price": 30,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arpf1-s9h76r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arqem-bjkhre.webp"
+   },
+   {
+    "name": "Mawa Elaichi Kulfi",
+    "category": "Kulfi Bars",
+    "price": 30,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arph4-zfargt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arqet-qjozwq.webp"
+   },
+   {
+    "name": "Bombay Kulfi",
+    "category": "Kulfi Bars",
+    "price": 30,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arq55-swkui2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arqys-utgilg.webp"
+   },
+   {
+    "name": "Chowpaty Kulfi",
+    "category": "Kulfi Bars",
+    "price": 30,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arrae-c83s1e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arsmm-ufqa6f.webp"
+   },
+   {
+    "name": "Mango Dolly",
+    "description": "Mango ice lolly on a stick.",
+    "category": "Dollies & Cones",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1avmqd-edid03.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1avo8x-kku0um.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Caramel Cookies Cone",
+    "description": "Ice cream cone with caramel, cookies and chocolate.",
+    "category": "Dollies & Cones",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1avsph-ty4vlr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1avv52-6o4qt2.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Malai Kulfi Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arrh2-tph1e8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arsmm-wk02zx.webp"
+   },
+   {
+    "name": "Black Currant Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arrh3-lzkjla.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arsmm-058srl.webp"
+   },
+   {
+    "name": "Butter Scotch Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arrxz-6fu3u5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1art66-cfi1on.webp"
+   },
+   {
+    "name": "Choco Almond Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 220
+   },
+   {
+    "name": "Choco Chip Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 230
+   },
+   {
+    "name": "Pineapple Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1artpy-3e5otg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arvds-aais50.webp"
+   },
+   {
+    "name": "Pista Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1artq2-p8s8nh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arup0-87lxku.webp"
+   },
+   {
+    "name": "Roasted Almond Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1artq0-0kuyqb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arvds-7uiqd3.webp"
+   },
+   {
+    "name": "Strawberry Brick",
+    "category": "Ice Cream Bricks (1 litre)",
+    "price": 220,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1aru9c-ncgg9k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arvr1-djdlrn.webp"
+   },
+   {
+    "name": "Clear Soup",
+    "category": "Soups",
+    "price": 70
+   },
+   {
+    "name": "Cream of Tomato Soup",
+    "category": "Soups",
+    "price": 70
+   },
+   {
+    "name": "Manchow Soup",
+    "category": "Soups",
+    "price": 80,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as3f4-blhyi7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as5xd-zl636d.webp"
+   },
+   {
+    "name": "Sweet Corn Soup",
+    "category": "Soups",
+    "price": 80,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as4q1-zm2rjk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as7bp-cy6gsd.webp"
+   },
+   {
+    "name": "Hot and Sour Soup",
+    "category": "Soups",
+    "price": 80,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as54d-kvz0sl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as7pq-j9f43a.webp"
+   },
+   {
+    "name": "Basant Special Soup",
+    "category": "Soups",
+    "price": 100
+   },
+   {
+    "name": "Plain Dosa",
+    "category": "South Indian",
+    "price": 60
+   },
+   {
+    "name": "Masala Dosa",
+    "category": "South Indian",
+    "price": 100
+   },
+   {
+    "name": "Onion Dosa",
+    "category": "South Indian",
+    "price": 100
+   },
+   {
+    "name": "Mix Veg Dosa",
+    "category": "South Indian",
+    "price": 100
+   },
+   {
+    "name": "Basant Special Cheese Dosa",
+    "category": "South Indian",
+    "price": 120
+   },
+   {
+    "name": "Basant Special Butter Dosa",
+    "category": "South Indian",
+    "price": 120
+   },
+   {
+    "name": "Basant Special Dosa",
+    "category": "South Indian",
+    "price": 120
+   },
+   {
+    "name": "Rava Masala Dosa",
+    "category": "South Indian",
+    "price": 100
+   },
+   {
+    "name": "Cheese Rava Dosa",
+    "category": "South Indian",
+    "price": 115
+   },
+   {
+    "name": "Basant Special Mix Veg Uttappam",
+    "category": "South Indian",
+    "price": 120
+   },
+   {
+    "name": "Basant Special Cheese Uttappam",
+    "category": "South Indian",
+    "price": 140
+   },
+   {
+    "name": "Onion Uttappam",
+    "category": "South Indian",
+    "price": 120
+   },
+   {
+    "name": "Crispy Veg Pepper Salt",
+    "category": "Chinese",
+    "price": 200
+   },
+   {
+    "name": "Paneer Singapore",
+    "category": "Chinese",
+    "price": 220
+   },
+   {
+    "name": "Mushroom Chilli",
+    "category": "Chinese",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arzuh-6ikwns.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as2z6-nsraww.webp"
+   },
+   {
+    "name": "Chilli Bowl",
+    "category": "Chinese",
+    "price": 160,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as7d0-ucdzvb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as8j6-afab57.webp"
+   },
+   {
+    "name": "Veg Bullets",
+    "category": "Chinese",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as925-97s9og.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asa3a-3v2la4.webp"
+   },
+   {
+    "name": "Veg Manchurian",
+    "category": "Chinese",
+    "price": 110
+   },
+   {
+    "name": "Veg Manchurian Gravy",
+    "category": "Chinese",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ascnj-gezb83.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asgb7-of2gn3.webp"
+   },
+   {
+    "name": "Cheese Chilli",
+    "description": "A dish, made from batter-coated paneer deep fried in oil and tossed in a mixture of sauteed capsicum, red chillies and onions.",
+    "category": "Chinese",
+    "price": 190,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ashuh-zmp9mv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asjp6-m5ua6u.webp"
+   },
+   {
+    "name": "Veg Cocktail Kabab (10 pieces)",
+    "category": "Chinese",
+    "price": 180
+   },
+   {
+    "name": "Hara Bhara Kabab (10 pieces)",
+    "category": "Chinese",
+    "price": 200
+   },
+   {
+    "name": "Veg Fried Rice",
+    "category": "Fried Rice",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ascx0-8pz56a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ash1p-7c3nlr.webp"
+   },
+   {
+    "name": "Veg Triple Fried Rice",
+    "category": "Fried Rice",
+    "price": 180
+   },
+   {
+    "name": "Singapore Fried Rice",
+    "category": "Fried Rice",
+    "price": 180
+   },
+   {
+    "name": "Veg Noodles",
+    "description": "A deliciously aromatic and flavorful dish made from perfectly cooked noodles and stir-fried vegetables.",
+    "category": "Noodles",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asfug-xhnrub.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asifr-zmcwmq.webp"
+   },
+   {
+    "name": "Cheese Noodles",
+    "category": "Noodles",
+    "price": 120
+   },
+   {
+    "name": "Basant Special Noodles",
+    "category": "Noodles",
+    "price": 120
+   },
+   {
+    "name": "Veg Noodles Gravy",
+    "category": "Noodles",
+    "price": 110
+   },
+   {
+    "name": "Chilli Garlic Noodles",
+    "category": "Noodles",
+    "price": 110,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asljv-iayhlm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1aso06-pvsbo4.webp"
+   },
+   {
+    "name": "Hakka Noodles",
+    "category": "Noodles",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asn5u-2txrcf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asppt-cmi3zg.webp"
+   },
+   {
+    "name": "Veg Chop Suey",
+    "category": "Noodles",
+    "price": 110
+   },
+   {
+    "name": "White Sauce Pasta",
+    "category": "Pasta",
+    "price": 120
+   },
+   {
+    "name": "Red Sauce Pasta",
+    "category": "Pasta",
+    "price": 120
+   },
+   {
+    "name": "Veg Burger",
+    "category": "Burgers",
+    "price": 50
+   },
+   {
+    "name": "Noodles Burger",
+    "category": "Burgers",
+    "price": 60
+   },
+   {
+    "name": "Aloo Tikki Burger",
+    "category": "Burgers",
+    "price": 60,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asoz8-teftdi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asql9-688elw.webp"
+   },
+   {
+    "name": "Cheese Burger",
+    "category": "Burgers",
+    "price": 80,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1aspso-ncqeg3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asqzn-tc1h90.webp"
+   },
+   {
+    "name": "Basant Maha Burger",
+    "category": "Burgers",
+    "price": 100
+   },
+   {
+    "name": "Veg Sandwich",
+    "category": "Sandwiches",
+    "price": 155
+   },
+   {
+    "name": "Veg Grilled Sandwich",
+    "description": "A delightfully tasty combo of grilled sandwich with an overload of cheese and vegetable stuffing .",
+    "category": "Sandwiches",
+    "price": 180
+   },
+   {
+    "name": "Veg Cutlet (4 pieces)",
+    "category": "Snacks",
+    "price": 180
+   },
+   {
+    "name": "Cheese Finger (10 pieces)",
+    "category": "Snacks",
+    "price": 240,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asyew-j7bocn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at0fi-dyke20.webp"
+   },
+   {
+    "name": "Cheese Stick on Fried (10 pieces)",
+    "category": "Snacks",
+    "price": 220
+   },
+   {
+    "name": "French Fries",
+    "description": "Thinly sliced potatoes are deep-fried till there crisp on all sides and then sprinkled with salt and pepper.",
+    "category": "Snacks",
+    "price": 100,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asv4k-3csfzu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asxu1-3r3zkg.webp"
+   },
+   {
+    "name": "Veg Spring Roll",
+    "category": "Snacks",
+    "price": 140,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1aswfl-207txy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asz6z-23wa7s.webp"
+   },
+   {
+    "name": "Gol Gappe (6 pieces)",
+    "category": "Snacks",
+    "price": 60,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0966-inb4ms.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0jb5-xec6qe.webp"
+   },
+   {
+    "name": "Samosa Plate (2 pieces)",
+    "category": "Snacks",
+    "price": 40,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at10x-qdqk6c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at3db-iaxchl.webp"
+   },
+   {
+    "name": "Tikki Plate",
+    "category": "Snacks",
+    "price": 60,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at1pe-lzl24u.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at3dm-nzm4d8.webp"
+   },
+   {
+    "name": "Chaat Plate",
+    "category": "Snacks",
+    "price": 60,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at3f5-oml0jq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at50r-mt4z87.webp"
+   },
+   {
+    "name": "Samosa Plate with Channe",
+    "category": "Snacks",
+    "price": 35,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at3f6-erw24b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at500-pjan3d.webp"
+   },
+   {
+    "name": "Veg Kathi Roll",
+    "category": "Rolls",
+    "price": 180
+   },
+   {
+    "name": "Lucknowi Kathi Roll",
+    "category": "Rolls",
+    "price": 180
+   },
+   {
+    "name": "Cheese Kathi Roll",
+    "category": "Rolls",
+    "price": 200
+   },
+   {
+    "name": "Cheese Corn Roll",
+    "category": "Rolls",
+    "price": 160,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ate4m-n6kg2t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atfei-2kj49a.webp"
+   },
+   {
+    "name": "Basant Special Kathi Roll",
+    "category": "Rolls",
+    "price": 220
+   },
+   {
+    "name": "Sundae Cup (Big)",
+    "category": "Desserts",
+    "price": 220
+   },
+   {
+    "name": "Tutti Frutti Sundae",
+    "category": "Desserts",
+    "price": 160,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0962-glw0w4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0ho1-0rqfw9.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 160
+     },
+     {
+      "label": "Big",
+      "price": 220
+     }
+    ]
+   },
+   {
+    "name": "Fruit Basket",
+    "category": "Desserts",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0968-dtgl3o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0l67-hiimdf.webp"
+   }
+  ]
+ }
+}

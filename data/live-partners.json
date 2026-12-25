@@ -30,6 +30,11 @@
   "line": "Coffee, Cakes and Conversations"
  },
  {
+  "slug": "fifth-sip",
+  "name": "Fifth Sip Coffee Co. & Roasters",
+  "line": "Rooftop café · Paragon Waterfront, Ludhiana"
+ },
+ {
   "slug": "ahaara",
   "name": "Ahaara",
   "line": "Baking for Body, Mind and Soul"
@@ -73,6 +78,11 @@
   "slug": "avancos",
   "name": "avancos",
   "line": "Espresso Based Beverages · Espresso Based Hot Beverages · Espresso Based Beverages · Espresso Based Cold Beverages · Manual Brews"
+ },
+ {
+  "slug": "basant-ludhiana",
+  "name": "Basant Ice Cream & Restaurant",
+  "line": "The Real Taste, since 1952"
  },
  {
   "slug": "burgin",
