@@ -1,0 +1,1006 @@
+{
+ "slug": "bloom-cafe",
+ "updated_at": "2026-12-28T13:03:47.535+00:00",
+ "data": {
+  "name": "Bloom Cafe & Cakery",
+  "tagline": "Egg-free, gelatin-free vegetarian patisserie and cafe",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/brand/my79oggr-5ci4yo.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/bloomcafes"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Winter Specials",
+    "match": "Winter Specials"
+   },
+   {
+    "type": "category",
+    "label": "Petit Gâteaux",
+    "match": "Petit Gâteaux"
+   },
+   {
+    "type": "category",
+    "label": "Tubs & Pudding",
+    "match": "Tubs & Pudding"
+   },
+   {
+    "type": "category",
+    "label": "Gelato by Bloom",
+    "match": "Gelato by Bloom"
+   },
+   {
+    "type": "category",
+    "label": "Cup Cakes",
+    "match": "Cup Cakes"
+   },
+   {
+    "type": "category",
+    "label": "Viennoiserie",
+    "match": "Viennoiserie"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches",
+    "match": "Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Cookies & More",
+    "match": "Cookies & More"
+   },
+   {
+    "type": "category",
+    "label": "Winter Drinks",
+    "match": "Winter Drinks"
+   },
+   {
+    "type": "category",
+    "label": "The Ube Edit",
+    "match": "The Ube Edit"
+   },
+   {
+    "type": "category",
+    "label": "Hot Coffee",
+    "match": "Hot Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Iced Coffee",
+    "match": "Iced Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Speciality Latte",
+    "match": "Speciality Latte"
+   },
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "Matcha"
+   },
+   {
+    "type": "category",
+    "label": "Hot Chocolate",
+    "match": "Hot Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Teas",
+    "match": "Teas"
+   },
+   {
+    "type": "category",
+    "label": "Shakes & Smoothies",
+    "match": "Shakes & Smoothies"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails & Refreshers",
+    "match": "Mocktails & Refreshers"
+   },
+   {
+    "type": "category",
+    "label": "Coffee Add-ons",
+    "match": "Coffee Add-ons"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Plum Cake",
+    "description": "Bloom's Christmas plum cake.",
+    "category": "Winter Specials",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a50ny-tg69ku.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a56qd-lr9pyi.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pecan Pie",
+    "description": "A crisp tart shell filled with a buttery pecan filling, served with crème Chantilly. Contains nuts.",
+    "category": "Winter Specials",
+    "price": 470,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79olu4-b75if5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79ot92-ad0rky.webp"
+   },
+   {
+    "name": "Pistachio Basque Cheesecake",
+    "description": "Rich Basque-style cheesecake with a caramelised top, infused with pure pistachio paste. Contains nuts.",
+    "category": "Winter Specials",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79oll3-nbksxx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79orrb-8yvq3h.webp"
+   },
+   {
+    "name": "Strawberry Tart",
+    "description": "A crisp tart shell filled with smooth caramelised white chocolate, topped with fresh strawberries.",
+    "category": "Winter Specials",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79olc8-vzrzip.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79os05-bxrqqu.webp"
+   },
+   {
+    "name": "Strawberry Tres Leches",
+    "description": "Soft sponge soaked in three kinds of milk, layered with strawberry compote and fresh strawberries.",
+    "category": "Winter Specials",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79olbm-8wl17h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79ot1h-t1adt7.webp"
+   },
+   {
+    "name": "Pistachio Royale Tart",
+    "description": "Sicilian pistachio praline, toasted pistachio, pistachio cream, white chocolate Chantilly, vanilla cake and sablé tart.",
+    "category": "Petit Gâteaux",
+    "price": 625
+   },
+   {
+    "name": "Cacao Chocolate Mousse",
+    "description": "Madagascar nama ganache, cocoa nib praline, gooey chocolate cake, cocoa nib crunch and 55% dark chocolate mousse. Sugar-free.",
+    "category": "Petit Gâteaux",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79ovqw-5i6jg7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79p040-yhmw59.webp"
+   },
+   {
+    "name": "Biscoff Cheesecake",
+    "description": "Baked Biscoff cheesecake, Biscoff crumble and Biscoff Chantilly.",
+    "category": "Petit Gâteaux",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79ovqu-21hzcf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79p0rl-bodcjd.webp"
+   },
+   {
+    "name": "Bloom's Carrot Cake",
+    "description": "Carrot walnut cake, vanilla streusel and cream cheese Chantilly.",
+    "category": "Petit Gâteaux",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79ow08-m2evqb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79p3ib-fazc07.webp"
+   },
+   {
+    "name": "Black Forestta",
+    "description": "Cherry confit, mascarpone Chantilly, rich chocolate cake and 55% dark chocolate mousse.",
+    "category": "Petit Gâteaux",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79owpn-wjuaz2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79p3ql-y39boo.webp"
+   },
+   {
+    "name": "Swiss Milk Chocolate & Hazelnut Rocher",
+    "description": "Hazelnut praline, chopped roasted hazelnut, chocolate mousse and milk chocolate.",
+    "category": "Petit Gâteaux",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79p4kz-ip0alz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pax8-utq4j2.webp"
+   },
+   {
+    "name": "Blueberry Mascarpone Cheesecake",
+    "description": "Blueberry compote, white Callebaut chocolate and Elle & Vire mascarpone on a baked biscuit base.",
+    "category": "Petit Gâteaux",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79p4et-e35hjx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pb36-eu31wm.webp"
+   },
+   {
+    "name": "Dark Chocolate Orange Almond Cake",
+    "description": "Almond sponge, dehydrated orange, vegan cream cheese and Callebaut dark chocolate ganache.",
+    "category": "Petit Gâteaux",
+    "price": 465,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79p6cm-aqx88y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pd16-mqz2wu.webp"
+   },
+   {
+    "name": "Belgian Chocolate Hazelnut Cake",
+    "description": "Callebaut dark chocolate, roasted hazelnut and baked cream cheese base.",
+    "category": "Petit Gâteaux",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79p8wa-ieywbi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pf7z-5pfqfp.webp"
+   },
+   {
+    "name": "Blueberry Lemon Cake",
+    "description": "Fresh blueberry, lemon curd, blueberry compote and vanilla cake.",
+    "category": "Petit Gâteaux",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pgqc-h3mgje.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pudy-fj3ivv.webp"
+   },
+   {
+    "name": "Belgian Chocolate Brownie",
+    "description": "70% Callebaut dark chocolate, cocoa fudge and Nutella swirl.",
+    "category": "Petit Gâteaux",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79phqa-j58fjb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pwz8-poddw0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chocolate Chunks Gooey Cookies",
+    "description": "Callebaut dark and milk chocolate chunks, soft-baked dough and caramelised brown sugar.",
+    "category": "Petit Gâteaux",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pi1m-m0bi8i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79pvlw-f3krua.webp"
+   },
+   {
+    "name": "Classic Banana Walnut Cake",
+    "description": "Banana sponge, toasted walnut and cashew crumble.",
+    "category": "Petit Gâteaux",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79plgb-ise5ln.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79q0ti-n97o4r.webp"
+   },
+   {
+    "name": "Nonna's Classic Tiramisu Tub",
+    "description": "Mascarpone cream, espresso-soaked cake and cocoa powder. Contains alcohol.",
+    "category": "Tubs & Pudding",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79q4pr-3yi4ws.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79qmst-muzg1w.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Banoffee Custard Pudding",
+    "description": "Fresh banana, dulce, Elle & Vire mascarpone cream, vanilla custard and Callebaut chocolate.",
+    "category": "Tubs & Pudding",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79q4db-gu1ltd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79qh5i-gw9tfw.webp"
+   },
+   {
+    "name": "Almond Mocha Tres Leches",
+    "description": "Almond milk tres leches, milk chocolate and coffee ganache, and caramelised toasted almonds.",
+    "category": "Tubs & Pudding",
+    "price": 415
+   },
+   {
+    "name": "Mango Tres Leches",
+    "description": "Tres leches sponge, mango compote, Elle & Vire mascarpone cream and fresh mangoes.",
+    "category": "Tubs & Pudding",
+    "price": 415
+   },
+   {
+    "name": "Black Forest Cabana Gelato",
+    "description": "A classic Black Forest, reimagined as a layered gelato dessert.",
+    "category": "Gelato by Bloom",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a50om-zhy9k4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a53ne-0seai4.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "London's Chocolate & Salted Caramel Cake Gelato",
+    "description": "Rich chocolate meets buttery salted caramel.",
+    "category": "Gelato by Bloom",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a50oc-fwxa50.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a55br-isp6zt.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chocolate Brownie & Hazelnut Gelato Tub",
+    "description": "54% Callebaut chocolate gelato swirled with homemade brownie, roasted chopped hazelnuts and gianduja fudge sauce.",
+    "category": "Gelato by Bloom",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79q5fp-uwevr3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79qm7c-jikwnp.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Lotus Biscoff & Coffee Brownie Gelato Tub",
+    "description": "Creamy Biscoff gelato swirled with espresso-soaked fudge brownie and a rich Biscoff coffee sauce.",
+    "category": "Gelato by Bloom",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79q85f-soraos.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79qvn5-hlwi9t.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Saffron & Pistachio Gelato Tub",
+    "description": "Honey ricotta gelato infused with saffron and cardamom, layered with pistachios.",
+    "category": "Gelato by Bloom",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79qx9b-gld8s1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rg03-n7s39d.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Roasted Almond Mocha Gelato Tub",
+    "description": "Belgian chocolate and espresso gelato swirled with oven-roasted almonds. Vegan and sugar-free.",
+    "category": "Gelato by Bloom",
+    "price": 745,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79qxml-lyt73k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rgvh-fabv92.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mixed Berry Sorbet Tub",
+    "description": "Fresh strawberries, raspberries, blueberries and red currants.",
+    "category": "Gelato by Bloom",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79qxwt-61d2mw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rezv-66pq41.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Blueberry Baked Cheesecake Gelato Tub",
+    "description": "Blueberry cream cheese gelato swirled with blueberry and lemon curd ripple, smashed baked cheesecake and digestive biscuits.",
+    "category": "Gelato by Bloom",
+    "price": 625,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rbik-swlawn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rmjw-n9dzhl.webp"
+   },
+   {
+    "name": "Brown Butter Croissant Gelato Tub",
+    "description": "Brown butter gelato topped with smashed croissant flakes and salted butter feuilletine.",
+    "category": "Gelato by Bloom",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rpp8-dno8tz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79s4xz-oe0k74.webp"
+   },
+   {
+    "name": "Cookie Dough & Custard Gelato Tub",
+    "description": "Vanilla custard gelato swirled with chocolate fudge sauce, chocolate chunks, homemade banana bread and cookie dough.",
+    "category": "Gelato by Bloom",
+    "price": 645,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rqu4-7mobow.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79s8ih-hp1pef.webp"
+   },
+   {
+    "name": "Mango Cup Cake",
+    "category": "Cup Cakes",
+    "price": 195
+   },
+   {
+    "name": "Blueberry Cup Cake",
+    "category": "Cup Cakes",
+    "price": 195
+   },
+   {
+    "name": "Banana Cup Cake",
+    "category": "Cup Cakes",
+    "price": 195
+   },
+   {
+    "name": "Chocolate Cup Cake",
+    "category": "Cup Cakes",
+    "price": 225
+   },
+   {
+    "name": "Spice Carrot Cup Cake",
+    "category": "Cup Cakes",
+    "price": 225
+   },
+   {
+    "name": "Signature French Butter Croissant",
+    "description": "Classic French butter croissant with crisp, flaky layers.",
+    "category": "Viennoiserie",
+    "price": 255,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rrnn-jh7qin.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79se2a-xbslgj.webp"
+   },
+   {
+    "name": "Belgian Chocolate Rocher Croissant",
+    "description": "Chocolate hazelnut croissant filled with rich Belgian chocolate and gianduja.",
+    "category": "Viennoiserie",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79rs80-djoo01.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79sgk6-jalatp.webp"
+   },
+   {
+    "name": "Almond Frangipane",
+    "description": "Croissant filled with rich almond frangipane and buttery layers.",
+    "category": "Viennoiserie",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79skj0-477vi0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79t55m-64upl7.webp"
+   },
+   {
+    "name": "Pistachio Bronte Croissant",
+    "category": "Viennoiserie",
+    "price": 415
+   },
+   {
+    "name": "Cream Puff Cannoncini",
+    "description": "Delicate pastry shells filled with rich mascarpone cream.",
+    "category": "Viennoiserie",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79smed-83i8vk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79t1tz-jab8tw.webp"
+   },
+   {
+    "name": "Mushroom & Arugula Bagel",
+    "description": "Multigrain bagel filled with sautéed mushrooms, cashew paste and arugula.",
+    "category": "Sandwiches",
+    "price": 415,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79smf8-cc7vyp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79tae4-syx5pa.webp"
+   },
+   {
+    "name": "Bloom's Smashed Avocado Toast",
+    "description": "Multigrain toast topped with guacamole, vegan cheese, microgreens and chilli oil.",
+    "category": "Sandwiches",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79snup-opj4m7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79tca1-fo9rko.webp"
+   },
+   {
+    "name": "Indian Grandma's Paneer Sandwich",
+    "description": "A warm panini filled with sautéed paneer, zesty tomato and garlic, with spicy green chilli sauce.",
+    "category": "Sandwiches",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79tebx-tpyrna.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79tvxn-ebegtl.webp"
+   },
+   {
+    "name": "Korean Garlic & Cream Cheese Bun",
+    "description": "A fluffy brioche bun with gooey mozzarella, rich cream cheese and aromatic garlic paste.",
+    "category": "Sandwiches",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79tg3x-17iiio.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79tuxp-hoc8g9.webp"
+   },
+   {
+    "name": "Mediterranean Grilled Veggie Sandwich",
+    "description": "Pesto focaccia stuffed with grilled vegetables and melted mozzarella.",
+    "category": "Sandwiches",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79tq2w-z4hfjg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79u9l7-zu67l6.webp"
+   },
+   {
+    "name": "Truffle Mushroom & Mascarpone",
+    "description": "Golden toasted bread layered with sautéed mushrooms, creamy mascarpone, mozzarella and truffle.",
+    "category": "Sandwiches",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79tr0o-i7sy4h.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79udx7-6fjrfi.webp"
+   },
+   {
+    "name": "Tomato Mozzarella Grilled Cheese",
+    "description": "Golden toasted bread filled with mozzarella, basil pesto and tangy sun-dried tomatoes.",
+    "category": "Sandwiches",
+    "price": 345,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79ua82-dtpg59.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79un58-qqxa7t.webp"
+   },
+   {
+    "name": "Chilli Cheese Garlic Toastie",
+    "description": "Crispy bread topped with mozzarella, cheddar and processed cheese, with green chilli and red jalapeño.",
+    "category": "Sandwiches",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79ubmx-5oiekq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79unvy-xx0fv0.webp"
+   },
+   {
+    "name": "Almond Shortbread Cookies",
+    "description": "Crisp wheat flour shortbread cookies with crunchy almonds.",
+    "category": "Cookies & More",
+    "price": 275,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79upcj-1chplp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79uy9r-2lmlns.webp"
+   },
+   {
+    "name": "Pistachio Shortbread Cookies",
+    "description": "Buttery wheat flour cookies with crunchy chopped pistachios.",
+    "category": "Cookies & More",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79utab-qnpk4i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79v4o7-z6n3yj.webp"
+   },
+   {
+    "name": "Cinnamon Palmiers Cookies",
+    "description": "Buttery layers with sugar and warm cinnamon spice.",
+    "category": "Cookies & More",
+    "price": 225,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79v09g-rambfo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79vcf6-cm2u9d.webp"
+   },
+   {
+    "name": "Classic Sable Viennois",
+    "description": "Wheat flour French shortbread with icing sugar and a hint of salt.",
+    "category": "Cookies & More",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79v0er-oaebwq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79vd2a-0hfrfx.webp"
+   },
+   {
+    "name": "Whole Wheat Jaggery Sticks",
+    "description": "Traditional wheat flour cookie with desi ghee, jaggery and cardamom.",
+    "category": "Cookies & More",
+    "price": 195,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79vbqw-3k5wwg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79vmrv-bwaghr.webp"
+   },
+   {
+    "name": "Parmesan Chilli Straws",
+    "description": "Crispy wheat flour straws with Parmesan and fiery peri peri spice.",
+    "category": "Cookies & More",
+    "price": 175,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79visz-5nlcg5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79w0av-74ejjh.webp"
+   },
+   {
+    "name": "Herb Crostini",
+    "description": "Crispy crostini with chilli flakes, rosemary and oregano.",
+    "category": "Cookies & More",
+    "price": 150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79vj83-vjipad.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79vwn8-t8qf8m.webp"
+   },
+   {
+    "name": "Sourdough Bread",
+    "description": "High-quality, unbleached and unbromated. Slightly salty, perfect for everyday.",
+    "category": "Cookies & More",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79vpt5-ktawzy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79wgbp-o6arbg.webp"
+   },
+   {
+    "name": "Gingerbread Hot Chocolate",
+    "description": "Signature Belgian hot chocolate infused with a warm, aromatic gingerbread spice blend.",
+    "category": "Winter Drinks",
+    "price": 555,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79w1hd-3a5b19.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79wj5j-bxz91h.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tiramisu Hot Chocolate",
+    "description": "Belgian hot chocolate infused with espresso, topped with mascarpone cream and a savoiardi biscuit.",
+    "category": "Winter Drinks",
+    "price": 555,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79w8ov-58sbbh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79wo7b-pixl7n.webp"
+   },
+   {
+    "name": "Pistachio White Hot Chocolate",
+    "description": "Creamy white hot chocolate in a cup smeared with pure pistachio paste, finished with roasted pistachios.",
+    "category": "Winter Drinks",
+    "price": 620,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79wdy7-w2kqsi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79wt6f-6actww.webp"
+   },
+   {
+    "name": "Mulled Orange Americano",
+    "description": "A classic Americano infused with fragrant mulled orange syrup and a fresh orange slice.",
+    "category": "Winter Drinks",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79wv81-eqjmi3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79xaqt-uvv89b.webp"
+   },
+   {
+    "name": "Spiced Cappuccino",
+    "description": "A classic cappuccino infused with a warming blend of spices and a hint of Biscoff.",
+    "category": "Winter Drinks",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79wv0c-dgjf7n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79xbtd-8yjb1t.webp"
+   },
+   {
+    "name": "Toasted Milk & Brown Sugar Latte",
+    "description": "A smooth latte with toasted milk and rich brown sugar syrup.",
+    "category": "Winter Drinks",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79wvzk-b1zcek.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79xcur-6ylr8y.webp"
+   },
+   {
+    "name": "Ube Dream Latte",
+    "description": "Iced latte topped with sweet ube cream.",
+    "category": "The Ube Edit",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a50o7-qt91sr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a527z-el49gq.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Ube Moss Latte",
+    "description": "Milk, matcha foam and silky ube emulsion.",
+    "category": "The Ube Edit",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a50oe-nrbaye.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a52rz-hw9pog.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Coco Vanilla Ube",
+    "description": "Coconut water with vanilla and ube.",
+    "category": "The Ube Edit",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a50or-65czfn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a5j3b-5sacgr.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Hot Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79x5dm-uke40k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79xljw-05yr31.webp"
+   },
+   {
+    "name": "Latte",
+    "category": "Hot Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79xon3-5f5b8j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79y2fj-za5wkb.webp"
+   },
+   {
+    "name": "Flat White",
+    "category": "Hot Coffee",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79xoyh-3al3uu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79y6fh-7ymgo3.webp"
+   },
+   {
+    "name": "Spanish Latte",
+    "description": "Creamy latte sweetened with condensed milk.",
+    "category": "Hot Coffee",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79xoq2-ag1duw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my79y5p4-2oickp.webp"
+   },
+   {
+    "name": "Mocha",
+    "description": "Espresso with Callebaut chocolate and steamed milk.",
+    "category": "Hot Coffee",
+    "price": 365,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a6ycn-wupc3v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a6ycn-u2rybk.webp"
+   },
+   {
+    "name": "Americano",
+    "category": "Hot Coffee",
+    "price": 265,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a6ycj-1cprv7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a6ycj-667wf2.webp"
+   },
+   {
+    "name": "Affogato",
+    "category": "Hot Coffee",
+    "price": 345
+   },
+   {
+    "name": "Tiramisu Latte",
+    "description": "Contains alcohol.",
+    "category": "Hot Coffee",
+    "price": 385
+   },
+   {
+    "name": "Espresso Single",
+    "category": "Hot Coffee",
+    "price": 205
+   },
+   {
+    "name": "Espresso Double",
+    "category": "Hot Coffee",
+    "price": 245
+   },
+   {
+    "name": "Iced Latte",
+    "description": "Espresso, chilled milk and ice.",
+    "category": "Iced Coffee",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a6y36-cjq1pw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a6y36-28hlj8.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Mocha",
+    "description": "A smooth blend of velvety chocolate and strong coffee.",
+    "category": "Iced Coffee",
+    "price": 385,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a6y4i-lkc6a9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a6y4i-xi9qtt.webp"
+   },
+   {
+    "name": "Vietnamese Coffee",
+    "category": "Iced Coffee",
+    "price": 395
+   },
+   {
+    "name": "Iced Americano",
+    "description": "Espresso and chilled water.",
+    "category": "Iced Coffee",
+    "price": 285,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a71lf-s6o4pz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a71lf-12f9jg.webp"
+   },
+   {
+    "name": "Classic Cold Coffee",
+    "description": "Blended with milk and ice.",
+    "category": "Iced Coffee",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7ljr-i076q4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7ljr-iej5v4.webp"
+   },
+   {
+    "name": "Hazelnut Cold Coffee",
+    "category": "Iced Coffee",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7e9q-75pr05.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7e9q-07coog.webp"
+   },
+   {
+    "name": "Toffee Nut Cold Coffee",
+    "category": "Iced Coffee",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7le5-84010v.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7le5-a721h7.webp"
+   },
+   {
+    "name": "Iced Spanish Latte",
+    "category": "Speciality Latte",
+    "price": 385,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a76bb-nt01pb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a76bb-ogfss6.webp"
+   },
+   {
+    "name": "Freddo Cappuccino",
+    "category": "Speciality Latte",
+    "price": 345
+   },
+   {
+    "name": "Freddo Espresso",
+    "category": "Speciality Latte",
+    "price": 295
+   },
+   {
+    "name": "The House Topi",
+    "description": "Coffee, steamed milk, vanilla syrup and foam.",
+    "category": "Speciality Latte",
+    "price": 365
+   },
+   {
+    "name": "Dirty Chai & Parle-G",
+    "description": "Coffee, masala chai, steamed milk and foam with a Parle-G biscuit.",
+    "category": "Speciality Latte",
+    "price": 385
+   },
+   {
+    "name": "Brown Butter Croissant Latte",
+    "description": "Coffee, tres leches milk and brown butter syrup.",
+    "category": "Speciality Latte",
+    "price": 385
+   },
+   {
+    "name": "Tiramisu Cold Foam Latte",
+    "description": "Coffee with homemade tiramisu liqueur, foam and a ladyfinger biscuit. Contains alcohol.",
+    "category": "Speciality Latte",
+    "price": 395
+   },
+   {
+    "name": "Date & Jaggery Oat Milk Latte",
+    "description": "Coffee, oat milk, date syrup and jaggery.",
+    "category": "Speciality Latte",
+    "price": 385
+   },
+   {
+    "name": "Classic Matcha Latte Iced",
+    "description": "Matcha with chilled oat milk.",
+    "category": "Matcha",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7hzn-gtyb4a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7hzn-u4gyhv.webp"
+   },
+   {
+    "name": "Classic Matcha Latte Hot",
+    "description": "Matcha with steamed milk.",
+    "category": "Matcha",
+    "price": 375,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7g4u-ck5mrs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7g4u-0epfdf.webp"
+   },
+   {
+    "name": "Detox Matcha",
+    "description": "Matcha with coconut water and soaked basil seeds.",
+    "category": "Matcha",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a50nu-jr1wfb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a530m-ijivrp.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Coconut Cloud Matcha",
+    "description": "Coconut matcha foam over coconut water.",
+    "category": "Matcha",
+    "price": 425
+   },
+   {
+    "name": "Alphonso Mango Matcha",
+    "description": "Oat milk, Alphonso mango and coconut matcha foam.",
+    "category": "Matcha",
+    "price": 425
+   },
+   {
+    "name": "Cherry Matcha Blush",
+    "description": "Oat milk, cherry and matcha foam.",
+    "category": "Matcha",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7mrl-tj0hwj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7mrl-g5pb4k.webp"
+   },
+   {
+    "name": "Blueberry Matcha Indigo",
+    "description": "Oat milk, blueberry and coconut matcha foam.",
+    "category": "Matcha",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7p7u-6gcnip.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7p7u-l5wl03.webp"
+   },
+   {
+    "name": "Belgian Hot Chocolate",
+    "description": "Made with premium Callebaut chocolate.",
+    "category": "Hot Chocolate",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7ujf-p74vy2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7ujf-vtnuor.webp"
+   },
+   {
+    "name": "Cinnamon Spiced Hot Chocolate",
+    "description": "Smooth hot chocolate delicately spiced with cinnamon.",
+    "category": "Hot Chocolate",
+    "price": 399,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7zd4-7o0su9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7zd4-qp8bxr.webp"
+   },
+   {
+    "name": "English Breakfast Tea",
+    "category": "Teas",
+    "price": 265
+   },
+   {
+    "name": "Pure Assam Tea",
+    "category": "Teas",
+    "price": 265
+   },
+   {
+    "name": "Masala Chai",
+    "description": "Premix or black.",
+    "category": "Teas",
+    "price": 265
+   },
+   {
+    "name": "Butterfly Blue Pea Green Tea",
+    "category": "Teas",
+    "price": 265
+   },
+   {
+    "name": "Hibiscus Tea",
+    "category": "Teas",
+    "price": 265
+   },
+   {
+    "name": "Lemon, Ginger & Honey Tea",
+    "category": "Teas",
+    "price": 265
+   },
+   {
+    "name": "Teas of the Day",
+    "category": "Teas",
+    "price": 265
+   },
+   {
+    "name": "Mango Lassi",
+    "category": "Shakes & Smoothies",
+    "price": 465
+   },
+   {
+    "name": "Mango Kaffir Smoothie",
+    "category": "Shakes & Smoothies",
+    "price": 465
+   },
+   {
+    "name": "The Berry Blend",
+    "category": "Shakes & Smoothies",
+    "price": 465,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a80zb-9ik5f8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a80zb-mcb9sp.webp"
+   },
+   {
+    "name": "The Silk Blend",
+    "category": "Shakes & Smoothies",
+    "price": 465
+   },
+   {
+    "name": "Nutella Shake",
+    "category": "Shakes & Smoothies",
+    "price": 465,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7uta-3fhodv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7uta-z092xe.webp"
+   },
+   {
+    "name": "Belgian Chocolate Shake",
+    "category": "Shakes & Smoothies",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7x43-me2lwo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a7x43-10ma1s.webp"
+   },
+   {
+    "name": "Brown Butter Caramel & Banana Shake",
+    "category": "Shakes & Smoothies",
+    "price": 465
+   },
+   {
+    "name": "Watermelon Juice",
+    "category": "Mocktails & Refreshers",
+    "price": 345
+   },
+   {
+    "name": "Pineapple Juice",
+    "category": "Mocktails & Refreshers",
+    "price": 345
+   },
+   {
+    "name": "Orange Juice",
+    "category": "Mocktails & Refreshers",
+    "price": 345
+   },
+   {
+    "name": "Jamun Masala Lemonade",
+    "category": "Mocktails & Refreshers",
+    "price": 325
+   },
+   {
+    "name": "Thai Orange",
+    "category": "Mocktails & Refreshers",
+    "price": 315,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a88jh-tpmmqq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/bloom-cafe/image/my7a88jh-mkhvve.webp"
+   },
+   {
+    "name": "Pink Salt Lemonade",
+    "description": "Jaggery option available.",
+    "category": "Mocktails & Refreshers",
+    "price": 265
+   },
+   {
+    "name": "Veen Bottled Water",
+    "category": "Mocktails & Refreshers",
+    "price": 190
+   },
+   {
+    "name": "Almond, Lactose-free, Oat or Coconut Milk",
+    "category": "Coffee Add-ons",
+    "price": 75
+   },
+   {
+    "name": "Coffee Shot (25 ml) or Matcha (2 g)",
+    "category": "Coffee Add-ons",
+    "price": 95
+   },
+   {
+    "name": "Vanilla, Hazelnut or Caramel Flavour",
+    "category": "Coffee Add-ons",
+    "price": 65
+   },
+   {
+    "name": "Date Syrup",
+    "category": "Coffee Add-ons",
+    "price": 65
+   }
+  ]
+ }
+}

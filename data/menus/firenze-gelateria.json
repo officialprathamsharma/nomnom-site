@@ -1,0 +1,782 @@
+{
+ "slug": "firenze-gelateria",
+ "updated_at": "2026-12-28T13:00:43.366+00:00",
+ "data": {
+  "name": "Firenze Gelateria & Caffè",
+  "tagline": "Fresh, authentic artisanal gelato from the lanes of Florence",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/brand/my79oghe-rnvl0s.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/firenze.gelateria"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Classico Gelato",
+    "match": "Classico Gelato"
+   },
+   {
+    "type": "category",
+    "label": "Premio Gelato",
+    "match": "Premio Gelato"
+   },
+   {
+    "type": "category",
+    "label": "Sorbet",
+    "match": "Sorbet"
+   },
+   {
+    "type": "category",
+    "label": "Affogato",
+    "match": "Affogato"
+   },
+   {
+    "type": "category",
+    "label": "Cioccogato",
+    "match": "Cioccogato"
+   },
+   {
+    "type": "category",
+    "label": "Delizie",
+    "match": "Delizie"
+   },
+   {
+    "type": "category",
+    "label": "Add-ons",
+    "match": "Add-ons"
+   },
+   {
+    "type": "category",
+    "label": "Hot Cioccolato",
+    "match": "Hot Cioccolato"
+   },
+   {
+    "type": "category",
+    "label": "Coffee",
+    "match": "Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Gelato Shakes",
+    "match": "Gelato Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Mocktails",
+    "match": "Mocktails"
+   },
+   {
+    "type": "category",
+    "label": "Teas",
+    "match": "Teas"
+   },
+   {
+    "type": "category",
+    "label": "Beverages",
+    "match": "Beverages"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Mascarpone Crema",
+    "description": "Classic Italian mascarpone gelato made with real Italian mascarpone cream and high-quality cow's milk.",
+    "category": "Classico Gelato",
+    "price": 245,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a58or-wp57fb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5bgy-f9iwl3.webp",
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 245
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 325
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 625
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 995
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Belgian Cioccolato",
+    "description": "Belgian chocolate gelato made with 55% dark couverture chocolate by Callebaut and Belgian cocoa mass.",
+    "category": "Classico Gelato",
+    "price": 245,
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 245
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 325
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 625
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 995
+     }
+    ]
+   },
+   {
+    "name": "Strawberry & Vanilla Mascarpone",
+    "description": "Fresh strawberry and mascarpone gelato swirled with homemade strawberry and Madagascar vanilla compote. Contains nuts.",
+    "category": "Classico Gelato",
+    "price": 245,
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 245
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 325
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 625
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 995
+     }
+    ]
+   },
+   {
+    "name": "Caramellato Stracciatella",
+    "description": "Salted butter caramel gelato with strings of Belgian couverture chocolate.",
+    "category": "Classico Gelato",
+    "price": 245,
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 245
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 325
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 625
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 995
+     }
+    ]
+   },
+   {
+    "name": "Nutty Cioccolato",
+    "description": "Almond milk and chocolate gelato swirled with chunks of roasted almonds, made without sugar or dairy. Vegan and sugar-free.",
+    "category": "Classico Gelato",
+    "price": 245,
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 245
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 325
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 625
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 995
+     }
+    ]
+   },
+   {
+    "name": "Bacio",
+    "description": "Chocolate and hazelnut gelato swirled with chopped hazelnuts and chocolate. Vegan and sugar-free.",
+    "category": "Classico Gelato",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a586u-13vfl4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5awr-rteg8u.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pistacchio Bronte",
+    "description": "100% pistachio gelato made with real Sicilian pistachios and homemade pistachio cream.",
+    "category": "Premio Gelato",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a59l5-alfnk5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5c10-b7kow2.webp",
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 295
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 545
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 845
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 1345
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Tiramisu Classico",
+    "description": "Mascarpone gelato swirled with homemade coffee sauce, Kahlua-soaked ladyfinger bites and cocoa dust. Contains alcohol.",
+    "category": "Premio Gelato",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a58u1-f8y659.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5bl2-mefnzo.webp",
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 295
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 545
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 845
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 1345
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Baileyssimo",
+    "description": "Coffee and Baileys gelato swirled with crunchy walnut praline and chocolate fudge sauce. Contains alcohol and nuts.",
+    "category": "Premio Gelato",
+    "price": 295,
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 295
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 545
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 845
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 1345
+     }
+    ]
+   },
+   {
+    "name": "Lotus Biscoff & Butterscotch Crunch",
+    "description": "Biscoff cheesecake gelato swirled with Lotus Biscoff and butterscotch crunch sauce.",
+    "category": "Premio Gelato",
+    "price": 295,
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 295
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 545
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 845
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 1345
+     }
+    ]
+   },
+   {
+    "name": "Mid Night Call",
+    "description": "Belgian chocolate gelato swirled with twice-baked brownie, chocolate ganache fudge, and milk and dark Belgian chocolate chunks.",
+    "category": "Premio Gelato",
+    "price": 295,
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 295
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 545
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 845
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 1345
+     }
+    ]
+   },
+   {
+    "name": "Ferrero Rocher Gianduja",
+    "description": "Hazelnut nocciola gelato swirled with homemade gianduja, milk chocolate and feuilletine crunch, toasted hazelnuts and chocolate fudge.",
+    "category": "Premio Gelato",
+    "price": 295,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a59l3-fmo3nq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5cuv-v14nxp.webp",
+    "sizes": [
+     {
+      "label": "Piccolo, 100 g",
+      "price": 295
+     },
+     {
+      "label": "Medio, 150 g (2 flavours)",
+      "price": 425
+     },
+     {
+      "label": "Grande, 200 g (3 flavours)",
+      "price": 545
+     },
+     {
+      "label": "Tub Regolare, 300 g",
+      "price": 845
+     },
+     {
+      "label": "Tub Superiore, 500 g",
+      "price": 1345
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Brown Butter Cookie",
+    "description": "Brown butter gelato layered with cocoa-soaked cookies and fudge sauce, finished with caramelised roasted pecans.",
+    "category": "Premio Gelato",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a56x7-ci5ipd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5bhs-azb9ju.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Lampone e Fragola Sorbet",
+    "description": "Strawberry and raspberry sorbet made with fresh strawberries and raspberries.",
+    "category": "Sorbet",
+    "price": null
+   },
+   {
+    "name": "Amalfi Limone Sorbet",
+    "description": "Lemon sorbet made with Italian Amalfi lemons and fresh lemon zest.",
+    "category": "Sorbet",
+    "price": null
+   },
+   {
+    "name": "Mulberry Sorbet",
+    "description": "Fresh mulberries churned with Himalayan pink salt and finished with a little chaat masala.",
+    "category": "Sorbet",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5a1x-0mjnd4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5bu9-0ima10.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Il Crema Classico Affogato",
+    "description": "Bold espresso shot served in a bed of Mascarpone Crema gelato.",
+    "category": "Affogato",
+    "price": 395,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5b6q-nyq9qy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5es9-fmxrf2.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cioccolato Affogato",
+    "description": "Bold espresso shot served in a bed of Belgian Cioccolato gelato, where rich cocoa meets bold, aromatic warmth.",
+    "category": "Affogato",
+    "price": 445,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5bvv-dx0okd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5loc-2o48ns.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pistacchio Affogato",
+    "description": "Bold espresso shot served in a bed of Pistacchio Bronte gelato. Contains nuts.",
+    "category": "Affogato",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5c77-uhjzh1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5dxm-rvbvzg.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Ferrero Rocher Affogato",
+    "description": "Homemade Ferrero Rocher Gianduja gelato wrapped around a cup, with espresso in the centre. Contains nuts.",
+    "category": "Affogato",
+    "price": 495,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5bd7-gewjnt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5hxh-oyt9t6.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tiramisu Affogato",
+    "description": "Signature tiramisu gelato wrapped around a cup, with a shot of fresh espresso and homemade Kahlua in the centre. Contains alcohol.",
+    "category": "Affogato",
+    "price": 545,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5bdy-gnvm4l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5dlu-jas2bc.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Il Crema Classico Cioccogato",
+    "description": "Hot cioccolato served in a bed of Mascarpone Crema gelato.",
+    "category": "Cioccogato",
+    "price": 425
+   },
+   {
+    "name": "Cioccolato Cioccogato",
+    "description": "Hot cioccolato served in a bed of Belgian Cioccolato gelato.",
+    "category": "Cioccogato",
+    "price": 475
+   },
+   {
+    "name": "Pistacchio Cioccogato",
+    "description": "Hot cioccolato served in a bed of Pistacchio Bronte gelato. Contains nuts.",
+    "category": "Cioccogato",
+    "price": 525,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a55vk-odh3su.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a59u8-tiodls.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Classic Maritozzo",
+    "description": "A soft, pillowy brioche bun filled with Mascarpone Crema. Contains nuts.",
+    "category": "Delizie",
+    "price": 195
+   },
+   {
+    "name": "Pistachio Maritozzo",
+    "description": "Signature brioche bun filled with creamy pistachio crema and whipped cream. Contains nuts.",
+    "category": "Delizie",
+    "price": 245
+   },
+   {
+    "name": "Gianduja Maritozzo",
+    "description": "Soft brioche filled with smooth gianduja and whipped cream. Contains nuts.",
+    "category": "Delizie",
+    "price": 245
+   },
+   {
+    "name": "French Butter Croissant",
+    "description": "Buttery, flaky and golden, baked to crisp perfection.",
+    "category": "Delizie",
+    "price": 245
+   },
+   {
+    "name": "Classic Cannoli",
+    "description": "Pastry shells filled with sweet ricotta cream, finished with sugar dust.",
+    "category": "Delizie",
+    "price": 245
+   },
+   {
+    "name": "Pistachio Cannoli",
+    "description": "Traditional cannoli filled with pistachio ricotta and topped with crushed pistachio. Contains nuts.",
+    "category": "Delizie",
+    "price": 294
+   },
+   {
+    "name": "Gianduja Cannoli",
+    "description": "Chocolate, hazelnut and ricotta encased in a crisp pastry shell. Contains nuts.",
+    "category": "Delizie",
+    "price": 295
+   },
+   {
+    "name": "Cone",
+    "category": "Add-ons",
+    "price": 30
+   },
+   {
+    "name": "Chocolate-filled Mini Cone",
+    "category": "Add-ons",
+    "price": 50
+   },
+   {
+    "name": "Chocolate Tap Topper",
+    "category": "Add-ons",
+    "price": 50
+   },
+   {
+    "name": "Nuts",
+    "category": "Add-ons",
+    "price": 50
+   },
+   {
+    "name": "Chocolate-coated Cone",
+    "category": "Add-ons",
+    "price": 70
+   },
+   {
+    "name": "Maritozzi",
+    "category": "Add-ons",
+    "price": 100
+   },
+   {
+    "name": "Pistachio or Nut & Chocolate-coated Cone",
+    "category": "Add-ons",
+    "price": 100
+   },
+   {
+    "name": "The Firenze Hot Chocolate",
+    "description": "Traditional Italian thick hot chocolate made with real couverture chocolate and premium cocoa, with no added sugar.",
+    "category": "Hot Cioccolato",
+    "price": 375
+   },
+   {
+    "name": "Pistacchio Hot Chocolate",
+    "description": "The Firenze hot chocolate served on a bed of homemade pistacchio crema, topped with chopped pistachio.",
+    "category": "Hot Cioccolato",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a56fn-tv2v1i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a5amc-izqfae.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Gianduja Hot Chocolate",
+    "description": "The Firenze hot chocolate served on a bed of homemade gianduja, topped with chopped hazelnut.",
+    "category": "Hot Cioccolato",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a55zf-mbc1f1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/firenze-gelateria/image/my7a59al-cnpiq1.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cappuccino",
+    "description": "Equal parts espresso, steamed milk and thick milk foam.",
+    "category": "Coffee",
+    "price": 285
+   },
+   {
+    "name": "Flat White",
+    "description": "Smooth, velvety coffee with steamed milk and thin microfoam.",
+    "category": "Coffee",
+    "price": 285
+   },
+   {
+    "name": "Latte",
+    "description": "One part espresso to two and a half parts steamed milk, with minimal foam. Hot or iced.",
+    "category": "Coffee",
+    "price": 285
+   },
+   {
+    "name": "Mocha",
+    "description": "A rich, sweet blend of espresso, chocolate and milk. Hot or iced.",
+    "category": "Coffee",
+    "price": 285
+   },
+   {
+    "name": "Americano",
+    "description": "Espresso diluted with hot water. Hot or iced.",
+    "category": "Coffee",
+    "price": 245
+   },
+   {
+    "name": "Cortado",
+    "description": "Equal parts espresso and steamed milk.",
+    "category": "Coffee",
+    "price": 245
+   },
+   {
+    "name": "Espresso Single",
+    "description": "A single, bold shot of pure Italian espresso.",
+    "category": "Coffee",
+    "price": 195
+   },
+   {
+    "name": "Espresso Double",
+    "description": "Twice the espresso, intense and full-bodied.",
+    "category": "Coffee",
+    "price": 225
+   },
+   {
+    "name": "Il Classic Cold Coffee",
+    "description": "Creamy chilled coffee blending espresso, milk and frappe powder with ice.",
+    "category": "Coffee",
+    "price": 345
+   },
+   {
+    "name": "Gianduja Latte",
+    "description": "Hazelnut latte made with hazelnut butter, espresso and milk. Hot or iced. Contains nuts.",
+    "category": "Coffee",
+    "price": 345
+   },
+   {
+    "name": "Pistacchio Latte",
+    "description": "Nutty latte made with pistachio butter, espresso and milk. Hot or iced. Contains nuts.",
+    "category": "Coffee",
+    "price": 375
+   },
+   {
+    "name": "Belgian Cioccolato Shake",
+    "description": "Belgian chocolate gelato blended until rich and smooth.",
+    "category": "Gelato Shakes",
+    "price": 445
+   },
+   {
+    "name": "Bailey's Tiramisu Shake",
+    "description": "Tiramisu gelato with hints of Baileys. Contains alcohol.",
+    "category": "Gelato Shakes",
+    "price": 445
+   },
+   {
+    "name": "Strawberry & Mascarpone Shake",
+    "description": "Sweet strawberries and homemade Mascarpone Crema gelato.",
+    "category": "Gelato Shakes",
+    "price": 445
+   },
+   {
+    "name": "Ferrero Rocher Shake",
+    "description": "Homemade Ferrero Rocher Gianduja blended with cocoa and milk. Contains nuts.",
+    "category": "Gelato Shakes",
+    "price": 445
+   },
+   {
+    "name": "Gelato Shake of the Day",
+    "description": "Ask the chef for today's special blend. Allergens may vary.",
+    "category": "Gelato Shakes",
+    "price": 445
+   },
+   {
+    "name": "Berry & Basil Sorbet Spritz",
+    "description": "Fresh berry sorbet paired with basil and bubbles.",
+    "category": "Mocktails",
+    "price": 295
+   },
+   {
+    "name": "Amalfi Lemonade Sorbet Pop",
+    "description": "Zingy Amalfi lemon sorbet paired with sparkling fizz.",
+    "category": "Mocktails",
+    "price": 295
+   },
+   {
+    "name": "Choice of Fresh Juice",
+    "category": "Mocktails",
+    "price": 245
+   },
+   {
+    "name": "Iced Tea",
+    "description": "Brewed to cool perfection.",
+    "category": "Mocktails",
+    "price": 295
+   },
+   {
+    "name": "English Breakfast Tea",
+    "description": "Strong, classic black tea.",
+    "category": "Teas",
+    "price": 245
+   },
+   {
+    "name": "Assam Tea",
+    "description": "Malty, full-bodied and deeply comforting.",
+    "category": "Teas",
+    "price": 245
+   },
+   {
+    "name": "Butterfly Blue Pea Tea",
+    "description": "A floral infusion with calming notes and a natural blue hue.",
+    "category": "Teas",
+    "price": 245
+   },
+   {
+    "name": "Lemon & Honey Green Tea",
+    "description": "Green tea brightened with lemon zest and honey.",
+    "category": "Teas",
+    "price": 245
+   },
+   {
+    "name": "Earl Grey Tea",
+    "description": "Fragrant black tea with a citrus twist of bergamot.",
+    "category": "Teas",
+    "price": 245
+   },
+   {
+    "name": "Choice of Kombucha",
+    "category": "Beverages",
+    "price": 295
+   },
+   {
+    "name": "Soft Beverages",
+    "category": "Beverages",
+    "price": 145
+   },
+   {
+    "name": "Perrier Sparkling Water",
+    "category": "Beverages",
+    "price": 295
+   },
+   {
+    "name": "Red Bull",
+    "category": "Beverages",
+    "price": 245
+   },
+   {
+    "name": "Natural Mineral Water",
+    "category": "Beverages",
+    "price": 195
+   }
+  ]
+ }
+}

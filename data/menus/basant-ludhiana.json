@@ -1,803 +1,1190 @@
 {
  "slug": "basant-ludhiana",
- "updated_at": "2026-12-25T10:47:02.408+00:00",
+ "updated_at": "2026-12-28T07:57:28.213+00:00",
  "data": {
-  "name": "Basant Ice Cream & Restaurant",
+  "name": "Ice Cream Studio",
   "tagline": "The Real Taste, since 1952",
-  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/brand/my2v2ico-8o75s9.webp",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/brand/my6yki1q-6u4i24.webp",
   "currency": "INR",
   "links": {
-   "instagram": "https://www.instagram.com/thebasant1952/"
+   "instagram": "https://www.instagram.com/ice_cream_studio_by_basant/"
   },
   "sections": [
    {
     "type": "category",
-    "label": "Shakes",
-    "match": "Shakes"
+    "label": "Drinks (Beverages) · Thickshakes",
+    "match": "Drinks (Beverages) · Thickshakes"
    },
    {
     "type": "category",
-    "label": "Drinks",
-    "match": "Drinks"
+    "label": "Drinks (Beverages) · Fresh Fruit Shakes",
+    "match": "Drinks (Beverages) · Fresh Fruit Shakes"
    },
    {
     "type": "category",
-    "label": "Ice Creams",
-    "match": "Ice Creams"
+    "label": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "match": "Drinks (Beverages) · Premium Ice Cream Shakes"
    },
    {
     "type": "category",
-    "label": "Kulfi Bars",
-    "match": "Kulfi Bars"
+    "label": "Drinks (Beverages) · New Flavoured Shakes",
+    "match": "Drinks (Beverages) · New Flavoured Shakes"
    },
    {
     "type": "category",
-    "label": "Dollies & Cones",
-    "match": "Dollies & Cones"
+    "label": "Drinks (Beverages) · Healthy Smoothies",
+    "match": "Drinks (Beverages) · Healthy Smoothies"
    },
    {
     "type": "category",
-    "label": "Ice Cream Bricks (1 litre)",
-    "match": "Ice Cream Bricks (1 litre)"
+    "label": "Navratri Special Items",
+    "match": "Navratri Special Items"
    },
    {
     "type": "category",
-    "label": "Soups",
-    "match": "Soups"
+    "label": "Navratri Specials · Ice Cream (1 Cup, 100 g)",
+    "match": "Navratri Specials · Ice Cream (1 Cup, 100 g)"
    },
    {
     "type": "category",
-    "label": "South Indian",
-    "match": "South Indian"
+    "label": "Icecream Cup (100gm)",
+    "match": "Icecream Cup (100gm)"
    },
    {
     "type": "category",
-    "label": "Chinese",
-    "match": "Chinese"
+    "label": "Ice Creams · Cups and Cones",
+    "match": "Ice Creams · Cups and Cones"
    },
    {
     "type": "category",
-    "label": "Fried Rice",
-    "match": "Fried Rice"
+    "label": "Ice Creams · Premium Ice Cream",
+    "match": "Ice Creams · Premium Ice Cream"
    },
    {
     "type": "category",
-    "label": "Noodles",
-    "match": "Noodles"
+    "label": "Ice Creams · Ice Cream Tub",
+    "match": "Ice Creams · Ice Cream Tub"
    },
    {
     "type": "category",
-    "label": "Pasta",
-    "match": "Pasta"
+    "label": "New Premium Tubs",
+    "match": "New Premium Tubs"
    },
    {
     "type": "category",
-    "label": "Burgers",
-    "match": "Burgers"
+    "label": "Sundaes · Soft Sundaes",
+    "match": "Sundaes · Soft Sundaes"
    },
    {
     "type": "category",
-    "label": "Sandwiches",
-    "match": "Sandwiches"
+    "label": "Sundaes · Ice Cream Roll Sundaes",
+    "match": "Sundaes · Ice Cream Roll Sundaes"
    },
    {
     "type": "category",
-    "label": "Snacks",
-    "match": "Snacks"
+    "label": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "match": "Sundaes · Nitrogen Ice Cream Sundaes"
    },
    {
     "type": "category",
-    "label": "Rolls",
-    "match": "Rolls"
+    "label": "Sundaes · Live Soft Sundaes",
+    "match": "Sundaes · Live Soft Sundaes"
    },
    {
     "type": "category",
-    "label": "Desserts",
-    "match": "Desserts"
+    "label": "Kulfi",
+    "match": "Kulfi"
+   },
+   {
+    "type": "category",
+    "label": "Desserts · New Addition",
+    "match": "Desserts · New Addition"
+   },
+   {
+    "type": "category",
+    "label": "Family Tubs",
+    "match": "Family Tubs"
+   },
+   {
+    "type": "category",
+    "label": "Icecream Cup (100gm) · Fresh Fruit Shake",
+    "match": "Icecream Cup (100gm) · Fresh Fruit Shake"
+   },
+   {
+    "type": "category",
+    "label": "Sundaes",
+    "match": "Sundaes"
    }
   ],
   "dishes": [
    {
-    "name": "Vanilla Shake",
-    "category": "Shakes",
-    "price": 130,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atafr-6olkuj.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ateih-vlnrp4.webp"
+    "name": "Vanilla Thickshake",
+    "category": "Drinks (Beverages) · Thickshakes",
+    "price": 303
+   },
+   {
+    "name": "Blackcurrant Thickshake",
+    "category": "Drinks (Beverages) · Thickshakes",
+    "price": 303
+   },
+   {
+    "name": "Cherry Thickshake",
+    "category": "Drinks (Beverages) · Thickshakes",
+    "price": 303
+   },
+   {
+    "name": "Pineapple Thickshake",
+    "category": "Drinks (Beverages) · Thickshakes",
+    "price": 303
+   },
+   {
+    "name": "Chocolate Thickshake",
+    "category": "Drinks (Beverages) · Thickshakes",
+    "price": 303
+   },
+   {
+    "name": "Kesar Thickshake",
+    "category": "Drinks (Beverages) · Thickshakes",
+    "price": 303
+   },
+   {
+    "name": "Elachi Thickshake",
+    "category": "Drinks (Beverages) · Thickshakes",
+    "price": 303
+   },
+   {
+    "name": "Butterscotch Thickshake",
+    "category": "Drinks (Beverages) · Thickshakes",
+    "price": 303
    },
    {
     "name": "Strawberry Shake",
-    "category": "Shakes",
-    "price": 130,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b095v-7j6kwq.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0ckv-b906g8.webp"
+    "category": "Drinks (Beverages) · Fresh Fruit Shakes",
+    "price": 303,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06ik-f56vqi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06ik-fq8869.webp"
    },
    {
-    "name": "Mango Shake",
-    "category": "Shakes",
-    "price": 140,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0962-m735rt.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0k6a-4fq4bp.webp"
+    "name": "Fresh Mango Shake",
+    "category": "Drinks (Beverages) · Fresh Fruit Shakes",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06ws-rv8cf2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06ws-7c1uzb.webp"
    },
    {
-    "name": "Butter Scotch Shake",
-    "category": "Shakes",
+    "name": "Kiwi Shake",
+    "category": "Drinks (Beverages) · Fresh Fruit Shakes",
+    "price": 303
+   },
+   {
+    "name": "Litchi Shake",
+    "category": "Drinks (Beverages) · Fresh Fruit Shakes",
+    "price": 303
+   },
+   {
+    "name": "Ferrero Rocher Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 303
+   },
+   {
+    "name": "Chocolate Brownie Shake",
+    "description": "A delicious smoothie/shake made with chocolate brownie and crumbled cookies.",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 299
+   },
+   {
+    "name": "Belgian Dark Chocolate Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 303
+   },
+   {
+    "name": "Banana Caramel Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 303
+   },
+   {
+    "name": "Alphonso Mango Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 303
+   },
+   {
+    "name": "Very Berry Strawberry Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 303
+   },
+   {
+    "name": "World Class Chocolate Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 303
+   },
+   {
+    "name": "Classic Nutella Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 299
+   },
+   {
+    "name": "Red Velvet Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 299
+   },
+   {
+    "name": "Bubble Gum Shake",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 299
+   },
+   {
+    "name": "Cold Coffee Ice Cream Shake",
+    "description": "A soothing shake made by blending cold coffee and ice cream together.",
+    "category": "Drinks (Beverages) · Premium Ice Cream Shakes",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06wi-x3dgg9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06wi-z4s0nr.webp"
+   },
+   {
+    "name": "Choco Chip Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 299
+   },
+   {
+    "name": "Mint Oreo Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 303
+   },
+   {
+    "name": "Chocolate Oreo Shake",
+    "description": "A refreshing milkshake prepared with chocolate, Oreo crumbs and wholesome milk serves for 1.",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 299
+   },
+   {
+    "name": "Tutti Fruity Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 303
+   },
+   {
+    "name": "Melting Rose Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 303
+   },
+   {
+    "name": "Caramello Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 303
+   },
+   {
+    "name": "Strawberry Fields Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 303
+   },
+   {
+    "name": "Choco Peanut Butter Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 299
+   },
+   {
+    "name": "KitKat Shake",
+    "description": "Made from milk and KitKat chocolate cookies, its a blend of sweet and chocolaty taste that can uplift your mood at any time of the day.",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 299,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06yn-y50ran.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06yn-c4i8wo.webp"
+   },
+   {
+    "name": "Choco Hazelnut Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 299
+   },
+   {
+    "name": "Fresh Chikoo Shake",
+    "category": "Drinks (Beverages) · New Flavoured Shakes",
+    "price": 299
+   },
+   {
+    "name": "Fresh Mixed Fruit Smoothie",
+    "category": "Drinks (Beverages) · Healthy Smoothies",
+    "price": 303
+   },
+   {
+    "name": "Mango Mania Smoothie",
+    "category": "Drinks (Beverages) · Healthy Smoothies",
+    "price": 303
+   },
+   {
+    "name": "Strawberry Madness Smoothie",
+    "category": "Drinks (Beverages) · Healthy Smoothies",
+    "price": 303
+   },
+   {
+    "name": "Blue Sky Sorbet Smoothie",
+    "category": "Drinks (Beverages) · Healthy Smoothies",
+    "price": 303
+   },
+   {
+    "name": "Ice cream cup (100 g)",
+    "category": "Navratri Special Items",
+    "price": 180
+   },
+   {
+    "name": "Roasted Almond (1 Cup)",
+    "category": "Navratri Special Items",
+    "price": 180
+   },
+   {
+    "name": "Fresh Tender Cocunut (1 Cup)",
+    "category": "Navratri Special Items",
+    "price": 180
+   },
+   {
+    "name": "Fresh Anjeer (1 Cup)",
+    "category": "Navratri Special Items",
+    "price": 180
+   },
+   {
+    "name": "Fresh Mango (1 Cup)",
+    "category": "Navratri Special Items",
+    "price": 180
+   },
+   {
+    "name": "Fresh Mango Ice Cream (1 Cup)",
+    "category": "Navratri Specials · Ice Cream (1 Cup, 100 g)",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzxeg-nd1gr8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzxeg-0zbxss.webp"
+   },
+   {
+    "name": "Fresh Sitaphal Ice Cream (1 Cup)",
+    "category": "Navratri Specials · Ice Cream (1 Cup, 100 g)",
+    "price": 180
+   },
+   {
+    "name": "Fresh Anjeer Ice Cream (1 Cup)",
+    "category": "Navratri Specials · Ice Cream (1 Cup, 100 g)",
+    "price": 180
+   },
+   {
+    "name": "Fresh Anjeer ( Cup )",
+    "category": "Icecream Cup (100gm)",
     "price": 140
    },
    {
-    "name": "Banana Shake",
-    "category": "Shakes",
-    "price": 130
+    "name": "Fresh Sitaphal",
+    "category": "Icecream Cup (100gm)",
+    "price": 303
    },
    {
-    "name": "Chocolate Shake",
-    "category": "Shakes",
-    "price": 140,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atglp-2e9nvu.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1athu5-lj0d78.webp"
+    "name": "Fresh Mango",
+    "category": "Icecream Cup (100gm)",
+    "price": 160
    },
    {
-    "name": "Kesar Elaichi Shake",
-    "category": "Shakes",
-    "price": 140,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1athw0-6s37wy.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atjk4-csx6m3.webp"
+    "name": "Fruit Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzx1p-5ofxhi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzx1p-t5yqcf.webp"
    },
    {
-    "name": "Cold Coffee with Ice Cream Shake",
-    "category": "Shakes",
-    "price": 140,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0960-oce8k2.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0n34-42hype.webp"
+    "name": "Butterscotch Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzx1p-5n9xw9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzx1p-e8kyk2.webp"
    },
    {
-    "name": "Dry Fruit Ice Cream Shake",
-    "category": "Shakes",
-    "price": 160,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b095w-68zko2.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0f4m-oh49vf.webp"
+    "name": "Vanilla Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzx1i-3qjuge.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzx1i-20rnj9.webp"
    },
    {
-    "name": "Oreo Ice Cream Shake",
-    "category": "Shakes",
-    "price": 155,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atmw3-hxtlgy.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ato67-k85ruw.webp"
+    "name": "Black Currant Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzxw1-9y3etf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzxw1-uxi6rh.webp"
    },
    {
-    "name": "Cold Beverage",
-    "category": "Drinks",
-    "price": 20,
+    "name": "Coffee Crunch Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193
+   },
+   {
+    "name": "Mango Alphonso Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193
+   },
+   {
+    "name": "Pista Nut Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6z7aqf-yvzxfe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6z7aqf-ogsrtf.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Strawberry Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 180,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzxzu-bq8pyq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzxzu-fioc0g.webp"
+   },
+   {
+    "name": "Malai Kulfi Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193
+   },
+   {
+    "name": "Kesar Pista Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193
+   },
+   {
+    "name": "Lichi Ripple Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193
+   },
+   {
+    "name": "Chocolate Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 172,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzy8i-ns8g3j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzy8i-lx4mri.webp"
+   },
+   {
+    "name": "Gulkand Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193
+   },
+   {
+    "name": "Roasted Almond Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzy8u-vmzan6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzy8u-xz0k0v.webp"
+   },
+   {
+    "name": "Pineapple Fresh Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 172,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzynb-g3poa2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzynb-hxszlz.webp"
+   },
+   {
+    "name": "Blueberry Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzyl3-2s0zex.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzyl3-3r280n.webp"
+   },
+   {
+    "name": "Choco Chips Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193
+   },
+   {
+    "name": "Choco Almond Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 193,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzz1x-3aoexw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzz1x-ommrtq.webp"
+   },
+   {
+    "name": "Cassata Slice Ice Cream",
+    "category": "Ice Creams · Cups and Cones",
+    "price": 254
+   },
+   {
+    "name": "Oreo Cookies Premium Ice Cream",
+    "description": "Creamy oreo cookies blended with fresh thick icecream with chocolate sauce.",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 251,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzyvz-yqf2da.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzyvz-pi11r8.webp"
+   },
+   {
+    "name": "Belgian Chocolate Premium Ice Cream",
+    "description": "A delightfully creamy and rich ice cream, flavored with smooth belgian chocolate - perfect to satisfy your sweet tooth.",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzz84-6cifxt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzz84-z7xggn.webp"
+   },
+   {
+    "name": "Bubblegum Premium Ice Cream",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzzra-v628yj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzzra-77vc9y.webp"
+   },
+   {
+    "name": "Dark Chocolate Premium Ice Cream",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzzuh-80aarh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzzuh-ke45lj.webp"
+   },
+   {
+    "name": "Very Berry Strawberry Premium Ice Cream",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzzz5-uvx4ci.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzzz5-d06bj6.webp"
+   },
+   {
+    "name": "Fruit Overload Premium Ice Cream",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzzyy-7507ld.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6xzzyy-epru9j.webp"
+   },
+   {
+    "name": "Mississippi Mud Premium Ice Cream",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y00l3-cgyetq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y00l3-1z4brl.webp"
+   },
+   {
+    "name": "Alphonso Gold Premium Ice Cream",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y00lk-o7w2go.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y00lk-mguid3.webp"
+   },
+   {
+    "name": "Banana Caramel Premium Ice Cream",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 260,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y00mu-nqwj5o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y00mu-33nk8f.webp"
+   },
+   {
+    "name": "Rich Coffee Premium Ice Cream",
+    "category": "Ice Creams · Premium Ice Cream",
+    "price": 251
+   },
+   {
+    "name": "Basant Special Fruit Ice Cream",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 975,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y00zn-9b1c4p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y00zn-pze52p.webp"
+   },
+   {
+    "name": "Vanilla Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 358,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y0157-funp1z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y0157-im3orm.webp"
+   },
+   {
+    "name": "Tutty Fruity Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 536
+   },
+   {
+    "name": "Oreo Cookies tub (500 g)",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 950
+   },
+   {
+    "name": "Butter Scotch Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 488
+   },
+   {
+    "name": "Chocolate Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 496
+   },
+   {
+    "name": "Roasted Almonds Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 575
+   },
+   {
+    "name": "Strawberry Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 458
+   },
+   {
+    "name": "Pineapple Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 470
+   },
+   {
+    "name": "Blueberry Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 463
+   },
+   {
+    "name": "Black Current Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 516
+   },
+   {
+    "name": "Malai Kulfi Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 496
+   },
+   {
+    "name": "Pista Nuts Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 496
+   },
+   {
+    "name": "Choco Chips Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 556
+   },
+   {
+    "name": "Choco Almonds Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 575,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y01hg-719ukm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y01hg-09xy9z.webp"
+   },
+   {
+    "name": "Cassata Brick Tub (1 kg)",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 665
+   },
+   {
+    "name": "Kesar Pista Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 496
+   },
+   {
+    "name": "Kaju Kishmish Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 556
+   },
+   {
+    "name": "Mango Tub",
+    "category": "Ice Creams · Ice Cream Tub",
+    "price": 470
+   },
+   {
+    "name": "Banana Caramel (500 grams)",
+    "category": "New Premium Tubs",
+    "price": 950
+   },
+   {
+    "name": "Missi Sippi Mud (500 grams)",
+    "category": "New Premium Tubs",
+    "price": 950
+   },
+   {
+    "name": "Belgium Chocolate (500 grams)",
+    "category": "New Premium Tubs",
+    "price": 950
+   },
+   {
+    "name": "Choco Crunch Dip",
+    "category": "Sundaes · Soft Sundaes",
+    "price": 410
+   },
+   {
+    "name": "Vanilla Ice Cream with Gems",
+    "category": "Sundaes · Soft Sundaes",
+    "price": 410
+   },
+   {
+    "name": "Mango Delight",
+    "category": "Sundaes · Soft Sundaes",
+    "price": 410
+   },
+   {
+    "name": "Chocolate Chiphone",
+    "category": "Sundaes · Soft Sundaes",
+    "price": 410
+   },
+   {
+    "name": "Strawberry Delight",
+    "category": "Sundaes · Soft Sundaes",
+    "price": 410
+   },
+   {
+    "name": "Black Forest Fantasy",
+    "category": "Sundaes · Soft Sundaes",
+    "price": 410
+   },
+   {
+    "name": "American Beauty",
+    "category": "Sundaes · Soft Sundaes",
+    "price": 528
+   },
+   {
+    "name": "Nutella Roll Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 534,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y027s-sj9z8w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y027s-5ozihb.webp"
+   },
+   {
+    "name": "Ferrero Rocher Ice Cream Sundae",
+    "description": "Inside of the ice cream is loads of chopped hazelnuts and ferrero rochers with generous amounts of nutella ganache swirled in.",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 534,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y025l-6mf8zw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y025l-ul2l8p.webp"
+   },
+   {
+    "name": "Beuno Roll Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 568,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y02dp-coczf3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y02dp-xgu7o7.webp"
+   },
+   {
+    "name": "Fresh Mixed Fruit Ice Cream Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 534
+   },
+   {
+    "name": "Kit Kat Roll Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 475,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y02ft-wumryl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y02ft-qeohl3.webp"
+   },
+   {
+    "name": "Oreo Roll Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 534,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y033u-4sa8iq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y033u-bsalk7.webp"
+   },
+   {
+    "name": "Belgian Dark Chocolate Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 475
+   },
+   {
+    "name": "Peanut Butter Roll Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 534
+   },
+   {
+    "name": "Black Currant Ice Cream Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Strawberry Ice Cream Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 475
+   },
+   {
+    "name": "Mango Ice Cream Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 475
+   },
+   {
+    "name": "Paan Ice Cream Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 534
+   },
+   {
+    "name": "Malteaser Roll Sundae",
+    "category": "Sundaes · Ice Cream Roll Sundaes",
+    "price": 568
+   },
+   {
+    "name": "Chocolate Brownie Sundae",
+    "category": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "price": 511,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y0362-gvxuun.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y0362-dnx7pr.webp"
+   },
+   {
+    "name": "Red Velvet Cheese Cake Sundae",
+    "category": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Bournville Dark Chocolate Sundae",
+    "category": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "price": 355
+   },
+   {
+    "name": "Blackcurrant Nitrogen Sundae",
+    "category": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "price": 380
+   },
+   {
+    "name": "Cookies and Cream Sundae",
+    "category": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Fresh Strawberry Sundae",
+    "category": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Blueberry Sundae",
+    "category": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "price": 511
+   },
+   {
+    "name": "5 Star Crunchy Sundae",
+    "category": "Sundaes · Nitrogen Ice Cream Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Hot Brownie with Vanilla Ice Cream",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 511,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y03et-cr2qwb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y03et-bapjze.webp"
+   },
+   {
+    "name": "Vanilla with Oreo Cookies Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 511,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y03ke-6dmmhh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y03kf-on51q0.webp"
+   },
+   {
+    "name": "Strawberry Jelly Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Fresh Mango Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Blackcurrant Live Soft Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 455
+   },
+   {
+    "name": "Dairy Milk Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 475
+   },
+   {
+    "name": "Kit Kat Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 475
+   },
+   {
+    "name": "Snicker Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Twix Chocolate Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Hershey's Chocolate Sundae",
+    "category": "Sundaes · Live Soft Sundaes",
+    "price": 511
+   },
+   {
+    "name": "Special Gharey Wali Kulfi",
+    "category": "Kulfi",
+    "price": 250
+   },
+   {
+    "name": "Kulfi on Stick Kesar Badam",
+    "category": "Kulfi",
+    "price": 120,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y04a0-slmcop.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y04a0-yf22fg.webp"
+   },
+   {
+    "name": "Studio Special Badam Milk",
+    "category": "Kulfi",
+    "price": 220
+   },
+   {
+    "name": "Special Kulfi on Stick",
+    "category": "Kulfi",
+    "price": 120
+   },
+   {
+    "name": "Kulfi on Stick Sugar Free",
+    "category": "Kulfi",
+    "price": 120
+   },
+   {
+    "name": "Gajrela",
+    "category": "Desserts · New Addition",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y043a-x6e85w.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y043a-fevdpc.webp",
     "sizes": [
      {
-      "label": "300 ml",
-      "price": 20
-     },
-     {
-      "label": "700 ml",
-      "price": 40
-     }
-    ]
-   },
-   {
-    "name": "Hot Coffee",
-    "category": "Drinks",
-    "price": 40
-   },
-   {
-    "name": "Special Lassi (1 glass)",
-    "category": "Drinks",
-    "price": 50
-   },
-   {
-    "name": "Tea",
-    "category": "Drinks",
-    "price": 20
-   },
-   {
-    "name": "Dry Fruit Ice Cream",
-    "category": "Ice Creams",
-    "price": 155,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arn3r-o4q2d8.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arook-x7et52.webp"
-   },
-   {
-    "name": "Fruit Ice Cream (100 ml)",
-    "category": "Ice Creams",
-    "price": 70
-   },
-   {
-    "name": "Special Fruit Cream",
-    "category": "Ice Creams",
-    "price": 70,
-    "sizes": [
-     {
-      "label": "Regular",
-      "price": 70
+      "label": "500 g",
+      "price": 450
      },
      {
       "label": "1 kg",
-      "price": 650
+      "price": 900
      }
     ]
    },
    {
-    "name": "Special Milk Badam Bottle",
-    "category": "Ice Creams",
-    "price": 75,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ark84-b8sz2h.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arl1x-v61cgd.webp",
-    "hasVideo": true
+    "name": "Nutella Waffle with Ice Cream",
+    "category": "Desserts · New Addition",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y04ew-5mkkx8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y04ew-tsgkuv.webp"
    },
    {
-    "name": "Milk Badam (1 glass)",
-    "category": "Ice Creams",
-    "price": 70,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arlpa-bvhgs9.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arnnp-fk9xxx.webp"
+    "name": "Bubble Waffle with Ice Cream",
+    "category": "Desserts · New Addition",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y04ne-rg30cr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y04ne-02iow8.webp"
    },
    {
-    "name": "Matka Kulfi with Rabri",
-    "category": "Ice Creams",
-    "price": 120
+    "name": "Crepes with Ice Cream",
+    "category": "Desserts · New Addition",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y0519-jiblnu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y0519-zpibra.webp"
    },
    {
-    "name": "Lachha Rabri (1 glass)",
-    "category": "Ice Creams",
-    "price": 140
+    "name": "Nutella Brownie Waffle with Ice Cream",
+    "description": "An innovative, fresh take on waffles'. Warm. Sweet. The hollow bubbles now contain filling, with decadent flavour.",
+    "category": "Desserts · New Addition",
+    "price": 425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y05la-g1hfq9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y05la-accx1j.webp"
    },
    {
-    "name": "Premium Flavour Ice Cream",
-    "category": "Ice Creams",
-    "price": 80
+    "name": "Chocolate Lava Cake Jar",
+    "category": "Desserts · New Addition",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y05tb-do48fy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y05tb-4lt0kp.webp"
    },
    {
-    "name": "Plain Flavour Ice Cream",
-    "category": "Ice Creams",
-    "price": 60
+    "name": "Crepes with Hot Brownie",
+    "category": "Desserts · New Addition",
+    "price": 450
    },
    {
-    "name": "Rasmalai (2 pieces)",
-    "category": "Ice Creams",
-    "price": 100,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arnph-v7egut.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arpw7-n16m18.webp"
+    "name": "Crepes with Nutella",
+    "category": "Desserts · New Addition",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y05om-oi1v1b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y05om-b1a8gc.webp"
    },
    {
-    "name": "Kesar Kulfi",
-    "category": "Ice Creams",
-    "price": 100
+    "name": "Nutella Waffle",
+    "description": "Roasted nuts and nutella.",
+    "category": "Desserts · New Addition",
+    "price": 385,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y067u-e20e2r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y067u-95ladh.webp"
    },
    {
-    "name": "Milk Badam (300 ml)",
-    "category": "Ice Creams",
-    "price": 110
+    "name": "Crepes with Bueno",
+    "category": "Desserts · New Addition",
+    "price": 500
    },
    {
-    "name": "Stick Kulfi",
-    "category": "Ice Creams",
-    "price": 30,
-    "sizes": [
-     {
-      "label": "Regular",
-      "price": 30
-     },
-     {
-      "label": "Large",
-      "price": 50
-     }
-    ]
+    "name": "Italian Yogurt with Fresh Fruits",
+    "category": "Desserts · New Addition",
+    "price": 410
    },
    {
-    "name": "Cup Ice Cream",
-    "category": "Ice Creams",
-    "price": 35
+    "name": "Traffic Jam",
+    "category": "Desserts · New Addition",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06el-zlzfac.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y06el-is803j.webp"
    },
    {
-    "name": "Matka Kulfi",
-    "category": "Ice Creams",
-    "price": 100
+    "name": "Date & Wallnut Cake (700 grams)",
+    "category": "Desserts · New Addition",
+    "price": 860
    },
    {
-    "name": "Pista Kulfi",
-    "category": "Kulfi Bars",
-    "price": 30,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1armj8-er48s8.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arnox-el9017.webp",
-    "hasVideo": true
+    "name": "Crepes with Oreo & KitKat",
+    "category": "Desserts · New Addition",
+    "price": 450
    },
    {
-    "name": "Rajbhog Kulfi",
-    "category": "Kulfi Bars",
-    "price": 30,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arpf1-s9h76r.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arqem-bjkhre.webp"
+    "name": "Basant Special Fruit Ice Cream",
+    "category": "Family Tubs",
+    "price": 975,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y073w-9fakul.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y073w-a2vv3q.webp"
    },
    {
-    "name": "Mawa Elaichi Kulfi",
-    "category": "Kulfi Bars",
-    "price": 30,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arph4-zfargt.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arqet-qjozwq.webp"
+    "name": "Vanilla Tub",
+    "category": "Family Tubs",
+    "price": 358,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y07e3-nq8v7k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y07e3-k271qa.webp"
    },
    {
-    "name": "Bombay Kulfi",
-    "category": "Kulfi Bars",
-    "price": 30,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arq55-swkui2.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arqys-utgilg.webp"
+    "name": "Tutty Fruity Tub",
+    "category": "Family Tubs",
+    "price": 536
    },
    {
-    "name": "Chowpaty Kulfi",
-    "category": "Kulfi Bars",
-    "price": 30,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arrae-c83s1e.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arsmm-ufqa6f.webp"
+    "name": "Butter Scotch Tub",
+    "category": "Family Tubs",
+    "price": 488
    },
    {
-    "name": "Mango Dolly",
-    "description": "Mango ice lolly on a stick.",
-    "category": "Dollies & Cones",
-    "price": null,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1avmqd-edid03.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1avo8x-kku0um.webp",
-    "hasVideo": true
+    "name": "Chocolate Tub",
+    "category": "Family Tubs",
+    "price": 496
    },
    {
-    "name": "Caramel Cookies Cone",
-    "description": "Ice cream cone with caramel, cookies and chocolate.",
-    "category": "Dollies & Cones",
-    "price": null,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1avsph-ty4vlr.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1avv52-6o4qt2.webp",
-    "hasVideo": true
+    "name": "Roasted Almonds Tub",
+    "category": "Family Tubs",
+    "price": 575
    },
    {
-    "name": "Malai Kulfi Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 220,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arrh2-tph1e8.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arsmm-wk02zx.webp"
+    "name": "Strawberry Tub",
+    "category": "Family Tubs",
+    "price": 458
    },
    {
-    "name": "Black Currant Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 220,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arrh3-lzkjla.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arsmm-058srl.webp"
+    "name": "Pineapple Tub",
+    "category": "Family Tubs",
+    "price": 470
    },
    {
-    "name": "Butter Scotch Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 220,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arrxz-6fu3u5.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1art66-cfi1on.webp"
+    "name": "Blueberry Tub",
+    "category": "Family Tubs",
+    "price": 463
    },
    {
-    "name": "Choco Almond Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 220
+    "name": "Black Current Tub",
+    "category": "Family Tubs",
+    "price": 516
    },
    {
-    "name": "Choco Chip Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 230
+    "name": "Malai Kulfi Tub",
+    "category": "Family Tubs",
+    "price": 496
    },
    {
-    "name": "Pineapple Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 220,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1artpy-3e5otg.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arvds-aais50.webp"
+    "name": "Pista Nuts Tub",
+    "category": "Family Tubs",
+    "price": 496
    },
    {
-    "name": "Pista Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 220,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1artq2-p8s8nh.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arup0-87lxku.webp"
+    "name": "Choco Chips Tub",
+    "category": "Family Tubs",
+    "price": 556
    },
    {
-    "name": "Roasted Almond Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 220,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1artq0-0kuyqb.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arvds-7uiqd3.webp"
+    "name": "Choco Almonds Tub",
+    "category": "Family Tubs",
+    "price": 575,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y07jk-xjm7kb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y07jk-kdj4t8.webp"
    },
    {
-    "name": "Strawberry Brick",
-    "category": "Ice Cream Bricks (1 litre)",
-    "price": 220,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1aru9c-ncgg9k.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arvr1-djdlrn.webp"
+    "name": "Cassata Brick Tub (1 kg)",
+    "category": "Family Tubs",
+    "price": 665
    },
    {
-    "name": "Clear Soup",
-    "category": "Soups",
-    "price": 70
+    "name": "Kesar Pista Tub",
+    "category": "Family Tubs",
+    "price": 496
    },
    {
-    "name": "Cream of Tomato Soup",
-    "category": "Soups",
-    "price": 70
+    "name": "Kaju Kishmish Tub",
+    "category": "Family Tubs",
+    "price": 556
    },
    {
-    "name": "Manchow Soup",
-    "category": "Soups",
-    "price": 80,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as3f4-blhyi7.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as5xd-zl636d.webp"
+    "name": "Mango Tub",
+    "category": "Family Tubs",
+    "price": 470
    },
    {
-    "name": "Sweet Corn Soup",
-    "category": "Soups",
-    "price": 80,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as4q1-zm2rjk.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as7bp-cy6gsd.webp"
+    "name": "Mango Shake",
+    "category": "Icecream Cup (100gm) · Fresh Fruit Shake",
+    "price": 303
    },
    {
-    "name": "Hot and Sour Soup",
-    "category": "Soups",
-    "price": 80,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as54d-kvz0sl.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as7pq-j9f43a.webp"
+    "name": "Chikoo Shake",
+    "category": "Icecream Cup (100gm) · Fresh Fruit Shake",
+    "price": 303
    },
    {
-    "name": "Basant Special Soup",
-    "category": "Soups",
-    "price": 100
+    "name": "Fresh Banana Shake",
+    "category": "Icecream Cup (100gm) · Fresh Fruit Shake",
+    "price": 303
    },
    {
-    "name": "Plain Dosa",
-    "category": "South Indian",
-    "price": 60
+    "name": "Hot Chocolate Fudge",
+    "category": "Sundaes",
+    "price": 523,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y01ii-n9ug0q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y01ii-lvfggh.webp"
    },
    {
-    "name": "Masala Dosa",
-    "category": "South Indian",
-    "price": 100
+    "name": "Fresh Fruit Basket",
+    "category": "Sundaes",
+    "price": 489,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y01m1-gzjlrm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y01m1-nox370.webp"
    },
    {
-    "name": "Onion Dosa",
-    "category": "South Indian",
-    "price": 100
+    "name": "Studio Special Sundae",
+    "category": "Sundaes",
+    "price": 483,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y01re-eopkz4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/photos/my6y01re-5ongq6.webp"
    },
    {
-    "name": "Mix Veg Dosa",
-    "category": "South Indian",
-    "price": 100
+    "name": "Pineapple Sundae",
+    "category": "Sundaes",
+    "price": 483
    },
    {
-    "name": "Basant Special Cheese Dosa",
-    "category": "South Indian",
-    "price": 120
+    "name": "Choco Crunch Sundae",
+    "category": "Sundaes",
+    "price": 483
    },
    {
-    "name": "Basant Special Butter Dosa",
-    "category": "South Indian",
-    "price": 120
+    "name": "Butterscotch Sundae",
+    "category": "Sundaes",
+    "price": 483
    },
    {
-    "name": "Basant Special Dosa",
-    "category": "South Indian",
-    "price": 120
+    "name": "Chocolate Sundae",
+    "category": "Sundaes",
+    "price": 489
    },
    {
-    "name": "Rava Masala Dosa",
-    "category": "South Indian",
-    "price": 100
+    "name": "Black Current Sundae",
+    "category": "Sundaes",
+    "price": 489
    },
    {
-    "name": "Cheese Rava Dosa",
-    "category": "South Indian",
-    "price": 115
+    "name": "Tropical Boat with Banana",
+    "category": "Sundaes",
+    "price": 472
    },
    {
-    "name": "Basant Special Mix Veg Uttappam",
-    "category": "South Indian",
-    "price": 120
+    "name": "⁠Fresh Strawberries with Belgium Chocolate (350 ml)",
+    "category": "Sundaes",
+    "price": 600
    },
    {
-    "name": "Basant Special Cheese Uttappam",
-    "category": "South Indian",
-    "price": 140
-   },
-   {
-    "name": "Onion Uttappam",
-    "category": "South Indian",
-    "price": 120
-   },
-   {
-    "name": "Crispy Veg Pepper Salt",
-    "category": "Chinese",
-    "price": 200
-   },
-   {
-    "name": "Paneer Singapore",
-    "category": "Chinese",
-    "price": 220
-   },
-   {
-    "name": "Mushroom Chilli",
-    "category": "Chinese",
-    "price": 180,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1arzuh-6ikwns.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as2z6-nsraww.webp"
-   },
-   {
-    "name": "Chilli Bowl",
-    "category": "Chinese",
-    "price": 160,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as7d0-ucdzvb.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as8j6-afab57.webp"
-   },
-   {
-    "name": "Veg Bullets",
-    "category": "Chinese",
-    "price": 140,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1as925-97s9og.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asa3a-3v2la4.webp"
-   },
-   {
-    "name": "Veg Manchurian",
-    "category": "Chinese",
-    "price": 110
-   },
-   {
-    "name": "Veg Manchurian Gravy",
-    "category": "Chinese",
-    "price": 120,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ascnj-gezb83.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asgb7-of2gn3.webp"
-   },
-   {
-    "name": "Cheese Chilli",
-    "description": "A dish, made from batter-coated paneer deep fried in oil and tossed in a mixture of sauteed capsicum, red chillies and onions.",
-    "category": "Chinese",
-    "price": 190,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ashuh-zmp9mv.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asjp6-m5ua6u.webp"
-   },
-   {
-    "name": "Veg Cocktail Kabab (10 pieces)",
-    "category": "Chinese",
-    "price": 180
-   },
-   {
-    "name": "Hara Bhara Kabab (10 pieces)",
-    "category": "Chinese",
-    "price": 200
-   },
-   {
-    "name": "Veg Fried Rice",
-    "category": "Fried Rice",
-    "price": 180,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ascx0-8pz56a.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ash1p-7c3nlr.webp"
-   },
-   {
-    "name": "Veg Triple Fried Rice",
-    "category": "Fried Rice",
-    "price": 180
-   },
-   {
-    "name": "Singapore Fried Rice",
-    "category": "Fried Rice",
-    "price": 180
-   },
-   {
-    "name": "Veg Noodles",
-    "description": "A deliciously aromatic and flavorful dish made from perfectly cooked noodles and stir-fried vegetables.",
-    "category": "Noodles",
-    "price": 100,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asfug-xhnrub.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asifr-zmcwmq.webp"
-   },
-   {
-    "name": "Cheese Noodles",
-    "category": "Noodles",
-    "price": 120
-   },
-   {
-    "name": "Basant Special Noodles",
-    "category": "Noodles",
-    "price": 120
-   },
-   {
-    "name": "Veg Noodles Gravy",
-    "category": "Noodles",
-    "price": 110
-   },
-   {
-    "name": "Chilli Garlic Noodles",
-    "category": "Noodles",
-    "price": 110,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asljv-iayhlm.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1aso06-pvsbo4.webp"
-   },
-   {
-    "name": "Hakka Noodles",
-    "category": "Noodles",
-    "price": 120,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asn5u-2txrcf.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asppt-cmi3zg.webp"
-   },
-   {
-    "name": "Veg Chop Suey",
-    "category": "Noodles",
-    "price": 110
-   },
-   {
-    "name": "White Sauce Pasta",
-    "category": "Pasta",
-    "price": 120
-   },
-   {
-    "name": "Red Sauce Pasta",
-    "category": "Pasta",
-    "price": 120
-   },
-   {
-    "name": "Veg Burger",
-    "category": "Burgers",
-    "price": 50
-   },
-   {
-    "name": "Noodles Burger",
-    "category": "Burgers",
-    "price": 60
-   },
-   {
-    "name": "Aloo Tikki Burger",
-    "category": "Burgers",
-    "price": 60,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asoz8-teftdi.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asql9-688elw.webp"
-   },
-   {
-    "name": "Cheese Burger",
-    "category": "Burgers",
-    "price": 80,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1aspso-ncqeg3.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asqzn-tc1h90.webp"
-   },
-   {
-    "name": "Basant Maha Burger",
-    "category": "Burgers",
-    "price": 100
-   },
-   {
-    "name": "Veg Sandwich",
-    "category": "Sandwiches",
-    "price": 155
-   },
-   {
-    "name": "Veg Grilled Sandwich",
-    "description": "A delightfully tasty combo of grilled sandwich with an overload of cheese and vegetable stuffing .",
-    "category": "Sandwiches",
-    "price": 180
-   },
-   {
-    "name": "Veg Cutlet (4 pieces)",
-    "category": "Snacks",
-    "price": 180
-   },
-   {
-    "name": "Cheese Finger (10 pieces)",
-    "category": "Snacks",
-    "price": 240,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asyew-j7bocn.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at0fi-dyke20.webp"
-   },
-   {
-    "name": "Cheese Stick on Fried (10 pieces)",
-    "category": "Snacks",
-    "price": 220
-   },
-   {
-    "name": "French Fries",
-    "description": "Thinly sliced potatoes are deep-fried till there crisp on all sides and then sprinkled with salt and pepper.",
-    "category": "Snacks",
-    "price": 100,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asv4k-3csfzu.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asxu1-3r3zkg.webp"
-   },
-   {
-    "name": "Veg Spring Roll",
-    "category": "Snacks",
-    "price": 140,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1aswfl-207txy.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1asz6z-23wa7s.webp"
-   },
-   {
-    "name": "Gol Gappe (6 pieces)",
-    "category": "Snacks",
-    "price": 60,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0966-inb4ms.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0jb5-xec6qe.webp"
-   },
-   {
-    "name": "Samosa Plate (2 pieces)",
-    "category": "Snacks",
-    "price": 40,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at10x-qdqk6c.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at3db-iaxchl.webp"
-   },
-   {
-    "name": "Tikki Plate",
-    "category": "Snacks",
-    "price": 60,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at1pe-lzl24u.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at3dm-nzm4d8.webp"
-   },
-   {
-    "name": "Chaat Plate",
-    "category": "Snacks",
-    "price": 60,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at3f5-oml0jq.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at50r-mt4z87.webp"
-   },
-   {
-    "name": "Samosa Plate with Channe",
-    "category": "Snacks",
-    "price": 35,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at3f6-erw24b.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1at500-pjan3d.webp"
-   },
-   {
-    "name": "Veg Kathi Roll",
-    "category": "Rolls",
-    "price": 180
-   },
-   {
-    "name": "Lucknowi Kathi Roll",
-    "category": "Rolls",
-    "price": 180
-   },
-   {
-    "name": "Cheese Kathi Roll",
-    "category": "Rolls",
-    "price": 200
-   },
-   {
-    "name": "Cheese Corn Roll",
-    "category": "Rolls",
-    "price": 160,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1ate4m-n6kg2t.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1atfei-2kj49a.webp"
-   },
-   {
-    "name": "Basant Special Kathi Roll",
-    "category": "Rolls",
-    "price": 220
-   },
-   {
-    "name": "Sundae Cup (Big)",
-    "category": "Desserts",
-    "price": 220
-   },
-   {
-    "name": "Tutti Frutti Sundae",
-    "category": "Desserts",
-    "price": 160,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0962-glw0w4.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0ho1-0rqfw9.webp",
-    "sizes": [
-     {
-      "label": "Small",
-      "price": 160
-     },
-     {
-      "label": "Big",
-      "price": 220
-     }
-    ]
-   },
-   {
-    "name": "Fruit Basket",
-    "category": "Desserts",
-    "price": 250,
-    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0968-dtgl3o.webp",
-    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/basant-ludhiana/image/my1b0l67-hiimdf.webp"
+    "name": "⁠Fresh Strawberries with Belgium Chocolate and Kunafa",
+    "category": "Sundaes",
+    "price": 600
    }
   ]
  }

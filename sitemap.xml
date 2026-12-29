@@ -131,15 +131,23 @@
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/arabico/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
+    <loc>https://heynomnom.in/restaurants/bloom-cafe/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://heynomnom.in/restaurants/creme-patisserie/</loc>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/restaurants/firenze-gelateria/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/hamoni-tour/</loc>
@@ -147,7 +155,7 @@
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/hamoni-cafe-by-the-greens/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/cafe-delhi-heights/</loc>
@@ -164,6 +172,10 @@
   <url>
     <loc>https://heynomnom.in/restaurants/ahaara/</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/restaurants/cicchetti-italiano/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/khuraak/</loc>
@@ -198,10 +210,6 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://heynomnom.in/restaurants/basant-ludhiana/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
     <loc>https://heynomnom.in/restaurants/burgin/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -232,6 +240,10 @@
   <url>
     <loc>https://heynomnom.in/restaurants/cake-desire/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://heynomnom.in/restaurants/basant-ludhiana/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://heynomnom.in/restaurants/kokoy-gurugram/</loc>

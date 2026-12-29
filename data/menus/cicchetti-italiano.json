@@ -1,0 +1,1626 @@
+{
+ "slug": "cicchetti-italiano",
+ "updated_at": "2026-12-28T13:00:55.758+00:00",
+ "data": {
+  "name": "Cicchetti Italiano",
+  "tagline": "Handmade vegetarian Italian in Khan Market",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/brand/my79ogek-lkghl7.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/cicchetti.italiano"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Bruschetta",
+    "match": "Bruschetta"
+   },
+   {
+    "type": "category",
+    "label": "Fritti",
+    "match": "Fritti"
+   },
+   {
+    "type": "category",
+    "label": "Spuntini",
+    "match": "Spuntini"
+   },
+   {
+    "type": "category",
+    "label": "Insalata",
+    "match": "Insalata"
+   },
+   {
+    "type": "category",
+    "label": "Zuppa",
+    "match": "Zuppa"
+   },
+   {
+    "type": "category",
+    "label": "Verdure",
+    "match": "Verdure"
+   },
+   {
+    "type": "category",
+    "label": "Pizza (12 inch)",
+    "match": "Pizza (12 inch)"
+   },
+   {
+    "type": "category",
+    "label": "Handmade Pasta",
+    "match": "Handmade Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Risotto",
+    "match": "Risotto"
+   },
+   {
+    "type": "category",
+    "label": "Ravioli",
+    "match": "Ravioli"
+   },
+   {
+    "type": "category",
+    "label": "Desserts",
+    "match": "Desserts"
+   },
+   {
+    "type": "category",
+    "label": "Signature Cocktails",
+    "match": "Signature Cocktails"
+   },
+   {
+    "type": "category",
+    "label": "Il Nostro Spritz",
+    "match": "Il Nostro Spritz"
+   },
+   {
+    "type": "category",
+    "label": "Il Nostro Negroni",
+    "match": "Il Nostro Negroni"
+   },
+   {
+    "type": "category",
+    "label": "Champagne & Sparkling",
+    "match": "Champagne & Sparkling"
+   },
+   {
+    "type": "category",
+    "label": "White Wine",
+    "match": "White Wine"
+   },
+   {
+    "type": "category",
+    "label": "Rosé Wine",
+    "match": "Rosé Wine"
+   },
+   {
+    "type": "category",
+    "label": "Red Wine",
+    "match": "Red Wine"
+   },
+   {
+    "type": "category",
+    "label": "Beer",
+    "match": "Beer"
+   },
+   {
+    "type": "category",
+    "label": "Gin & Vodka",
+    "match": "Gin & Vodka"
+   },
+   {
+    "type": "category",
+    "label": "Whisky",
+    "match": "Whisky"
+   },
+   {
+    "type": "category",
+    "label": "Tequila, Rum & More",
+    "match": "Tequila, Rum & More"
+   },
+   {
+    "type": "category",
+    "label": "Aperitifs & Liqueurs",
+    "match": "Aperitifs & Liqueurs"
+   },
+   {
+    "type": "category",
+    "label": "Detox Drinks",
+    "match": "Detox Drinks"
+   },
+   {
+    "type": "category",
+    "label": "Non-alcoholic Drinks",
+    "match": "Non-alcoholic Drinks"
+   },
+   {
+    "type": "category",
+    "label": "Shakes, Smoothies & Iced Tea",
+    "match": "Shakes, Smoothies & Iced Tea"
+   },
+   {
+    "type": "category",
+    "label": "Hot Beverages",
+    "match": "Hot Beverages"
+   },
+   {
+    "type": "category",
+    "label": "Soft Beverages",
+    "match": "Soft Beverages"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Caprese Bruschetta",
+    "description": "Slow-cooked cherry tomatoes, fresh mozzarella, basil pesto, fresh basil and balsamic caviar.",
+    "category": "Bruschetta",
+    "price": 645
+   },
+   {
+    "name": "Pomodoro Classico Bruschetta",
+    "description": "Classic San Marzano tomato, fresh basil and Parmesan.",
+    "category": "Bruschetta",
+    "price": 645
+   },
+   {
+    "name": "Hass Avocado Bruschetta",
+    "description": "Mashed Hass avocado, herbed mascarpone, chilli oil and basil cress. Can be made vegan on order.",
+    "category": "Bruschetta",
+    "price": 675
+   },
+   {
+    "name": "Cipolla Caramellata Bruschetta",
+    "description": "Herbed cream cheese, balsamic-glazed confit onions, candied walnuts and fresh rosemary.",
+    "category": "Bruschetta",
+    "price": 695
+   },
+   {
+    "name": "Pomodori e Aglio Bruschetta",
+    "description": "Sun-dried tomatoes, confit garlic, cream cheese, parsley and balsamic caviar.",
+    "category": "Bruschetta",
+    "price": 745
+   },
+   {
+    "name": "Tapenade alle Olive Bruschetta",
+    "description": "Olive and caramelised onion tapenade, garlic cream cheese and fresh basil. Can be made vegan on order.",
+    "category": "Bruschetta",
+    "price": 745
+   },
+   {
+    "name": "Porcini e Parma Bruschetta",
+    "description": "Porcini mushroom and truffle pâté, Parmesan shavings and truffled EVOO.",
+    "category": "Bruschetta",
+    "price": 745
+   },
+   {
+    "name": "Pesto Pistachio Stracciatella Bruschetta",
+    "description": "Homemade pesto, creamy homemade stracciatella, chopped pistachios and herbed oil.",
+    "category": "Bruschetta",
+    "price": 745
+   },
+   {
+    "name": "Gnocco Fritto",
+    "description": "Crispy fermented dough pillows with a trio of condiments: basil pesto, pomodoro and formaggio sauce.",
+    "category": "Fritti",
+    "price": 595
+   },
+   {
+    "name": "Suppli",
+    "description": "Crispy tomato risotto croquettes with a molten mozzarella centre, on a bed of vodka sauce.",
+    "category": "Fritti",
+    "price": 645
+   },
+   {
+    "name": "Gnocchi Formaggio",
+    "description": "Golden fried gnocchi bites with warm Parmesan and fresh mozzarella cream, caramelised onions and cracked black pepper.",
+    "category": "Fritti",
+    "price": 645
+   },
+   {
+    "name": "Arancini al Milanese",
+    "description": "Milanese-style saffron-infused risotto balls on a bed of pomodoro sauce.",
+    "category": "Fritti",
+    "price": 645
+   },
+   {
+    "name": "Arancini alla Asparagi",
+    "description": "Asparagus and basil Sicilian risotto balls on a bed of homemade basil pesto.",
+    "category": "Fritti",
+    "price": 645
+   },
+   {
+    "name": "Arancini alla Funghi Tartufo",
+    "description": "Truffle and porcini mushroom risotto balls on a bed of truffle cream.",
+    "category": "Fritti",
+    "price": 695
+   },
+   {
+    "name": "Schiacciata Pane all'Aglio",
+    "description": "Warm, fire-finished garlic butter schiacciata with whipped garlic ricotta-mascarpone, pesto and chilli crisp.",
+    "category": "Spuntini",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a554k-tx6cdm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a59ga-sdety3.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Focaccia e Olio",
+    "description": "Toasted focaccia served with homemade confit pepper oil. Can be made vegan on order.",
+    "category": "Spuntini",
+    "price": 595,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a54r0-ef6f39.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a57zk-r4espz.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Caprese Piatto",
+    "description": "A dip of homemade stracciatella, pesto and confit tomatoes, served with toasted sourdough.",
+    "category": "Spuntini",
+    "price": 675
+   },
+   {
+    "name": "Olive e Bocconcini",
+    "description": "Olives and mini mozzarella balls marinated in EVOO with a fresh herb mix. Can be made gluten-free on order.",
+    "category": "Spuntini",
+    "price": 695
+   },
+   {
+    "name": "Carpaccio di Beetroot",
+    "description": "Thinly sliced beetroot cured with fresh herbs, with arugula, mascarpone and chives mousseline, stracciatella, beet cress and candied walnuts. Can be made vegan or gluten-free on order.",
+    "category": "Insalata",
+    "price": 745
+   },
+   {
+    "name": "Insalata Verde",
+    "description": "Hass avocado and spinach mousse, crisp romaine and rocket, cucumber, green apple and fresh herbs in a white wine emulsion. Can be made vegan or gluten-free on order. Contains alcohol.",
+    "category": "Insalata",
+    "price": 745
+   },
+   {
+    "name": "Finocchio e Parmigiano",
+    "description": "Crisp fennel, onion and red pepper with orange segments, arugula, candied walnuts, pistachio and mint-lemon emulsion over Parmesan espuma.",
+    "category": "Insalata",
+    "price": 775
+   },
+   {
+    "name": "Insalata di Burrata",
+    "description": "Creamy burrata, pesto cherry tomatoes, arugula, home-baked crostini and roasted almonds, finished with a balsamic reduction. Can be made gluten-free on order.",
+    "category": "Insalata",
+    "price": 845
+   },
+   {
+    "name": "Add Extra Veggies",
+    "description": "Add to any salad.",
+    "category": "Insalata",
+    "price": 175
+   },
+   {
+    "name": "Cream of Mushroom",
+    "description": "A rich, velvety blend of mushrooms simmered into a smooth, earthy cream.",
+    "category": "Zuppa",
+    "price": 575
+   },
+   {
+    "name": "Cream of Tomato",
+    "description": "A bright, silky tomato soup finished with a delicate swirl of cream.",
+    "category": "Zuppa",
+    "price": 575
+   },
+   {
+    "name": "Minestrone",
+    "description": "A hearty, rustic Italian soup brimming with vegetables, beans and pasta in a light broth.",
+    "category": "Zuppa",
+    "price": 575
+   },
+   {
+    "name": "Melanzane al Forno",
+    "description": "Baked eggplant Parmigiana with fresh fior di latte and basil, on a bed of classic pomodoro sauce.",
+    "category": "Verdure",
+    "price": 725
+   },
+   {
+    "name": "Patate Arrosto",
+    "description": "Roasted potatoes with fermented chilli and paprika on whipped ricotta and cream cheese, topped with fresh chives. Can be made gluten-free on order.",
+    "category": "Verdure",
+    "price": 745
+   },
+   {
+    "name": "Cavolfiore Cappero",
+    "description": "Wood-fired cauliflower steak in lemon-caper butter over roasted potato and cauliflower purée, with chilli-lemon hazelnuts and fresh basil.",
+    "category": "Verdure",
+    "price": 795
+   },
+   {
+    "name": "Broccoli Giovani",
+    "description": "Fire-oven-charred broccoli in a house-special herb mix, topped with crispy garlic crumble, on a bed of rich vodka sauce. Can be made gluten-free on order. Contains alcohol.",
+    "category": "Verdure",
+    "price": 845,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a554i-sgng25.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a57jq-xjs5i9.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Giardino di Fungi",
+    "description": "Chef's selection of five organically grown mushrooms on a bed of creamy mushroom emulsion. Can be made vegan or gluten-free on order.",
+    "category": "Verdure",
+    "price": 1095
+   },
+   {
+    "name": "Marinara",
+    "description": "Chunky tomato sauce, garlic and basil. Homemade vegan cheese +150. Can be made vegan on order.",
+    "category": "Pizza (12 inch)",
+    "price": 895
+   },
+   {
+    "name": "Margherita Classica",
+    "description": "Freshly made marinara, fresh basil and fior di latte mozzarella. Homemade stracciatella +175.",
+    "category": "Pizza (12 inch)",
+    "price": 995
+   },
+   {
+    "name": "Pizza Arrabbiata",
+    "description": "A spicy pizza with jalapeños, pickled onions, bell peppers and fermented chilli oil. Homemade stracciatella +175. Can be made with in-house vegan cheese.",
+    "category": "Pizza (12 inch)",
+    "price": 1095
+   },
+   {
+    "name": "Pizza Primavera",
+    "description": "Bell peppers, olives, mushrooms and fior di latte mozzarella, topped with rucola. Can be made with in-house vegan cheese.",
+    "category": "Pizza (12 inch)",
+    "price": 1195
+   },
+   {
+    "name": "Pesto Genovese e Crema",
+    "description": "Basil pesto base topped with ricotta, basil, confit garlic and cherry tomato.",
+    "category": "Pizza (12 inch)",
+    "price": 1245
+   },
+   {
+    "name": "Puttanesca Estiva",
+    "description": "Sundried tomato, trio of olives, confit peppers, cherry tomatoes, glazed onions and lemon-caper butter.",
+    "category": "Pizza (12 inch)",
+    "price": 1295
+   },
+   {
+    "name": "Burrata Classico",
+    "description": "San Marzano tomato base topped with arugula, fresh burrata and homemade pesto.",
+    "category": "Pizza (12 inch)",
+    "price": 1425,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a50ot-y9b1rc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a5b34-udp84a.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Porcini e Tartufo",
+    "description": "Bianco base with creamy porcini and truffle sauce, topped with mushrooms, parsley, Parmesan and a hint of truffle oil.",
+    "category": "Pizza (12 inch)",
+    "price": 1425
+   },
+   {
+    "name": "Vodka, Chilli e Stracciatella",
+    "description": "Spicy tomato cream vodka sauce topped with homemade stracciatella, basil pesto, chilli crisp and pecorino. Contains alcohol.",
+    "category": "Pizza (12 inch)",
+    "price": 1445
+   },
+   {
+    "name": "Conchiglie alla Pomodoro",
+    "description": "Shell-shaped pasta in a smooth tomato and basil sauce, finished with Parmesan and fresh basil. Can be made vegan on order.",
+    "category": "Handmade Pasta",
+    "price": 995
+   },
+   {
+    "name": "Spaghetti A.O.P.",
+    "description": "Aglio e olio done the Cicchetti way with brown butter, EVOO, sliced garlic, red pepper flakes and blistered cherry tomatoes.",
+    "category": "Handmade Pasta",
+    "price": 995,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a55qb-vgrkni.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a59up-ltm4j9.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cacio e Pepe con Cipolla",
+    "description": "The timeless cacio e pepe elevated with rich caramelised onions and fresh herbs.",
+    "category": "Handmade Pasta",
+    "price": 1095
+   },
+   {
+    "name": "Ziti al Vodka alla Stracciatella",
+    "description": "Cylindrical pasta in a creamy vodka tomato sauce, topped with stracciatella and fresh basil. Contains alcohol.",
+    "category": "Handmade Pasta",
+    "price": 1095
+   },
+   {
+    "name": "Parmigiano e Burro Alfredo",
+    "description": "Alfredo di Lelio's classic spaghetti tossed in garlic with a velvety emulsion of butter, cream, aged Pecorino Romano and Grana Padano.",
+    "category": "Handmade Pasta",
+    "price": 1095
+   },
+   {
+    "name": "Fusaloni alla Pesto Pistachio",
+    "description": "Spiral-shaped pasta in homemade basil pesto, finished with creamy stracciatella, pistachios and fresh basil.",
+    "category": "Handmade Pasta",
+    "price": 1095
+   },
+   {
+    "name": "Gnocchi al Pesto e Zucca",
+    "description": "Tender gnocchi in fresh basil pesto over roasted pumpkin sauce, finished with Parmesan and chilli-lemon hazelnut crumble.",
+    "category": "Handmade Pasta",
+    "price": 1095,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a50ot-cuqrwi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a5485-xht0qp.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Lasagne alla Parmigiana",
+    "description": "Layers of delicate lasagne with Parmesan cream, basil pomodoro, fresh seasonal vegetables and fire-torched mozzarella.",
+    "category": "Handmade Pasta",
+    "price": 1195
+   },
+   {
+    "name": "Fettuccine al Tartufo Porcino",
+    "description": "Long, flat pasta in a truffle and porcini mushroom sauce, topped with shaved Parmesan.",
+    "category": "Handmade Pasta",
+    "price": 1245
+   },
+   {
+    "name": "Risotto Rosa",
+    "description": "Creamy pink risotto in a rich tomato sauce, finished with basil and homemade stracciatella.",
+    "category": "Risotto",
+    "price": 895
+   },
+   {
+    "name": "Risotto Bianco al Tartufo",
+    "description": "Classic white risotto cooked in porcini mushroom broth and pecorino, scented with truffle oil and topped with Parmesan.",
+    "category": "Risotto",
+    "price": 995
+   },
+   {
+    "name": "Risotto Piselli e Asparagi",
+    "description": "Smashed green peas and tender asparagus over a velvety pea and asparagus sauce, finished with extra virgin olive oil.",
+    "category": "Risotto",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a54rh-5k6nus.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a5922-tai7bo.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Tortellini di Ricotta e Limone",
+    "description": "Pasta filled with spinach, ricotta and sundried tomato on a bed of Italian lemon and basil cream.",
+    "category": "Ravioli",
+    "price": 995
+   },
+   {
+    "name": "Zucca Arrostita Fagottini",
+    "description": "Parcels filled with roasted garlic, rosemary butternut pumpkin, toasted walnuts, sage and Parmesan in a silky pumpkin and sage cream sauce.",
+    "category": "Ravioli",
+    "price": 1095
+   },
+   {
+    "name": "Porcini e Tartufo Agnolotti",
+    "description": "Pasta parcels filled with creamy truffled porcini in a velvety porcini sauce, with Parmesan truffle oil, shimeji mushrooms and sunflower cress.",
+    "category": "Ravioli",
+    "price": 1095
+   },
+   {
+    "name": "Girandola di Ricotta",
+    "description": "Pinwheel-shaped pasta filled with ricotta, Parmesan, pecorino and mascarpone over signature marinara, with fresh basil and herb oil.",
+    "category": "Ravioli",
+    "price": 1195
+   },
+   {
+    "name": "Torta al Caramello",
+    "description": "Warm toffee pudding with Belgian chocolate and caramel ganache, homemade crumble and vanilla gelato.",
+    "category": "Desserts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a53r5-6jiqo9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a55rc-vslau8.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Smashed Cookie Dough Melt",
+    "description": "Brown butter gelato, brownie chunks, gianduja sauce and crispy bites, crowned with a warm, freshly baked chocolate chip cookie.",
+    "category": "Desserts",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a54h8-xipkwo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/cicchetti-italiano/image/my7a5aq1-is9771.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cassata e Fragola",
+    "description": "Belgian chocolate, pistachio and strawberry gelato cassata on a vanilla sponge base, with whipped cream, berries and raspberry coulis.",
+    "category": "Desserts",
+    "price": null
+   },
+   {
+    "name": "Pecan & Berry Tres Leches",
+    "description": "Light sponge soaked in three kinds of milk, topped with whipped cream, caramel and roasted pecans, with fresh berries.",
+    "category": "Desserts",
+    "price": null
+   },
+   {
+    "name": "Sorry I Dropped Your Ice Cream",
+    "description": "A fallen Magnum ice cream with hot brownie crumbles, hot rich chocolate ganache and toasted hazelnuts.",
+    "category": "Desserts",
+    "price": null
+   },
+   {
+    "name": "Limone Fresco",
+    "description": "A twist on daiquiri from the Amalfi Coast: white rum, limoncello, Italian lemon juice, homemade suze and dehydrated kaffir rim.",
+    "category": "Signature Cocktails",
+    "price": 745
+   },
+   {
+    "name": "Tiramisu Cocktail",
+    "description": "A twist on espresso martini from Treviso: dark rum, homemade coffee liqueur, mascarpone foam and cocoa dust.",
+    "category": "Signature Cocktails",
+    "price": 795
+   },
+   {
+    "name": "Frutta a Venezia",
+    "description": "A twist on cosmopolitan from Venice: vodka, triple sec, peach purée and strawberry foam.",
+    "category": "Signature Cocktails",
+    "price": 795
+   },
+   {
+    "name": "Campi di Pistacchi",
+    "description": "A twist on clover club from Bronte, Sicily: gin, lavender cordial, pineapple and pistachio orgeat, and sage.",
+    "category": "Signature Cocktails",
+    "price": 795
+   },
+   {
+    "name": "Bere Burro",
+    "description": "A twist on whiskey sour from Bologna: brown butter washed whiskey, amaro bianco, homemade suze and yuzu lemon.",
+    "category": "Signature Cocktails",
+    "price": 845
+   },
+   {
+    "name": "Cherry Rosso",
+    "description": "A twist on old fashioned from Rome: whiskey, amarena cherries, cherry bitters and orange essential oils.",
+    "category": "Signature Cocktails",
+    "price": 795
+   },
+   {
+    "name": "Aperol Spritz",
+    "description": "Aperol, sparkling water and Prosecco.",
+    "category": "Il Nostro Spritz",
+    "price": 845
+   },
+   {
+    "name": "Limoncello Spritz",
+    "description": "Homemade Italian lemon liqueur (limoncello), sparkling water and Prosecco.",
+    "category": "Il Nostro Spritz",
+    "price": 695
+   },
+   {
+    "name": "Orancello Spritz",
+    "description": "Homemade orange liqueur, sparkling water and Prosecco.",
+    "category": "Il Nostro Spritz",
+    "price": 695
+   },
+   {
+    "name": "Negroni Sbagliato Spritz",
+    "description": "Campari, sweet vermouth and Prosecco.",
+    "category": "Il Nostro Spritz",
+    "price": 795
+   },
+   {
+    "name": "Ananas Spritz",
+    "description": "Tequila and pineapple shrub, sparkling water and Prosecco.",
+    "category": "Il Nostro Spritz",
+    "price": 745
+   },
+   {
+    "name": "Hugo Spritz",
+    "description": "Elderflower vodka, tonic and Prosecco.",
+    "category": "Il Nostro Spritz",
+    "price": 695
+   },
+   {
+    "name": "Bellini Rosé",
+    "description": "Raspberry and peach purée, rosé, sparkling water and Prosecco.",
+    "category": "Il Nostro Spritz",
+    "price": 695
+   },
+   {
+    "name": "Bramble Ribolente",
+    "description": "Gin, blueberry, sparkling water and Prosecco.",
+    "category": "Il Nostro Spritz",
+    "price": 695
+   },
+   {
+    "name": "Classic Negroni",
+    "description": "Gin, Campari and red vermouth.",
+    "category": "Il Nostro Negroni",
+    "price": 845
+   },
+   {
+    "name": "Negroni Arancia",
+    "description": "Gin, Aperol, Lillet Blanc and orange perfume.",
+    "category": "Il Nostro Negroni",
+    "price": 845
+   },
+   {
+    "name": "Negroni Bianca Limone",
+    "description": "Gin, limoncello, suze, Lillet Blanc and lemon perfume.",
+    "category": "Il Nostro Negroni",
+    "price": 845
+   },
+   {
+    "name": "Negroni al Caffè",
+    "description": "Homemade gin and coffee infusion, Campari, vermouth and a dark chocolate shard.",
+    "category": "Il Nostro Negroni",
+    "price": 845
+   },
+   {
+    "name": "Negroni Amarena",
+    "description": "Gin, amarena cherry, cherry bitters, Campari and vermouth.",
+    "category": "Il Nostro Negroni",
+    "price": 845
+   },
+   {
+    "name": "Moët & Chandon Brut",
+    "category": "Champagne & Sparkling",
+    "price": 19000
+   },
+   {
+    "name": "Bottega Gold Prosecco Brut",
+    "category": "Champagne & Sparkling",
+    "price": 9000
+   },
+   {
+    "name": "Bottega Rose Gold Prosecco",
+    "category": "Champagne & Sparkling",
+    "price": 9000
+   },
+   {
+    "name": "Sartori di Verona Ti Amo Prosecco",
+    "category": "Champagne & Sparkling",
+    "price": 6500
+   },
+   {
+    "name": "San Simone Prosecco Rosé",
+    "category": "Champagne & Sparkling",
+    "price": 795,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 795
+     },
+     {
+      "label": "Bottle",
+      "price": 5200
+     }
+    ]
+   },
+   {
+    "name": "San Simone Prosecco",
+    "category": "Champagne & Sparkling",
+    "price": 795,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 795
+     },
+     {
+      "label": "Bottle",
+      "price": 5200
+     }
+    ]
+   },
+   {
+    "name": "Black Tower Riesling",
+    "description": "Germany",
+    "category": "White Wine",
+    "price": 5800
+   },
+   {
+    "name": "Moulin de Gassac Sauvignon",
+    "description": "France",
+    "category": "White Wine",
+    "price": 5800
+   },
+   {
+    "name": "Golden Sparrow Chardonnay",
+    "description": "Italy",
+    "category": "White Wine",
+    "price": 895,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 895
+     },
+     {
+      "label": "Bottle",
+      "price": 4200
+     }
+    ]
+   },
+   {
+    "name": "Golden Sparrow Pinot Grigio",
+    "description": "Italy",
+    "category": "White Wine",
+    "price": 795,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 795
+     },
+     {
+      "label": "Bottle",
+      "price": 3600
+     }
+    ]
+   },
+   {
+    "name": "Two Oceans Chardonnay",
+    "description": "South Africa",
+    "category": "White Wine",
+    "price": 695,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 695
+     },
+     {
+      "label": "Bottle",
+      "price": 3400
+     }
+    ]
+   },
+   {
+    "name": "Bush Ballad Sauvignon Blanc",
+    "description": "Australia",
+    "category": "White Wine",
+    "price": 645,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 645
+     },
+     {
+      "label": "Bottle",
+      "price": 3100
+     }
+    ]
+   },
+   {
+    "name": "Out Back Chardonnay",
+    "description": "Australia",
+    "category": "White Wine",
+    "price": 595,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 595
+     },
+     {
+      "label": "Bottle",
+      "price": 3000
+     }
+    ]
+   },
+   {
+    "name": "Black Tower Pinot Noir Rosé",
+    "description": "Germany",
+    "category": "Rosé Wine",
+    "price": 995,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 995
+     },
+     {
+      "label": "Bottle",
+      "price": 4800
+     }
+    ]
+   },
+   {
+    "name": "Berton Vineyard Rosé",
+    "description": "Australia",
+    "category": "Rosé Wine",
+    "price": 1199,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 1199
+     },
+     {
+      "label": "Bottle",
+      "price": 5800
+     }
+    ]
+   },
+   {
+    "name": "Zonin Amarone della Valpolicella DOCG",
+    "description": "Italy",
+    "category": "Red Wine",
+    "price": 18000
+   },
+   {
+    "name": "Castello di Querceto Chianti DOCG",
+    "description": "Italy",
+    "category": "Red Wine",
+    "price": 13999
+   },
+   {
+    "name": "Col d'Orcia Brunello di Montalcino DOCG",
+    "description": "Italy",
+    "category": "Red Wine",
+    "price": 17000
+   },
+   {
+    "name": "Baticheur Monferrato Nebbiolo DOCG",
+    "description": "Italy",
+    "category": "Red Wine",
+    "price": 13999
+   },
+   {
+    "name": "Wente Vineyards Southern Hills Cabernet Sauvignon",
+    "description": "U.S.A.",
+    "category": "Red Wine",
+    "price": 9999
+   },
+   {
+    "name": "Rutini Malbec",
+    "description": "Argentina",
+    "category": "Red Wine",
+    "price": 8999
+   },
+   {
+    "name": "Zonin Montepulciano d'Abruzzo",
+    "description": "Italy",
+    "category": "Red Wine",
+    "price": 5800
+   },
+   {
+    "name": "Monte Pacifico Reserva Cabernet Sauvignon",
+    "description": "Chile",
+    "category": "Red Wine",
+    "price": 5800
+   },
+   {
+    "name": "Pasqua Chianti DOCG",
+    "description": "Italy",
+    "category": "Red Wine",
+    "price": 1200,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 1200
+     },
+     {
+      "label": "Bottle",
+      "price": 6200
+     }
+    ]
+   },
+   {
+    "name": "Monte Pacifico Merlot",
+    "description": "Chile",
+    "category": "Red Wine",
+    "price": 895,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 895
+     },
+     {
+      "label": "Bottle",
+      "price": 4200
+     }
+    ]
+   },
+   {
+    "name": "MG Estate by MontGras Pinot Noir",
+    "description": "Chile",
+    "category": "Red Wine",
+    "price": 995,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 995
+     },
+     {
+      "label": "Bottle",
+      "price": 4700
+     }
+    ]
+   },
+   {
+    "name": "Gato Negro Cabernet Sauvignon",
+    "description": "Chile",
+    "category": "Red Wine",
+    "price": 745,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 745
+     },
+     {
+      "label": "Bottle",
+      "price": 3600
+     }
+    ]
+   },
+   {
+    "name": "Folonari Montepulciano d'Abruzzo",
+    "description": "Italy",
+    "category": "Red Wine",
+    "price": 795,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 795
+     },
+     {
+      "label": "Bottle",
+      "price": 3800
+     }
+    ]
+   },
+   {
+    "name": "Ventisquero Clasico Carmenere",
+    "category": "Red Wine",
+    "price": 795,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 795
+     },
+     {
+      "label": "Bottle",
+      "price": 3800
+     }
+    ]
+   },
+   {
+    "name": "Frontera Shiraz",
+    "description": "Chile",
+    "category": "Red Wine",
+    "price": 745,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 745
+     },
+     {
+      "label": "Bottle",
+      "price": 3600
+     }
+    ]
+   },
+   {
+    "name": "Golden Sparrow Sangiovese",
+    "description": "Italy",
+    "category": "Red Wine",
+    "price": 795,
+    "sizes": [
+     {
+      "label": "Glass",
+      "price": 795
+     },
+     {
+      "label": "Bottle",
+      "price": 3800
+     }
+    ]
+   },
+   {
+    "name": "Erdinger",
+    "category": "Beer",
+    "price": 595
+   },
+   {
+    "name": "Budweiser",
+    "category": "Beer",
+    "price": 395
+   },
+   {
+    "name": "Corona",
+    "category": "Beer",
+    "price": 495
+   },
+   {
+    "name": "Hoegaarden",
+    "category": "Beer",
+    "price": 495
+   },
+   {
+    "name": "Sabatini Gin",
+    "category": "Gin & Vodka",
+    "price": 695
+   },
+   {
+    "name": "Sipsmith Gin",
+    "category": "Gin & Vodka",
+    "price": 695
+   },
+   {
+    "name": "The Botanist Gin",
+    "category": "Gin & Vodka",
+    "price": 595
+   },
+   {
+    "name": "Roku Japanese Craft Gin",
+    "category": "Gin & Vodka",
+    "price": 595
+   },
+   {
+    "name": "Bulldog Gin",
+    "category": "Gin & Vodka",
+    "price": 495
+   },
+   {
+    "name": "Hendrick's Gin",
+    "category": "Gin & Vodka",
+    "price": 495
+   },
+   {
+    "name": "Bombay Sapphire Gin",
+    "category": "Gin & Vodka",
+    "price": 445
+   },
+   {
+    "name": "Beluga Gold Line Vodka",
+    "category": "Gin & Vodka",
+    "price": 3099
+   },
+   {
+    "name": "Belvedere Vodka",
+    "category": "Gin & Vodka",
+    "price": 595
+   },
+   {
+    "name": "Grey Goose Vodka",
+    "category": "Gin & Vodka",
+    "price": 545
+   },
+   {
+    "name": "Roberto Cavalli Vodka",
+    "category": "Gin & Vodka",
+    "price": 495
+   },
+   {
+    "name": "Belenkaya Vodka",
+    "category": "Gin & Vodka",
+    "price": 395
+   },
+   {
+    "name": "Glenfiddich 18 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 1395
+   },
+   {
+    "name": "Aberfeldy 21 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 1295
+   },
+   {
+    "name": "The Macallan Double Cask 12 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 795
+   },
+   {
+    "name": "Bowmore 15 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 795
+   },
+   {
+    "name": "Dalwhinnie 15 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 795
+   },
+   {
+    "name": "Talisker Storm",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 795
+   },
+   {
+    "name": "The Glenfiddich 15 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 695
+   },
+   {
+    "name": "Balvenie 12 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 695
+   },
+   {
+    "name": "The Glenfiddich 12 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 645
+   },
+   {
+    "name": "Glenmorangie 10 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 595
+   },
+   {
+    "name": "Laphroaig Select",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 595
+   },
+   {
+    "name": "Laphroaig 10 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 645
+   },
+   {
+    "name": "Old Pulteney 12 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 575
+   },
+   {
+    "name": "Aberfeldy 12 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 495
+   },
+   {
+    "name": "Glen Grant 10 Y.O.",
+    "description": "Single malt",
+    "category": "Whisky",
+    "price": 445
+   },
+   {
+    "name": "JW Blue Label",
+    "description": "Scotch",
+    "category": "Whisky",
+    "price": 2999
+   },
+   {
+    "name": "JW Gold Label",
+    "description": "Scotch",
+    "category": "Whisky",
+    "price": 745
+   },
+   {
+    "name": "Dewar's 18 Y.O.",
+    "description": "Scotch",
+    "category": "Whisky",
+    "price": 695
+   },
+   {
+    "name": "Monkey Shoulder",
+    "description": "Scotch",
+    "category": "Whisky",
+    "price": 595
+   },
+   {
+    "name": "Dewar's 15 Y.O.",
+    "description": "Scotch",
+    "category": "Whisky",
+    "price": 545
+   },
+   {
+    "name": "JW Black Label",
+    "description": "Scotch",
+    "category": "Whisky",
+    "price": 545
+   },
+   {
+    "name": "Yamazaki 12 Y.O.",
+    "description": "Japanese",
+    "category": "Whisky",
+    "price": 1295
+   },
+   {
+    "name": "Hibiki",
+    "description": "Japanese",
+    "category": "Whisky",
+    "price": 1095
+   },
+   {
+    "name": "Suntory Toki",
+    "description": "Japanese",
+    "category": "Whisky",
+    "price": 645
+   },
+   {
+    "name": "Bushmills 21 Y.O.",
+    "description": "Irish",
+    "category": "Whisky",
+    "price": 2995
+   },
+   {
+    "name": "Bushmills Original",
+    "description": "Irish",
+    "category": "Whisky",
+    "price": 495
+   },
+   {
+    "name": "Teeling Whiskey",
+    "category": "Whisky",
+    "price": 695
+   },
+   {
+    "name": "Woodford Reserve",
+    "description": "American",
+    "category": "Whisky",
+    "price": 795
+   },
+   {
+    "name": "Benchmark Old No. 8",
+    "description": "American",
+    "category": "Whisky",
+    "price": 495
+   },
+   {
+    "name": "Maker's Mark",
+    "description": "American",
+    "category": "Whisky",
+    "price": 495
+   },
+   {
+    "name": "Jack Daniel's",
+    "description": "American",
+    "category": "Whisky",
+    "price": 445
+   },
+   {
+    "name": "Jim Beam",
+    "description": "American",
+    "category": "Whisky",
+    "price": 345
+   },
+   {
+    "name": "Codigo 1530 Añejo",
+    "description": "Tequila",
+    "category": "Tequila, Rum & More",
+    "price": 2499
+   },
+   {
+    "name": "Patrón Añejo",
+    "description": "Tequila",
+    "category": "Tequila, Rum & More",
+    "price": 1095
+   },
+   {
+    "name": "Codigo Blanco",
+    "description": "Tequila",
+    "category": "Tequila, Rum & More",
+    "price": 895
+   },
+   {
+    "name": "Patrón Reposado",
+    "description": "Tequila",
+    "category": "Tequila, Rum & More",
+    "price": 745
+   },
+   {
+    "name": "1800 Añejo",
+    "description": "Tequila",
+    "category": "Tequila, Rum & More",
+    "price": 695
+   },
+   {
+    "name": "Fandango",
+    "description": "Tequila and mezcal",
+    "category": "Tequila, Rum & More",
+    "price": 645
+   },
+   {
+    "name": "Patrón Silver",
+    "description": "Tequila",
+    "category": "Tequila, Rum & More",
+    "price": 595
+   },
+   {
+    "name": "Jose Cuervo Silver",
+    "description": "Tequila",
+    "category": "Tequila, Rum & More",
+    "price": 445
+   },
+   {
+    "name": "Don Angel",
+    "description": "Tequila",
+    "category": "Tequila, Rum & More",
+    "price": 445
+   },
+   {
+    "name": "BarSol Pisco",
+    "description": "Pisco",
+    "category": "Tequila, Rum & More",
+    "price": 645
+   },
+   {
+    "name": "Pancho Fierro Pisco",
+    "description": "Pisco",
+    "category": "Tequila, Rum & More",
+    "price": 545
+   },
+   {
+    "name": "La Botija Pisco",
+    "description": "Pisco",
+    "category": "Tequila, Rum & More",
+    "price": 445
+   },
+   {
+    "name": "Bacardi Carta Blanca",
+    "description": "Rum",
+    "category": "Tequila, Rum & More",
+    "price": 395
+   },
+   {
+    "name": "Bacardi Black",
+    "description": "Rum",
+    "category": "Tequila, Rum & More",
+    "price": 395
+   },
+   {
+    "name": "Old Monk",
+    "description": "Rum",
+    "category": "Tequila, Rum & More",
+    "price": 345
+   },
+   {
+    "name": "Hennessy VS",
+    "description": "Cognac",
+    "category": "Tequila, Rum & More",
+    "price": 595
+   },
+   {
+    "name": "Morpheus XO",
+    "description": "Brandy",
+    "category": "Tequila, Rum & More",
+    "price": 395
+   },
+   {
+    "name": "Jägermeister",
+    "category": "Aperitifs & Liqueurs",
+    "price": 595
+   },
+   {
+    "name": "Absinthe",
+    "category": "Aperitifs & Liqueurs",
+    "price": 495
+   },
+   {
+    "name": "Limoncello",
+    "category": "Aperitifs & Liqueurs",
+    "price": 445
+   },
+   {
+    "name": "Orancello",
+    "category": "Aperitifs & Liqueurs",
+    "price": 445
+   },
+   {
+    "name": "Basilcello",
+    "category": "Aperitifs & Liqueurs",
+    "price": 445
+   },
+   {
+    "name": "Amaretto",
+    "category": "Aperitifs & Liqueurs",
+    "price": 445
+   },
+   {
+    "name": "Frangelico",
+    "category": "Aperitifs & Liqueurs",
+    "price": 445
+   },
+   {
+    "name": "Baileys",
+    "category": "Aperitifs & Liqueurs",
+    "price": 445
+   },
+   {
+    "name": "Kahlúa",
+    "category": "Aperitifs & Liqueurs",
+    "price": 445
+   },
+   {
+    "name": "Campari",
+    "category": "Aperitifs & Liqueurs",
+    "price": 445
+   },
+   {
+    "name": "Cinzano Rosso",
+    "category": "Aperitifs & Liqueurs",
+    "price": 395
+   },
+   {
+    "name": "Martini Extra Dry",
+    "category": "Aperitifs & Liqueurs",
+    "price": 395
+   },
+   {
+    "name": "Antica Sambuca",
+    "category": "Aperitifs & Liqueurs",
+    "price": 395
+   },
+   {
+    "name": "The Claim",
+    "description": "A healthy concoction of fresh apple, beetroot and carrot.",
+    "category": "Detox Drinks",
+    "price": 395
+   },
+   {
+    "name": "Liver Cleanser",
+    "description": "Green apple, mint, cucumber and black salt.",
+    "category": "Detox Drinks",
+    "price": 395
+   },
+   {
+    "name": "Fresh Juices",
+    "description": "Orange, watermelon or pineapple.",
+    "category": "Detox Drinks",
+    "price": 395
+   },
+   {
+    "name": "Blossom",
+    "description": "Blueberry honey syrup, citrus, rosemary and carbonated water.",
+    "category": "Non-alcoholic Drinks",
+    "price": 395
+   },
+   {
+    "name": "Exotica",
+    "description": "Strawberry extract, lemon and basil leaf, topped up with sparkling water.",
+    "category": "Non-alcoholic Drinks",
+    "price": 345
+   },
+   {
+    "name": "Southern Spice",
+    "description": "Orange chunks, mint, green chilli, lime, sugar and Sprite.",
+    "category": "Non-alcoholic Drinks",
+    "price": 295
+   },
+   {
+    "name": "Marronade",
+    "description": "Jaggery syrup, yuzu purée, pinch of salt and carbonated water.",
+    "category": "Non-alcoholic Drinks",
+    "price": 245
+   },
+   {
+    "name": "Storm",
+    "description": "Passion fruit, green apple and Red Bull.",
+    "category": "Non-alcoholic Drinks",
+    "price": 245
+   },
+   {
+    "name": "Butterscotch & Ricotta Freddo",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 345
+   },
+   {
+    "name": "Nutella Latte Shake",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 395
+   },
+   {
+    "name": "The Cioccolata Fredda",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 345
+   },
+   {
+    "name": "Strawberry & Banana Frullato",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 395
+   },
+   {
+    "name": "Classic Cold Coffee",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 345
+   },
+   {
+    "name": "Avocado, Pistachio & Vanilla Shake",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 425
+   },
+   {
+    "name": "Hibiscus Iced Tea",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 295
+   },
+   {
+    "name": "Classic Iced Tea",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 295
+   },
+   {
+    "name": "Peachy Peach Iced Tea",
+    "category": "Shakes, Smoothies & Iced Tea",
+    "price": 295
+   },
+   {
+    "name": "Americano",
+    "category": "Hot Beverages",
+    "price": 245
+   },
+   {
+    "name": "Espresso",
+    "category": "Hot Beverages",
+    "price": 175
+   },
+   {
+    "name": "Cappuccino",
+    "description": "Almond milk +90.",
+    "category": "Hot Beverages",
+    "price": 295
+   },
+   {
+    "name": "Café Latte",
+    "description": "Almond or soya milk +90.",
+    "category": "Hot Beverages",
+    "price": 295
+   },
+   {
+    "name": "Cortado",
+    "category": "Hot Beverages",
+    "price": 295
+   },
+   {
+    "name": "Affogato",
+    "category": "Hot Beverages",
+    "price": 345
+   },
+   {
+    "name": "Cicc Hot Chocolate",
+    "category": "Hot Beverages",
+    "price": 395
+   },
+   {
+    "name": "English Breakfast Tea",
+    "category": "Hot Beverages",
+    "price": 245
+   },
+   {
+    "name": "Assam Tea",
+    "category": "Hot Beverages",
+    "price": 245
+   },
+   {
+    "name": "Earl Grey Tea",
+    "category": "Hot Beverages",
+    "price": 245
+   },
+   {
+    "name": "Pure Darjeeling Tea",
+    "category": "Hot Beverages",
+    "price": 345
+   },
+   {
+    "name": "Butterfly Blue Pea Tea",
+    "category": "Hot Beverages",
+    "price": 345
+   },
+   {
+    "name": "Perrier (330 ml)",
+    "category": "Soft Beverages",
+    "price": 295
+   },
+   {
+    "name": "Natural Mineral Water",
+    "category": "Soft Beverages",
+    "price": 225
+   },
+   {
+    "name": "Red Bull",
+    "category": "Soft Beverages",
+    "price": 245
+   },
+   {
+    "name": "Aerated Beverages",
+    "category": "Soft Beverages",
+    "price": 195
+   }
+  ]
+ }
+}

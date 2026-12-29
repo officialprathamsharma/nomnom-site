@@ -5,9 +5,19 @@
   "line": "Specialty coffee · Janakpuri"
  },
  {
+  "slug": "bloom-cafe",
+  "name": "Bloom Cafe & Cakery",
+  "line": "Egg-free, gelatin-free vegetarian patisserie and cafe"
+ },
+ {
   "slug": "creme-patisserie",
   "name": "Crème Patisserie",
   "line": "Artisanal Patisserie | Ludhiana"
+ },
+ {
+  "slug": "firenze-gelateria",
+  "name": "Firenze Gelateria & Caffè",
+  "line": "Fresh, authentic artisanal gelato from the lanes of Florence"
  },
  {
   "slug": "hamoni-tour",
@@ -38,6 +48,11 @@
   "slug": "ahaara",
   "name": "Ahaara",
   "line": "Baking for Body, Mind and Soul"
+ },
+ {
+  "slug": "cicchetti-italiano",
+  "name": "Cicchetti Italiano",
+  "line": "Handmade vegetarian Italian in Khan Market"
  },
  {
   "slug": "khuraak",
@@ -80,11 +95,6 @@
   "line": "Espresso Based Beverages · Espresso Based Hot Beverages · Espresso Based Beverages · Espresso Based Cold Beverages · Manual Brews"
  },
  {
-  "slug": "basant-ludhiana",
-  "name": "Basant Ice Cream & Restaurant",
-  "line": "The Real Taste, since 1952"
- },
- {
   "slug": "burgin",
   "name": "Burgin",
   "line": "Crafted Gourmet Burgers"
@@ -123,6 +133,11 @@
   "slug": "cake-desire",
   "name": "Cake Desire",
   "line": "Cakes · pastries · desserts · Gurgaon"
+ },
+ {
+  "slug": "basant-ludhiana",
+  "name": "Ice Cream Studio",
+  "line": "The Real Taste, since 1952"
  },
  {
   "slug": "kokoy-gurugram",
