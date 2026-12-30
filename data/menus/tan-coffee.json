@@ -1,0 +1,3184 @@
+{
+ "slug": "tan-coffee",
+ "updated_at": "2026-12-29T23:31:56.257+00:00",
+ "data": {
+  "name": "TAN Coffee",
+  "tagline": "That wholesome coffee community experience, wherever we brew",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/brand/my9c84xe-1a1bw0.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/tancoffeeindia"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Black Gold",
+    "match": "Black Gold"
+   },
+   {
+    "type": "category",
+    "label": "Just Hot White",
+    "match": "Just Hot White"
+   },
+   {
+    "type": "category",
+    "label": "Hot Innovations",
+    "match": "Hot Innovations"
+   },
+   {
+    "type": "category",
+    "label": "Hot Chocolate",
+    "match": "Hot Chocolate"
+   },
+   {
+    "type": "category",
+    "label": "Too Icy",
+    "match": "Too Icy"
+   },
+   {
+    "type": "category",
+    "label": "Cold Brew",
+    "match": "Cold Brew"
+   },
+   {
+    "type": "category",
+    "label": "Too Innovative",
+    "match": "Too Innovative"
+   },
+   {
+    "type": "category",
+    "label": "Blended Frappes",
+    "match": "Blended Frappes"
+   },
+   {
+    "type": "category",
+    "label": "Too Chocolatey",
+    "match": "Too Chocolatey"
+   },
+   {
+    "type": "category",
+    "label": "Shakes",
+    "match": "Shakes"
+   },
+   {
+    "type": "category",
+    "label": "Vietnamese Whipped Latte",
+    "match": "Vietnamese Whipped Latte"
+   },
+   {
+    "type": "category",
+    "label": "Matcha & Hojicha",
+    "match": "Matcha & Hojicha"
+   },
+   {
+    "type": "category",
+    "label": "Manual Brews",
+    "match": "Manual Brews"
+   },
+   {
+    "type": "category",
+    "label": "Boba",
+    "match": "Boba"
+   },
+   {
+    "type": "category",
+    "label": "Fruit Pop Up",
+    "match": "Fruit Pop Up"
+   },
+   {
+    "type": "category",
+    "label": "Iced Tea",
+    "match": "Iced Tea"
+   },
+   {
+    "type": "category",
+    "label": "Teas",
+    "match": "Teas"
+   },
+   {
+    "type": "category",
+    "label": "Specialty Mocktails",
+    "match": "Specialty Mocktails"
+   },
+   {
+    "type": "category",
+    "label": "Breakfast",
+    "match": "Breakfast"
+   },
+   {
+    "type": "category",
+    "label": "Pancakes",
+    "match": "Pancakes"
+   },
+   {
+    "type": "category",
+    "label": "Toast-It",
+    "match": "Toast-It"
+   },
+   {
+    "type": "category",
+    "label": "Sandwiches",
+    "match": "Sandwiches"
+   },
+   {
+    "type": "category",
+    "label": "Burgers",
+    "match": "Burgers"
+   },
+   {
+    "type": "category",
+    "label": "Wraps & Burritos",
+    "match": "Wraps & Burritos"
+   },
+   {
+    "type": "category",
+    "label": "Nachos",
+    "match": "Nachos"
+   },
+   {
+    "type": "category",
+    "label": "Pizza (12 inch)",
+    "match": "Pizza (12 inch)"
+   },
+   {
+    "type": "category",
+    "label": "Woodfire Pizza",
+    "match": "Woodfire Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Artisan Pizzettes",
+    "match": "Artisan Pizzettes"
+   },
+   {
+    "type": "category",
+    "label": "Garlic Bread",
+    "match": "Garlic Bread"
+   },
+   {
+    "type": "category",
+    "label": "Pasta",
+    "match": "Pasta"
+   },
+   {
+    "type": "category",
+    "label": "Rice Bowls",
+    "match": "Rice Bowls"
+   },
+   {
+    "type": "category",
+    "label": "Thai Curry",
+    "match": "Thai Curry"
+   },
+   {
+    "type": "category",
+    "label": "Fries",
+    "match": "Fries"
+   },
+   {
+    "type": "category",
+    "label": "Fillers",
+    "match": "Fillers"
+   },
+   {
+    "type": "category",
+    "label": "Salads",
+    "match": "Salads"
+   },
+   {
+    "type": "category",
+    "label": "Desserts & Bakes",
+    "match": "Desserts & Bakes"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Espresso",
+    "description": "A pure black shot of coffee, the mother of all coffees.",
+    "category": "Black Gold",
+    "price": 210,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850s-nsw74b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c872l-quw0da.webp"
+   },
+   {
+    "name": "Americano",
+    "description": "Espresso stretched with hot water.",
+    "category": "Black Gold",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850r-5z3m7j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86uh-057b74.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Espresso Macchiato",
+    "description": "Espresso marked with a dash of milk foam.",
+    "category": "Black Gold",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850n-2deloa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86p7-ci7ykp.webp"
+   },
+   {
+    "name": "Mandarin Black Hot",
+    "description": "An Americano served with a fresh slice of orange floating on top.",
+    "category": "Black Gold",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850y-iwm2dt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87d6-b5thm9.webp"
+   },
+   {
+    "name": "Irish Long Black",
+    "description": "Americano infused with Irish flavour.",
+    "category": "Black Gold",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850u-o64vqu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86q3-1xk6gz.webp"
+   },
+   {
+    "name": "Cappuccino",
+    "description": "Equal parts espresso, milk and froth.",
+    "category": "Just Hot White",
+    "price": 280,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850s-sik50s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86z4-4ksbcl.webp"
+   },
+   {
+    "name": "Latte",
+    "description": "Mild and milky, with a little foam.",
+    "category": "Just Hot White",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850x-ev57vs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86zl-wlmuq9.webp"
+   },
+   {
+    "name": "Flat White",
+    "description": "Mild and milky, with almost no foam.",
+    "category": "Just Hot White",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850u-6xbye6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c870j-gf3go9.webp"
+   },
+   {
+    "name": "Mocha",
+    "description": "A chocolate cappuccino.",
+    "category": "Just Hot White",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8513-jnuwpp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86pr-7dayut.webp"
+   },
+   {
+    "name": "Pistachio Cappuccino",
+    "description": "Classic cappuccino with pistachio flavour, topped with real pistachio crumbs.",
+    "category": "Just Hot White",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8522-dlnmqk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c872r-cu1865.webp"
+   },
+   {
+    "name": "Cortado",
+    "description": "Strong coffee with equal amounts of espresso and milk foam (90 ml).",
+    "category": "Just Hot White",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851z-r7n3mq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86pz-hbuaci.webp"
+   },
+   {
+    "name": "Hazelnut Cappuccino",
+    "description": "Handcrafted cappuccino with hazelnut flavour.",
+    "category": "Just Hot White",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8523-s78tzn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86q6-93603c.webp"
+   },
+   {
+    "name": "Hazelnut Latte",
+    "description": "A mild, milky latte with hazelnut flavour.",
+    "category": "Just Hot White",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8513-lng6mv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c870x-jejlzq.webp"
+   },
+   {
+    "name": "Bounty Coconut Latte",
+    "description": "Coconut-flavoured coffee with a little foam on top.",
+    "category": "Just Hot White",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851n-fbowxm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87ft-xwk4ap.webp"
+   },
+   {
+    "name": "TAN Mocha Bliss",
+    "description": "Mocha made with 100% Belgian cocoa, less sweet.",
+    "category": "Just Hot White",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850x-ev57vs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86zl-wlmuq9.webp"
+   },
+   {
+    "name": "Kerala Spiced Cappuccino",
+    "description": "Cappuccino infused with cinnamon and cardamom.",
+    "category": "Hot Innovations",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c850u-6grqfj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86qb-88u1le.webp"
+   },
+   {
+    "name": "Black Marine Cappuccino",
+    "description": "Cappuccino with food-grade charcoal.",
+    "category": "Hot Innovations",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851o-qai30t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86rb-x6yp5n.webp"
+   },
+   {
+    "name": "German Cappuccino",
+    "description": "Espresso under loads of whipped cream. Sip it and eat it.",
+    "category": "Hot Innovations",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851u-dwimwd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86s0-nvudwd.webp"
+   },
+   {
+    "name": "Jaggery Cinnamon Latte",
+    "description": "Latte sweetened with jaggery and cinnamon.",
+    "category": "Hot Innovations",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8510-tckwz9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86h7-dft28w.webp"
+   },
+   {
+    "name": "Nutty Nutella Mocha",
+    "description": "Nutella with rich espresso and creamy milk.",
+    "category": "Hot Innovations",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851o-r6g322.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86qw-eajrbo.webp"
+   },
+   {
+    "name": "Spanish Valencia",
+    "description": "Equal parts condensed milk and fresh espresso, topped with milk foam.",
+    "category": "Hot Innovations",
+    "price": 290
+   },
+   {
+    "name": "French Vanilla Latte",
+    "description": "Creamy espresso and steamed milk with sweet vanilla.",
+    "category": "Hot Innovations",
+    "price": 330
+   },
+   {
+    "name": "Winter Cappuccino",
+    "description": "Espresso, steamed milk and froth with a dusting of nutmeg.",
+    "category": "Hot Innovations",
+    "price": 330
+   },
+   {
+    "name": "Tiramisu Latte",
+    "description": "The Italian dessert, turned into a latte.",
+    "category": "Hot Innovations",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851s-k43shs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86qy-p89eaw.webp"
+   },
+   {
+    "name": "Signature Hot Chocolate",
+    "description": "Rich melted chocolate with hot frothed milk.",
+    "category": "Hot Chocolate",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851v-knf9i9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86r0-9sotot.webp"
+   },
+   {
+    "name": "Nutella Hot Chocolate",
+    "description": "Nutella melted into hot chocolate and frothed milk.",
+    "category": "Hot Chocolate",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851x-glngn9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86qf-66ocdx.webp"
+   },
+   {
+    "name": "Crumbled Hot Chocolate",
+    "description": "Hot chocolate with crumbled brownie on top.",
+    "category": "Hot Chocolate",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c851z-kik4br.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c872m-nphhw3.webp"
+   },
+   {
+    "name": "White Hot Chocolate",
+    "description": "Melted white chocolate with hot frothed milk.",
+    "category": "Hot Chocolate",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c86io-y9igui.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c882f-azyn7j.webp"
+   },
+   {
+    "name": "Tiramisu Hot Chocolate",
+    "description": "Hot chocolate with the flavours of tiramisu.",
+    "category": "Hot Chocolate",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87t5-gzif1c.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89fc-gdh6ga.webp"
+   },
+   {
+    "name": "Belgian Hot Chocolate",
+    "description": "Made with 100% Belgian cocoa, less sweet.",
+    "category": "Hot Chocolate",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87u4-unjsjj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89ew-kcc6n6.webp"
+   },
+   {
+    "name": "Bubblegum Hot Chocolate",
+    "category": "Hot Chocolate",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87u7-zu4bl8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8980-u03i8k.webp"
+   },
+   {
+    "name": "Pistachio Hot Chocolate",
+    "description": "White chocolate with pistachio syrup and hot milk, topped with pistachio crumble.",
+    "category": "Hot Chocolate",
+    "price": 430
+   },
+   {
+    "name": "Biscoff Hot Chocolate",
+    "description": "Hot chocolate with Biscoff spread, topped with crumbs and a Biscoff biscuit.",
+    "category": "Hot Chocolate",
+    "price": 430
+   },
+   {
+    "name": "Iced Americano",
+    "description": "Freshly brewed espresso over chilled water and ice.",
+    "category": "Too Icy",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87uh-w2gosi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89ta-6ju5et.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Latte",
+    "description": "Low-fat milk on the rocks with espresso poured over.",
+    "category": "Too Icy",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87ul-xu4s83.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89s3-xrt8mg.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Iced Cappuccino",
+    "description": "Low-fat milk and espresso on the rocks, crowned with milk foam.",
+    "category": "Too Icy",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87uz-dz617s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89ft-1diesb.webp"
+   },
+   {
+    "name": "Iced Espresso",
+    "description": "Espresso hand-shaken with ice.",
+    "category": "Too Icy",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c87wq-6mpbku.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89qp-8pvov1.webp"
+   },
+   {
+    "name": "Iced Mocha",
+    "description": "Iced cappuccino with in-house chocolate sauce.",
+    "category": "Too Icy",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8839-boy393.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89oq-djomws.webp"
+   },
+   {
+    "name": "Iced Chocolate",
+    "description": "In-house chocolate sauce topped with low-fat milk, on the rocks.",
+    "category": "Too Icy",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c883l-887v5y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a3o-9aw5tb.webp"
+   },
+   {
+    "name": "Pistachio Iced Latte",
+    "description": "Classic iced latte with pistachio flavour.",
+    "category": "Too Icy",
+    "price": 350
+   },
+   {
+    "name": "Triple Burst",
+    "description": "Chocolate, in-house hazelnut and caramel over iced milk, topped with all three.",
+    "category": "Too Icy",
+    "price": 370
+   },
+   {
+    "name": "Iced Cortado",
+    "description": "An icy cortado for an instant caffeine kick.",
+    "category": "Too Icy",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c883t-as0qqd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a2b-387xk3.webp"
+   },
+   {
+    "name": "Signature Cold Brew",
+    "description": "Coffee steeped in water for 24 hours in the cold and dark, served on the rocks.",
+    "category": "Cold Brew",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c883n-nxn30b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a1k-9tlyep.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Basil Cold Brew",
+    "description": "Smooth cold brew infused with fresh basil.",
+    "category": "Cold Brew",
+    "price": 300
+   },
+   {
+    "name": "Sparkling Cold Brew",
+    "description": "Bold cold brew topped with sparkling water.",
+    "category": "Cold Brew",
+    "price": 300
+   },
+   {
+    "name": "Cold Brew Lemonade",
+    "description": "Classic lemonade with cold brew poured over.",
+    "category": "Cold Brew",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c884b-znr2eq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a29-3qk5xk.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Honey Ginger Cold Brew",
+    "description": "Cold brew with honey and freshly squeezed ginger.",
+    "category": "Cold Brew",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c885s-vy1atn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a44-yizjx5.webp"
+   },
+   {
+    "name": "Cranberry Fusion",
+    "description": "Cranberry with extra-aged coffee brew.",
+    "category": "Too Innovative",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c885y-gmmqt2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89sb-f6jlmc.webp"
+   },
+   {
+    "name": "Espresso Ginger Ale",
+    "description": "Ginger ale with fresh espresso poured over.",
+    "category": "Too Innovative",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8867-m56n8o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89ik-lgvpxi.webp"
+   },
+   {
+    "name": "Espresso Lemonade",
+    "description": "Classic lemonade with fresh espresso poured over.",
+    "category": "Too Innovative",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c886z-zlx9g1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89ps-uj9g0a.webp"
+   },
+   {
+    "name": "Mango Iced Latte",
+    "description": "In-house mango purée with an iced latte.",
+    "category": "Too Innovative",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c88ez-hbwy6t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c89z4-4009aa.webp"
+   },
+   {
+    "name": "Iced Tiramisu Latte",
+    "description": "A cold, creamy take on tiramisu.",
+    "category": "Too Innovative",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c88ff-cig7j8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a2m-pyoiw7.webp"
+   },
+   {
+    "name": "Burnt Jaggery Iced Latte",
+    "description": "Iced latte with the deep sweetness of burnt jaggery.",
+    "category": "Too Innovative",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c88jf-tu24kv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a65-s0a9s5.webp"
+   },
+   {
+    "name": "Iced Golden Americano",
+    "description": "Honey poured with an iced long black.",
+    "category": "Too Innovative",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c88r6-yi7v1o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a3q-ss23c4.webp"
+   },
+   {
+    "name": "Dalgona Affogato",
+    "description": "Whipped espresso poured over ice cream.",
+    "category": "Too Innovative",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c88rf-33gei5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8a5e-oi6wux.webp"
+   },
+   {
+    "name": "Pistachio Affogato",
+    "description": "Pistachio ice cream with espresso poured over.",
+    "category": "Too Innovative",
+    "price": 310
+   },
+   {
+    "name": "Lahori Citrus Brew",
+    "description": "A TAN special: iced Americano with a fizzy Lahori twist.",
+    "category": "Too Innovative",
+    "price": 330
+   },
+   {
+    "name": "Strawberry Espresso Tonic",
+    "description": "Strawberry, espresso and tonic. Non-alcoholic.",
+    "category": "Too Innovative",
+    "price": 370
+   },
+   {
+    "name": "Hazelnut Espresso Toddy",
+    "description": "Non-alcoholic.",
+    "category": "Too Innovative",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c88ro-t20qad.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8arp-dyvyta.webp"
+   },
+   {
+    "name": "Signature Frappe",
+    "description": "A classic frappe, made without ice cream.",
+    "category": "Blended Frappes",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c88ur-ngjf6i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ahc-v4w1lp.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 350
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Double Caffeinated Frappe",
+    "description": "A bolder, stronger version of the signature cold coffee.",
+    "category": "Blended Frappes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c896w-n1cn5p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b1m-90mmp2.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 380
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Hazelnut Frappe",
+    "description": "Cold coffee blended with hazelnut.",
+    "category": "Blended Frappes",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ajc-v2ikn7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8c67-jmiqbp.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 410
+     },
+     {
+      "label": "Regular",
+      "price": 450
+     }
+    ]
+   },
+   {
+    "name": "Mocha Frappe",
+    "description": "A chocolatey cold coffee.",
+    "category": "Blended Frappes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ajy-w5k5q7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8c5n-0aqrze.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 380
+     },
+     {
+      "label": "Regular",
+      "price": 450
+     }
+    ]
+   },
+   {
+    "name": "Caramel Burst Frappe",
+    "description": "Cold coffee blended with caramel.",
+    "category": "Blended Frappes",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8aum-1qnsny.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8chh-rn5mcc.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 380
+     },
+     {
+      "label": "Regular",
+      "price": 430
+     }
+    ]
+   },
+   {
+    "name": "TAN Mocha Frappe",
+    "description": "Chocolatey cold coffee made with 100% Belgian cocoa.",
+    "category": "Blended Frappes",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8auo-v4i6sa.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cgw-6ozt36.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 390
+     },
+     {
+      "label": "Regular",
+      "price": 450
+     }
+    ]
+   },
+   {
+    "name": "Brownie Mocha Frappe",
+    "description": "Sweet and chocolatey, with brownie crumbs.",
+    "category": "Blended Frappes",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8auw-ocsxkb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cyh-6e8ecg.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 410
+     },
+     {
+      "label": "Regular",
+      "price": 450
+     }
+    ]
+   },
+   {
+    "name": "Hazelnut Mocha Frappe",
+    "description": "Hazelnut, coffee and chocolate.",
+    "category": "Blended Frappes",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8av4-cleoyt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cp9-wqzewv.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 430
+     },
+     {
+      "label": "Regular",
+      "price": 470
+     }
+    ]
+   },
+   {
+    "name": "Coffee Banoffee Frappe",
+    "description": "Banoffee and coffee blended together.",
+    "category": "Blended Frappes",
+    "price": 370,
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Tiramisu Frappe",
+    "description": "Cold coffee blended with tiramisu flavour.",
+    "category": "Blended Frappes",
+    "price": 370,
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Pistachio Frappe",
+    "description": "Cold coffee blended with pistachio flavour.",
+    "category": "Blended Frappes",
+    "price": 370,
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Biscoff Frappe",
+    "description": "Cold coffee blended with Biscoff.",
+    "category": "Blended Frappes",
+    "price": 370,
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Mango Mocha Frappe",
+    "description": "Cold coffee blended with mango crush and chocolate.",
+    "category": "Blended Frappes",
+    "price": 370,
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Brown Butter Frappe",
+    "description": "Cold coffee blended with brown butter flavour.",
+    "category": "Blended Frappes",
+    "price": 370,
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Choco Mint",
+    "description": "Chocolate and mint.",
+    "category": "Too Chocolatey",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ax5-be3b3k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cl5-oqalyf.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 380
+     },
+     {
+      "label": "Regular",
+      "price": 430
+     }
+    ]
+   },
+   {
+    "name": "Berries & Chocolate",
+    "description": "Forest berries and chocolate.",
+    "category": "Too Chocolatey",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b2k-nhd4fc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8coy-dihgzd.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 380
+     },
+     {
+      "label": "Regular",
+      "price": 430
+     }
+    ]
+   },
+   {
+    "name": "Oreo-licious",
+    "category": "Too Chocolatey",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b34-hd2l18.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cla-h9g8jj.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 380
+     },
+     {
+      "label": "Regular",
+      "price": 430
+     }
+    ]
+   },
+   {
+    "name": "Kit & Kat",
+    "category": "Too Chocolatey",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b40-hrm6qi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cgq-u7e5pp.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Snickers Chocolate",
+    "category": "Too Chocolatey",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b5e-9isoxf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8crv-tzl9yp.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Choco Brownie Crunch",
+    "description": "Velvety chocolate shake with blended brownie.",
+    "category": "Too Chocolatey",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b5l-9613ub.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8d3p-uigayt.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 410
+     },
+     {
+      "label": "Regular",
+      "price": 440
+     }
+    ]
+   },
+   {
+    "name": "Litchi Caramel Shake",
+    "description": "Litchi pulp blended with caramel until smooth and creamy.",
+    "category": "Shakes",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b6j-837sul.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cng-mkasvn.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 330
+     },
+     {
+      "label": "Regular",
+      "price": 370
+     }
+    ]
+   },
+   {
+    "name": "Strawberry Blast Shake",
+    "description": "The all-time favourite strawberry shake.",
+    "category": "Shakes",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b7a-l7lzhu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cjz-xzsk3t.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 330
+     },
+     {
+      "label": "Regular",
+      "price": 370
+     }
+    ]
+   },
+   {
+    "name": "Blueberry Blush Shake",
+    "description": "Blueberry pulp shake finished with caramel and a drop of blueberry.",
+    "category": "Shakes",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b8s-puuu46.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cy5-v6s0ti.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 370
+     },
+     {
+      "label": "Regular",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "Caramel Biscoff Shake",
+    "description": "Lotus Biscoff and caramel blended until creamy.",
+    "category": "Shakes",
+    "price": 440,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b9i-ltbkyu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cvu-6hd1lq.webp",
+    "sizes": [
+     {
+      "label": "Small",
+      "price": 440
+     },
+     {
+      "label": "Regular",
+      "price": 470
+     }
+    ]
+   },
+   {
+    "name": "Tiramisu Whipped Latte",
+    "description": "Whipped coffee with the flavours of tiramisu.",
+    "category": "Vietnamese Whipped Latte",
+    "price": 390
+   },
+   {
+    "name": "Vanilla & Cinnamon Whipped Latte",
+    "description": "Rich coffee and condensed milk with vanilla and a hint of cinnamon.",
+    "category": "Vietnamese Whipped Latte",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8b9v-ctuado.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cmm-uqrcie.webp"
+   },
+   {
+    "name": "Iced Matcha Latte",
+    "category": "Matcha & Hojicha",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ba2-ilpk9d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8cxw-huyawo.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Strawberry Matcha",
+    "category": "Matcha & Hojicha",
+    "price": 350
+   },
+   {
+    "name": "Mango Matcha",
+    "category": "Matcha & Hojicha",
+    "price": 350
+   },
+   {
+    "name": "Hibiscus Matcha",
+    "category": "Matcha & Hojicha",
+    "price": 350
+   },
+   {
+    "name": "Litchi Hojicha",
+    "category": "Matcha & Hojicha",
+    "price": 350
+   },
+   {
+    "name": "Strawberry Hojicha",
+    "category": "Matcha & Hojicha",
+    "price": 350
+   },
+   {
+    "name": "Pour Over V60",
+    "description": "Drip filter. Hot or cold.",
+    "category": "Manual Brews",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8uyj-aq7m2r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ws4-o1ixee.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chemex",
+    "description": "Drip filter. Hot or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "Origami",
+    "description": "Drip filter. Hot or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "Kalita",
+    "description": "Drip filter. Hot or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "Nucleus Paragon",
+    "description": "Drip filter. At serving temperature or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "Clever Dripper",
+    "description": "Immersion brew. Hot or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "French Press",
+    "description": "Immersion brew. Hot or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "Cold Brew (Manual)",
+    "description": "Immersion brew. Hot or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "Aeropress",
+    "description": "Pressure brew. Hot or cold.",
+    "category": "Manual Brews",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8xgx-9jtn31.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8z56-tvg3pa.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Nucleus Paragon Espresso",
+    "description": "Pressure brew. At serving temperature or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "Nucleus Paragon Long Black",
+    "description": "Pressure brew. At serving temperature or cold.",
+    "category": "Manual Brews",
+    "price": 350
+   },
+   {
+    "name": "Banana Boo Boba",
+    "description": "Creamy latte with banana and boba pearls.",
+    "category": "Boba",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8bam-lqlwob.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8d0o-6tzjvq.webp"
+   },
+   {
+    "name": "Butter Cup Boba",
+    "description": "Creamy latte with peanut butter, banana and boba pearls.",
+    "category": "Boba",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8bjq-7l0f0d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8d6h-r2zrpr.webp"
+   },
+   {
+    "name": "Rose Mango Latte Boba",
+    "description": "Alphonso mango and rose in a creamy latte with boba pearls.",
+    "category": "Boba",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8bjs-0s8gfn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8d3t-9j3x3b.webp"
+   },
+   {
+    "name": "Blue Hazelnut Iced Latte Boba",
+    "description": "Espresso and hazelnut iced latte with boba pearls.",
+    "category": "Boba",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8c5g-cebxqm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8drm-ibbgoq.webp"
+   },
+   {
+    "name": "Taro by TAN Boba",
+    "description": "Taro from the Philippines in an iced latte with boba pearls.",
+    "category": "Boba",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8c5e-innnxw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dto-tefq0n.webp"
+   },
+   {
+    "name": "Peachy Mango Pop Up",
+    "description": "Peach and mango cooler with bursting bubbles.",
+    "category": "Fruit Pop Up",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8c5p-19i384.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dh5-dc8syt.webp"
+   },
+   {
+    "name": "Tang Yuzu Pop Up",
+    "description": "Fruit cooler with bursting bubbles.",
+    "category": "Fruit Pop Up",
+    "price": 360
+   },
+   {
+    "name": "Blue Mango Pop Up",
+    "description": "Tangy mango topped with blueberry and bursting bubbles.",
+    "category": "Fruit Pop Up",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8daj-6qbm98.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8eyn-u0khj0.webp"
+   },
+   {
+    "name": "Litchi Blossom Pop Up",
+    "description": "Fresh litchi cooler with bursting bubbles.",
+    "category": "Fruit Pop Up",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dkl-g799nh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ex5-s1ekjt.webp"
+   },
+   {
+    "name": "Tropical Strawberry Pop Up",
+    "description": "Strawberry and passion fruit with bursting bubbles.",
+    "category": "Fruit Pop Up",
+    "price": 360
+   },
+   {
+    "name": "Lemon Iced Tea",
+    "description": "Shaken iced tea with lemon and fresh mint.",
+    "category": "Iced Tea",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dnq-zesgpe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8f04-f0wuf4.webp"
+   },
+   {
+    "name": "Peach Iced Tea",
+    "description": "Shaken iced tea with peach, on the rocks.",
+    "category": "Iced Tea",
+    "price": 350
+   },
+   {
+    "name": "Tropical Iced Tea",
+    "description": "Sweet and tangy with a pinch of spice.",
+    "category": "Iced Tea",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dok-3ctkvm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fdb-6d8rkx.webp"
+   },
+   {
+    "name": "Lavender Blue Pea Iced Tea",
+    "description": "Lavender iced tea with fresh blue pea tea poured on top.",
+    "category": "Iced Tea",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dot-mu4m9k.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8f2w-pvs8el.webp"
+   },
+   {
+    "name": "Hibiscus Sparkling Iced Tea",
+    "description": "Hibiscus flower iced tea topped with fizz.",
+    "category": "Iced Tea",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dqe-pcbcip.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fdw-jo5fel.webp"
+   },
+   {
+    "name": "Peach Earl Grey Iced Tea",
+    "description": "Bergamot tea with peach.",
+    "category": "Iced Tea",
+    "price": 370
+   },
+   {
+    "name": "Hibiscus Tea",
+    "description": "Freshly brewed hibiscus from Egypt.",
+    "category": "Teas",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8drx-zp2zjs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8f4s-d1ckf9.webp"
+   },
+   {
+    "name": "Chamomile Tea",
+    "description": "Mild and smooth.",
+    "category": "Teas",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8du2-f3yksf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fqc-19i6z6.webp"
+   },
+   {
+    "name": "Earl Grey Tea",
+    "description": "Black tea with bergamot, mild and aromatic.",
+    "category": "Teas",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dvr-z0uk13.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fb4-h3r9ry.webp"
+   },
+   {
+    "name": "Masala Chai",
+    "description": "Indian tea with aromatic spices.",
+    "category": "Teas",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8dz8-wk2uw1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fmq-ssv6z3.webp"
+   },
+   {
+    "name": "Piña Colada by TAN",
+    "description": "Tropical, creamy and refreshingly easygoing.",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e09-47otb1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fy7-6hfdsj.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cranberry Ginger",
+    "category": "Specialty Mocktails",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e0a-20gtem.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fmt-lhdp4u.webp"
+   },
+   {
+    "name": "Smirkoff (Espresso Cola)",
+    "description": "Espresso and cola.",
+    "category": "Specialty Mocktails",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e14-wlmu3x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fxp-xdwjxa.webp"
+   },
+   {
+    "name": "Mandarin Spiced Elderflower",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e1m-d8zyzc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fq6-2hye2o.webp"
+   },
+   {
+    "name": "Sunshine De' Orange",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e47-cbsd19.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fs3-1kggxw.webp"
+   },
+   {
+    "name": "Tropical Mango",
+    "description": "Sweet and tangy mango with fizz.",
+    "category": "Specialty Mocktails",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e5h-1fwpnd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8g4x-fnbd0s.webp"
+   },
+   {
+    "name": "Cranberry Cold Brew",
+    "description": "Coffee brew hand-shaken with cranberry, on the rocks.",
+    "category": "Specialty Mocktails",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e6h-dumt9t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ftd-p832c2.webp"
+   },
+   {
+    "name": "Orange Cold Brew",
+    "category": "Specialty Mocktails",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e9a-7lwnx7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fwd-tf91vs.webp"
+   },
+   {
+    "name": "Cucumber & Mint",
+    "description": "Refreshing mojito with cucumber and fresh mint.",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8e9m-uzl6n2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8fxq-rurd8l.webp"
+   },
+   {
+    "name": "Signature Mojito",
+    "category": "Specialty Mocktails",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ebh-xg1w9z.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8g3e-s7usjj.webp"
+   },
+   {
+    "name": "Guava Chilli Margherita",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ehn-dto7kq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8g45-o7jlxp.webp"
+   },
+   {
+    "name": "Mango Basil Gimlet",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8emk-q9wkr4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8gw6-gdp2tu.webp"
+   },
+   {
+    "name": "Strawberry Basil Gimlet",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8exq-znw6v2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8gnw-brg1xv.webp"
+   },
+   {
+    "name": "Litchi Basil Gimlet",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8f4e-3mqcxv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8h1s-zdqkue.webp"
+   },
+   {
+    "name": "Mix Berry Basil Gimlet",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8g4f-q6vk7b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8hrb-sbhyfw.webp"
+   },
+   {
+    "name": "Tropical Peach Basil Gimlet",
+    "category": "Specialty Mocktails",
+    "price": 380
+   },
+   {
+    "name": "Watermelon Kiwi",
+    "description": "Watermelon with kiwi.",
+    "category": "Specialty Mocktails",
+    "price": 350
+   },
+   {
+    "name": "Fruit Sangria",
+    "description": "Non-alcoholic.",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8g9b-kryomx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8iit-hzp2qr.webp"
+   },
+   {
+    "name": "Lychee Peach Soda",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8gb2-bm722d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ibb-ncv8go.webp"
+   },
+   {
+    "name": "Pink Lady Grapefruit",
+    "category": "Specialty Mocktails",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8gbq-cjjdcn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8hy3-o6hh06.webp"
+   },
+   {
+    "name": "Guava Mojito",
+    "category": "Specialty Mocktails",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ggu-vphfha.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8i35-8hxo2z.webp"
+   },
+   {
+    "name": "Orange Kiwi",
+    "description": "Orange with kiwi.",
+    "category": "Specialty Mocktails",
+    "price": 350
+   },
+   {
+    "name": "Lavender Pea Lemonade Tonic",
+    "description": "Lavender and lemon with tonic and blue pea tea.",
+    "category": "Specialty Mocktails",
+    "price": 350
+   },
+   {
+    "name": "Street Style Omelette",
+    "description": "Homemade-style omelette with buttered toast.",
+    "category": "Breakfast",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ghi-5unxxt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ijs-4tgvb4.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Make It Sunny",
+    "description": "Sunny-side eggs with buttered toast.",
+    "category": "Breakfast",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ghm-ii73dk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8iqb-olj4pj.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spanish Omelette",
+    "description": "Tomato, onion and capsicum omelette with buttered toast.",
+    "category": "Breakfast",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8gqx-ycnyt8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8isv-pxwxhv.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peanut Chicken Crunch Omelette",
+    "description": "Filled omelette with butter toast on the side.",
+    "category": "Breakfast",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8gsq-im209g.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8j1z-d4jt6s.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mushroom & Broccoli Ricotta Omelette",
+    "description": "Mushroom, broccoli and ricotta or feta, with butter toast on the side.",
+    "category": "Breakfast",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8gtm-us1wky.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8j4e-nq6fku.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Avocado Inferno Omelette",
+    "description": "Spicy mushroom, jalapeños and avocado, topped with sriracha.",
+    "category": "Breakfast",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8gxm-x5ce8o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ixt-y57fpq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Egg Benedict",
+    "description": "Chicken ham, hollandaise, half-fried egg, lettuce and cherry tomato.",
+    "category": "Breakfast",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8vtj-dcoy17.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8xrr-w1ane9.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bun Maska",
+    "description": "Sweet bun with butter.",
+    "category": "Breakfast",
+    "price": 170,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8h1o-nbz4uc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jbr-sk7lml.webp"
+   },
+   {
+    "name": "Tan Bun Maska - Chef Special",
+    "description": "Fruity bun toasted with butter and filled with whipped cream.",
+    "category": "Breakfast",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8h1a-1kvt80.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8iri-tp5wxz.webp"
+   },
+   {
+    "name": "Bun Omelette",
+    "description": "Masala omelette and tandoori mayo in a buttered bun.",
+    "category": "Breakfast",
+    "price": 250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8h6r-yuhw2b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8j6d-jvf26e.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Nutella Pancakes",
+    "description": "Two pancakes with melted Nutella, chocolate and pancake syrup on the side.",
+    "category": "Pancakes",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8h7r-xy0lmf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8j8l-wjpl20.webp"
+   },
+   {
+    "name": "Nutty Pancakes",
+    "description": "Two pancakes with walnut and almond, maple syrup, choco chips and whipped cream.",
+    "category": "Pancakes",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8h9e-71ya8o.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jb5-q5zrxr.webp"
+   },
+   {
+    "name": "Classic Pancakes",
+    "description": "Two pancakes with maple syrup, chocolate sauce and whipped cream.",
+    "category": "Pancakes",
+    "price": 290,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8h9r-5jdzhv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jbd-ijjrnp.webp"
+   },
+   {
+    "name": "Filled Banana Pancakes",
+    "description": "Two pancakes filled with fresh banana, with whipped cream and maple syrup.",
+    "category": "Pancakes",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8hbx-8piwd6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jdz-phd1h4.webp"
+   },
+   {
+    "name": "Hazelnut & Mocha Pancakes",
+    "description": "Mocha pancakes with hazelnut sauce, chocolate sauce, maple syrup and whipped cream.",
+    "category": "Pancakes",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8hev-d7yk78.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8j6t-wyosr0.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Biscoff Pancakes",
+    "description": "Two pancakes with melted Biscoff, chocolate syrup on the side.",
+    "category": "Pancakes",
+    "price": 330
+   },
+   {
+    "name": "Tiramisu Pancakes",
+    "description": "Two coffee pancakes with whipped cream, tiramisu syrup on the side.",
+    "category": "Pancakes",
+    "price": 330
+   },
+   {
+    "name": "Butter Toast",
+    "description": "Multigrain or panini toast with garlic butter.",
+    "category": "Toast-It",
+    "price": 170,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8hgt-hipots.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jeb-h4xb44.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 280
+     }
+    ]
+   },
+   {
+    "name": "Spinach 'N' Shrooms Toast",
+    "description": "Multigrain or panini toast, spinach, mushroom and cheddar.",
+    "category": "Toast-It",
+    "price": 230,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8hlq-rft4h9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jhg-0evjto.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 230
+     },
+     {
+      "label": "Full",
+      "price": 350
+     }
+    ]
+   },
+   {
+    "name": "Hot Barbeque Paneer Toast",
+    "description": "Multigrain or panini toast, paneer, sriracha and cheddar.",
+    "category": "Toast-It",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8i1t-y8wglx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8k0v-ddg6ez.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 300
+     },
+     {
+      "label": "Full",
+      "price": 450
+     }
+    ]
+   },
+   {
+    "name": "Hot Barbeque Chicken Toast",
+    "description": "Multigrain or panini toast, chicken, sriracha and cheddar.",
+    "category": "Toast-It",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8i1t-y8wglx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8k0v-ddg6ez.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 330
+     },
+     {
+      "label": "Full",
+      "price": 470
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cheese 'N' Shrooms Toast",
+    "description": "Sautéed mushroom and cheese.",
+    "category": "Toast-It",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8i3o-hi6z9b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jug-p33dgy.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 270
+     },
+     {
+      "label": "Full",
+      "price": 410
+     }
+    ]
+   },
+   {
+    "name": "ToBaMo Toast",
+    "description": "Multigrain or panini toast, tomato, basil and mozzarella.",
+    "category": "Toast-It",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8i59-ofocyg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kk8-t7dxuw.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 300
+     },
+     {
+      "label": "Full",
+      "price": 450
+     }
+    ]
+   },
+   {
+    "name": "French Toast",
+    "description": "Sweet toast soaked in milk and cooked in butter, with whipped cream and mixed berries.",
+    "category": "Toast-It",
+    "price": 280,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ivm-i1i1m1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kvy-ymfnpp.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 420
+     }
+    ],
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mediterranean Toast",
+    "description": "Hummus toast with sautéed veggies, gherkins, feta and chilli oil.",
+    "category": "Toast-It",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8j82-ihm0oc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lcp-gzgudh.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 320
+     },
+     {
+      "label": "Full",
+      "price": 450
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Salsa Chicken Toast",
+    "description": "Garlic toast with Mexican vegetables in salsa, baked with American cheese.",
+    "category": "Toast-It",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jmy-uhazua.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lt7-l0u2n9.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 300
+     },
+     {
+      "label": "Full",
+      "price": 450
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chilli Paneer Toast",
+    "description": "Garlic toast with sweet and sour paneer and vegetables, ginger and coriander.",
+    "category": "Toast-It",
+    "price": 300,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8juu-zrwtk4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lt5-x70a0e.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 300
+     },
+     {
+      "label": "Full",
+      "price": 450
+     }
+    ]
+   },
+   {
+    "name": "Green Velvet Crunch Toast",
+    "description": "Avocado on toast with mixed berries, dry fruits and honey.",
+    "category": "Toast-It",
+    "price": 380,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jv1-bnrmsf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m5g-w3rxkl.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 380
+     },
+     {
+      "label": "Full",
+      "price": 570
+     }
+    ]
+   },
+   {
+    "name": "Spinach 'N' Cheese Sandwich",
+    "description": "Spinach, bell peppers, American cheese, mozzarella and parmesan.",
+    "category": "Sandwiches",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8jyn-of0ykt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m27-jcm186.webp"
+   },
+   {
+    "name": "Greek Style Veg Sandwich",
+    "description": "Fresh hummus, pickle, veggies and feta.",
+    "category": "Sandwiches",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8k7b-yuj0bn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lxw-ykqv4e.webp"
+   },
+   {
+    "name": "Greek Style Chicken Sandwich",
+    "description": "Fresh hummus, pickle, chicken and feta.",
+    "category": "Sandwiches",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8k7b-yuj0bn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lxw-ykqv4e.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pesto-wich Veg Sandwich",
+    "description": "Three peppers, parmesan and mustard mayo.",
+    "category": "Sandwiches",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8k7b-yuj0bn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lxw-ykqv4e.webp"
+   },
+   {
+    "name": "Pesto-wich Chicken Sandwich",
+    "description": "Chicken, three peppers, parmesan and mustard mayo.",
+    "category": "Sandwiches",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8k7b-yuj0bn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lxw-ykqv4e.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "DL-6 (Pure Desi) Veg Sandwich",
+    "description": "Sautéed veggies, mozzarella, Indian masalas and fresh cocktail sauce.",
+    "category": "Sandwiches",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8k8e-77cr9d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m9j-vpjez9.webp"
+   },
+   {
+    "name": "DL-6 (Pure Desi) Chicken Sandwich",
+    "description": "Chicken, mozzarella, Indian masalas and fresh cocktail sauce.",
+    "category": "Sandwiches",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8k8e-77cr9d.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m9j-vpjez9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Paneer Sandwich",
+    "description": "Barbeque spice mix, tandoori sauce and mozzarella, with coleslaw.",
+    "category": "Sandwiches",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kaz-y5d2lk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m7e-fiw678.webp"
+   },
+   {
+    "name": "Tandoori Chicken Sandwich",
+    "description": "Barbeque spice mix, tandoori sauce and mozzarella, with coleslaw.",
+    "category": "Sandwiches",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kaz-y5d2lk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m7e-fiw678.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peppy Paneer Sandwich",
+    "description": "In-house American sauce, with coleslaw.",
+    "category": "Sandwiches",
+    "price": 390
+   },
+   {
+    "name": "Peppy Chicken Sandwich",
+    "description": "In-house American sauce, with coleslaw.",
+    "category": "Sandwiches",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kbn-vnz3vf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m3y-9f16me.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Salami Sandwich",
+    "description": "Chicken salami with in-house American sauce and sriracha mayo, with coleslaw.",
+    "category": "Sandwiches",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kdo-ybuwf8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m9i-9ltpti.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Creamy Cottage Cheese Club",
+    "description": "Paneer, cucumber, tomato and coleslaw with chipotle and mayo.",
+    "category": "Sandwiches",
+    "price": 430
+   },
+   {
+    "name": "Creamy Chicken Club",
+    "description": "Cheese coriander sauce and red pepper sauce, with coleslaw.",
+    "category": "Sandwiches",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kfj-dmf3mu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mqi-j4fts3.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mighty Avocado Sandwich",
+    "description": "Avocado, fresh veggies, mozzarella, parmesan and mustard mayo.",
+    "category": "Sandwiches",
+    "price": 599,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kfl-0ezdpx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mek-2mi1k9.webp"
+   },
+   {
+    "name": "Mighty Avocado Chicken Sandwich",
+    "description": "Avocado, chicken, mozzarella, parmesan and mustard mayo.",
+    "category": "Sandwiches",
+    "price": 670,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Truffle Paneer Sandwich",
+    "description": "Cheese coriander sauce and red pepper sauce, with coleslaw.",
+    "category": "Sandwiches",
+    "price": 410
+   },
+   {
+    "name": "Truffle Chicken Sandwich",
+    "description": "Cheese coriander sauce and red pepper sauce, with coleslaw.",
+    "category": "Sandwiches",
+    "price": 470,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lucifer's Favorite Burger",
+    "description": "Grilled chicken patty, in-house burger sauce, lettuce, onion, tomato and American cheese.",
+    "category": "Burgers",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8khk-r19p0t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m7h-y5fc1r.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cottage Cheese Burger",
+    "description": "Cottage cheese, a mix of three sauces, lettuce, onion, tomato and American cheese.",
+    "category": "Burgers",
+    "price": 420,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ki1-naswtc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8m5d-vsxqwa.webp"
+   },
+   {
+    "name": "The BIG Bang Veg Burger",
+    "description": "Crispy veg patty, sriracha mayo, tomato, jalapeño, lettuce and American cheese.",
+    "category": "Burgers",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kiu-qc6yt9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mk4-4ccbkj.webp"
+   },
+   {
+    "name": "The BIG Bang Chicken Burger",
+    "description": "Crispy chicken patty, sriracha mayo, tomato, jalapeño, lettuce and American cheese.",
+    "category": "Burgers",
+    "price": 470,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kiu-qc6yt9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mk4-4ccbkj.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chica Chika Veg Burger",
+    "description": "Crispy veg patty, chipotle, salsa, jalapeño, baked nachos and American cheese.",
+    "category": "Burgers",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kiw-its8ob.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mnh-6vqbuf.webp"
+   },
+   {
+    "name": "Chica Chika Chicken Burger",
+    "description": "Crispy chicken patty, chipotle, salsa, jalapeño, baked nachos and American cheese.",
+    "category": "Burgers",
+    "price": 470,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kiw-its8ob.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mnh-6vqbuf.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hell Pepper Veg Burger",
+    "description": "Super spicy: bhut jolokia pepper, mayo, crispy veg patty and American cheese.",
+    "category": "Burgers",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kop-z0rubu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mec-9wwx83.webp"
+   },
+   {
+    "name": "Hell Pepper Chicken Burger",
+    "description": "Super spicy: bhut jolokia pepper, mayo, crispy chicken patty and American cheese.",
+    "category": "Burgers",
+    "price": 470,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kop-z0rubu.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mec-9wwx83.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Burgasm Cottage Cheese Burger",
+    "description": "Spicy grilled cottage cheese, coleslaw dip, corn, jalapeños and American cheese.",
+    "category": "Burgers",
+    "price": 410
+   },
+   {
+    "name": "The Strangewich Burger",
+    "description": "Crispy fried chicken breast, American cheese sauce and honey mustard.",
+    "category": "Burgers",
+    "price": 470,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8krz-0nur44.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mwl-8du0vm.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Crispy Paneer Wrap",
+    "description": "Crispy paneer, crystallised onion and iceberg lettuce, with barbeque sriracha dip.",
+    "category": "Wraps & Burritos",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kxd-8ahuiv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8muf-uuj6e8.webp"
+   },
+   {
+    "name": "Crispy Chicken Wrap",
+    "description": "Crispy chicken, creamy sauce, crystallised onion, sriracha and hot barbeque sauce.",
+    "category": "Wraps & Burritos",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kyf-l1rvdg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mob-zyg3av.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lebanese Wrap (TAN Special)",
+    "description": "Falafel, bell peppers and pickles, with a hummus dip.",
+    "category": "Wraps & Burritos",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kyt-djk8cy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mpi-65q76m.webp"
+   },
+   {
+    "name": "Smokey Chicken Wrap",
+    "description": "Smoked chicken, fresh hummus, veggies and crystallised onion.",
+    "category": "Wraps & Burritos",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lfx-po9q9r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8n6g-oznn0y.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Garden Fresh Wrap",
+    "description": "Bell peppers, onion and mushroom in homemade pesto, pesto dip on the side.",
+    "category": "Wraps & Burritos",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8lnq-v48a32.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8o2l-dxpw5r.webp"
+   },
+   {
+    "name": "Shawarma Paneer Wrap",
+    "description": "Paneer, onion, bell peppers, tahini and pickles, hummus dip on the side.",
+    "category": "Wraps & Burritos",
+    "price": 420,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mpk-3cvsex.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8odx-kcu1up.webp"
+   },
+   {
+    "name": "Shawarma Chicken Wrap",
+    "description": "Chicken, onion, bell peppers, tahini and pickles, hummus dip on the side.",
+    "category": "Wraps & Burritos",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8mx6-vrkths.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8olw-imt8ta.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spicy Buffalo Paneer Wrap",
+    "description": "Paneer and red onion in spicy American buffalo sauce, sour cream on the side.",
+    "category": "Wraps & Burritos",
+    "price": 420,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kxd-8ahuiv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8muf-uuj6e8.webp"
+   },
+   {
+    "name": "Spicy Buffalo Chicken Wrap",
+    "description": "Chicken and red onion in spicy American buffalo sauce, sour cream on the side.",
+    "category": "Wraps & Burritos",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8kxd-8ahuiv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8muf-uuj6e8.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Burrito",
+    "description": "Mexican rice, kidney beans, lettuce, salsa and corn, chipotle sauce on the side.",
+    "category": "Wraps & Burritos",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wl3-kifiqk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ysr-5r1mpe.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chicken Burrito",
+    "description": "Grilled chicken, Mexican rice, kidney beans, lettuce, salsa and corn, chipotle sauce on the side.",
+    "category": "Wraps & Burritos",
+    "price": 330,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Enchilada",
+    "description": "Paneer or chicken in a tortilla, baked with arrabbiata and mozzarella.",
+    "category": "Wraps & Burritos",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wj5-z8xsfc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8yga-v03csn.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mexicana Veg Nachos",
+    "description": "Fresh salsa, onion, Mexican vegetables and mozzarella.",
+    "category": "Nachos",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8n2a-zk3k41.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8p2y-pj9apg.webp"
+   },
+   {
+    "name": "Mexicana Chicken Nachos",
+    "description": "Baked with chicken, Mexican vegetables and mozzarella, salsa and sour cream on the side.",
+    "category": "Nachos",
+    "price": 400,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cheesy Nachos",
+    "description": "Fresh salsa, cheese blend and jalapeños.",
+    "category": "Nachos",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8n9o-hc1l2i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ozv-fmkgak.webp"
+   },
+   {
+    "name": "Chicken Nachos",
+    "description": "Fresh salsa, cheese blend, jalapeños, Mexican vegetables and grilled chicken.",
+    "category": "Nachos",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ner-wd1jrq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pfu-5p922o.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chipotle Chili Veg Nachos",
+    "description": "Mexican vegetables, black olives, jalapeños, chipotle cheese sauce and mozzarella.",
+    "category": "Nachos",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nih-wx5spo.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pkk-rt9zd1.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Chipotle Chili Chicken Nachos",
+    "description": "Chicken, Mexican vegetables, olives, chipotle and cheese, salsa and sour cream on the side.",
+    "category": "Nachos",
+    "price": 410,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "American Paneer Nachos",
+    "description": "Mexican vegetables, in-house cheese sauce, black olives and jalapeño.",
+    "category": "Nachos",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nif-7u0w2r.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pgw-qe4z6n.webp"
+   },
+   {
+    "name": "American Chicken Nachos",
+    "description": "Mexican vegetables, in-house cheese sauce, black olives and jalapeño.",
+    "category": "Nachos",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nly-7cxio6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pua-7t83hr.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Fajitas Cheese Nachos",
+    "description": "Vegetables in spicy fajita sauce, black olives, jalapeño and coriander.",
+    "category": "Nachos",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nlw-jmxz48.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pmb-eth2jn.webp"
+   },
+   {
+    "name": "Fajitas Chicken Nachos",
+    "description": "Chicken and vegetables in spicy fajita sauce, black olives, jalapeño and coriander.",
+    "category": "Nachos",
+    "price": 410,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nmd-g2cjfw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pel-7ma72y.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Margherita Pizza",
+    "description": "Tomato sauce, mozzarella and basil.",
+    "category": "Pizza (12 inch)",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8np9-b5tax4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pxl-cxxilp.webp"
+   },
+   {
+    "name": "Hot 'N' Barbeque Paneer Pizza",
+    "description": "Pomodoro sauce, barbeque, onion, paneer, red paprika and mozzarella.",
+    "category": "Pizza (12 inch)",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nq7-i6hnhe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8prz-p7aqwn.webp"
+   },
+   {
+    "name": "Hot 'N' Barbeque Chicken Pizza",
+    "description": "Pomodoro sauce, barbeque, onion, chicken, red paprika and mozzarella.",
+    "category": "Pizza (12 inch)",
+    "price": 710,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nq7-i6hnhe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8prz-p7aqwn.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Peri Peri Paneer Pizza",
+    "description": "Sriracha, peri peri paneer, three peppers, onion and mozzarella.",
+    "category": "Pizza (12 inch)",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nqi-bfxrio.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pr1-wxpesq.webp"
+   },
+   {
+    "name": "Peri Peri Chicken Pizza",
+    "description": "Sriracha, peri peri chicken, peppers, onion and mozzarella.",
+    "category": "Pizza (12 inch)",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nqi-bfxrio.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pr1-wxpesq.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Just Green Pizza",
+    "description": "Mushroom, three peppers, zucchini and olives.",
+    "category": "Pizza (12 inch)",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nrb-u8tr67.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ptm-4tdctf.webp"
+   },
+   {
+    "name": "Chickerroni Pizza",
+    "description": "In-house sauce, chicken pepperoni and mozzarella.",
+    "category": "Pizza (12 inch)",
+    "price": 790,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nrg-lgsq4j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pi1-pwmns9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tandoori Paneer Pizza",
+    "description": "Tandoori sauce, paneer, mozzarella and parsley.",
+    "category": "Pizza (12 inch)",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nsb-t16lrd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ptv-bgaqka.webp"
+   },
+   {
+    "name": "Tandoori Chicken Pizza",
+    "description": "Tandoori sauce, chicken, mozzarella and parsley.",
+    "category": "Pizza (12 inch)",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nsb-t16lrd.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ptv-bgaqka.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Buffalo Paneer Pizza",
+    "description": "Grilled paneer and red onion in spicy buffalo sauce, mozzarella and sour cream.",
+    "category": "Pizza (12 inch)",
+    "price": 690,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nsw-pcqmq0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ptj-qy91np.webp"
+   },
+   {
+    "name": "Buffalo Chicken Pizza",
+    "description": "Grilled chicken and red onion in spicy buffalo sauce, mozzarella and sour cream.",
+    "category": "Pizza (12 inch)",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nsw-pcqmq0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ptj-qy91np.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Classic Margherita (Woodfire)",
+    "description": "Cheese and tomato sauce with herbs.",
+    "category": "Woodfire Pizza",
+    "price": 630,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8nub-t6g3nn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8q3q-apea41.webp"
+   },
+   {
+    "name": "Quattro Formaggi",
+    "description": "Four kinds of cheese.",
+    "category": "Woodfire Pizza",
+    "price": 730,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ny9-do10qh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8q4x-mboqit.webp"
+   },
+   {
+    "name": "Quattro Stagioni",
+    "description": "Four sections: artichokes, mushrooms, olives and bell peppers.",
+    "category": "Woodfire Pizza",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8o4l-3v2es1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qie-b77hrp.webp"
+   },
+   {
+    "name": "Four Season",
+    "description": "Artichokes, mushrooms, olives and black pepper.",
+    "category": "Woodfire Pizza",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8o79-t0nej2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8q8y-0lsgag.webp"
+   },
+   {
+    "name": "Corn and Mushroom",
+    "description": "Creamy corn sauce, mushrooms, onion, jalapeños and cheese.",
+    "category": "Woodfire Pizza",
+    "price": 730,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8oas-7br5o7.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qcv-6su745.webp"
+   },
+   {
+    "name": "Fungi",
+    "description": "Tomato sauce, mozzarella, shiitake mushrooms and caramelised onion.",
+    "category": "Woodfire Pizza",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ola-t79vix.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qcx-cmrv4t.webp"
+   },
+   {
+    "name": "Paneer Tikka Pizza",
+    "description": "Paneer in mild Indian masalas with Italian herbs and cheese.",
+    "category": "Woodfire Pizza",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8p80-wygpay.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rhy-bqj9zu.webp"
+   },
+   {
+    "name": "Diavola",
+    "description": "Spicy chicken salami, black olives and mozzarella.",
+    "category": "Woodfire Pizza",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8pj1-pzrbr4.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rju-16rwkb.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mexican Non Veg Pizza",
+    "description": "Chicken chorizo, bell peppers, jalapeños and onions.",
+    "category": "Woodfire Pizza",
+    "price": 790,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Carnivore",
+    "description": "Grilled chicken breast, chicken sausage, chicken ham and chicken chorizo.",
+    "category": "Woodfire Pizza",
+    "price": 810,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8q81-8kcub2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8s90-af0eud.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Bulgogi Chicken Pizza",
+    "description": "Korean-style chicken with green capsicum and onion.",
+    "category": "Woodfire Pizza",
+    "price": 810,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8q8l-ddfnm1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8sd3-v5e99u.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Tikka Pizza",
+    "description": "Chicken in mild Indian masalas with Italian herbs and cheese.",
+    "category": "Woodfire Pizza",
+    "price": 810,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qed-u5yvqr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8s4v-la9hfd.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Zesty Green",
+    "description": "Pomodoro, rocket, cherry tomato, olive oil, parmesan and mozzarella.",
+    "category": "Artisan Pizzettes",
+    "price": 410
+   },
+   {
+    "name": "Argo Rosa",
+    "description": "Pomodoro, sun-dried and cherry tomatoes, black olives, parmesan and mozzarella.",
+    "category": "Artisan Pizzettes",
+    "price": 410
+   },
+   {
+    "name": "Capers Ahoy!",
+    "description": "Pomodoro, broccoli, capers, black olives, parmesan and mozzarella.",
+    "category": "Artisan Pizzettes",
+    "price": 410
+   },
+   {
+    "name": "Trufflino",
+    "description": "Pomodoro, shiitake and button mushrooms, parmesan and mozzarella.",
+    "category": "Artisan Pizzettes",
+    "price": 410
+   },
+   {
+    "name": "Plain Garlic Bread",
+    "description": "Panini bread, garlic and butter.",
+    "category": "Garlic Bread",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qk2-piv2es.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8srp-k2wr9v.webp"
+   },
+   {
+    "name": "Hot Parmesan Garlic Bread",
+    "description": "Butter, mozzarella, green chilli, garlic and parmesan.",
+    "category": "Garlic Bread",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qqt-ys3pdm.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8spo-wjowbd.webp"
+   },
+   {
+    "name": "Jalapeño Cheese Garlic Bread",
+    "description": "Cheese and jalapeño spread, butter, garlic and mozzarella.",
+    "category": "Garlic Bread",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qv1-s2it0m.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8slb-yuhewh.webp"
+   },
+   {
+    "name": "Cheeseful Garlic Bread",
+    "description": "Garlic, butter and mozzarella.",
+    "category": "Garlic Bread",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qv6-10a61l.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8sz4-y3tmdr.webp"
+   },
+   {
+    "name": "Woodfire Garlic Bread Sticks",
+    "description": "Bread sticks with oregano and garlic butter, with cheese dip.",
+    "category": "Garlic Bread",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qw9-sbw7dt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8t7s-y0h9wx.webp"
+   },
+   {
+    "name": "Woodfire Stuffed Garlic Bread",
+    "description": "Stuffed with mozzarella, corn, jalapeños and liquid cheese.",
+    "category": "Garlic Bread",
+    "price": 390,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qzb-ad3796.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8t9h-pddll9.webp"
+   },
+   {
+    "name": "Woodfire Mexican Chicken Garlic Bread",
+    "description": "Chicken chorizo, bell pepper, jalapeños and onion.",
+    "category": "Garlic Bread",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qzb-ad3796.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8t9h-pddll9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Woodfire Bulgogi Chicken Garlic Bread",
+    "description": "Korean-style chicken, green capsicum, onions and mozzarella.",
+    "category": "Garlic Bread",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8qzb-ad3796.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8t9h-pddll9.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Arrabbiata Pasta",
+    "description": "Homemade red sauce, parmesan and veggies.",
+    "category": "Pasta",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8r80-0bzdc9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8t7q-ynkjm6.webp"
+   },
+   {
+    "name": "Arrabbiata Chicken Pasta",
+    "description": "Spicy tomato sauce with chicken, garlic bread on the side.",
+    "category": "Pasta",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8r7w-dkhn22.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8t6o-vc39ln.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "White Crème Pasta",
+    "description": "Fresh Alfredo, parmesan and veggies.",
+    "category": "Pasta",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8r7z-lbmojr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8syg-4bhghf.webp"
+   },
+   {
+    "name": "White Crème Chicken Pasta",
+    "description": "Alfredo cheese sauce with chicken, garlic bread on the side.",
+    "category": "Pasta",
+    "price": 590,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Penne Pesto Pasta",
+    "description": "Fresh pesto, Alfredo, parmesan and veggies.",
+    "category": "Pasta",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8r8a-2ht3e2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8t8d-q39cvz.webp"
+   },
+   {
+    "name": "Penne Pesto Chicken Pasta",
+    "description": "Basil pesto and cheese sauce with chicken, garlic bread on the side.",
+    "category": "Pasta",
+    "price": 590,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Rosie Pasta",
+    "description": "Arrabbiata and Alfredo mixed, with parmesan and veggies.",
+    "category": "Pasta",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8r8h-6iq2a1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8t8c-y69vxr.webp"
+   },
+   {
+    "name": "Rosie Chicken Pasta",
+    "description": "Arrabbiata and Alfredo mixed, with chicken and garlic bread.",
+    "category": "Pasta",
+    "price": 590,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Spaghetti Fresco Gardiano",
+    "description": "Bell peppers and onion in olive oil and pesto, with parmesan and black olives.",
+    "category": "Pasta",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rhf-er3axs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tpo-x9pn2d.webp"
+   },
+   {
+    "name": "Spaghetti Fresco Gardiano Chicken",
+    "description": "Spaghetti with chicken, veggies, pesto, onion and olive oil.",
+    "category": "Pasta",
+    "price": 590,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Aglio Olio Pasta",
+    "description": "Veggies, olive oil, garlic, parmesan, black olive and burnt garlic.",
+    "category": "Pasta",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8riq-1t2gqy.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tum-65oe4y.webp"
+   },
+   {
+    "name": "Aglio Olio Chicken Pasta",
+    "description": "Spaghetti with chicken, olive oil, garlic, paprika and herbs.",
+    "category": "Pasta",
+    "price": 590,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Shiitake White Crème Pasta",
+    "description": "Shiitake mushrooms, fresh Alfredo and parmesan.",
+    "category": "Pasta",
+    "price": 530,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8r7z-lbmojr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8syg-4bhghf.webp"
+   },
+   {
+    "name": "Shiitake White Crème Chicken Pasta",
+    "description": "Shiitake mushrooms and chicken in Alfredo and cream.",
+    "category": "Pasta",
+    "price": 590,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Meat Ball Spaghetti",
+    "description": "Chicken Bolognese topped with in-house chicken balls, cherry tomato and sour cream.",
+    "category": "Pasta",
+    "price": 590,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rj6-spo8is.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tjw-s60mgh.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Sweet Chili Garlic Spaghetti",
+    "description": "Fresh vegetables in in-house sweet chilli garlic sauce, parmesan and black olives.",
+    "category": "Pasta",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rku-de647x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tlh-y1r92d.webp"
+   },
+   {
+    "name": "Sweet Chili Garlic Chicken Spaghetti",
+    "description": "Spaghetti with chicken in sweet chilli garlic sauce, garlic bread on the side.",
+    "category": "Pasta",
+    "price": 590,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Ema Datshi",
+    "description": "Spicy Bhutanese-style rice bowl with sautéed veggies, salad and sour cream.",
+    "category": "Rice Bowls",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rm6-ep15z1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tdh-pjr3x0.webp"
+   },
+   {
+    "name": "Chicken Ema Datshi",
+    "description": "Spicy Bhutanese-style rice bowl with chicken, sautéed veggies, salad and sour cream.",
+    "category": "Rice Bowls",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rm6-ep15z1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tdh-pjr3x0.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mushroom Stroganoff",
+    "description": "Creamy mushroom rice bowl with sautéed veggies, salad and sour cream.",
+    "category": "Rice Bowls",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rn4-2ltqw3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tv4-pnf1go.webp"
+   },
+   {
+    "name": "Chicken Stroganoff",
+    "description": "Creamy chicken rice bowl with sautéed veggies, salad and sour cream.",
+    "category": "Rice Bowls",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rn4-2ltqw3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tv4-pnf1go.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Lemon Garlic Cottage Cheese",
+    "description": "Zesty rice bowl with grilled paneer, sautéed veggies, kidney beans and salad.",
+    "category": "Rice Bowls",
+    "price": 430,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8rrq-0u6blg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tia-x6k6zo.webp"
+   },
+   {
+    "name": "Lemon Garlic Chicken",
+    "description": "Zesty rice bowl with grilled chicken, sautéed veggies, kidney beans and salad.",
+    "category": "Rice Bowls",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ryy-6c310s.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tpp-a69wcm.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Red Curry",
+    "description": "Red curry and rice with baby corn, lettuce and bok choy.",
+    "category": "Thai Curry",
+    "price": 370
+   },
+   {
+    "name": "Thai Red Curry Chicken",
+    "description": "Red curry with chicken and rice, baby corn, lettuce and bok choy.",
+    "category": "Thai Curry",
+    "price": 450,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Green Curry",
+    "description": "Green curry and rice with baby corn, lettuce and bok choy.",
+    "category": "Thai Curry",
+    "price": 370
+   },
+   {
+    "name": "Thai Green Curry Chicken",
+    "description": "Green curry with chicken and rice, baby corn, lettuce and bok choy.",
+    "category": "Thai Curry",
+    "price": 450,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Signature Fries",
+    "description": "Salted fries with ketchup on the side.",
+    "category": "Fries",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8so8-ok0xh0.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8umy-ltpne2.webp"
+   },
+   {
+    "name": "Peri Peri Fries",
+    "description": "Peri peri seasoning, mayo on the side.",
+    "category": "Fries",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8svn-jjk3he.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8utj-te7j7o.webp"
+   },
+   {
+    "name": "Garlic & Parmesan Fries",
+    "description": "Parmesan and garlic, cocktail dip on the side.",
+    "category": "Fries",
+    "price": 350,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8tfb-jggrdj.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8v21-l4jrnu.webp"
+   },
+   {
+    "name": "Jalapeño Cheese Fries",
+    "description": "Fries with jalapeño dip.",
+    "category": "Fries",
+    "price": 310,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8th3-a2svcg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8vfb-xyda2h.webp"
+   },
+   {
+    "name": "Garlic Butter Fries",
+    "description": "In-house garlic butter sauce, garlic mayo on the side.",
+    "category": "Fries",
+    "price": 330,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8trd-o6fa4y.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8vhg-r74iqs.webp"
+   },
+   {
+    "name": "Hot Chicken Strips",
+    "description": "Crispy fried chicken strips with chipotle and mayo.",
+    "category": "Fillers",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8twp-4cy8vs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8vuq-x3igj4.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 360
+     },
+     {
+      "label": "Full",
+      "price": 430
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hot Chicken Wings",
+    "description": "Crispy fried wings tossed in hot barbeque sauce.",
+    "category": "Fillers",
+    "price": 360,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8u48-0q4jx2.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wcz-fwimzw.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 360
+     },
+     {
+      "label": "Full",
+      "price": 430
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Sweet 'N' Sour Wings",
+    "description": "Crispy fried wings tossed in sweet chilli sauce.",
+    "category": "Fillers",
+    "price": 360,
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 360
+     },
+     {
+      "label": "Full",
+      "price": 430
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken Pops",
+    "description": "Crispy minced chicken pops with chipotle mayo.",
+    "category": "Fillers",
+    "price": 270,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8u64-l89kyn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8vtc-aka48y.webp",
+    "sizes": [
+     {
+      "label": "Half",
+      "price": 270
+     },
+     {
+      "label": "Full",
+      "price": 470
+     }
+    ],
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Salted Potato Pops",
+    "description": "Crispy golden potato bites.",
+    "category": "Fillers",
+    "price": 270
+   },
+   {
+    "name": "Peri Peri Potato Pops",
+    "description": "Crispy potato bites with peri peri seasoning and mayo.",
+    "category": "Fillers",
+    "price": 300
+   },
+   {
+    "name": "Chilli Garlic Potato Pops",
+    "description": "Crispy potato bites tossed in chilli garlic sauce.",
+    "category": "Fillers",
+    "price": 300
+   },
+   {
+    "name": "Garlic Butter Potato Pops",
+    "description": "Crispy potato bites tossed in garlic and butter.",
+    "category": "Fillers",
+    "price": 300
+   },
+   {
+    "name": "Raw Papaya Salad",
+    "category": "Salads",
+    "price": 370
+   },
+   {
+    "name": "Protein Rich Paneer Salad",
+    "description": "Paneer, red cabbage, iceberg lettuce, hummus and balsamic dressing.",
+    "category": "Salads",
+    "price": 450
+   },
+   {
+    "name": "Protein Rich Chicken Salad",
+    "description": "Chicken, red cabbage, iceberg lettuce, hummus and balsamic dressing.",
+    "category": "Salads",
+    "price": 510,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Caesar Salad",
+    "description": "Red cabbage, iceberg lettuce, croutons, parmesan and Caesar dressing.",
+    "category": "Salads",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8uc5-xd8uqi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8w37-zvrq9p.webp"
+   },
+   {
+    "name": "Smoked Chicken & Broccoli Salad",
+    "description": "Smoked chicken, broccoli, red cabbage, iceberg lettuce and parsley dressing.",
+    "category": "Salads",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ucg-efqb53.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wcn-cc9lwk.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Falafel Hummus Bowl",
+    "description": "Tortilla, falafel, fresh hummus, mushroom, broccoli and bell pepper.",
+    "category": "Salads",
+    "price": 490,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8uen-6enjkw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8w5d-kyg1tq.webp"
+   },
+   {
+    "name": "Greek Veg Salad",
+    "description": "Leafy and exotic veggies with herbs and honey mustard dressing.",
+    "category": "Salads",
+    "price": 370,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ugm-yrkspt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8w5t-ys6i8w.webp"
+   },
+   {
+    "name": "Garden Chicken Salad",
+    "description": "Chicken with leafy and exotic veggies and TAN's Italian dressing.",
+    "category": "Salads",
+    "price": 510,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ul0-egpun9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wbk-rzqaaw.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Sunrise Avocado Smash",
+    "description": "Ripe avocado with cherry tomato, exotic veggies and balsamic dressing.",
+    "category": "Salads",
+    "price": 630,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8ul9-6lnoai.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wy1-u1mcrw.webp"
+   },
+   {
+    "name": "Mushroom Puff",
+    "category": "Desserts & Bakes",
+    "price": 220
+   },
+   {
+    "name": "Chicken Puff",
+    "category": "Desserts & Bakes",
+    "price": 220,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Croissant",
+    "category": "Desserts & Bakes",
+    "price": 280,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8umw-aqn4ub.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8waw-2x6lwe.webp"
+   },
+   {
+    "name": "Nutella Croissant",
+    "category": "Desserts & Bakes",
+    "price": 320,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8un0-68yigx.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wkg-g19my9.webp"
+   },
+   {
+    "name": "Flushed Croissant",
+    "description": "Blueberry, mango, strawberry or choco banana.",
+    "category": "Desserts & Bakes",
+    "price": 360
+   },
+   {
+    "name": "Opera Cake",
+    "category": "Desserts & Bakes",
+    "price": 220
+   },
+   {
+    "name": "Tiramisu Cheesecake",
+    "category": "Desserts & Bakes",
+    "price": 250
+   },
+   {
+    "name": "Blueberry Cheesecake",
+    "category": "Desserts & Bakes",
+    "price": 280
+   },
+   {
+    "name": "Biscoff Cheesecake",
+    "category": "Desserts & Bakes",
+    "price": 310
+   },
+   {
+    "name": "Walnut Brownie",
+    "category": "Desserts & Bakes",
+    "price": 200,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8unu-m0fkm5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8x89-a1kn0k.webp"
+   },
+   {
+    "name": "Chocolate Brownie",
+    "category": "Desserts & Bakes",
+    "price": 200
+   },
+   {
+    "name": "Coffee Walnut Muffin",
+    "category": "Desserts & Bakes",
+    "price": 200
+   },
+   {
+    "name": "Blueberry Muffin",
+    "category": "Desserts & Bakes",
+    "price": 200
+   },
+   {
+    "name": "Hazelnut Banana Muffin",
+    "category": "Desserts & Bakes",
+    "price": 200
+   },
+   {
+    "name": "Honey Oats Cookie",
+    "category": "Desserts & Bakes",
+    "price": 90,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8unq-zumk1t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wb8-lya6tj.webp"
+   },
+   {
+    "name": "Sticky Chocolate Cookie",
+    "category": "Desserts & Bakes",
+    "price": 90,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8uow-48c4lp.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/image/my9c8wm2-saaqol.webp"
+   }
+  ]
+ }
+}

@@ -1,8 +1,18 @@
 [
  {
+  "slug": "therefore",
+  "name": "Therefore",
+  "line": "All day craftery, cocktails and coffee"
+ },
+ {
   "slug": "arabico",
   "name": "Arabico",
   "line": "Specialty coffee · Janakpuri"
+ },
+ {
+  "slug": "tan-coffee",
+  "name": "TAN Coffee",
+  "line": "That wholesome coffee community experience, wherever we brew"
  },
  {
   "slug": "bloom-cafe",
@@ -91,8 +101,8 @@
  },
  {
   "slug": "avancos",
-  "name": "avancos",
-  "line": "Espresso Based Beverages · Espresso Based Hot Beverages · Espresso Based Beverages · Espresso Based Cold Beverages · Manual Brews"
+  "name": "Avanços Coffee Studio",
+  "line": "Evolve Everyday Over Coffee"
  },
  {
   "slug": "burgin",
@@ -163,5 +173,10 @@
   "slug": "nirmal-retreat",
   "name": "Nirmal Retreat",
   "line": "Hotel · Narkanda, Himachal Pradesh"
+ },
+ {
+  "slug": "rollin-momos",
+  "name": "Rollin Momos",
+  "line": "Warm.Fresh.Delicious. 100% Veg"
  }
 ]

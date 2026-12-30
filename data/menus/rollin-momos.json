@@ -1,0 +1,364 @@
+{
+ "slug": "rollin-momos",
+ "updated_at": "2026-12-29T12:28:28.695+00:00",
+ "data": {
+  "name": "Rollin Momos",
+  "tagline": "Warm.Fresh.Delicious. 100% Veg",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/brand/my8mvu5f-4rxfd8.webp",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/rollin_momos/",
+   "google": "https://maps.app.goo.gl/6pDGhbdahYe7bsceA"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Drinks (Beverages)",
+    "match": "Drinks (Beverages)"
+   },
+   {
+    "type": "category",
+    "label": "Speciality Momos",
+    "match": "Speciality Momos"
+   },
+   {
+    "type": "category",
+    "label": "Steamed Momos ",
+    "match": "Steamed Momos · Steam Momos"
+   },
+   {
+    "type": "category",
+    "label": "Kurkure Momos",
+    "match": "Kurkure Momos"
+   },
+   {
+    "type": "category",
+    "label": "Tandoori Momos",
+    "match": "Tandoori Momos"
+   },
+   {
+    "type": "category",
+    "label": "Platters",
+    "match": "Platters"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "Coke Soft Beverage (300 ml)",
+    "description": "Coke can of 300 ml.",
+    "category": "Drinks (Beverages)",
+    "price": 40,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8o0xyo-1jrjio.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8o0xyo-bb34g2.webp"
+   },
+   {
+    "name": "Sprite Soft Beverage (300 ml)",
+    "description": "Sprite can of 300 ml.",
+    "category": "Drinks (Beverages)",
+    "price": 40,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8o2xle-fyjz2q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8o2xle-cdua6y.webp"
+   },
+   {
+    "name": "Truffle Parmesan Momos (6 Pieces)",
+    "description": "(veg preparation) Filled with real parmesan and truffle flavored mushrooms for a bold, savory flavor. Creamy, umami-packed, and perfectly balanced. Served with our homemade Garlic Aioli and Chili Oil.",
+    "category": "Speciality Momos",
+    "price": 339,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xav-ssv89t.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xav-fuf8m8.webp"
+   },
+   {
+    "name": "Steamed Veg Momos",
+    "description": "(veg preparation) Handcrafted with a fresh mix of carrots, cabbage and onions, our veg momos are delicately seasoned with traditional spices and wrapped in thin, smooth dough. Served with our signature spicy chutney and creamy mayo.",
+    "category": "Steamed Momos · Steam Momos",
+    "price": 99,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xbo-ab217b.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xbo-9ey81h.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 99
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 149
+     }
+    ]
+   },
+   {
+    "name": "Steamed Paneer Momos",
+    "description": "(veg preparation) These momos are generously filled with real paneer, finely chopped spring onions and a hint of mild spices for a rich, satisfying bite. Served with signature spicy chutney and creamy mayo.",
+    "category": "Steamed Momos · Steam Momos",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xzf-pixos6.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xzf-ywzk6p.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 149
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 229
+     }
+    ]
+   },
+   {
+    "name": "Steamed Cheese Corn Momos",
+    "description": "(Veg preparation) A delightful fusion of melty Mozzarella, fresh paneer, sweet corn kernels, and crisp spring onions. Served with our signature spicy chutney and creamy mayo.",
+    "category": "Steamed Momos · Steam Momos",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3y6i-2ngxfb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3y6i-78sszl.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 179
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 259
+     }
+    ]
+   },
+   {
+    "name": "Steamed Whole Wheat Soya Momos",
+    "description": "(Veg preparation) Juicy, delicious soya filling in the whole wheat wrappers. Served with our signature spicy chutney and creamy mayo.",
+    "category": "Steamed Momos · Steam Momos",
+    "price": 149,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3y6i-eid07e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3y6i-gavxi0.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 149
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 229
+     }
+    ]
+   },
+   {
+    "name": "Steamed Whole Wheat Paneer Momos",
+    "description": "(Veg preparation) Juicy, delicious paneer filling in the whole wheat wrappers. Served with our signature spicy chutney and creamy mayo.",
+    "category": "Steamed Momos · Steam Momos",
+    "price": 159,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8nv2yt-4x105j.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8nv2yt-acpcg1.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 159
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 239
+     }
+    ]
+   },
+   {
+    "name": "Kurkure Veg Momos",
+    "description": "(veg preparation) Generously filled with a fresh mix of carrots, cabbage and onions, seasoned with aromatic spices. Encased in a thin, handcrafted wrapper, dipped in a light batter and fried with bread crumbs, delivering an irresistible crunch. Served with our signature spicy chutney and creamy mayo.",
+    "category": "Kurkure Momos",
+    "price": 129,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3y6v-vyi0wv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3y6v-x81re9.webp",
+    "sizes": [
+     {
+      "label": "Half (4 Pieces)",
+      "price": 129
+     },
+     {
+      "label": "Full (8 Pieces)",
+      "price": 199
+     }
+    ]
+   },
+   {
+    "name": "Kurkure Paneer Momos",
+    "description": "(veg preparation) Soft paneer, fresh spring onions and mild spices come together in a delightful filling. Each momos is encased in a thin, handcrafted wrapper, dipped in a light batter and coated with breadcrumbs for an irresistible crunch. Served with our signature spicy chutney and creamy mayo.",
+    "category": "Kurkure Momos",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3yuh-vkj1fs.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3yuh-o2akib.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 179
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 259
+     }
+    ]
+   },
+   {
+    "name": "Kurkure Cheese Corn Momos",
+    "description": "(veg preparation) Indulge in our most luxurious offering cheese & corn kurkure momos a delightful fusion of melty Mozzarella, fresh paneer, sweet corn kernels and crisp spring onions. Fried to golden perfection and served with our signature spicy chutney and creamy mayo.",
+    "category": "Kurkure Momos",
+    "price": 199,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3yu9-00fifw.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3yu9-c5bfdu.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 199
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 279
+     }
+    ]
+   },
+   {
+    "name": "Kurkure Whole Wheat Soya Momos",
+    "description": "(veg preparation) Delicious soya filling, flash fried in a crunchy breadcrumb coat. 35 g plant protein, addictively crispy. Served with our signature spicy chutney & creamy mayo.",
+    "category": "Kurkure Momos",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3yus-v186sv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3yus-mqrzzx.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 179
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 259
+     }
+    ]
+   },
+   {
+    "name": "Kurkure Whole Wheat Paneer Momos",
+    "description": "(veg preparation) Soft paneer, fresh spring onions and mild spices come together in a delightful filling. Each momos is encased in a thin, handcrafted wrapper, dipped in a light batter and coated with breadcrumbs for an",
+    "category": "Kurkure Momos",
+    "price": 189,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8nuren-vt0xrv.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8nuren-6nnxj4.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 189
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 269
+     }
+    ]
+   },
+   {
+    "name": "Tandoori Veg Momos",
+    "description": "(Veg preparation) Filled with a fresh mix of carrot, cabbage and onion, seasoned with aromatic spices. They are marinated in a rich yogurt based tandoori sauce, infused with traditional spices and then grilled to perfection, imparting a smoky aroma and a slight char. ? Served with our signature spicy chutney and creamy mayo.",
+    "category": "Tandoori Momos",
+    "price": 179,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3yza-y3ozo1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3yza-1ye6kj.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 179
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 239
+     }
+    ]
+   },
+   {
+    "name": "Tandoori Paneer Momos",
+    "description": "(Veg preparation) Filled with succulent paneer, crisp spring onion, wrapped in a delicate dough. After steaming, marinated in a rich yogurt based tandoori sauce, infused with traditional spices and then grilled to perfection, imparting a smoky aroma and a slight char. Served with our traditional spicy chutney and creamy mayo.",
+    "category": "Tandoori Momos",
+    "price": 219,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3zks-64tvyk.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3zks-s02gaq.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 219
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 299
+     }
+    ]
+   },
+   {
+    "name": "Tandoori Cheese Corn Momos",
+    "description": "(Veg preparation) Melty Mozzarella, fresh paneer, sweet corn kernels and crisp spring onion. Marinated in a rich yogurt based tandoori sauce, infused with traditional spices and then grilled to perfection, imparting a smoky aroma and a slight char. Served with our signature spicy chutney and creamy mayo.",
+    "category": "Tandoori Momos",
+    "price": 239,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3zot-jej6ww.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3zot-01d3hw.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 239
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 319
+     }
+    ]
+   },
+   {
+    "name": "Tandoori Whole Wheat Soya Momos",
+    "description": "(veg preparation) Delicious soya wrapped in a whole wheat wrapper. Marinated in a rich yogurt based tandoori sauce, infused with classic tandoori flavors and then grilled to perfection, imparting a smoky aroma and a slight char. Served with our signature spicy chutney and creamy mayo.",
+    "category": "Tandoori Momos",
+    "price": 219,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3znw-q08ezh.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3znw-1tl4k5.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 219
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 299
+     }
+    ]
+   },
+   {
+    "name": "Tandoori Whole Wheat Paneer Momos",
+    "description": "(Veg preparation)Filled with succulent paneer, crisp spring onion, wrapped in a delicate dough. After steaming, marinated in a rich yogurt based tandoori sauce, infused with traditional spices and then grilled to perfect",
+    "category": "Tandoori Momos",
+    "price": 229,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8nu8y2-fq5qd3.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8nu8y2-rplm4t.webp",
+    "sizes": [
+     {
+      "label": "Half (4 pieces)",
+      "price": 229
+     },
+     {
+      "label": "Full (8 pieces)",
+      "price": 309
+     }
+    ]
+   },
+   {
+    "name": "Steamed Momos Platter (8 Pieces)",
+    "description": "(veg preparation) Veg Momos (3 Pieces)+Paneer Momos (3 Pieces)+Cheese and Corn Momos (2 Pieces)+Spicy Chutney+Creamy Mayonnaise",
+    "category": "Platters",
+    "price": 249,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xbn-pivore.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xbn-w4fotk.webp"
+   },
+   {
+    "name": "Mixed Momos Platter (8 Pieces)",
+    "description": "(veg preparation) Steamed Veg Momos (2 Pieces)+Steamed Paneer Momos (2 Pieces)+Kurkure Cheese Corn Momos (4 Pieces)+Spicy Chutney+Creamy Mayonnaise",
+    "category": "Platters",
+    "price": 279,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xav-574uww.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/rollin-momos/photos/my8m3xav-oeifih.webp"
+   },
+   {
+    "name": "Rollin Party Platter (12 Pieces)",
+    "description": "(veg preparation) Steamed Veg Momos (4 Pieces)+Tandoori Paneer Momos (4 Pieces)+Kurkure Cheese Corn Momos (4 Pieces)+Spicy Chutney+Creamy Mayonnaise",
+    "category": "Platters",
+    "price": 429
+   }
+  ]
+ }
+}

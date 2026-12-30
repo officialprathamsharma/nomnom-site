@@ -1,0 +1,1528 @@
+{
+ "slug": "therefore",
+ "updated_at": "2026-12-29T23:33:52.509+00:00",
+ "data": {
+  "name": "Therefore",
+  "tagline": "All day craftery, cocktails and coffee",
+  "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/brand/my9c8xkj-jtf9oj.png",
+  "currency": "INR",
+  "links": {
+   "instagram": "https://www.instagram.com/thereforeindia"
+  },
+  "sections": [
+   {
+    "type": "category",
+    "label": "Chakhna",
+    "match": "Chakhna"
+   },
+   {
+    "type": "category",
+    "label": "Toast",
+    "match": "Toast"
+   },
+   {
+    "type": "category",
+    "label": "Brunch",
+    "match": "Brunch"
+   },
+   {
+    "type": "category",
+    "label": "Small Plates (Veg)",
+    "match": "Small Plates (Veg)"
+   },
+   {
+    "type": "category",
+    "label": "Small Plates (Non-veg)",
+    "match": "Small Plates (Non-veg)"
+   },
+   {
+    "type": "category",
+    "label": "Sushi",
+    "match": "Sushi"
+   },
+   {
+    "type": "category",
+    "label": "Dimsum",
+    "match": "Dimsum"
+   },
+   {
+    "type": "category",
+    "label": "Italian",
+    "match": "Italian"
+   },
+   {
+    "type": "category",
+    "label": "Pizza Bowl",
+    "match": "Pizza Bowl"
+   },
+   {
+    "type": "category",
+    "label": "Neapolitan Pizza",
+    "match": "Neapolitan Pizza"
+   },
+   {
+    "type": "category",
+    "label": "Wok Specials",
+    "match": "Wok Specials"
+   },
+   {
+    "type": "category",
+    "label": "Mains",
+    "match": "Mains"
+   },
+   {
+    "type": "category",
+    "label": "Coftails (Coffee Cocktails)",
+    "match": "Coftails (Coffee Cocktails)"
+   },
+   {
+    "type": "category",
+    "label": "Cocktails",
+    "match": "Cocktails"
+   },
+   {
+    "type": "category",
+    "label": "Spritz",
+    "match": "Spritz"
+   },
+   {
+    "type": "category",
+    "label": "Shots",
+    "match": "Shots"
+   },
+   {
+    "type": "category",
+    "label": "Fermented",
+    "match": "Fermented"
+   },
+   {
+    "type": "category",
+    "label": "Red Wine",
+    "match": "Red Wine"
+   },
+   {
+    "type": "category",
+    "label": "White Wine",
+    "match": "White Wine"
+   },
+   {
+    "type": "category",
+    "label": "Rosé Wine",
+    "match": "Rosé Wine"
+   },
+   {
+    "type": "category",
+    "label": "Sparkling Wine",
+    "match": "Sparkling Wine"
+   },
+   {
+    "type": "category",
+    "label": "Specialty Coffee",
+    "match": "Specialty Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Coffee",
+    "match": "Coffee"
+   },
+   {
+    "type": "category",
+    "label": "Manual Brews",
+    "match": "Manual Brews"
+   },
+   {
+    "type": "category",
+    "label": "Frappe",
+    "match": "Frappe"
+   },
+   {
+    "type": "category",
+    "label": "Matcha",
+    "match": "Matcha"
+   }
+  ],
+  "dishes": [
+   {
+    "name": "The \"Controversial\" Jhal Muri",
+    "description": "Modern Kolkata-style street snack.",
+    "category": "Chakhna",
+    "price": 650
+   },
+   {
+    "name": "Spanish Loaded Crisps - Dirty Chips",
+    "description": "Fried egg, chicken ham, pickles, potato crisps and olive oil.",
+    "category": "Chakhna",
+    "price": 650,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Yogurt Croquettes",
+    "description": "Creamy hung curd, parmesan crumb, roasted garlic aioli and micro herbs.",
+    "category": "Chakhna",
+    "price": 650
+   },
+   {
+    "name": "Burrata Chaat Royale",
+    "description": "Tamarind glaze, avocado mousse and crispy quinoa.",
+    "category": "Chakhna",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9cbpt9-zfsz2p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9cbr89-or8a05.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pink Hummus Avocado Toast",
+    "description": "Beetroot hummus, avocado, blueberry salt and lemon zest on sourdough.",
+    "category": "Toast",
+    "price": 700,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8xok-s69w3e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8zi7-zyikte.webp"
+   },
+   {
+    "name": "Frozen Burrata & Tomato Toast",
+    "description": "Burrata, frozen tomato, basil and balsamic on toasted sourdough.",
+    "category": "Toast",
+    "price": 800
+   },
+   {
+    "name": "Pink Apple Avocado Toast",
+    "description": "Avocado mousse, beetroot apple, feta and microgreens on sourdough.",
+    "category": "Toast",
+    "price": 700
+   },
+   {
+    "name": "Croissant Benedict",
+    "description": "Poached egg and hollandaise in a croissant, with a tomato and rocket salad.",
+    "category": "Brunch",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9393-hobrvr.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c94vm-jet1o7.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Turkish Eggs",
+    "description": "Eggs on yogurt with chilli oil, served with toasted bread.",
+    "category": "Brunch",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c93ac-ff3t5n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c94mu-56eaef.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Berry Smoothie Bowl",
+    "description": "Berries, sliced almonds and chia on a berry smoothie base.",
+    "category": "Brunch",
+    "price": null,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c93ji-lmlaik.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c95h7-dxea95.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Forest Mushroom Baklava",
+    "description": "Parmesan frosting and crispy leeks.",
+    "category": "Small Plates (Veg)",
+    "price": 850
+   },
+   {
+    "name": "Fire-Roasted Corn & Scamorza Rangoons",
+    "description": "Served with sweet chilli jam.",
+    "category": "Small Plates (Veg)",
+    "price": 650
+   },
+   {
+    "name": "Kundapura Mushroom Ghee Roast",
+    "description": "Petit flaky parotta and applam churn.",
+    "category": "Small Plates (Veg)",
+    "price": 650
+   },
+   {
+    "name": "Sticky Gochujang Cauliflower",
+    "description": "Tahini swirl and sesame seeds.",
+    "category": "Small Plates (Veg)",
+    "price": 650
+   },
+   {
+    "name": "Miso Butter Corn Ribs",
+    "description": "Molgapodi dust and charred lime.",
+    "category": "Small Plates (Veg)",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c92k8-22no2a.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c93wf-o5dorp.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Oyster Thai Tofu",
+    "description": "Crispy basil and Thai chilli glaze.",
+    "category": "Small Plates (Veg)",
+    "price": 750
+   },
+   {
+    "name": "Kolhapuri Thecha Mushroom Sando",
+    "description": "Kasundi aioli and toasted milk bread.",
+    "category": "Small Plates (Veg)",
+    "price": 750
+   },
+   {
+    "name": "Chilli Sambal Water Chestnut & Asparagus",
+    "description": "Wok-tossed with Asian aromatics.",
+    "category": "Small Plates (Veg)",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c92ro-ygqk9x.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c94en-c57xuv.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Burnt Butter Matar Phyllo Nest",
+    "description": "Pico de gallo and lime crema.",
+    "category": "Small Plates (Veg)",
+    "price": 750,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8xoc-kuk0pn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8z5d-mwfwfh.webp"
+   },
+   {
+    "name": "Togarashi Sweet Potato Korokke",
+    "description": "Japanese croquette with umami dip.",
+    "category": "Small Plates (Veg)",
+    "price": 650
+   },
+   {
+    "name": "Crispy Corn Curd",
+    "description": "Golden fried with spicy garlic seasoning.",
+    "category": "Small Plates (Veg)",
+    "price": 650
+   },
+   {
+    "name": "Chicken Karaage 65",
+    "description": "Curry leaf aioli and chilli seasoning.",
+    "category": "Small Plates (Non-veg)",
+    "price": 650,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Krabi Chilli Fish Cakes",
+    "description": "Nham jim sauce and Asian slaw.",
+    "category": "Small Plates (Non-veg)",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hunan Crispy Fish",
+    "description": "Wok-tossed in spicy Hunan sauce.",
+    "category": "Small Plates (Non-veg)",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Parsi Chicken Cutlets",
+    "description": "Chilli sambal and potato salli.",
+    "category": "Small Plates (Non-veg)",
+    "price": 650,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Malabar Lamb Pepper Roast",
+    "description": "Crisp parotta squares.",
+    "category": "Small Plates (Non-veg)",
+    "price": 850,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Caramelised Roasted Chicken Sando",
+    "description": "Nham jim sauce and Asian slaw.",
+    "category": "Small Plates (Non-veg)",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cafreal Chicken Hummus",
+    "description": "Za'atar pita and herb oil.",
+    "category": "Small Plates (Non-veg)",
+    "price": 650,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "New Orleans Lump Crab Roll",
+    "description": "Butter-poached lobster, pangrattato and hot dog bun.",
+    "category": "Small Plates (Non-veg)",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tuna Avocado Tartare Taco",
+    "description": "Crispy nori and yuzu aioli.",
+    "category": "Small Plates (Non-veg)",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pink Peppercorn Fish",
+    "description": "Creamy pink pepper sauce.",
+    "category": "Small Plates (Non-veg)",
+    "price": 850,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Hara Keema Samosa",
+    "description": "Rajasthani lasun chutney.",
+    "category": "Small Plates (Non-veg)",
+    "price": 650,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Butter Garlic Baked Lump Crab",
+    "description": "Crispy melba toast.",
+    "category": "Small Plates (Non-veg)",
+    "price": 850,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dynamite Prawns",
+    "description": "Spiced tempura crumbs and creamy dynamite sauce.",
+    "category": "Small Plates (Non-veg)",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Zanzanit Thecha Chicken Skewers",
+    "description": "Chilled garlic labneh.",
+    "category": "Small Plates (Non-veg)",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kundapura Ghee Roast Chicken",
+    "description": "Petit flaky parotta and applam churn.",
+    "category": "Small Plates (Non-veg)",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Habanero Chicken Wings",
+    "description": "Coriander crema and smoked paprika.",
+    "category": "Small Plates (Non-veg)",
+    "price": 650,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Malvani Lamb Birria Taco",
+    "description": "Tambda rassa and fresh herbs.",
+    "category": "Small Plates (Non-veg)",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Veg Tempura Roll",
+    "description": "Crispy vegetables, cucumber, spicy mayo and sesame.",
+    "category": "Sushi",
+    "price": 750
+   },
+   {
+    "name": "Avocado Cream Cheese Roll",
+    "description": "Avocado, cream cheese, cucumber and sesame.",
+    "category": "Sushi",
+    "price": 750
+   },
+   {
+    "name": "Crispy Chicken California Roll",
+    "description": "Tempura chicken and cucumber with spicy mayo.",
+    "category": "Sushi",
+    "price": 850,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Salmon Roll",
+    "description": "Smoked salmon, cream cheese and cucumber.",
+    "category": "Sushi",
+    "price": 1050,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tuna Roll",
+    "description": "Fresh tuna, cucumber and Japanese mayo.",
+    "category": "Sushi",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Shrimp Roll",
+    "description": "Tempura shrimp, avocado and spicy mayo.",
+    "category": "Sushi",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Exotic Vegetable Dimsum",
+    "description": "Seasonal vegetables, mushrooms and water chestnuts.",
+    "category": "Dimsum",
+    "price": 850
+   },
+   {
+    "name": "Cream Cheese Mushroom Dimsum",
+    "description": "Wild mushrooms, truffle oil, herbs and cream cheese.",
+    "category": "Dimsum",
+    "price": 850
+   },
+   {
+    "name": "Chicken N Chilli Dimsum",
+    "description": "Chicken dumplings with chilli, garlic and spring onion.",
+    "category": "Dimsum",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Shrimp Har Gow",
+    "description": "Classic crystal shrimp dumplings.",
+    "category": "Dimsum",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Chicken & Chives Dimsum",
+    "description": "Chicken and fresh chives with light seasoning.",
+    "category": "Dimsum",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Velvet Vodka Spaghetti",
+    "description": "Penne, silky vodka rosé cream, parmesan, basil oil and cracked black pepper.",
+    "category": "Italian",
+    "price": 850
+   },
+   {
+    "name": "Pesto Speg Verde",
+    "description": "Fresh basil pesto, parmesan, confit cherry tomatoes and extra virgin olive oil.",
+    "category": "Italian",
+    "price": 850
+   },
+   {
+    "name": "Blush Rose Spaghetti",
+    "description": "Creamy pink tomato sauce, parmesan, basil oil, garlic and fresh herbs.",
+    "category": "Italian",
+    "price": 850
+   },
+   {
+    "name": "Baked Lump Crab Mac & Cheese",
+    "description": "Crispy garlic pangrattato.",
+    "category": "Italian",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Smoked Burrata Vodka Rigatoni",
+    "description": "Rigatoni in silky vodka pink sauce with smoked burrata and cracked black pepper.",
+    "category": "Italian",
+    "price": 850
+   },
+   {
+    "name": "Little Italy Bowl",
+    "description": "Potato gnocchi in spicy red wine arrabbiata sauce.",
+    "category": "Pizza Bowl",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c92ih-sq4de8.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c958e-lma20x.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Mamma Mia Bowl",
+    "description": "Chicken meatballs, tomato basil sauce and parmesan.",
+    "category": "Pizza Bowl",
+    "price": 850,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mangalore Roast Bowl",
+    "description": "Mushrooms roasted in aromatic South Indian ghee spices.",
+    "category": "Pizza Bowl",
+    "price": 850
+   },
+   {
+    "name": "Napoli Classicana",
+    "description": "Fresh mozzarella, San Marzano tomatoes, basil and extra virgin olive oil.",
+    "category": "Neapolitan Pizza",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9248-fve1vl.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c93sw-pzum28.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Provençal Ratatouille",
+    "description": "Roasted Mediterranean vegetables, herbs, mozzarella and parmesan.",
+    "category": "Neapolitan Pizza",
+    "price": 1050
+   },
+   {
+    "name": "Cloud Truffle",
+    "description": "Wild mushrooms, truffle cream, mozzarella and parmesan.",
+    "category": "Neapolitan Pizza",
+    "price": 1250
+   },
+   {
+    "name": "California Smokehouse BBQ",
+    "description": "BBQ chicken, smoked cheddar, corn, onions and jalapeños.",
+    "category": "Neapolitan Pizza",
+    "price": 1050,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Dilli Royale",
+    "description": "Char-grilled chicken tikka, mozzarella, onions and coriander.",
+    "category": "Neapolitan Pizza",
+    "price": 1050,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Tokyo Drift",
+    "description": "Sushi rice, avocado, spicy mayo, nori and sesame.",
+    "category": "Neapolitan Pizza",
+    "price": 1050
+   },
+   {
+    "name": "Amalfi Shrimp Scampi",
+    "description": "Garlic butter shrimp, lemon, mozzarella and parsley.",
+    "category": "Neapolitan Pizza",
+    "price": 1250,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Asian Stir-Fried Vegetables",
+    "description": "Seasonal vegetables, garlic, ginger and sesame.",
+    "category": "Wok Specials",
+    "price": 650
+   },
+   {
+    "name": "Lotus Stem Honey Chilli - Dry",
+    "description": "Lotus stems, honey, garlic, ginger and chilli.",
+    "category": "Wok Specials",
+    "price": 750
+   },
+   {
+    "name": "Takanotsume Chilli Garlic Noodles (Veg)",
+    "description": "Fiery noodles with Japanese chillies and garlic.",
+    "category": "Wok Specials",
+    "price": 650,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c92yk-4lao1p.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c94b1-2eerzo.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Takanotsume Chilli Garlic Noodles (Non-veg)",
+    "description": "Fiery noodles with Japanese chillies and garlic.",
+    "category": "Wok Specials",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Udon Noodles (Veg)",
+    "description": "Stir-fried udon in a savoury soy-garlic glaze.",
+    "category": "Wok Specials",
+    "price": 750
+   },
+   {
+    "name": "Udon Noodles (Non-veg)",
+    "description": "Stir-fried udon in a savoury soy-garlic glaze.",
+    "category": "Wok Specials",
+    "price": 850,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Thai Basil Chicken - Dry",
+    "description": "Wok-tossed chicken with Thai basil and chillies.",
+    "category": "Wok Specials",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Kung Pao Chicken - Dry",
+    "description": "Chicken, peanuts, bell peppers and spicy Sichuan sauce.",
+    "category": "Wok Specials",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Buttery Gnocchi",
+    "description": "Basil almond pesto and parmesan crisps.",
+    "category": "Mains",
+    "price": 750
+   },
+   {
+    "name": "Harissa Cottage Cheese Steak",
+    "description": "Black quinoa pilaf and sesame beans.",
+    "category": "Mains",
+    "price": 650
+   },
+   {
+    "name": "The Ultimate Dan Dan Noodle Bowl",
+    "description": "Mushroom and chicken. Hand-pulled noodles in a spicy sesame broth.",
+    "category": "Mains",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Mushroom Pâté",
+    "description": "House-made mushroom pâté with toasted milk bread.",
+    "category": "Mains",
+    "price": 650
+   },
+   {
+    "name": "Mutton Pâté",
+    "description": "House-made mutton pâté with toasted milk bread.",
+    "category": "Mains",
+    "price": 650,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Goan Ross Omelette",
+    "description": "Butter-lathered pav.",
+    "category": "Mains",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Banana Leaf Steamed Fish",
+    "description": "Couscous upma and coconut moilee.",
+    "category": "Mains",
+    "price": 950,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Jamaican Chicken Curry",
+    "description": "Coconut bean rice and buttered sweet potato.",
+    "category": "Mains",
+    "price": 750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Teriyaki Salmon Grain Bowl",
+    "description": "Seasonal grains and Asian greens.",
+    "category": "Mains",
+    "price": 1750,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Parmesan Crusted Chicken",
+    "description": "Chives garlic mash and forest mushroom cream.",
+    "category": "Mains",
+    "price": 850,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Scarlet Hour",
+    "description": "Bulldog London dry gin, sweet vermouth, Campari, strawberry and cold brew.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8xr0-wmxqc1.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8zsw-1j1k8j.webp"
+   },
+   {
+    "name": "Thick Thighs",
+    "description": "Dark rum, cold brew, hazelnut, vanilla and lime, milk washed. Pour a little and sip.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8xu3-h2wtyt.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c90hw-u9bsqc.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Sunday Signal",
+    "description": "Coffee pour over, Aperol, prosecco and soda with cardamom tincture.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 1150,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8xuw-p1e5hz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8zmq-2vfnrm.webp"
+   },
+   {
+    "name": "Midnight Tiramisu",
+    "description": "Dark rum, espresso, vanilla sugar and chocolate, washed with milk, with mascarpone foam.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8y44-3qyax5.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c907k-dgwtdx.webp"
+   },
+   {
+    "name": "House Liqueurs",
+    "description": "In-house raspberry or caramel coffee cream liqueur.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 550,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8y4m-hz5c5n.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c90ls-fwmgej.webp"
+   },
+   {
+    "name": "30+ Adventures",
+    "description": "Orange gin, balsamic and honey coffee shrub, topped up.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8ya7-mipoen.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c90ig-65lrp4.webp",
+    "sizes": [
+     {
+      "label": "Classic",
+      "price": 850
+     },
+     {
+      "label": "Non-alcoholic",
+      "price": 550
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Spark Theory",
+    "description": "Stoli vodka, carbonated cold brew and triple sec.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8ymo-3s6psq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c911t-rgsrdt.webp",
+    "sizes": [
+     {
+      "label": "Classic",
+      "price": 850
+     },
+     {
+      "label": "Non-alcoholic",
+      "price": 550
+     }
+    ]
+   },
+   {
+    "name": "Forest Floor",
+    "description": "Mushroom-infused rum, cocoa, lime, coconut milk wash and dalgona foam.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8ymx-tmkhka.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c914o-kqahzc.webp"
+   },
+   {
+    "name": "Northern Lights",
+    "description": "Gin, espresso, green spirulina mint cordial with blue curaçao, pineapple and blue pea tea foam.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8yv3-fsw928.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c90wv-k4jghc.webp",
+    "sizes": [
+     {
+      "label": "Classic",
+      "price": 950
+     },
+     {
+      "label": "Non-alcoholic",
+      "price": 600
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "Adult Coke Float",
+    "description": "Vodka, Diet Coke and lime juice with whipped coffee and honey.",
+    "category": "Coftails (Coffee Cocktails)",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8z49-zic9eg.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c91o3-6li30l.webp",
+    "sizes": [
+     {
+      "label": "Classic",
+      "price": 950
+     },
+     {
+      "label": "Non-alcoholic",
+      "price": 500
+     }
+    ]
+   },
+   {
+    "name": "Trust Issues",
+    "description": "Vodka washed with miso butter, dry vermouth infused with shiitake and thyme. A small pour, meant for a few sips.",
+    "category": "Cocktails",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8z5a-y803mn.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c90z7-boayqz.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Gin Her Things",
+    "description": "Lapsang souchong infused gin, sake, saline and maraschino cherry. A small pour, meant for a few sips.",
+    "category": "Cocktails",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8z9p-j52usc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c91up-ouk2ew.webp"
+   },
+   {
+    "name": "Dilli 03 Detour",
+    "description": "Bourbon infused with warm spices, turmeric lemongrass syrup and lime vegan foam. Can be done with egg white.",
+    "category": "Cocktails",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8zhb-l4az84.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c91ga-pyykdc.webp"
+   },
+   {
+    "name": "Mixed Signals",
+    "description": "Whiskey, strawberry and tarragon oleo saccharum, blackcurrant, lime and pineapple air. Can be done in gin or vodka.",
+    "category": "Cocktails",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8zoc-zqt5jb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c91z3-zj4bdk.webp"
+   },
+   {
+    "name": "Tidal Theory",
+    "description": "Gin infused with shrimp, sweet chilli sauce, lime and soda with soya orange foam. Contains seafood.",
+    "category": "Cocktails",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c8zv1-7oqtuz.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9204-uk41ek.webp",
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Cigarette After Sex",
+    "description": "Vodka, passion fruit, caramel and galangal cordial, saline and soda with a kale crisp. Ask for a non-alcoholic version.",
+    "category": "Cocktails",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9019-1982td.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c926x-y2gr9p.webp",
+    "sizes": [
+     {
+      "label": "Stoli vodka",
+      "price": 950
+     },
+     {
+      "label": "Grey Goose",
+      "price": 1350
+     }
+    ]
+   },
+   {
+    "name": "Orange Is The New Pink",
+    "description": "Blanco tequila infused with pink peppercorn, grapefruit and cardamom cordial, Italian bitter liqueur, soda and ginger ale.",
+    "category": "Cocktails",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c904s-7lygmb.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9260-gi9ezc.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Good Luck, Babe",
+    "description": "Whisky fat-washed with sesame oil, yuzu purée and hot honey cordial with soda. Can be done in gin.",
+    "category": "Cocktails",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c904u-qg6s9q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c92sz-vf5wr1.webp",
+    "sizes": [
+     {
+      "label": "Classic",
+      "price": 850
+     },
+     {
+      "label": "Non-alcoholic",
+      "price": 550
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "The Wise Guy",
+    "description": "Bourbon, cherry, Campari and cacao-infused vermouth with orange bitters and smoke.",
+    "category": "Cocktails",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9053-oi9jqe.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c927r-s7w3td.webp"
+   },
+   {
+    "name": "Compound Interest",
+    "description": "Bourbon infused with pecan nuts, Okinawa brown sugar and chocolate bitters. Contains nuts.",
+    "category": "Cocktails",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9074-k9rlel.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c92wc-9evw9g.webp"
+   },
+   {
+    "name": "Cheese To Meet You",
+    "description": "White rum, sherry, condensed milk, cream cheese, vanilla, strawberry and lemon, milk washed. Enjoy promptly, in a few sips.",
+    "category": "Cocktails",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c90f0-dwgs7q.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9376-oe225g.webp"
+   },
+   {
+    "name": "Error404",
+    "description": "Espolòn tequila, guava, mixed berries, cardamom, ginger, brine and black pepper lime juice with sumac salt.",
+    "category": "Cocktails",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c90j3-6ghyg9.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c92ny-fqeb2c.webp"
+   },
+   {
+    "name": "Cos Theta",
+    "description": "Artesanal mezcal, red bell pepper and basil shrub with a splash of soda.",
+    "category": "Cocktails",
+    "price": 1250,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c90ji-m5tmni.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c931k-datman.webp",
+    "sizes": [
+     {
+      "label": "Mexicat mezcal",
+      "price": 1250
+     },
+     {
+      "label": "Creyente mezcal",
+      "price": 1550
+     }
+    ],
+    "hasVideo": true
+   },
+   {
+    "name": "I'm Not What You Think",
+    "description": "Tequila, blue agave, mango, pineapple, jalapeño and paprika. Enjoy promptly, in a few sips.",
+    "category": "Cocktails",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c915g-ggbyeq.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9410-s9bi0t.webp"
+   },
+   {
+    "name": "Mildly Concerning",
+    "description": "Tequila washed with chicken pickle, triple sec cordial and parsley. Spicy, and contains chicken.",
+    "category": "Cocktails",
+    "price": 950,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c916z-cuht8e.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c93s7-qplby7.webp",
+    "hasVideo": true,
+    "diet": {
+     "veg": false
+    }
+   },
+   {
+    "name": "Pink Puss",
+    "description": "Vodka fat-washed with coconut oil, raspberry and thyme infused wine and a splash of tonic. 9-12% ABV.",
+    "category": "Spritz",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c916q-en6n5i.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c92tb-n982ag.webp"
+   },
+   {
+    "name": "Thirst Trap",
+    "description": "Gin, elderflower, cucumber and pandan cordial, orange bitters, vegan foam and soda. 9-12% ABV.",
+    "category": "Spritz",
+    "price": 850,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c91lt-bol6cc.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c943l-vl1m8q.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Cum Again?",
+    "description": "Limoncello, coconut syrup and coconut water with prosecco and tonic water. 9-12% ABV.",
+    "category": "Spritz",
+    "price": 1050,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c91zc-3e7kyi.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c93lr-ab4acd.webp"
+   },
+   {
+    "name": "Wake Up Call",
+    "description": "Vodka, coke and coffee shot.",
+    "category": "Shots",
+    "price": 650
+   },
+   {
+    "name": "It Never Happened",
+    "description": "Tequila with house pickle brine.",
+    "category": "Shots",
+    "price": 650
+   },
+   {
+    "name": "Bad Decision",
+    "description": "Tequila and guava spice shot.",
+    "category": "Shots",
+    "price": 650
+   },
+   {
+    "name": "Maroon Flag",
+    "description": "Campari, grapefruit and cherry shot.",
+    "category": "Shots",
+    "price": 650
+   },
+   {
+    "name": "Mead",
+    "description": "Fermented honey with cinnamon and orange. Goes well with gin.",
+    "category": "Fermented",
+    "price": 450,
+    "sizes": [
+     {
+      "label": "On its own",
+      "price": 450
+     },
+     {
+      "label": "With gin",
+      "price": 1050
+     }
+    ]
+   },
+   {
+    "name": "Tepache",
+    "description": "Fermented pineapple skin with jaggery and warm spices. Goes well with rum.",
+    "category": "Fermented",
+    "price": 450,
+    "sizes": [
+     {
+      "label": "On its own",
+      "price": 450
+     },
+     {
+      "label": "With rum",
+      "price": 950
+     }
+    ]
+   },
+   {
+    "name": "Beetroot Kavass",
+    "description": "Multigrain bread and beetroot ferment with sugar.",
+    "category": "Fermented",
+    "price": 450
+   },
+   {
+    "name": "Mango Wine",
+    "description": "Fresh mango, mint and jaggery ferment.",
+    "category": "Fermented",
+    "price": 450
+   },
+   {
+    "name": "Berry Wine",
+    "description": "Fresh berries fermented with herbs and demerara sugar.",
+    "category": "Fermented",
+    "price": 450
+   },
+   {
+    "name": "Lacto Fermented Orange",
+    "description": "Salt-fermented orange with Earl Grey tea, served with honey and soda.",
+    "category": "Fermented",
+    "price": 450
+   },
+   {
+    "name": "Pickled Spicy Plum",
+    "description": "Salt-pickled chilli and plum served with honey, bitters and tonic.",
+    "category": "Fermented",
+    "price": 450
+   },
+   {
+    "name": "Saint Cosme, Little James Basket Press",
+    "description": "Grenache and Pinot Noir, France. Medium body: fruity, jammy.",
+    "category": "Red Wine",
+    "price": 1650
+   },
+   {
+    "name": "Tenuta Sant'Antonio, Scaia",
+    "description": "Corvina, Italy. Medium body: intense and flavourful.",
+    "category": "Red Wine",
+    "price": 9000
+   },
+   {
+    "name": "Bodega Estancia Mendoza",
+    "description": "Malbec, Argentina. Full body: dark fruits, spices.",
+    "category": "Red Wine",
+    "price": 1050
+   },
+   {
+    "name": "Golden Sparrow",
+    "description": "Sangiovese, Italy. Medium body: vibrant, crispy, fruity.",
+    "category": "Red Wine",
+    "price": 850
+   },
+   {
+    "name": "Two Ocean",
+    "description": "Pinotage, South Africa. Medium body: red fruits, oak, vanilla.",
+    "category": "Red Wine",
+    "price": 850
+   },
+   {
+    "name": "Chateau De Terrefort Quancard Bordeaux",
+    "description": "Merlot and Cabernet Sauvignon, France. Full body: big, bold, velvety tannins.",
+    "category": "Red Wine",
+    "price": 1450
+   },
+   {
+    "name": "Metal Label Berton Vineyard Durif",
+    "description": "Durif (Petite Sirah). Full body: quintessential, robust.",
+    "category": "Red Wine",
+    "price": 9500
+   },
+   {
+    "name": "Saint Cosme, Little James Basket Press White",
+    "description": "Sauvignon Blanc and Viognier, France. Medium body: fresh, citrusy.",
+    "category": "White Wine",
+    "price": 1650
+   },
+   {
+    "name": "Metal Label Berton Vineyard White",
+    "description": "Garganega and Chardonnay. Medium body: tropical fruits, citrusy.",
+    "category": "White Wine",
+    "price": 9000
+   },
+   {
+    "name": "19:59 Single Varietal",
+    "description": "Gewürztraminer, Germany. Medium body: floral, vanilla.",
+    "category": "White Wine",
+    "price": 1250
+   },
+   {
+    "name": "Fishing Cat Pinot Grigio",
+    "description": "Pinot Grigio, Italy. Light body: racy, crisp, fresh fruit.",
+    "category": "White Wine",
+    "price": 850
+   },
+   {
+    "name": "Cheval Quancard Reserve Bordeaux Blanc",
+    "description": "Sauvignon Blanc and Sémillon, France. Full body: floral and perfumed.",
+    "category": "White Wine",
+    "price": 1400
+   },
+   {
+    "name": "Fishing Cat Rosé",
+    "description": "Montepulciano, Italy. Medium body: fruity, refreshing.",
+    "category": "Rosé Wine",
+    "price": 850
+   },
+   {
+    "name": "Mateus Medium Sweet Rosé",
+    "description": "Portugal. Medium body: fresh, floral, red fruits.",
+    "category": "Rosé Wine",
+    "price": 1050
+   },
+   {
+    "name": "Metal Label Berton Vineyard Rosé",
+    "description": "Shiraz, Australia. Medium body: red berries and floral.",
+    "category": "Rosé Wine",
+    "price": 1250
+   },
+   {
+    "name": "Corvezzo Prosecco DOC",
+    "description": "Glera, Italy. Light body: youthful.",
+    "category": "Sparkling Wine",
+    "price": 9000
+   },
+   {
+    "name": "Henkell Trocken",
+    "description": "Chardonnay, Pinot Blanc, Riesling and Pinot Noir, Germany. Medium body: lively and zesty.",
+    "category": "Sparkling Wine",
+    "price": 1050
+   },
+   {
+    "name": "Henkell Rosé",
+    "description": "Pinot Noir and Gamay, Germany. Light body: berries.",
+    "category": "Sparkling Wine",
+    "price": 1050
+   },
+   {
+    "name": "Riunite Prosecco Treviso DOC Extra Brut",
+    "description": "Glera, Italy. Medium body: crisp, green apple, pear.",
+    "category": "Sparkling Wine",
+    "price": 7000
+   },
+   {
+    "name": "Villa Sandi",
+    "description": "Glera, Italy. Light body: dry, pear, citrus.",
+    "category": "Sparkling Wine",
+    "price": 7500
+   },
+   {
+    "name": "Codorníu Clasico Cava",
+    "description": "Macabeo, Xarel·lo and Parellada, Spain. Light body: off-dry, fruity.",
+    "category": "Sparkling Wine",
+    "price": 1150
+   },
+   {
+    "name": "October Weather Cold Brew",
+    "description": "Smooth cold brew with maple syrup and creamy salted vanilla cold foam.",
+    "category": "Specialty Coffee",
+    "price": 450
+   },
+   {
+    "name": "Tiramisu Creme Cloud",
+    "description": "Classic iced latte topped with mascarpone cold foam and house tiramisu.",
+    "category": "Specialty Coffee",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c94v6-lkz2st.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c967f-47yf9s.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Frost Berry Cold Brew",
+    "description": "Smooth 24-hour cold brew with forest berry notes.",
+    "category": "Specialty Coffee",
+    "price": 450
+   },
+   {
+    "name": "OG Mont Blanc",
+    "description": "Bold espresso with fresh orange, finished with house special orange zest cold foam.",
+    "category": "Specialty Coffee",
+    "price": 450,
+    "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c9280-ct27mf.webp",
+    "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/image/my9c93k3-r2nyzo.webp",
+    "hasVideo": true
+   },
+   {
+    "name": "Pistacchio Creme Cloud",
+    "description": "Rich pistachio flavour with the signature house cold brew.",
+    "category": "Specialty Coffee",
+    "price": 450
+   },
+   {
+    "name": "Ruby Tonic Espresso",
+    "description": "Fresh espresso with grapefruit and cardamom cordial, cherry syrup and tonic water.",
+    "category": "Specialty Coffee",
+    "price": 450
+   },
+   {
+    "name": "Coconut Cold Brew",
+    "description": "Cold brew infused with the natural sweetness of coconut and figs.",
+    "category": "Specialty Coffee",
+    "price": 450
+   },
+   {
+    "name": "Espresso",
+    "category": "Coffee",
+    "price": 220,
+    "sizes": [
+     {
+      "label": "Hot",
+      "price": 220
+     },
+     {
+      "label": "Iced",
+      "price": 240
+     }
+    ]
+   },
+   {
+    "name": "Americano",
+    "category": "Coffee",
+    "price": 250,
+    "sizes": [
+     {
+      "label": "Hot",
+      "price": 250
+     },
+     {
+      "label": "Iced",
+      "price": 270
+     }
+    ]
+   },
+   {
+    "name": "Cortado",
+    "category": "Coffee",
+    "price": 280,
+    "sizes": [
+     {
+      "label": "Hot",
+      "price": 280
+     },
+     {
+      "label": "Iced",
+      "price": 300
+     }
+    ]
+   },
+   {
+    "name": "Cappuccino",
+    "category": "Coffee",
+    "price": 300,
+    "sizes": [
+     {
+      "label": "Hot",
+      "price": 300
+     },
+     {
+      "label": "Iced",
+      "price": 320
+     }
+    ]
+   },
+   {
+    "name": "Latte",
+    "category": "Coffee",
+    "price": 320,
+    "sizes": [
+     {
+      "label": "Hot",
+      "price": 320
+     },
+     {
+      "label": "Iced",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Flat White",
+    "category": "Coffee",
+    "price": 320
+   },
+   {
+    "name": "Mocha",
+    "category": "Coffee",
+    "price": 350,
+    "sizes": [
+     {
+      "label": "Hot",
+      "price": 350
+     },
+     {
+      "label": "Iced",
+      "price": 370
+     }
+    ]
+   },
+   {
+    "name": "Coconut Latte",
+    "category": "Coffee",
+    "price": 370
+   },
+   {
+    "name": "Tiramisu Latte",
+    "category": "Coffee",
+    "price": 370,
+    "sizes": [
+     {
+      "label": "Hot",
+      "price": 370
+     },
+     {
+      "label": "Iced",
+      "price": 390
+     }
+    ]
+   },
+   {
+    "name": "Pour Over",
+    "category": "Manual Brews",
+    "price": 380
+   },
+   {
+    "name": "Aeropress",
+    "category": "Manual Brews",
+    "price": 380
+   },
+   {
+    "name": "Cold Brew",
+    "category": "Manual Brews",
+    "price": 380
+   },
+   {
+    "name": "Signature Frappe",
+    "category": "Frappe",
+    "price": 400
+   },
+   {
+    "name": "Hazelnut Frappe",
+    "category": "Frappe",
+    "price": 450
+   },
+   {
+    "name": "Brown Butter Frappe",
+    "category": "Frappe",
+    "price": 450
+   },
+   {
+    "name": "Iced Matcha",
+    "category": "Matcha",
+    "price": 380
+   },
+   {
+    "name": "Mango Matcha",
+    "category": "Matcha",
+    "price": 380
+   },
+   {
+    "name": "Matcha Affogato",
+    "category": "Matcha",
+    "price": 380
+   }
+  ]
+ }
+}
