@@ -1,13 +1,14 @@
 {
  "slug": "therefore",
- "updated_at": "2026-12-29T23:33:52.509+00:00",
+ "updated_at": "2026-12-30T07:56:36.62+00:00",
  "data": {
   "name": "Therefore",
-  "tagline": "All day craftery, cocktails and coffee",
+  "tagline": "All day - Craftery, Cocktails and Coffee",
   "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/therefore/brand/my9c8xkj-jtf9oj.png",
   "currency": "INR",
   "links": {
-   "instagram": "https://www.instagram.com/thereforeindia"
+   "instagram": "https://www.instagram.com/thereforeindia",
+   "google": "https://maps.app.goo.gl/HM27ZKZH9jbGFWR58"
   },
   "sections": [
    {
