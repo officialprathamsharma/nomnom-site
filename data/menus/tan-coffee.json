@@ -1,13 +1,14 @@
 {
  "slug": "tan-coffee",
- "updated_at": "2026-12-30T07:25:45.006+00:00",
+ "updated_at": "2026-12-31T09:20:37.087+00:00",
  "data": {
   "name": "TAN Coffee",
   "tagline": "That wholesome coffee community experience, wherever we brew",
   "logo": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/tan-coffee/brand/my9c84xe-1a1bw0.png",
   "currency": "INR",
   "links": {
-   "instagram": "https://www.instagram.com/tancoffeeindia"
+   "instagram": "https://www.instagram.com/tancoffeeindia",
+   "google": "https://maps.app.goo.gl/pPpDDWARdH9ueSHg7"
   },
   "sections": [
    {
