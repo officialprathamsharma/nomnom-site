@@ -1,6 +1,6 @@
 {
  "slug": "khuraak",
- "updated_at": "2026-12-21T06:05:58.567+00:00",
+ "updated_at": "2027-01-01T08:21:26.439+00:00",
  "data": {
   "name": "Khuraak Stay Healthy",
   "tagline": "Healthy bowls · protein meals · shakes",
@@ -162,7 +162,7 @@
     "name": "Chicken Fit Fuel Brown Rice Bowl",
     "description": "Tender seasoned chicken (150 g) on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
     "category": "Lean Meals",
-    "price": 249,
+    "price": 299,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq0p9-fqwo4r.webp",
     "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq0p9-zhd5m2.webp",
     "diet": {
@@ -173,7 +173,7 @@
     "name": "Egg Fit Fuel Brown Rice Bowl",
     "description": "Three scrambled eggs on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
     "category": "Lean Meals",
-    "price": 249,
+    "price": 299,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq2cv-w8hgsh.webp",
     "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq2cv-o9py8v.webp",
     "diet": {
@@ -184,7 +184,7 @@
     "name": "Tofu Fit Fuel Brown Rice Bowl",
     "description": "Grilled tofu (150 g) on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
     "category": "Lean Meals",
-    "price": 249,
+    "price": 299,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq46m-x9cvek.webp",
     "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq46m-rlniz2.webp"
    },
@@ -192,7 +192,7 @@
     "name": "Paneer Fit Fuel Brown Rice Bowl",
     "description": "Grilled paneer (150 g) on a bed of cilantro lime brown rice, with bell peppers, red beans, sweet corn and cherry tomatoes, finished with an avocado cilantro lime dressing.",
     "category": "Lean Meals",
-    "price": 249,
+    "price": 299,
     "image": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq67s-wxnqo1.webp",
     "thumb": "https://fjdfzjslxxbqeavbbcvb.supabase.co/storage/v1/object/public/menu-media/khuraak/photos/mxfeq67t-ra3m3b.webp"
    },
